@@ -1,0 +1,513 @@
+Jerusalem|Israel and Palestine|31.78|35.23
+Rome|Italy|41.9|12.5
+Milan|Italy|45.46|9.19
+Nicaea|Turkey|40.43|29.72
+Thessalonica|Greece|40.64|22.94
+Chalcedon|Turkey|40.98|29.04
+Constantinople|Turkey|41.01|28.97
+Seleucia-Ctesiphon|Iraq|33.09|44.58
+Ephesus|Turkey|37.94|27.34
+Xi’an|China|34.27|108.95
+Mosul|Iraq|36.34|43.13
+Alexandria|Egypt|31.2|29.92
+Cairo|Egypt|30.04|31.24
+Addis Ababa|Ethiopia|9.03|38.74
+Dvin|Armenia|40.0|44.58
+Etchmiadzin|Armenia|40.16|44.29
+Monte Cassino|Italy|41.49|13.81
+Crete|Greece|35.34|25.14
+Avignon|France|43.95|4.81
+Trent|Italy|46.07|11.12
+Clermont|France|45.78|3.08
+Lyon|France|45.76|4.84
+Verona|Italy|45.44|10.99
+Piedmont|Italy|44.8|7.2
+Turin|Italy|45.07|7.69
+Assisi|Italy|43.07|12.62
+Greccio|Italy|42.44|12.75
+La Verna|Italy|43.71|11.93
+Damietta|Egypt|31.42|31.81
+Constance|Germany|47.66|9.18
+Prague|Czechia|50.08|14.44
+Lipany|Czechia|50.01|14.95
+Moscow|Russia|55.75|37.62
+Saint Petersburg|Russia|59.94|30.31
+Kunvald|Czechia|50.13|16.5
+Kralice|Czechia|49.2|16.2
+Wittenberg|Germany|51.87|12.65
+Augsburg|Germany|48.37|10.9
+Lund|Sweden|55.7|13.19
+Zürich|Switzerland|47.37|8.54
+Basel|Switzerland|47.56|7.59
+Heidelberg|Germany|49.4|8.69
+Dordrecht|Netherlands|51.81|4.67
+Schleitheim|Switzerland|47.75|8.48
+Münster|Germany|51.96|7.63
+Västerås|Sweden|59.61|16.55
+Uppsala|Sweden|59.86|17.64
+London|England|51.51|-0.13
+Witmarsum|Netherlands|53.1|5.47
+Philadelphia|United States|39.95|-75.17
+Molotschna|Ukraine|47.2|35.6
+Paris|France|48.86|2.35
+Edinburgh|Scotland|55.95|-3.19
+Boston|United States|42.36|-71.06
+Cambridge|England|52.21|0.12
+Emden|Germany|53.37|7.21
+Amsterdam|Netherlands|52.37|4.9
+Ulrum|Netherlands|53.36|6.33
+Norwich|England|52.63|1.3
+Plymouth|England|50.37|-4.14
+Kettering|England|52.4|-0.73
+Providence|United States|41.82|-71.41
+Augusta|United States|33.47|-81.97
+Atlanta|United States|33.75|-84.39
+Pendle Hill|England|53.87|-2.3
+Cape Town|South Africa|-33.92|18.42
+Herrnhut|Germany|51.02|14.74
+Saint Thomas|US Virgin Islands|18.34|-64.93
+Bethlehem|United States|40.62|-75.37
+Baltimore|United States|39.29|-76.61
+New York|United States|40.71|-74.01
+Kansas City|United States|39.1|-94.58
+Dallas|United States|32.78|-96.8
+Wilberforce|United States|39.72|-83.88
+Charleston|United States|32.78|-79.93
+Low Hampton|United States|43.6|-73.36
+Albany|United States|42.65|-73.76
+Greenville|United States|34.85|-82.4
+Richmond|United States|37.54|-77.44
+Houston|United States|29.76|-95.37
+New Orleans|United States|29.95|-90.07
+Battle Creek|United States|42.32|-85.18
+Vineland|United States|39.49|-75.03
+Utica|United States|43.1|-75.23
+Pretoria|South Africa|-25.75|28.19
+Chicago|United States|41.88|-87.63
+Zion|United States|42.45|-87.83
+Wakkerstroom|South Africa|-27.35|30.14
+Los Angeles|United States|34.05|-118.24
+Topeka|United States|39.05|-95.68
+Hot Springs|United States|34.5|-93.06
+Memphis|United States|35.15|-90.05
+Van Nuys|United States|34.19|-118.45
+Johannesburg|South Africa|-26.2|28.05
+Belém|Brazil|-1.46|-48.5
+Natal|Brazil|-5.79|-35.21
+Pensacola|United States|30.42|-87.22
+Ijebu-Ode|Nigeria|6.82|3.92
+Lagos|Nigeria|6.52|3.38
+Ilesa|Nigeria|7.62|4.74
+Kolonyama|Lesotho|-29.07|27.73
+Nkamba|DR Congo|-5.0|14.6
+Lubumbashi|DR Congo|-11.66|27.48
+Moria|South Africa|-23.95|29.85
+Rātana Pā|New Zealand|-40.04|175.17
+Sydney|Australia|-33.87|151.21
+St Louis|United States|38.63|-90.2
+Enid|United States|36.4|-97.88
+Chennai|India|13.08|80.27
+Beijing|China|39.9|116.4
+Chengdu|China|30.57|104.07
+Seoul|South Korea|37.57|126.98
+Pittsburgh|United States|40.44|-80.0
+Tulsa|United States|36.15|-95.99
+Singapore|Singapore|1.35|103.82
+Smyrna|Turkey|38.42|27.14
+Caesarea|Israel|32.5|34.89
+Tyre|Lebanon|33.27|35.2
+Neocaesarea|Turkey|40.59|36.95
+Caesarea in Cappadocia|Turkey|38.72|35.49
+Egyptian desert|Egypt|29.1|32.1
+Hippo|Algeria|36.88|7.75
+Carthage|Tunisia|36.85|10.32
+Marseille|France|43.3|5.37
+Corinth|Greece|37.94|22.93
+Toulouse|France|43.6|1.44
+Cologne|Germany|50.94|6.96
+Regensburg|Germany|49.02|12.1
+Erfurt|Germany|50.98|11.03
+Strasbourg|France|48.57|7.75
+Oxford|England|51.75|-1.26
+Worms|Germany|49.63|8.37
+Geneva|Switzerland|46.2|6.14
+Celle|Germany|52.62|10.08
+Frankfurt|Germany|50.11|8.68
+Dresden|Germany|51.05|13.74
+Halle|Germany|51.48|11.97
+Northampton|United States|42.33|-72.64
+Enfield|United States|42.0|-72.59
+Stockbridge|United States|42.29|-73.31
+Princeton|United States|40.35|-74.66
+Bristol|England|51.45|-2.59
+Kolkata|India|22.57|88.36
+Serampore|India|22.75|88.34
+Adams|United States|43.81|-76.02
+Rochester|United States|43.16|-77.61
+Oberlin|United States|41.29|-82.22
+Shanghai|China|31.23|121.47
+Brighton|England|50.82|-0.14
+San Antonio|United States|29.42|-98.49
+Spokane|United States|47.66|-117.43
+Bonn|Germany|50.74|7.1
+Safenwil|Switzerland|47.32|7.98
+Barmen|Germany|51.27|7.2
+Berlin|Germany|52.52|13.41
+Finkenwalde|Poland|53.38|14.66
+Flossenbürg|Germany|49.73|12.35
+Sinope|Turkey|42.03|35.15
+Toledo|Spain|39.86|-4.03
+Nag Hammadi|Egypt|26.05|32.24
+Fayette|United States|42.83|-76.86
+Carthage, Illinois|United States|40.42|-91.14
+Salt Lake City|United States|40.76|-111.89
+Jeffersonville|United States|38.28|-85.74
+Indianapolis|United States|39.77|-86.16
+Jonestown|Guyana|7.73|-59.88
+Phrygia|Turkey|38.5|30.5
+Nicosia|Cyprus|35.17|33.36
+Mtskheta|Georgia|41.84|44.72
+Antioch|Turkey|36.2|36.16
+Tephrike|Turkey|39.37|38.12
+Mount Lebanon|Lebanon|34.12|35.65
+Cluny|France|46.43|4.66
+Preslav|Bulgaria|43.16|26.81
+Philippopolis|Bulgaria|42.15|24.75
+Cîteaux|France|47.13|5.09
+Albi|France|43.93|2.15
+Leuven|Belgium|50.88|4.7
+Žiča|Serbia|43.7|20.65
+Deventer|Netherlands|52.25|6.16
+Camerino|Italy|43.14|13.07
+Copenhagen|Denmark|55.68|12.57
+Trondheim|Norway|63.43|10.4
+Raków|Poland|50.68|21.05
+Debrecen|Hungary|47.53|21.63
+Brest|Belarus|52.1|23.7
+Udayamperoor|India|9.9|76.35
+Uzhhorod|Ukraine|48.62|22.29
+Sainte-Marie-aux-Mines|France|48.25|7.18
+M’banza-Kongo|Angola|-6.27|14.24
+Schwarzenau|Germany|51.02|8.47
+Utrecht|Netherlands|52.09|5.12
+Damascus|Syria|33.51|36.3
+Stirling|Scotland|56.12|-3.94
+Genadendal|South Africa|-34.03|19.56
+Bzommar|Lebanon|33.98|35.68
+Manchester|England|53.48|-2.24
+Tambov|Russia|52.72|41.45
+Beech Island|United States|33.43|-81.89
+Lancaster|United States|40.04|-76.31
+Kingston|Jamaica|17.97|-76.79
+Oslo|Norway|59.91|10.75
+Burns, Tennessee|United States|36.05|-87.31
+Stoke-on-Trent|England|53.02|-2.18
+Bala|Wales|52.91|-3.6
+Yangon|Myanmar|16.8|96.15
+Makhanda|South Africa|-33.31|26.53
+Dublin|Ireland|53.35|-6.26
+Wrocław|Poland|51.11|17.03
+Lexington, Kentucky|United States|38.04|-84.5
+Hamburg|Germany|53.55|9.99
+Karesuando|Sweden|68.44|22.48
+Louisville|United States|38.25|-85.76
+Athens|Greece|37.98|23.73
+Milwaukee|United States|43.04|-87.91
+Nanjing|China|32.06|118.8
+Grand Rapids|United States|42.96|-85.67
+Auckland|New Zealand|-36.85|174.76
+Rustenburg|South Africa|-25.67|27.24
+Pekin, New York|United States|43.16|-78.88
+Amboy, Illinois|United States|41.71|-89.33
+Tarutung|Indonesia|2.02|98.97
+Hakodate|Japan|41.77|140.73
+Tbilisi|Georgia|41.72|44.79
+Wharekauri, Chatham Islands|New Zealand|-43.95|-176.55
+Jackson, Tennessee|United States|35.61|-88.81
+Molungkimong|India|26.5|94.6
+Keswick|England|54.6|-3.13
+Valdezia|South Africa|-23.1|30.17
+Mthatha|South Africa|-31.59|28.78
+Bucharest|Romania|44.43|26.1
+Barney Creek, Tennessee|United States|35.1|-84.3
+Maramon|India|9.34|76.7
+Kikuyu|Kenya|-1.25|36.66
+Nzaui|Kenya|-1.9|37.55
+Lexington, Mississippi|United States|33.11|-90.05
+Durban|South Africa|-29.86|31.02
+Scranton|United States|41.41|-75.66
+Anderson, South Carolina|United States|34.5|-82.65
+Tokyo|Japan|35.68|139.69
+Manila|Philippines|14.6|120.98
+Kaimosi|Kenya|0.13|34.85
+Nashville|United States|36.16|-86.78
+Płock|Poland|52.55|19.71
+Portland|United States|45.52|-122.68
+Pyongyang|North Korea|39.03|125.75
+Pilot Point, Texas|United States|33.4|-96.96
+Bournemouth|England|50.72|-1.88
+Valparaíso|Chile|-33.05|-71.61
+Inanda|South Africa|-29.69|30.94
+São Paulo|Brazil|-23.55|-46.63
+Kottayam|India|9.59|76.52
+Grand-Lahou|Ivory Coast|5.25|-5.0
+Stockholm|Sweden|59.33|18.07
+Kisumu|Kenya|-0.09|34.77
+Monaghan|Ireland|54.25|-6.97
+Penygroes|Wales|51.8|-4.05
+Ottawa|Canada|45.42|-75.7
+Sannerz|Germany|50.33|9.62
+Sremski Karlovci|Serbia|45.2|19.93
+Mazhuang|China|36.0|117.05
+Fuzhou|China|26.07|119.3
+Colombo|Sri Lanka|6.93|79.86
+Cleveland, Tennessee|United States|35.16|-84.88
+Birmingham|England|52.48|-1.9
+Livingstonia|Malawi|-10.6|34.11
+Kumbanad|India|9.37|76.65
+Toronto|Canada|43.65|-79.38
+Bikita|Zimbabwe|-20.08|31.62
+Madrid|Spain|40.42|-3.7
+Gahini|Rwanda|-1.84|30.49
+Ogere|Nigeria|6.94|3.63
+Thiruvananthapuram|India|8.52|76.94
+Bocha|Zimbabwe|-19.2|32.3
+Rusape|Zimbabwe|-18.53|32.13
+Evaton|South Africa|-26.53|27.85
+Rio de Janeiro|Brazil|-22.91|-43.2
+Porto-Novo|Benin|6.5|2.6
+North Battleford|Canada|52.78|-108.29
+Accra|Ghana|5.6|-0.19
+Asamankese|Ghana|5.86|-0.66
+Kasomo, Chinsali|Zambia|-10.55|32.07
+Cleveland, Ohio|United States|41.5|-81.69
+Harare|Zimbabwe|-17.83|31.05
+Cincinnati|United States|39.1|-84.51
+Kampala|Uganda|0.32|32.58
+Zuurbekom|South Africa|-26.3|27.81
+Arusha|Tanzania|-3.39|36.68
+Costa Mesa|United States|33.64|-117.92
+San Francisco|United States|37.77|-122.42
+Baghdad|Iraq|33.31|44.37
+Écône|Switzerland|46.15|7.21
+Birmingham, Alabama|United States|33.52|-86.8
+Tembisa|South Africa|-26.0|28.23
+Yorba Linda|United States|33.89|-117.81
+Stellenbosch|South Africa|-33.93|18.86
+Boston, Massachusetts|United States|42.36|-71.06
+Asmara|Eritrea|15.34|38.93
+Colorado Springs|United States|38.83|-104.82
+Bedford, Texas|United States|32.84|-97.14
+Kyiv|Ukraine|50.45|30.52
+Edessa|Turkey|37.16|38.79
+Nazianzus|Turkey|38.4|34.4
+Nyssa|Turkey|38.9|34.0
+Annisa|Turkey|40.7|36.5
+Tabennisi|Egypt|26.1|32.7
+Poitiers|France|46.58|0.34
+Tours|France|47.39|0.69
+Mopsuestia|Turkey|36.96|35.62
+Bethlehem of Judea|Israel and Palestine|31.7|35.2
+Armagh|Northern Ireland|54.35|-6.65
+Clonard|Ireland|53.45|-7.02
+Iona|Scotland|56.33|-6.4
+Bobbio|Italy|44.77|9.39
+Canterbury|England|51.28|1.08
+Lindisfarne|England|55.68|-1.8
+Whitby|England|54.49|-0.61
+Jarrow|England|54.98|-1.47
+Fulda|Germany|50.55|9.68
+Mar Saba|Israel and Palestine|31.7|35.33
+Clairvaux|France|48.15|4.79
+Bingen|Germany|49.97|7.9
+Mount Athos|Greece|40.16|24.33
+Groenendaal|Belgium|50.77|4.43
+Siena|Italy|43.32|11.33
+Zwolle|Netherlands|52.51|6.09
+Florence|Italy|43.77|11.26
+Mühlhausen|Germany|51.21|10.46
+Goa|India|15.5|73.83
+Ávila|Spain|40.66|-4.7
+Úbeda|Spain|38.01|-3.37
+Leiden|Netherlands|52.16|4.49
+Franeker|Netherlands|53.19|5.54
+Kidderminster|England|52.39|-2.25
+Bedford|England|52.14|-0.47
+Cranbury, New Jersey|United States|40.32|-74.51
+Bath|England|51.38|-2.36
+Olney|England|52.15|-0.7
+Madeley|England|52.63|-2.45
+King’s Cliffe|England|52.56|-0.52
+Bethelsdorp|South Africa|-33.88|25.5
+Cape May|United States|38.94|-74.91
+Bethany, West Virginia|United States|40.21|-80.56
+Hogsback|South Africa|-32.7|26.8
+Hursley|England|51.03|-1.39
+Kuruman|South Africa|-27.42|23.43
+Mgwali|South Africa|-32.45|27.6
+Wellington|South Africa|-33.64|19.0
+Ujiji|Tanzania|-4.91|29.67
+Huntly|Scotland|57.45|-2.79
+Pune|India|18.52|73.86
+Lisieux|France|49.15|0.23
+Dohnavur|India|8.4|77.6
+Beaconsfield|England|51.61|-0.65
+Loughor|Wales|51.66|-4.07
+Dunn, North Carolina|United States|35.31|-78.61
+Sunderland|England|54.91|-1.38
+Bradford|England|53.8|-1.75
+Potgietersrus|South Africa|-24.18|29.01
+Nottingham|England|52.95|-1.15
+Oakland|United States|37.8|-122.27
+Huémoz|Switzerland|46.29|7.07
+Gethsemani Abbey, Kentucky|United States|37.66|-85.53
+Kraków|Poland|50.06|19.94
+San Salvador|El Salvador|13.69|-89.22
+Vancouver|Canada|49.28|-123.12
+Miracle Valley, Arizona|United States|31.4|-110.2
+Orlando|United States|28.54|-81.38
+Fort Worth|United States|32.76|-97.33
+Benin City|Nigeria|6.34|5.62
+Minneapolis|United States|44.98|-93.27
+Lake Forest, California|United States|33.65|-117.69
+Pasadena|United States|34.15|-118.14
+Ota|Nigeria|6.68|3.24
+Winona Lake|United States|41.23|-85.81
+Worcester, Massachusetts|United States|42.26|-71.8
+East London|South Africa|-33.02|27.9
+Kaduna|Nigeria|10.52|7.44
+Hierapolis|Turkey|37.93|29.13
+Slavkov|Czechia|49.15|16.88
+Medina|Saudi Arabia|24.47|39.61
+Bologna|Italy|44.49|11.34
+Messina|Italy|38.19|15.55
+Mainz|Germany|50|8.27
+Santo Domingo|Dominican Republic|18.47|-69.9
+Luanda|Angola|-8.84|13.23
+Frombork|Poland|54.36|19.68
+Sarajevo|Bosnia and Herzegovina|43.86|18.41
+Warsaw|Poland|52.23|21.01
+Qumran|West Bank|31.74|35.46
+Montgomery|United States|32.38|-86.31
+Wuhan|China|30.59|114.31
+Abuja|Nigeria|9.06|7.49
+Akropong|Ghana|5.97|-0.09
+Ambon|Indonesia|-3.70|128.18
+Antananarivo|Madagascar|-18.88|47.51
+Antsirabe|Madagascar|-19.87|47.03
+Apalit|Philippines|14.95|120.76
+Bangkok|Thailand|13.76|100.50
+Bocaue|Philippines|14.80|120.93
+Buea|Cameroon|4.16|9.24
+Busan|South Korea|35.18|129.08
+Calabar|Nigeria|4.98|8.34
+Cape Coast|Ghana|5.11|-1.25
+Chipata|Zambia|-13.64|32.65
+Da Nang|Vietnam|16.05|108.21
+Davao|Philippines|7.19|125.46
+Dodoma|Tanzania|-6.16|35.75
+Enugu|Nigeria|6.45|7.51
+Fangcheng|China|33.25|113.01
+Garkida|Nigeria|10.41|12.57
+Guntur|India|16.31|80.44
+Gunungsitoli|Indonesia|1.29|97.61
+Gwacheon|South Korea|37.43|126.99
+Henan|China|34.0|113.6
+Huambo|Angola|-12.78|15.74
+Hyderabad|India|17.39|78.49
+Ibadan|Nigeria|7.38|3.95
+Jakarta|Indonesia|-6.21|106.85
+Jos|Nigeria|9.90|8.86
+Juba|South Sudan|4.85|31.58
+Kinshasa|Democratic Republic of the Congo|-4.32|15.31
+Kupang|Indonesia|-10.18|123.61
+Lahore|Pakistan|31.55|74.34
+Lawas|Malaysia|4.85|115.40
+Limuru|Kenya|-1.11|36.64
+Lucknow|India|26.85|80.95
+Lusaka|Zambia|-15.39|28.32
+Malakal|South Sudan|9.53|31.66
+Morgenster|Zimbabwe|-20.33|30.93
+Morija|Lesotho|-29.63|27.51
+Mzuzu|Malawi|-11.47|34.02
+Nairobi|Kenya|-1.29|36.82
+Nellore|India|14.44|79.99
+New Delhi|India|28.61|77.21
+Numan|Nigeria|9.46|12.03
+Ondangwa|Namibia|-17.91|15.98
+Parañaque|Philippines|14.48|121.02
+Pasig|Philippines|14.58|121.08
+Peki|Ghana|6.53|0.23
+Ranchi|India|23.34|85.31
+Sadiya|India|27.83|95.67
+Shillong|India|25.58|91.89
+Surabaya|Indonesia|-7.26|112.75
+Tainan|Taiwan|22.99|120.21
+Tanghe|China|32.68|112.81
+Thiruvalla|India|9.38|76.57
+Thozhiyur|India|10.62|76.03
+Tiruchirappalli|India|10.79|78.70
+Tomohon|Indonesia|1.32|124.84
+Uyo|Nigeria|5.04|7.92
+Apia|Samoa|-13.83|-171.77
+Arecibo|Puerto Rico|18.47|-66.72
+Belfast|Northern Ireland|54.6|-5.93
+Belo Horizonte|Brazil|-19.92|-43.94
+Blaj|Romania|46.17|23.91
+Bloemfontein|South Africa|-29.12|26.21
+Bogotá|Colombia|4.71|-74.07
+Boone, Iowa|United States|42.06|-93.88
+Bridgetown|Barbados|13.1|-59.61
+Brittany|France|48.2|-2.9
+Budapest|Hungary|47.5|19.04
+Cardiff|Wales|51.48|-3.18
+Cluj-Napoca|Romania|46.77|23.6
+Columbus, Ohio|United States|39.96|-83
+Dunedin|New Zealand|-45.87|170.5
+Eisenach|Germany|50.98|10.32
+Funafuti|Tuvalu|-8.52|179.2
+Guadalajara|Mexico|20.67|-103.35
+Guatemala City|Guatemala|14.63|-90.51
+Honiara|Solomon Islands|-9.43|159.95
+Lae|Papua New Guinea|-6.72|147
+Lakeba|Fiji|-18.22|-178.8
+Lifuka|Tonga|-19.8|-174.35
+Majuro|Marshall Islands|7.09|171.38
+Malaita|Solomon Islands|-9|161
+Melbourne|Australia|-37.81|144.96
+Mexico City|Mexico|19.43|-99.13
+Munda|Solomon Islands|-8.33|157.26
+Nuku’alofa|Tonga|-21.14|-175.2
+Ohrid|North Macedonia|41.12|20.8
+Oklahoma City|United States|35.47|-97.52
+Papeete|French Polynesia|-17.54|-149.57
+Port Moresby|Papua New Guinea|-9.44|147.18
+Port Vila|Vanuatu|-17.73|168.32
+Porto Alegre|Brazil|-30.03|-51.23
+Prescott, Arizona|United States|34.54|-112.47
+Prešov|Slovakia|49|21.24
+Rarotonga|Cook Islands|-21.23|-159.78
+Redding|United States|40.59|-122.39
+Reykjavík|Iceland|64.15|-21.94
+Riga|Latvia|56.95|24.11
+Santiago|Chile|-33.45|-70.67
+Sorocaba|Brazil|-23.5|-47.46
+South Barrington, Illinois|United States|42.09|-88.12
+Soweto|South Africa|-26.27|27.86
+Taizé|France|46.51|4.68
+Tallinn|Estonia|59.44|24.75
+Tarawa|Kiribati|1.33|172.98
+The Hague|Netherlands|52.08|4.31
+Tirana|Albania|41.33|19.82
+Trento|Italy|46.07|11.12
+Turku|Finland|60.45|22.27
+Umuahia|Nigeria|5.53|7.49
+Warri|Nigeria|5.52|5.75
+Makurdi|Nigeria|7.73|8.52
+Zaria|Nigeria|11.09|7.72
+Auchi|Nigeria|7.07|6.27
+Mombasa|Kenya|-4.04|39.67
+Port Harcourt|Nigeria|4.82|7.03
+Greytown|South Africa|-29.06|30.59
+Bindura|Zimbabwe|-17.3|31.33
+Kumasi|Ghana|6.69|-1.62

@@ -1,0 +1,588 @@
+{
+const $=i=>document.getElementById(i), NOW=new Date().getFullYear();
+const COL={root:'#f3f6ee',orth:'#bcd46b',cath:'#ee9aa8',luth:'#8db4ff',ref:'#6fd3b8',angl:'#c9a2f2',meth:'#ff9d6e',bapt:'#79cdee',pent:'#ff7f8f',other:'#b9c3c2'};
+const VIEWS={splits:'Major splits',all:'All churches',families:'Church families',waves:'Moves of the Spirit',people:'People',regions:'Regions',doctrines:'Doctrines'};
+// each tab: its own dark background, always cool or neutral, because the red, pink and orange lines sink into a warm one, and the bright colour of its button
+const TINT={splits:['#0d2227','#5cc3d6'],all:['#171b3a','#97a3ff'],families:['#1a0d30','#dba2f5'],waves:['#0d0d0f','#ffa274'],people:['#0f2b1c','#6fd596'],regions:['#0a2745','#6db8fb'],doctrines:['#1c212a','#ff9db4']};
+let bg=TINT.splits[0];
+const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.slice(i,i+2),16)*(1-t)+parseInt(b.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
+const st={view:'splits',families:'pent',regions:'af',doctrines:'grace',follow:{}};
+// how one line is linked to another: [church to church, person to person, short form for "led to"]
+const KIND={b:['Broke away from','Broke with','broke away'],g:['Grew out of','','grew out of it'],r:['Began as a renewal within','','renewal within'],i:['Inspired by','Inspired by','inspired'],p:['Planted by','','planted'],
+ u:['United with Rome, leaving','','united with Rome'],d:['One side of the split in','','split'],s:['Became self-governing from','Succeeded','became self-governing'],m:['Formed by a union that included','','union'],
+ j:['Later joined with','','joined'],t:['','Taught or mentored by','taught'],c:['','Came to faith through','came to faith'],w:['','Worked with','worked with'],x:['','No personal mentor is recorded. Placed in the stream of','later in the same stream']};
+const SOFT='ix'; // links of influence only, drawn as dashes
+// years to pixels: later centuries get more room
+const SC=[[-5,3],[500,1.3],[1000,2],[1500,5],[1800,9],[1900,24]];
+const S=t=>{let y=0;for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9;if(t<=a)break;y+=(Math.min(t,b)-a)*SC[i][1]}return y};
+const inv=y=>{for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9,h=(b-a)*SC[i][1];if(y<=h)return a+y/SC[i][1];y-=h}};
+const T0=()=>st.view==='people'?-4:30, isP=()=>st.view==='people';
+const key=()=>st.view+(st[st.view]||'');
+const fy=t=>t<1?'c. '+(1-Math.round(t)-(t===-4?1:0))+' BC':t<1000?'AD '+Math.round(t):''+Math.round(t);
+const ease=u=>u<=0?0:u>=1?1:u*u*(3-2*u);
+const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const ROW=8, BEND=92, TAIL=120;
+let L; // current layout
+// Every line gets one place in a single left-to-right order, with younger branches nearest their parent.
+// A line takes up width only while it exists, so the tree widens as history does and lines never cross.
+function layout(){
+  const v=st.view, src=v==='waves'?WAVES:v==='people'?PEOPLE:CHURCHES, by={};src.forEach(n=>by[n.id]=n);
+  const hit=v==='splits'||v==='doctrines'?n=>n.main:v==='families'?n=>n.fam===st.families:v==='regions'?n=>n.reg.split(' ').includes(st.regions):()=>true;
+  const keep=new Map();src.filter(hit).forEach(n=>{keep.set(n.id,1);let p=by[n.p];while(p){if(!keep.has(p.id))keep.set(p.id,hit(p)?1:0);p=by[p.p]}});
+  const nodes=src.filter(n=>keep.has(n.id)).map(n=>({...n,on:keep.get(n.id),kids:[],out:[]})), id={};
+  nodes.forEach(n=>id[n.id]=n);nodes.forEach(n=>{if(n.p)id[n.p].kids.push(n)});
+  nodes.forEach(n=>(n.more||[]).forEach(([m,k])=>{if(id[m])id[m].out.push([n,k])}));
+  const root=nodes.find(n=>!n.p), size=n=>n.sz||(n.sz=1+n.kids.reduce((a,k)=>a+size(k),0));
+  const spread=n=>{const l=[],r=[],m=n.id==='cath';let lw=0,rw=0;
+    n.kids.slice().sort((a,b)=>a.s-b.s).forEach(k=>{if(m?lw<rw:lw<=rw){l.push(k);lw+=size(k)}else{r.unshift(k);rw+=size(k)}});
+    return[...l.flatMap(spread),n,...r.flatMap(spread)]};
+  const order=spread(root);order.forEach((n,i)=>n.o=i);
+  const y0=S(T0()), H=S(NOW)-y0+BEND+20, R=Math.ceil(H/ROW)+2, N=order.length;
+  nodes.forEach(n=>{n.y=S(n.s)-y0;n.ye=n.e?S(n.e)-y0:1e9;n.last=Math.max(n.ye,...n.kids.map(k=>S(k.s)-y0+10));n.x=new Float32Array(R)});
+  L={v,nodes,id,root,order,y0,H,R};tens(hit);scale()}
+// how many lines begin in each ten years, counted over the full set of names even when the tree shows fewer
+function tens(hit){const all=L.v==='waves'?WAVES.filter(n=>n.p):STARTS[L.v==='people'?1:0].map(([id,name,s,k,fam,reg,main,nd])=>({id,name,s,k,fam,reg,main,nd})).filter(hit), by=new Map();
+  all.sort((a,b)=>a.s-b.s).forEach(n=>{const d=Math.floor(n.s/10)*10;if(!by.has(d))by.set(d,{d,l:[],on:0});const q=by.get(d);q.l.push(n);if(L.id[n.id])q.on++});
+  L.tens=by;L.most=Math.max(1,...[...by.values()].map(q=>q.l.length));L.part=[...by.values()].some(q=>q.on<q.l.length);
+  L.busy=[...by.values()].filter(q=>q.l.length>2).sort((a,b)=>b.l.length-a.l.length||a.d-b.d).slice(0,6)}
+function scale(){ // needs the width of the view
+  const {nodes,order,root,R}=L, vw=viewW(), gmin=vw<560?30:40, gmax=vw<560?58:72, avail=vw-(vw<560?70:170), w=new Float32Array(order.length);
+  let max=0;L.half=new Float32Array(R);
+  const share=y=>order.forEach((n,i)=>{w[i]=n===root?Math.max(.001,1-ease((y-n.last)/TAIL)):ease((y-n.y)/BEND)*(1-ease((y-n.last)/TAIL))});
+  // The gold line runs between two lines, never on top of one, so that no church seems to be His alone. G is the place in the order that keeps both sides most even.
+  const off=new Float32Array(order.length+1);for(let r=0;r<R;r+=6){share(r*ROW);const sum=w.reduce((a,b)=>a+b,0);if(sum<3)continue;let a=-sum/2;for(let i=0;i<=order.length;i++){off[i]+=(a/sum)**2;a+=w[i]||0}}
+  const G=off.indexOf(Math.min(...off));
+  for(let r=0;r<R;r++){const y=r*ROW;let sum=0;
+    share(y);let left=0;w.forEach((q,i)=>{sum+=q;if(i<G)left+=q});const move=(left-sum/2)*ease((sum-1)/1.5); // the first line starts on the gold one
+    const g=Math.max(gmin,Math.min(gmax,avail/Math.max(1,sum)));let a=-sum/2;
+    order.forEach((n,i)=>{n.x[r]=(a+w[i]/2-move)*g;a+=w[i]});
+    for(const n of nodes){if(!n.p||y>=n.y+BEND)continue;const p=L.id[n.p].x[r];if(y<=n.y){n.x[r]=p;continue}
+      const x=p+(n.x[r]-p)*ease((y-n.y)/BEND);n.x[r]=n.o>L.id[n.p].o?Math.max(x,p):Math.min(x,p)}
+    L.half[r]=(sum/2+Math.abs(move))*g;max=Math.max(max,L.half[r])}
+  L.max=max}
+const X=(n,y)=>{const r=Math.max(0,Math.min(L.R-1.001,y/ROW)),i=r|0,f=r-i;return n.x[i]*(1-f)+n.x[i+1]*f};
+// outside the Nicene Creed: always grey, whatever the view colours show
+const OUT='#9aa3a4';
+const GOLD='#ffd873'; // for Jesus alone: no church or view uses it
+const LIGHT=Object.fromEntries(Object.entries(COL).map(([k,c])=>[k,mix(c,'#ffffff',.25)]));
+const colour=n=>{if(n.id==='jesus')return GOLD;if(n.mk?.creed&&n.mk?.creed[0]==='o')return OUT;if(st.view==='doctrines'){const c=DOCTRINES[st.doctrines][1][(n.doc||'').split(',')[{grace:0,baptism:1,gifts:2}[st.doctrines]]];return c?c[1]:'#9aabb0'}return st.view==='families'?LIGHT[n.fam]:COL[n.fam]}; // one family fills that tab, so its lines are drawn lighter
+// the four belief boxes. A line that does not hold a ticked box fades; it never disappears, so the tree stays whole.
+const BOX={creed:'Trinity and Christ',bible:'Scripture alone',faith:'Faith alone',christ:'Christ alone'}, ASK={creed:'Holds the Nicene Creed: one God, Father, Son and Holy Spirit, and Jesus fully God and fully man',bible:'The Bible is the final authority, above tradition, popes or new revelations',faith:'We are made right with God through faith, not faith plus works',christ:'No prayers to Mary or the saints'}, ANS={y:'Yes',n:'No',m:'Mixed',e:'Not yet debated','?':'Not checked'};
+const ticked=new Set(); let unk=false; // unk: the box for lines with no clear answer yet
+const ans=(n,k)=>{const v=n.mk?.[k]?.[0];return{o:'n',d:'m',w:'y'}[v]||v||'?'};
+// the weakest answer among the ticked boxes. Jesus is not measured.
+const holds=n=>{if(!ticked.size&&!unk||n.id==='jesus'||st.view==='waves')return'y';if(!ticked.size)return Object.keys(BOX).some(k=>ans(n,k)==='?')?'?':'n';const a=[...ticked].map(k=>ans(n,k));return'n?me'.split('').find(x=>a.includes(x))||'y'};
+const fade=n=>({y:1,e:.75,m:.6,'?':unk?1:.5,n:.22})[holds(n)], tag=n=>({y:'',e:'… ',m:'± ','?':'? ',n:''})[holds(n)]+sign(n);
+const MARK={o:'Outside the Nicene Creed',d:'Disputed against the Nicene Creed',w:'Within the Nicene Creed'}, sign=n=>(n.mk?.creed?{o:'⊘ ',d:'◇ '}[n.mk.creed[0]]||'':'')+(n.cd?'⚠ ':'');
+const chain=n=>{const a=[];for(;n;n=L.id[n.p])a.unshift(n);return a};
+// the part of a line of descent that is alive at height y
+const tip=(path,y)=>path.filter(n=>n.y<=y).pop()||path[0];
+
+// ---------- drawing ----------
+const fit=cv=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),W=Math.round(r.width*d),H=Math.round(r.height*d);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,r.width,r.height);return[c,r.width,r.height]};
+const mapW=()=>innerWidth<600?52:innerWidth<1000?110:168;
+const viewH=()=>Math.min(innerHeight,1400);
+// the world map: a column on the right, or a strip above the year buttons on a phone
+const worldW=()=>innerWidth>=1200?Math.round(Math.min(430,innerWidth*.29)):innerWidth>=800?250:0;
+const stripH=()=>innerWidth<800?Math.round(Math.min(190,viewH()*.23)):0;
+const rulW=()=>innerWidth<600?44:innerWidth<1000?60:80, leftW=()=>mapW()+rulW(); // the year ruler stands between the small map and the tree
+let Z=1; // how wide the main tree is drawn: under 1 shows more of it
+const zMin=()=>Math.min(1,viewW()/2/(L.max+30)), ZMAX=3;
+const viewW=()=>document.documentElement.clientWidth-leftW()-worldW();
+// g: ox + X*kx, oy + y*ky; draws y in [a,b] of the tree
+function trace(c,n,a,b,g){const step=ROW/(g.fine||1);c.beginPath();c.moveTo(g.ox+X(n,a)*g.kx,g.oy+a*g.ky);for(let y=Math.ceil((a+.01)/step)*step;y<b;y+=step)c.lineTo(g.ox+X(n,y)*g.kx,g.oy+y*g.ky);c.lineTo(g.ox+X(n,b)*g.kx,g.oy+b*g.ky);c.stroke()}
+function lines(c,g,a,b,o={}){
+  for(const n of L.nodes){if(n.y>=b||n.last<a)continue;
+    if(g.w){const x1=g.ox+X(n,b)*g.kx,x0=g.ox+X(n,Math.max(a,n.y))*g.kx;if(Math.max(x0,x1)<g.l-80||Math.min(x0,x1)>g.w+80)continue}
+    const lit=o.lit&&o.lit.has(n), dim=(n.on?1:.55)*(o.lit&&!lit?o.dim:1)*(lit&&o.kinds?1:fade(n)), end=Math.min(b,n.ye);
+    c.strokeStyle=colour(n);c.lineWidth=lit?o.wide:o.width;
+    const s=Math.max(a,n.y), m=Math.min(end,n.y+BEND), out=o.kinds&&n.mk?.creed&&n.mk?.creed[0]==='o';if(out)c.lineWidth=5;
+    if(lit&&o.glow&&end>s){c.globalAlpha=.16;c.lineWidth=9;trace(c,n,s,end,g);c.lineWidth=o.wide}
+    c.globalAlpha=dim*o.alpha;
+    if(o.kinds&&SOFT.includes(n.k)&&m>s){c.setLineDash([6,5]);trace(c,n,s,m,g);c.setLineDash([]);if(end>m)trace(c,n,m,end,g)}
+    else if(end>s)trace(c,n,s,end,g);
+    if(out&&end>s){const q=c.lineWidth;c.globalAlpha=1;c.strokeStyle=bg;c.lineWidth=2;trace(c,n,s,end,g);c.strokeStyle=OUT;c.lineWidth=q} // a hollow line
+    if(o.kinds&&n.mk?.creed&&n.mk?.creed[0]==='d'){c.globalAlpha=dim;for(let v=Math.ceil((s-n.y-70)/150)*150+n.y+70;v<end;v+=150){if(v<s)continue;const x=g.ox+X(n,v)*g.kx,Y=g.oy+v*g.ky;c.fillStyle=bg;c.lineWidth=1.6;c.beginPath();c.moveTo(x,Y-7);c.lineTo(x+6,Y);c.lineTo(x,Y+7);c.lineTo(x-6,Y);c.closePath();c.fill();c.stroke()}}
+    if(n.last>n.ye&&b>n.ye){c.setLineDash([2,6]);c.globalAlpha=dim*.45;trace(c,n,Math.max(a,n.ye),Math.min(b,n.last),g);c.setLineDash([])}
+    if(o.kinds&&(n.why||n.k==='b')&&n.y+FORK>=a&&n.y+FORK<b)fork(c,n,g,dim)
+  }c.globalAlpha=1}
+// the point where a line leaves its parent: a circle to click for the reason, with a cross in it when the two broke apart
+const FORK=20;
+function fork(c,n,g,dim){const y=n.y+FORK,x=g.ox+g.kx*X(n,y),Y=g.oy+y;c.globalAlpha=dim;c.lineWidth=1.8;const R=Math.max(3,Math.min(7,7*Math.sqrt(g.kx)));if(R<4.5)c.lineWidth=1.2;
+  if(n.why){c.beginPath();c.arc(x,Y,R,0,7);c.fillStyle=bg;c.fill();c.stroke()}
+  if(n.k==='b'&&R>=5){c.beginPath();c.moveTo(x-3.2,Y-3.2);c.lineTo(x+3.2,Y+3.2);c.moveTo(x+3.2,Y-3.2);c.lineTo(x-3.2,Y+3.2);c.stroke()}
+  if(n.why)hits.push({n,x,Y,r:17,why:1})}
+// dated events: short marks across the line, like a ruler, with the words where nothing else is in the way
+function ticks(c,g,y,lit,open,low,busy,under){
+  const seen=L.nodes.filter(n=>n.y<=y&&n.last>y-g.oy-y);c.font='13px Figtree,sans-serif';c.textBaseline='middle';c.textAlign='left';
+  const all=[];for(const n of L.nodes){if(!n.ev||n.y>y)continue;n.ev.forEach((e,i)=>{if(e[0]<n.s||n.e&&e[0]>n.e)return;
+    const v=Math.max(S(e[0])-L.y0,n.y+FORK+16),Y=g.oy+v;if(v>=y-4||v>n.ye||Y<low)return;const x=g.ox+g.kx*X(n,v);if(x<g.l+2||x>g.w-2||under(x,Y))return;all.push({n,i,e,v,Y,x,top:n===open})})}
+  all.sort((p,q)=>q.top-p.top||(lit?lit.has(q.n)-lit.has(p.n):0)||(q.n.main||0)-(p.n.main||0)||q.v-p.v);
+  const quiet=q=>g.kx<.75&&!q.top&&!(lit&&lit.has(q.n)), words=Math.max(0,Math.min(1,(g.kx-.5)/.3)), ink=Math.max(0,Math.min(1,(g.kx-.3)/.3));
+  const marks=[...all,...hits];
+  for(const q of all){if(quiet(q)&&!ink)continue;const {n,e,v,x,Y}=q, on=!lit||lit.has(n), k=colour(n), sl=g.kx*(X(n,v+4)-X(n,Math.max(0,v-4)))/8, d=Math.hypot(1,sl), a=(q.top?8:6)/d;
+    c.globalAlpha=(n.on?1:.65)*(on?1:.5)*fade(n)*(quiet(q)?ink:1);c.strokeStyle=k;c.lineWidth=q.top?2.6:2;c.beginPath();c.moveTo(x-a,Y+a*sl);c.lineTo(x+a,Y-a*sl);c.stroke();hits.push({n,x,Y,r:13,i:q.i});
+    // room on each side up to the next line. On a wide screen the words may cross other lines, but never another mark.
+    let R=g.w-x,Lf=x-g.l;for(const m of seen){if(m===n||m.y>v||m.last<v)continue;const z=g.ox+g.kx*X(m,v)-x;if(z>=0)R=Math.min(R,z);else Lf=Math.min(Lf,-z)}
+    const free=(A,B)=>!busy.some(b=>Math.abs(b[2]-Y)<17&&A<b[1]&&B>b[0]), clear=(A,B)=>!marks.some(m=>m!==q&&Math.abs(m.Y-Y)<18&&m.x>A-9&&m.x<B+9), full=e[0]+'  '+e[1];
+    const put=(s,must)=>{const w=c.measureText(s).width;for(const r of R>=Lf||must?[1,0]:[0,1]){const A=r?x+12:x-12-w;if(must<2&&(r?R:Lf)<w+20&&!(must&&clear(A,A+w))||A<g.l+4||A+w>g.w-4||!free(A-4,A+w+4))continue;
+      if(must){c.save();c.globalAlpha=.88;c.fillStyle=bg;c.fillRect(A-4,Y-10,w+8,20);c.restore()}
+      c.fillStyle=q.top?'#eef3f1':k;c.fillText(s,A,Y);busy.push([A-4,A+w+4,Y]);hits.push({n,x:A+w/2,Y,r:11,w:w/2+4,i:q.i});return 1}};
+    if(quiet(q)){if(!words)continue;c.globalAlpha*=words}
+    put(full,q.top?2:g.w>=800?1:0)||put(String(e[0]),0)}
+  c.globalAlpha=1}
+// a line in full glow: the one under the pointer, or the one whose card is open
+function glow(c,n,g,a,b){const s=Math.max(a,n.y),e=Math.min(b,n.ye);if(e<=s)return;c.save();c.strokeStyle=colour(n);c.lineCap='round';[[16,.13],[9,.22],[5,.4],[2.8,1]].forEach(([w,q])=>{c.lineWidth=w;c.globalAlpha=q;trace(c,n,s,e,g)});c.strokeStyle='#ffffff';c.lineWidth=1;c.globalAlpha=.75;trace(c,n,s,e,g);c.restore()}
+function overview(){ // whole tree behind the title
+  const [c,w,h]=fit($('over')), wide=w>800, k=(wide?w*.27:w*.47)/L.max;
+  c.save();if(!wide)c.globalAlpha=.4;
+  band(c,wide?w*.71:w*.5,0,h,0,1.3);
+  lines(c,{ox:wide?w*.71:w*.5,oy:h*.03,kx:k,ky:h*.97/L.H,fine:.25},0,L.H,{width:1.1,alpha:wide?.75:.35});c.restore();
+  const G=c.createLinearGradient(0,wide?h*.8:h*.3,0,h);G.addColorStop(0,bg+'00');G.addColorStop(wide?1:.45,wide?bg:bg+'e8');G.addColorStop(1,bg);c.fillStyle=G;c.fillRect(0,0,w,h)}
+let M; // overview map geometry
+function drawMap(){
+  const [c,w,h]=fit($('mapc')), pad=innerWidth<600?4:10, half=Math.max(L.max+30,viewW()/2);
+  M={w,h,cx:w/2,kx:(w/2-pad)/half,ky:(h-16)/L.H,top:8};
+  if(w>90){c.font='13px Figtree,sans-serif';c.fillStyle='#b3c0c0';c.textBaseline='middle';[500,1000,1500,1800,1900,2000].forEach(t=>{const y=M.top+(S(t)-L.y0)*M.ky;c.fillText(t,8,y);})}
+  EVENTS.forEach(e=>{if(!EV[e.k]||e.y<T0())return;const y=M.top+(S(e.y)-L.y0)*M.ky;c.fillStyle='#ffffff';c.globalAlpha=e.k==='c'?.75:.4;c.fillRect(w-(w>90?9:5),y-.5,w>90?9:5,1)});c.globalAlpha=1;
+  c.save();[[14,.1],[8,.16],[3.5,.32]].forEach(([q,a])=>{c.globalAlpha=a;c.fillStyle=GOLD;c.fillRect(M.cx-q/2,0,q,h)});c.restore();
+  lines(c,{ox:M.cx,oy:M.top,kx:M.kx,ky:M.ky,fine:.25},0,L.H,{width:.8,alpha:.8,lit:follow()&&new Set(chain(follow())),wide:2,dim:.45})}
+
+const ERAS=[[-10,'The life of Jesus'],[30,'The first churches'],[313,'Councils and creeds'],[600,'The medieval church'],[1517,'The Reformation'],[1738,'Awakenings and missions'],[1901,'Pentecost and the global church']];
+const follow=()=>L.id[st.follow[key()]]||null;
+let cam={path:null,off:0}; // sideways position of the view: a line to keep in place, and how far from it we are
+const camX=y=>cam.path?X(tip(cam.path,y),y)+cam.off:cam.off;
+const posY=()=>Math.max(0,Math.min(L.H-22,-$('tree').getBoundingClientRect().top));
+let G0, hot=null, hotAt=null, shown=null, hits=[], pool=new Map(); // shown: the line whose card is open
+const said=n=>{const p=L.id[n.p];return p?`${KIND[n.k][isP()?1:0]||KIND[n.k][0]||KIND[n.k][1]} ${p.name}`:''};
+// lines for major events: which kinds are drawn, the one whose card is open, the one under the pointer, and where they are on screen
+const EV={c:true,w:true};let evOn=null, evHot=null, evHits=[];const evPool=new Map();
+function evTags(tags,mw){evPool.forEach((a,i)=>{if(!tags.has(i)){a.remove();evPool.delete(i)}});
+  tags.forEach((Y,i)=>{let a=evPool.get(i);if(!a){const e=EVENTS[i];a=document.createElement('button');a.type='button';a.className='ev '+e.k;a.dataset.e=i;a.innerHTML=`<b>${e.y}</b> ${esc(e.n)}`;a.setAttribute('aria-label',`${e.y}, ${e.n}. ${e.k==='c'?'Church':'World'} history`);$('evs').append(a);evPool.set(i,a)}
+    a.style.transform=`translate(${mw+6}px,${Y}px) translateY(-50%)`;a.classList.toggle('hot',i===evOn||i===evHot)})}
+let dec=null, decHot=null; // the ten years whose card is open, and those under the pointer
+const perYear=t=>{let k=SC[0][1];SC.forEach(([a,b])=>{if(t>=a)k=b});return k};
+// The ruler. Ticks stand one, five or ten years apart, whichever has room. Bar length is a count, so it can be compared where the scale differs.
+function ruler(y,py,bar){
+  const [c,w,h]=fit($('rulc')), top=py-y-bar, at=t=>top+S(t)-L.y0, wide=w>=70, hi=TINT[st.view][1], t0=Math.max(T0(),inv(Math.max(0,-top)+L.y0)-1), t1=Math.min(NOW+1,inv(Math.max(1,h-top)+L.y0)+1);
+  c.textBaseline='middle';
+  for(let d=Math.floor(t0/10)*10;d<t1;d+=10){const Y=at(Math.max(d,T0())), H=at(Math.min(d+10,NOW+1))-Y, q=L.tens.get(d);
+    if(d===dec||d===decHot){c.globalAlpha=1;c.fillStyle=mix(bg,'#ffffff',.2);c.fillRect(0,Y,w,H)}
+    if(q){const b=n=>Math.max(3,n/L.most*(w-4)), dim=Y>top+y+1?.5:1;c.fillStyle=hi;c.globalAlpha=.3*dim;c.fillRect(0,Y+.5,b(q.l.length),Math.max(1,H-1));if(q.on){c.globalAlpha=.55*dim;c.fillRect(0,Y+.5,b(q.on),Math.max(1,H-1))}}}
+  c.globalAlpha=1;c.strokeStyle='#d5dfdd';c.lineWidth=1;c.lineJoin='round';
+  const word=(s,x,Y,al,f,k)=>{c.font=f;c.textAlign=al;c.strokeStyle=bg;c.lineWidth=3.5;c.strokeText(s,x,Y);c.fillStyle=k;c.fillText(s,x,Y)};
+  const marks=[];
+  for(let t=Math.floor(t0);t<=t1;t++){if(t<T0()||t>NOW)continue;const k=perYear(t), one=k>=8?1:k>=2?5:10, lab=[10,20,50,100].find(s=>s*k>=44);if(t%one)continue;
+    const Y=Math.round(at(t))+.5, big=t%lab===0;c.strokeStyle='#d5dfdd';c.lineWidth=big?1.6:1;c.globalAlpha=big?1:t%10===0?.8:.5;const n=big?12:t%10===0?9:t%5===0?7:4;c.beginPath();c.moveTo(w-n,Y);c.lineTo(w,Y);c.stroke();if(big&&t>0)marks.push([t,Y])}
+  c.globalAlpha=1;marks.forEach(([t,Y])=>word(String(t),w-15,Y,'right','500 13px Figtree,sans-serif','#f1f4f3'));
+  L.tens.forEach(q=>{const Y=at(Math.max(q.d,T0())),H=at(Math.min(q.d+10,NOW+1))-Y;if(H<(wide?26:40)||Y>h||Y+H<0)return;
+    word(L.part?`${q.on}${wide?' of ':'/'}${q.l.length}`:wide?q.l.length+' new':'+'+q.l.length,4,Y+H/2,'left','600 13px Figtree,sans-serif',L.busy.includes(q)?hi:'#d5dfdd')})}
+// ---------- the layer behind the tree ----------
+// The gold line, a few of His words (King James Version) and simple icons. It scrolls slower than the tree, so it seems to lie far behind it.
+const WORDS=[[31,'“Upon this rock I will build my church”','Matthew 16:18'],[240,'“Be thou faithful unto death, and I will give thee a crown of life.”','Revelation 2:10'],[1054,'“That they all may be one”','John 17:21'],[1517,'“That they all may be one”','John 17:21'],[1792,'“Go ye therefore, and teach all nations”','Matthew 28:19']];
+const ring=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0`;
+const ICON={cross:'M24 5v38M13 16h22',
+ lamb:'M12 22a5 5 0 0 1 5-7 6 6 0 0 1 10-1 5 5 0 0 1 8 4 5 5 0 0 1-2 9 5 5 0 0 1-8 3 6 6 0 0 1-9-1 5 5 0 0 1-4-7zM17 31v9M21 32v8M28 32v8M32 30v10M34 15c3-3 8-2 9 2 0 4-3 6-7 5M37 13l-3-3',
+ dove:'M5 28c7 2 11-1 14-6 2-8 8-13 18-14-1 5-2 8-5 11 4-2 8-2 11 1-4 1-5 3-6 6-2 9-12 14-22 11 3-1 5-2 6-4-7 1-13-1-16-5zM19 22c3 3 7 3 13-3',
+ vine:'M7 9c10-4 21 0 34-3M24 7c0 4-1 6-2 8M30 7c1 5 6 7 11 6 0-4-2-6-5-7'+[[17,19],[24,19],[31,19],[20.5,26],[27.5,26],[24,33]].map(([x,y])=>ring(x,y,3.4)).join(''),
+ lamp:'M5 25c4 11 23 13 30 4l7-6c-5-2-8 0-11 2H16c-4 0-8-1-11 0zM16 36l-3 5h17l-3-5M42 19c-5-4 0-7 0-13 5 5 5 10 0 13M5 26c-3 5 0 8 5 7',
+ fish:'M5 24C14 11 30 12 43 33M5 24C14 37 30 36 43 15',
+ bread:'M8 8h20c0 10-4 15-10 15S8 18 8 8zM18 23v15M10 40h16'+ring(37,33,7)+'M37 28v10M32 33h10',
+ thorns:'M6 26a18 10 0 1 0 36 0a18 10 0 1 0-36 0M8 21c6 12 22 16 32 9M8 31c5-12 22-16 32-9M14 17l-4-6M24 16l1-8M34 18l5-5M42 27l5 1M35 35l4 6M23 36l-2 7M12 33l-6 4M5 25l-4-2M18 30l3 4M30 22l-3-4',
+ tomb:'M3 41h42M7 41V25a15 15 0 0 1 30 0v16M14 41V28a7 7 0 0 1 14 0v13'+ring(36,33,8),
+ star:'M24 4l4 16 16 4-16 4-4 16-4-16-16-4 16-4z',
+ crown:'M8 34V15l9 9 7-14 7 14 9-9v19zM8 40h32',
+ staff:'M18 44V14a8 8 0 1 1 16 0v4',
+ book:'M24 13c-5-4-11-4-18-3v27c7-1 13-1 18 3 5-4 11-4 18-3V10c-7-1-13-1-18 3zM24 13v27',
+ wheat:'M24 44V10M24 12c-4-3-4-6 0-9 4 3 4 6 0 9M24 21c-6 0-8-3-8-7 5 0 8 2 8 7M24 21c6 0 8-3 8-7-5 0-8 2-8 7M24 30c-6 0-8-3-8-7 5 0 8 2 8 7M24 30c6 0 8-3 8-7-5 0-8 2-8 7'};
+const SPRINKLE=['cross','fish','lamp','vine','dove','bread','lamb','thorns','book','staff','tomb','wheat','star','crown'], ART={};
+const DEPTH=()=>calm()?1:.4; // how far the layer moves for each step of the tree; the same as the tree where less motion is asked for
+const chance=k=>{const v=Math.sin(k*127.1+3.7)*43758.5453;return v-Math.floor(v)};
+const beamW=()=>innerWidth<600?84:150;
+// a wide, soft band of gold with slow glints of light in it
+function band(c,x,a,b,shift,al=1){const w=beamW(), g=c.createLinearGradient(x-w/2,0,x+w/2,0);[[0,0],[.3,.07],[.4,.17],[.5,.21],[.6,.17],[.7,.07],[1,0]].forEach(([p,q])=>g.addColorStop(p,`rgba(255,216,115,${q*al})`));c.fillStyle=g;c.fillRect(x-w/2,a,w,b-a);
+  for(let k=Math.floor((a+shift)/520)-1;k*520-shift<b;k++){const Y=k*520+260-shift, m=c.createRadialGradient(0,0,0,0,0,1);m.addColorStop(0,`rgba(255,232,170,${.2*al})`);m.addColorStop(1,'rgba(255,232,170,0)');c.save();c.beginPath();c.rect(x-w,a,w*2,b-a);c.clip();c.translate(x,Y);c.scale(w*.3,190);c.fillStyle=m;c.fillRect(-1,-1,2,2);c.restore()}}
+function icon(c,k,x,y,z,al){c.save();c.translate(x-z/2,y-z/2);c.scale(z/48,z/48);c.globalAlpha=al;c.strokeStyle=GOLD;c.lineWidth=1.5;c.lineCap=c.lineJoin='round';c.stroke(ART[k]||(ART[k]=new Path2D(ICON[k])));c.restore()}
+function backdrop(c,y,py,bar,mw,w,h,foot,gx,side){
+  const f=DEPTH(), vw=w-mw, small=vw<560, end=h-foot+6, home=Math.max(bar+(h-bar)*.25,py-90)*(small?0:1)+(small?end-78:0); // home: where a verse stands when its year is reached
+  const clear=v=>Math.max(0,Math.min(1,(end+(small?14:0)-v)/50)); // icons and words fade out before the key
+  band(c,gx,bar,end,y*f);band(c,gx,end,h,y*f,.45);
+  // icons, one in each step of the layer, on either side of the line in turn
+  const step=small?150:125, off=y*f, wide=vw+240;
+  for(let k=Math.floor((off+bar)/step)-1;k*step-off<h+90;k++){const z=(small?52:76)+chance(k+9)*(small?26:54), near=vw>=640?Math.min(225,vw/2-z*1.15):beamW()/2, half=vw/2-near-z*.6, u=.12+.82*chance(k*3+1), x0=vw/2+(k%2?1:-1)*(near+z*.5+u*Math.max(20,half));
+    const x=mw+((x0-side*f*.5+120)%wide+wide)%wide-120, Y=k*step+chance(k+50)*40-off;icon(c,SPRINKLE[((k*5)%14+14)%14],x,Y,z,.17*clear(Y+z/2-20))}
+  // His words, large and faint, each at home when the tree reaches its year
+  if(st.view==='people'&&y+L.y0<S(20))return;
+  const size=small?23:36;c.textAlign='center';c.textBaseline='middle';c.fillStyle=GOLD;
+  WORDS.forEach(([t,words,ref])=>{const Y=home+(S(t)-L.y0-y)*f, far=Math.abs(Y-home)/((h-bar)*.62);if(far>=1)return;
+    c.font=`italic 400 ${size}px Spectral,Georgia,serif`;const max=Math.min(vw-28,small?270:430), rows=[];words.split(' ').forEach(q=>{const l=rows.length-1;if(l>=0&&c.measureText(rows[l]+' '+q).width<max)rows[l]+=' '+q;else rows.push(q)});
+    const x=Math.max(mw+max/2+10,Math.min(w-max/2-10,gx));c.globalAlpha=.5*(1-far**2)*Math.max(0,Math.min(1,(Y-home+100)/60))*clear(Y+rows.length/2*size*1.22+(small?0:14));rows.forEach((q,i)=>c.fillText(q,x,Y+(i-(rows.length-1)/2)*size*1.22));
+    c.font=`500 ${small?13:15}px Figtree,sans-serif`;c.fillText(ref,x,Y+rows.length/2*size*1.22+12)});
+  c.globalAlpha=1;c.textAlign='left'}
+// the icons beside His story and after today drift in the same way
+function drift(){if(calm())return;document.querySelectorAll('.ic').forEach(e=>{const r=e.parentElement.getBoundingClientRect(),m=r.top+r.height/2-innerHeight/2;if(Math.abs(m)<innerHeight+r.height/2)e.style.transform=`translateY(${(-m*(+e.dataset.f||.35)).toFixed(1)}px)`})}
+function draw(){
+  const y=posY(), t=Math.min(NOW,Math.max(T0(),inv(y+L.y0))), [c,w,h]=fit($('cv')), bar=$('bar').offsetHeight, mw=leftW(), small=innerWidth<800, vw=w-mw;
+  const foot=$('jump').offsetHeight+($('key').offsetHeight||0)+stripH()+10, py=bar+(h-bar-foot)*(small?EV.c||EV.w?.5:.42:.6), rh=small?24:26;
+  const wh=$('world').style;if(worldW()){wh.top=bar+'px';wh.bottom=$('jump').offsetHeight+'px';wh.height=''}else{wh.top='';wh.bottom=$('jump').offsetHeight+'px';wh.height=stripH()+'px'}
+  $('map').style.top=bar+'px';$('ruler').style.bottom=$('map').style.bottom=$('jump').offsetHeight+stripH()+'px';$('ruler').style.top=bar+'px';if(M&&Math.abs($('mapc').clientHeight-M.h)>1)drawMap();
+  const ox=mw+vw/2-camX(y)*Z, g={ox,oy:py-y,kx:Z,ky:1,l:mw,w}, gx=Math.max(mw+26,Math.min(w-26,ox));G0={ox,py,y,mw,w,h};
+  $('clock').style.top=bar+(small&&(EV.c||EV.w)?38:12)+'px';$('clock').style.left=mw+'px';
+  $('year').textContent=fy(t);$('era').textContent=ERAS.filter(e=>e[0]<=t+.5).pop()[1];
+  const newest=L.nodes.filter(n=>n.on&&n.p&&n.y<=y).sort((a,b)=>b.s-a.s)[0];
+  $('now').textContent=newest?`${fy(newest.s)}: ${newest.name}. ${said(newest)}.`:'';
+  c.save();c.beginPath();c.rect(mw,0,vw,h);c.clip();
+  c.font='13px Figtree,sans-serif';c.textBaseline='middle';c.textAlign='left';
+  backdrop(c,y,py,bar,mw,w,h,foot,gx,camX(y)*Z);
+  c.font='13px Figtree,sans-serif';c.textBaseline='middle';c.textAlign='left';
+  const busy=[], tags=new Map(), roof=bar+16;evHits=[];let lastY=-99;
+  EVENTS.forEach((e,i)=>{if(!EV[e.k]||e.y>t||e.y<T0())return;const Y=py-y+S(e.y)-L.y0, on=i===evOn||i===evHot;if(Y<bar)return;evHits.push([Y,i]);
+    c.strokeStyle=on?'#ffffff':mix(bg,'#ffffff',e.k==='c'?.36:.3);c.lineWidth=on?2:1.2;c.setLineDash(e.k==='w'?[11,7]:[]);c.beginPath();c.moveTo(mw,Y);c.lineTo(w,Y);c.stroke();c.setLineDash([]);
+    if(small){if(Y<=py)tags.set(i,bar+19);return} // no room beside the names: only the latest event, above the year
+    const Q=Math.max(Y,lastY+(small?32:27));if(Q<roof||Q>py+2&&Q>Y)return;lastY=Q;tags.set(i,Q);busy.push([mw+4,mw+44+c.measureText(e.y+' '+e.n).width,Q])});
+  if(small&&tags.size>1){const k=[...tags.keys()].pop();tags.clear();tags.set(k,bar+19)}
+  evTags(tags,mw);
+  // where the scale changes, the tree says so
+  const scaleNotes=[];SC.slice(1).forEach(([s,k],i)=>{const Y=py-y+S(s)-L.y0;if(s>t||s<T0()||Y<bar+(vw<720?150:0))return;const r=k/SC[i][1], words=r<1?'Years shorter from here':'Years '+r.toFixed(1).replace('.0','')+'× taller from here';
+    busy.push([mw+8,mw+16+c.measureText(words).width,Y+10]);c.strokeStyle=mix(bg,'#ffffff',.3);c.lineWidth=1;c.setLineDash([3,5]);c.beginPath();c.moveTo(mw,Y);c.lineTo(w,Y);c.stroke();c.setLineDash([]);scaleNotes.push([words,Y+10,c.measureText(words).width])});
+  const ten=decHot??dec;if(ten!==null){const a=Math.max(bar,py-y+S(Math.max(ten,T0()))-L.y0),b=Math.min(py,py-y+S(ten+10)-L.y0);if(b>a){c.fillStyle=mix(bg,'#ffffff',.13);c.fillRect(mw,a,vw,b-a)}}
+  const f=follow(), top=shown||f, lit=top&&new Set(chain(top)), kept=f&&new Set(chain(f)); // opening a card must not move the names
+  hits=[];
+    lines(c,g,Math.max(0,y-py+bar-20),y,{kinds:1,width:Math.max(.9,Math.min(1.7,1.7*Math.sqrt(Z))),alpha:.9,lit,wide:2.6,glow:1,dim:.4});
+  if(top)extra(c,top,g,y);
+  for(const n of new Set([shown,hot]))if(n&&n.y<=y)glow(c,n,g,Math.max(0,y-py+bar-20),y);
+  scaleNotes.forEach(([s,Y,q])=>{c.strokeStyle=bg;c.lineWidth=3;c.lineJoin='round';c.strokeText(s,mw+12,Y);c.fillStyle='#c6cfcf';c.textAlign='left';c.fillText(s,mw+12,Y)});
+  if(ten!==null)L.nodes.forEach(n=>{if(n.on&&n.p&&n.y<=y&&Math.floor(n.s/10)*10===ten)glow(c,n,g,Math.max(0,y-py+bar-20),Math.min(y,n.y+BEND*1.4))});
+  const F=c.createLinearGradient(0,bar,0,bar+190);F.addColorStop(0,bg+'d0');F.addColorStop(.5,bg+'80');F.addColorStop(1,bg+'00');c.fillStyle=F;c.fillRect(mw,0,vw,bar+190);
+  // names
+  const show=new Map(), bottom=h-foot-14, rows=[], maxR=Z<.95?Math.min(Math.round(1+4*Z),Math.floor((bottom-py-34)/rh)):Math.max(1,Math.floor((bottom-py-44)/rh)), wid=n=>n.tw||(c.font='500 14px Figtree,sans-serif',n.tw=c.measureText(tag(n)+n.name).width);
+  const live=L.nodes.filter(n=>n.y<=y&&y<n.ye).map(n=>[n,ox+Z*X(n,y)]).filter(q=>q[1]>mw+3&&q[1]<w-3);
+  let hid=0;
+  live.sort((p,q)=>(kept?kept.has(q[0])-kept.has(p[0]):0)||q[0].on-p[0].on||(q[0].main||0)-(p[0].main||0)||Math.abs(p[1]-mw-vw/2)-Math.abs(q[1]-mw-vw/2)).forEach(([n,x])=>{
+    const tw=wid(n), lx=Math.max(mw+tw/2+8,Math.min(w-tw/2-8,x)), A=lx-tw/2-8, B=lx+tw/2+8;let r=0;
+    while((rows[r]||[]).some(q=>A<q[1]&&B>q[0]))r++;
+    const k=colour(n);c.globalAlpha=(n.on?1:.75)*(lit&&!lit.has(n)?.6:1)*fade(n);
+    if(r>maxR){hid++;c.fillStyle=k;c.beginPath();c.arc(x,py,2.6,0,7);c.fill();return}
+    (rows[r]=rows[r]||[]).push([A,B]);const Y=py+26+r*rh;
+    if(r){c.save();c.globalAlpha*=.3;c.strokeStyle=k;c.lineWidth=1;c.beginPath();c.moveTo(x,py+6);c.lineTo(x,Y-11);c.stroke();c.restore()}
+    c.fillStyle=k;c.beginPath();c.arc(x,py,lit&&lit.has(n)?5:Z<.6?2.6:3.4,0,7);c.fill();show.set(n,[lx,Y,'c'])});
+  c.globalAlpha=1;
+  // lines that have just ended
+  const used=[];L.nodes.forEach(n=>{if(n.ye>y)return;const Y=py-y+n.ye;if(Y<bar+150)return;const x=ox+Z*X(n,n.ye);if(x<mw||x>w)return;c.fillStyle=colour(n);c.beginPath();c.arc(x,Y,3,0,7);c.fill();
+    const tw=wid(n),r=x+tw+16>w,A=r?x-tw-12:x+4,B=A+tw+8;if(used.some(q=>Math.abs(q[2]-Y)<20&&A<q[1]&&B>q[0]))return;used.push([A,B,Y]);show.set(n,[r?x-9:x+9,Y,r?'r':'l'])});
+  // the year and the words under it keep their own space
+  c.font='15px Figtree,sans-serif';const mid=mw+vw/2, nw=Math.min(vw,c.measureText($('now').textContent).width+24)/2, rows2=[['year',120],['era',110],['now',nw]].flatMap(([id,q])=>{const el=$(id),a=[],Y=bar+12+el.offsetTop;for(let v=Y+8;v<Y+el.offsetHeight;v+=14)a.push([mid-q,mid+q,v]);return a});
+  const under=(x,Y)=>rows2.some(q=>x>q[0]&&x<q[1]&&Math.abs(Y-q[2])<12);
+  ticks(c,g,y,lit,top,bar+12,busy.concat(used,rows2),under);hits=hits.filter(q=>q.Y>bar+8&&q.x>mw&&!under(q.x,q.Y));
+  c.restore();
+  // a glowing line whose name is not on screen shows it beside the pointer
+  if(hot&&hotAt&&!show.has(hot)){const q=wid(hot)/2+12;show.set(hot,[Math.max(mw+q,Math.min(w-q,hotAt[0])),Math.max(bar+20,hotAt[1]-26),'f'])}
+  // names are buttons, placed over the drawing
+  pool.forEach((a,n)=>{if(!show.has(n)){a.remove();pool.delete(n)}});
+  show.forEach(([x,Y,al],n)=>{let a=pool.get(n);if(!a){a=document.createElement('button');a.type='button';a.className='n';a.dataset.n=n.id;a.textContent=tag(n)+n.name;if('od'.includes(n.mk?.creed?.[0]||'-')||n.cd||ticked.size||unk)a.setAttribute('aria-label',n.name+(ticked.size?', '+ANS[holds(n)].toLowerCase():unk&&holds(n)==='?'?', not fully checked':'')+('od'.includes(n.mk?.creed?.[0]||'-')?', '+MARK[n.mk?.creed[0]]:'')+(n.cd?', serious harm on record':''));if(n.mk?.creed&&n.mk?.creed[0]==='o')a.classList.add('out');$('names').append(a);pool.set(n,a)}
+    a.style.cssText=`left:${x}px;top:${Y}px;--c:${colour(n)};transform:translate(${al==='c'||al==='f'?'-50%':al==='r'?'-100%':'0'},-50%)`;a.classList.toggle('dim',!n.on||al==='l'||al==='r'||!!(lit&&!lit.has(n)));a.classList.toggle('hot',n===hot||n===shown);a.classList.toggle('no',holds(n)==='n');a.classList.toggle('float',al==='f');a.classList.toggle('lit',!!(lit&&lit.has(n)))});
+  const off=L.nodes.some(n=>n.on&&n.y<=y&&n.ye>y&&(ox+Z*X(n,y)<mw||ox+Z*X(n,y)>w));
+  $('hint').textContent=hid?Z<.95?hid+(small?' names hidden. Tap a line to see one':' names hidden to keep the tree clear. Point at a line for its name'):hid+(hid===1?' more name':' more names')+' here. Drag sideways or use the map':off?'Drag sideways or use the map to see more':'';$('hint').style.top=bottom-4+'px';$('hint').style.left=mw+'px';
+  world(y,t);ruler(y,py,bar);
+  // window on the map
+  if(M){const b=$('box'),X0=Math.max(1,M.cx+(mw-ox)/Z*M.kx),X1=Math.min(M.w-1,M.cx+(w-ox)/Z*M.kx),Y0=M.top+Math.max(0,y-(py-bar))*M.ky,Y1=M.top+y*M.ky;
+    const bh=Math.max(14,Y1-Y0+4);b.style.cssText=`left:${X0}px;width:${Math.max(12,X1-X0)}px;top:${Math.max(0,Math.min(M.h-bh,Y1+4-bh))}px;height:${bh}px`;M.x0=X0;M.x1=X1}
+  $('zre').disabled=Math.abs(Z-1)<.01&&!cam.off;$('zout').disabled=Z<=zMin()+.001;$('zin').disabled=Z>=ZMAX}
+// extra links of one line: dashed curves to the others it was tied to
+function extra(c,n,g,y){const go=(a,b,k)=>{const Y=Math.min(b.y+2,a.last),y2=b.y+BEND*.6;if(Y>y||b.y>y)return;const x0=g.ox+X(a,Y),x1=g.ox+X(b,Math.min(y,y2));c.save();c.setLineDash([2,5]);c.strokeStyle='#eef3f1';c.globalAlpha=.75;c.lineWidth=1.6;c.beginPath();c.moveTo(x0,g.oy+Y);c.quadraticCurveTo((x0+x1)/2,g.oy+Y-34,x1,g.oy+Math.min(y,y2));c.stroke();c.restore()};
+  (n.more||[]).forEach(([m,k])=>L.id[m]&&go(L.id[m],n,k));n.out.forEach(([m,k])=>go(n,m,k))}
+// ---------- world map ----------
+// Positions on the map run from 0 to 1 across the world (Mercator). k is the width of the world in pixels.
+const mx=lon=>lon/360+.5, my=lat=>.5-Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))/(2*Math.PI);
+const PT=PLACES.map(p=>[mx(p[3]),my(p[2])]);
+const LAND=(()=>{const arcs=WORLD.a.map(a=>{let x=0,y=0;const o=[];for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];o.push([mx(x/10),my(Math.max(-80,y/10))])}return o}),P=new Path2D();
+  // shapes that cross the date line run on past the edge, and are drawn a second time on the other side
+  WORLD.r.forEach(r=>{const Q=new Path2D();let first=1,off=0,last=0,over=0;r.forEach(i=>{const a=i<0?arcs[~i].slice().reverse():arcs[i];a.forEach(([x,y],j)=>{if(!first&&!j)return;if(!first){if(x+off-last>.5)off--;else if(x+off-last<-.5)off++}
+      last=x+off;if(last<0)over=1;if(last>1)over=-1;first?Q.moveTo(last*1000,y*1000):Q.lineTo(last*1000,y*1000);first=0})});Q.closePath();P.addPath(Q);if(over)P.addPath(Q,new DOMMatrix([1,0,0,1,over*1000,0]))});return P})();
+const W={auto:true,x:.5,y:.4,k:0,event:null,path:null,dots:[],raf:0}, TOP=my(76), BOT=my(-56);
+// the widest view that shows a set of places, with some air around them
+function frame(ids,w,h,least){let a=1,b=0,c=1,d=0;ids.forEach(i=>{const [x,y]=PT[i];a=Math.min(a,x);b=Math.max(b,x);c=Math.min(c,y);d=Math.max(d,y)});
+  return{x:(a+b)/2,y:(c+d)/2,k:Math.max(Math.min(w,h/(BOT-TOP)),Math.min((w-56)/Math.max(least,b-a),(h-64)/Math.max(least*.7,d-c)))}}
+const bound=(v,w,h)=>{const hw=w/2/v.k,hh=h/2/v.k;v.x=hw>=.5?.5:Math.max(hw,Math.min(1-hw,v.x));v.y=hh*2>=BOT-TOP?(TOP+BOT)/2:Math.max(TOP+hh,Math.min(BOT-hh,v.y));return v};
+function world(y,t){
+  const [c,w,h]=fit($('wc')), live=L.nodes.filter(n=>n.on&&n.pl!==undefined&&n.y<=y&&n.ye>y), top=shown||hot, par=top&&L.id[top.p];
+  if(!live.length&&L.root.pl!==undefined)live.push(L.root);
+  if(W.auto){ // zoom out as the tree spreads, or in on the line whose card is open
+    const n=shown, ids=evOn!==null?[EVENTS[evOn].pl]:n&&n.pl!==undefined?(W.event?[W.event[2]??n.pl,n.pl]:[n.pl,...(par&&par.pl!==undefined?[par.pl]:[])]):live.map(q=>q.pl);
+    const to=bound(frame(ids,w,h,evOn!==null?.16:shown?.05:.075),w,h);
+    if(!W.k||calm())Object.assign(W,{x:to.x,y:to.y,k:to.k});
+    else{const f=.16,dk=Math.log(to.k/W.k);W.k*=Math.exp(dk*f);W.x+=(to.x-W.x)*f;W.y+=(to.y-W.y)*f;
+      if(Math.abs(dk)>.004||Math.hypot(to.x-W.x,to.y-W.y)*W.k>.6)tick();else Object.assign(W,{x:to.x,y:to.y,k:to.k})}}
+  bound(W,w,h);$('wfit').hidden=W.auto;
+  const px=i=>w/2+(PT[i][0]-W.x)*W.k, py=i=>h/2+(PT[i][1]-W.y)*W.k, z=W.k/1000;
+  c.fillStyle=mix(bg,'#000000',.35);c.fillRect(0,0,w,h);
+  c.save();c.translate(w/2-W.x*W.k,h/2-W.y*W.k);c.scale(z,z);c.fillStyle=mix(bg,'#ffffff',.13);c.fill(LAND);c.strokeStyle=mix(bg,'#ffffff',.3);c.lineWidth=.7/z;c.lineJoin='round';c.stroke(LAND);c.restore();
+  c.font='500 13px Figtree,sans-serif';c.textBaseline='middle';c.textAlign='left';
+  const arc=(a,b,k,q)=>{const x0=px(a),y0=py(a),x1=px(b),y1=py(b),d=Math.hypot(x1-x0,y1-y0);if(d<8)return;const cx=(x0+x1)/2,cy=(y0+y1)/2-d*.22;c.globalAlpha=q;c.strokeStyle=k;c.lineWidth=2;c.beginPath();c.moveTo(x0,y0);c.quadraticCurveTo(cx,cy,x1,y1);c.stroke();
+    const g=Math.atan2(y1-cy,x1-cx);c.fillStyle=k;c.beginPath();c.moveTo(x1-6*Math.cos(g),y1-6*Math.sin(g));c.lineTo(x1-14*Math.cos(g-.38),y1-14*Math.sin(g-.38));c.lineTo(x1-14*Math.cos(g+.38),y1-14*Math.sin(g+.38));c.fill();c.globalAlpha=1};
+  // one dot for each place, larger where several lines share it
+  const at=new Map();live.concat(top&&top.pl!==undefined&&!live.includes(top)?[top]:[]).forEach(n=>{if(!at.has(n.pl))at.set(n.pl,[]);at.get(n.pl).push(n)});
+  const fresh=live.filter(n=>n.p&&y-n.y<BEND*1.6).sort((a,b)=>b.s-a.s);
+  fresh.slice(0,4).forEach(n=>{const p=L.id[n.p];if(p.pl!==undefined&&!top)arc(p.pl,n.pl,colour(n),.8*(1-(y-n.y)/(BEND*1.8)))});
+  if(top&&par&&par.pl!==undefined&&top.pl!==undefined)arc(par.pl,top.pl,colour(top),1);
+  W.dots=[];const put=[];
+  [...at].sort((a,b)=>b[1].length-a[1].length).forEach(([i,ns])=>{const x=px(i),Y=py(i);if(x<-20||x>w+20||Y<-20||Y>h+20)return;const n=ns.includes(top)?top:ns.slice().sort((a,b)=>b.s-a.s)[0],r=4+Math.min(5,1.5*(ns.length-1)),on=ns.includes(top);
+    c.globalAlpha=(top&&!on?.45:1)*(on?1:Math.max(...ns.map(fade)));c.fillStyle=colour(n);c.strokeStyle=bg;c.lineWidth=1.5;c.beginPath();c.arc(x,Y,r,0,7);c.fill();c.stroke();c.globalAlpha=1;
+    if(on||fresh.includes(n)&&!top){c.strokeStyle=on?'#ffffff':colour(n);c.lineWidth=2;c.beginPath();c.arc(x,Y,r+4,0,7);c.stroke()}
+    W.dots.push({x,y:Y,r:r+9,ns,i})});
+  // events of the open line, and events passing on the tree
+  const marks=[];if(shown&&shown.ev)shown.ev.forEach(e=>{if(e[2]!==undefined&&e[2]!==shown.pl)marks.push([e[2],shown,e])});else if(!top)hits.forEach(q=>{if(q.i===undefined||q.w)return;const e=q.n.ev[q.i];if(e[2]!==undefined)marks.push([e[2],q.n,e])});
+  marks.forEach(([i,n])=>{const x=px(i),Y=py(i);c.fillStyle=colour(n);c.strokeStyle=bg;c.lineWidth=1;c.beginPath();c.moveTo(x,Y-5);c.lineTo(x+5,Y);c.lineTo(x,Y+5);c.lineTo(x-5,Y);c.closePath();c.fill();c.stroke()});
+  // words: the chosen line first, then its event, then the newest lines, then the other places
+  const said=new Set(), say=(i,s,k,must)=>{const key=i+(/^\d/.test(s)?s:'');if(said.has(key))return;const x=px(i),Y=py(i);if(x<0||x>w||Y<0||Y>h)return;const q=c.measureText(s).width;for(const [A,B] of [[x+12,Y],[x-12-q,Y],[x-q/2,Y-19],[x-q/2,Y+19]]){const l=must?Math.max(4,Math.min(w-q-4,A)):A;if(l<3||l+q>w-3||B<9||B>h-9||put.some(p=>l<p[1]&&l+q>p[0]&&Math.abs(B-p[2])<17))continue;
+      put.push([l-5,l+q+5,B]);said.add(key);c.globalAlpha=.82;c.fillStyle=mix(bg,'#000000',.35);c.fillRect(l-4,B-9,q+8,18);c.globalAlpha=1;c.fillStyle=k;c.fillText(s,l,B);return}};
+  W.dots.forEach(q=>put.push([q.x-6,q.x+6,q.y]));
+  if(evOn!==null){const i=EVENTS[evOn].pl,x=px(i),Y=py(i);c.strokeStyle='#ffffff';c.lineWidth=2;c.beginPath();c.arc(x,Y,9,0,7);c.stroke();c.fillStyle='#ffffff';c.beginPath();c.arc(x,Y,4,0,7);c.fill();say(i,EVENTS[evOn].y+'  '+PLACES[i][0],'#ffffff',1)}
+  if(W.event)say(W.event[2]??shown.pl,W.event[0]+'  '+PLACES[W.event[2]??shown.pl][0],'#ffffff',1);
+  if(top&&top.pl!==undefined){say(top.pl,PLACES[top.pl][0],'#ffffff',1);if(par&&par.pl!==undefined&&par.pl!==top.pl)say(par.pl,PLACES[par.pl][0],mix(bg,'#ffffff',.75))}
+  if(shown&&!W.event)marks.forEach(([i,n,e])=>say(i,e[0]+'  '+PLACES[i][0],colour(n)));
+  if(!top){fresh.forEach(n=>say(n.pl,PLACES[n.pl][0],colour(n)));marks.forEach(([i,n,e])=>say(i,e[0]+'  '+PLACES[i][0],colour(n)));W.dots.forEach(q=>say(q.i,PLACES[q.i][0],mix(bg,'#ffffff',.68)))}
+  // the newest lines, in words under the map
+  if(worldW()){const k=live.filter(n=>n.p).sort((a,b)=>b.s-a.s).slice(0,12),s=k.map(n=>n.id).join()+st.view;if(W.list!==s){W.list=s;$('wl').innerHTML=k.map(n=>`<li><button type="button" data-n="${n.id}" style="--c:${colour(n)}"><i>${fy(n.s)}</i><span>${esc(n.name)}<small>${where(n.pl)}</small></span></button></li>`).join('')||'<li class="none">Scroll down to see churches and people appear here.</li>'}}
+}
+function zoom(f,x,y){const r=$('wc').getBoundingClientRect(),w=r.width,h=r.height;x??=w/2;y??=h/2;const k=Math.max(Math.min(w,h/(BOT-TOP)),Math.min(w*40,W.k*f));W.x+=(x-w/2)*(1/W.k-1/k);W.y+=(y-h/2)*(1/W.k-1/k);W.k=k;W.auto=false;tick()}
+let raf=0;const tick=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;draw();drift()})};
+const size=()=>{$('tree').style.height=L.H-20+viewH()+'px';document.documentElement.style.setProperty('--gx',leftW()+viewW()/2+'px')};
+// zoom the main tree sideways. x: the place on the tree, in its own units, to hold in the middle.
+function zoomTree(z,x){const y=posY(), was=camX(y);z=Math.max(zMin(),Math.min(ZMAX,z));if(Math.abs(z-1)<.03)z=1;Z=z;hideCard();const h=Math.max(0,L.half[Math.min(L.R-1,y/ROW|0)]+30-viewW()/2/Z);x=Math.max(-h,Math.min(h,x??was));if(h||cam.path)aim(x);else cam={path:null,off:0};tick()}
+const goY=(y,smooth)=>scrollTo({top:$('tree').getBoundingClientRect().top+scrollY+Math.max(1,y),behavior:smooth&&!calm()?'smooth':'auto'});
+const goYear=(t,s)=>goY(S(t)-L.y0+(t>=NOW?BEND:0),s);
+
+// ---------- controls ----------
+const opt=(id,label,o,val)=>`<label for="${id}"><span>${label}</span><select id="${id}">${o.map(([k,n])=>`<option value="${k}"${k===val?' selected':''}>${n}</option>`).join('')}</select></label>`;
+let zoomKey='';
+function render(){
+  const v=st.view;hideCard();hot=hotAt=null;bg=TINT[v][0];
+  const css=document.documentElement.style;css.setProperty('--bg',bg);css.setProperty('--up',mix(bg,'#ffffff',.08));css.setProperty('--line',mix(bg,'#ffffff',.2));css.setProperty('--edge',mix(bg,'#ffffff',.33));css.setProperty('--deep',mix(bg,'#000000',.35));css.setProperty('--hi',TINT[v][1]);
+  if(zoomKey!==key()){zoomKey=key();Z=1}
+  W.auto=true;W.path=null;layout();Z=Math.max(Z,zMin());
+  const f=follow();cam={path:f?chain(f):null,off:0};
+  $('tabs').innerHTML=Object.entries(VIEWS).map(([k,n])=>`<button id="t-${k}" style="--tc:${TINT[k][1]}" data-v="${k}" aria-pressed="${k===v}">${n}</button>`).join('');
+  let h='';
+  if(v==='families')h+=opt('sub','Family',Object.entries(FAMILIES),st.families);
+  if(v==='regions')h+=opt('sub','Region',Object.entries(REGIONS),st.regions);
+  if(v==='doctrines')h+=opt('sub','Doctrine',Object.entries(DOCTRINES).map(([k,d])=>[k,d[0]]),st.doctrines);
+  const on=L.nodes.filter(n=>n.on).sort((a,b)=>a.s-b.s);
+  h+=`<label for="find"><span>Find</span><input id="find" list="names-l" autocomplete="off" placeholder="${v==='people'?'A person':v==='waves'?'A move':'A church'}" value="${f?esc(f.name):''}"></label><datalist id="names-l">${on.map(n=>`<option value="${esc(n.name)}">`).join('')}</datalist>`;
+  if(f)h+='<button id="clear">Stop following</button>';
+  if(v!=='waves')h+=`<fieldset id="boxes"><legend>Who holds</legend>${Object.entries(BOX).map(([k,q])=>`<label title="${esc(ASK[k])}"><input type="checkbox" value="${k}"${ticked.has(k)?' checked':''}>${q}</label>`).join('')}<label title="Lines with no clear answer yet, on the boxes you ticked or on any of the four"><input type="checkbox" value="unk"${unk?' checked':''}>Unchecked / unknown</label><span id="tally" role="status"></span></fieldset>`;
+  h+=`<fieldset id="evb"><legend>Events</legend>${[['c','Church'],['w','World']].map(([k,q])=>`<label><input type="checkbox" value="ev-${k}"${EV[k]?' checked':''}>${q}</label>`).join('')}</fieldset>`;
+  $('opts').innerHTML=h;
+  const sw=(c,n)=>`<span class="s" style="--c:${c}">${n}</span>`, fams=[...new Set(on.map(n=>n.fam))].filter(k=>FAMILIES[k]);
+  $('key').innerHTML=(v==='doctrines'?`<div>${Object.values(DOCTRINES[st.doctrines][1]).map(d=>sw(d[1],d[0])).join('')}${sw('#9aabb0','Not placed')}</div>`:(v==='waves'||v==='families')?'':`<div class="wide">${Object.keys(FAMILIES).filter(k=>fams.includes(k)).map(k=>sw(COL[k],FAMILIES[k])).join('')}</div>`)
+   +`<div><span class="s">${v==='people'?'Taught, led or worked with':'Came out of'}</span><span class="s dash">Inspired${v==='people'?', or no mentor recorded':''}</span><span class="x">Broke away</span><span class="rg">Click for the reason</span><span class="tk">Event on a line</span><span class="ec">Church history</span><span class="ew">World history</span></div>`
+   +(v==='waves'?'':`<div><span class="ou">⊘ Outside the Nicene Creed</span><span>◇ Disputed</span><span>⚠ Serious harm on record</span></div>`);
+  $('key2').innerHTML=$('key').innerHTML;
+  if(v!=='waves'){$('key').insertAdjacentHTML('afterbegin','<div class="tl"></div>');tally()}
+  $('lt').textContent={splits:'Every church in this view',all:'All '+on.length+' churches and movements',families:FAMILIES[st.families]+(st.families==='other'?'':' family'),waves:'The thirteen moves',people:'All '+on.length+' people',regions:REGIONS[st.regions],doctrines:DOCTRINES[st.doctrines][0]+' by church'}[v];
+  $('list').innerHTML=on.map(n=>`<li><button type="button" data-n="${n.id}"><i>${n.s<1?'4 BC':n.s}</i><span>${sign(n)}${esc(n.name)}</span></button></li>`).join('');
+  size();overview();drawMap();draw()}
+// how many lines in this view hold the ticked boxes
+function tally(){const c={};L.nodes.forEach(n=>{if(n.on&&n.id!=='jesus'){const a=holds(n);c[a]=(c[a]||0)+1}});
+  const h=!ticked.size&&unk?`<b>${c['?']||0} have a question with no clear answer yet</b><span>${c.n||0} are answered on all four</span>`:ticked.size?`<b>${c.y||0} hold ${['it','it','both','all three','all four'][ticked.size]}</b>${[['m','± '],['n',''],['?','? '],['e','… ']].filter(([k])=>c[k]).map(([k,s])=>`<span>${s}${c[k]} ${k==='n'?ticked.size>1?'fail one or more':'do not':ANS[k].toLowerCase()}</span>`).join('')}`:'';
+  if($('tally'))$('tally').innerHTML=h;const w=$('key').querySelector('.tl');if(w)w.innerHTML=h||'<span>Tick a question above, and lines that do not hold it fade.</span>'}
+function rebox(){L.nodes.forEach(n=>{n.tw=0});pool.forEach(a=>a.remove());pool.clear();tally();overview();drawMap();draw()}
+function followLine(n,jump){st.follow[key()]=n?n.id:'';render();if(n&&jump)goY(Math.min(L.id[n.id].y+BEND,L.H))}
+function setView(v){if(!VIEWS[v])v='splits';const r=$('tree').getBoundingClientRect(),inTree=r.top<=0&&r.bottom>innerHeight*.6,t=inv(posY()+L.y0),end=posY()>L.H-60;st.view=v;render();if(inTree)goYear(end?NOW:Math.max(t,T0()));$('t-'+v).scrollIntoView({block:'nearest',inline:'center'})}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;setView(v);try{history.replaceState(null,'','#'+v)}catch{}$('t-'+v).focus({preventScroll:true})}});
+$('opts').addEventListener('change',e=>{
+  if(e.target.type==='checkbox'){if(e.target.value.startsWith('ev-')){EV[e.target.value[3]]=e.target.checked;hideCard();drawMap();draw();return}if(e.target.value==='unk')unk=e.target.checked;else e.target.checked?ticked.add(e.target.value):ticked.delete(e.target.value);rebox();return}
+  if(e.target.id==='sub'){st[st.view]=e.target.value;render();$('sub').focus({preventScroll:true});return}
+  const q=e.target.value.trim().toLowerCase();if(!q)return followLine(null);
+  const on=L.nodes.filter(n=>n.on),n=on.find(n=>n.name.toLowerCase()===q)||on.find(n=>n.name.toLowerCase().includes(q));
+  if(n){followLine(n,1);$('find').blur()}else{e.target.setCustomValidity(CHURCHES.length<FULL[0]?'No name like that here. This test version holds only part of the full list.':'No name like that in this view. Try the All churches view.');e.target.reportValidity()}});
+$('opts').addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('')});
+$('opts').addEventListener('click',e=>{if(e.target.id==='clear'){followLine(null);$('find').focus({preventScroll:true})}});
+
+// ---------- card ----------
+let cardOf=null, from=null;
+const where=i=>esc(PLACES[i][0]+(PLACES[i][0]===PLACES[i][1]?'':', '+PLACES[i][1]));
+const hideCard=()=>{const back=!$('card').hidden&&$('card').contains(document.activeElement)&&from;cardOf=shown=dec=evOn=null;W.event=null;$('card').hidden=true;if(back&&back.isConnected)back.focus({preventScroll:true})};
+const close=()=>{hideCard();tick()};
+const link=n=>KIND[n.k][isP()?1:0]||KIND[n.k][0]||KIND[n.k][1];
+const unsure=n=>n.wu?'<p class="m">Some names or dates in this reason are not in the linked article, so treat them as less certain.</p>':'';
+// how the line stands against the creed, and any harm on record, each with its source
+const judged=n=>{const src=a=>` <a href="${esc(a[1])}" target="_blank" rel="noopener">${esc(a[0])}</a>`;
+  if(st.view==='waves'||n.id==='jesus')return'';const from=[...new Set(Object.values(n.mk||{}).map(a=>a[4]).filter(Boolean))][0];
+  return`<h3>What it holds</h3>${from?`<p class="m">Answers come from this tradition as a whole: ${esc(from)}.</p>`:''}<div class="qs">${Object.keys(BOX).map(k=>{const a=n.mk?.[k],v=ans(n,k);return`<details class="q ${v==='?'?'u':v}"${k==='creed'&&a&&'od'.includes(a[0])?' open':''}><summary><span>${BOX[k]}</span><b>${k==='creed'&&a?.[0]==='o'?'⊘ No':k==='creed'&&a?.[0]==='d'?'◇ Disputed':ANS[v]}</b></summary><p class="m">${ASK[k]}.</p><p>${a?esc(a[1])+src(a.slice(2)):'I have not found a clear source for this yet.'}</p></details>`}).join('')}</div>`
+   +(n.cd?`<div class="mk h"><b>⚠ Serious harm on record</b><p>${esc(n.cd[0])}${src(n.cd.slice(1))}</p></div>`:'')};
+const source=n=>n.url[1]?(/^https:\/\/en\.wikipedia/.test(n.url[0])?'Wikipedia'+(n.url[1].replace(/^Wikipedia: /,'').toLowerCase()===n.name.toLowerCase()?'':': '+n.url[1].replace(/^Wikipedia: /,'')):n.url[1]):'Search Wikipedia';
+// why a church is on the tree and how big it is, with where the figure comes from
+const WHY={B:'it began a new branch',L:'it is among the largest in its country or in the world',S:'it clearly shaped other churches',N:'it helps to show the newer churches of recent years'};
+const whyHere=n=>{if(!n.big)return'';const [w,s,y,o,t]=n.big,l=[...w].map(k=>WHY[k]);
+  return`<h3>Size and place on the tree</h3><p>${s?esc(s[0].toUpperCase()+s.slice(1))+(y?` (${y})`:'')+(o==='o'?', by its own count':'')+`, as given on <a href="${/^https:/.test(t)?esc(t.split(' ')[0]):'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'))}" target="_blank" rel="noopener">${/^https:/.test(t)?esc(t.slice(t.indexOf(' ')+1)):'Wikipedia'}</a>. `:w==='N'?'Size not known. ':''}${l.length?`It is here because ${l.join(' and ')}.`:''}</p>`};
+// a short card for one point on a line: why it split off, or one event
+function fillPoint(n,q){
+  const p=L.id[n.p], e=q.why?null:n.ev[q.i];
+  $('card').innerHTML=`<button id="close" aria-label="Close">×</button>${e?`<h2>${e[0]}</h2><p class="big">${esc(e[1])}</p><p class="m">On the line of ${esc(n.name)}${e[2]===undefined?'':'. '+where(e[2])}</p>`
+    :`<h2>${esc(n.name)}</h2><p class="m">${fy(n.s)}. ${link(n)} ${esc(p.name)}.</p><h3>${n.k==='b'||n.k==='d'?'What the split was about':'Why it happened'}</h3><p>${esc(n.why)}</p>${unsure(n)}`}<div class="row"><button id="more">More about ${esc(n.name)}</button><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a></div>`;
+  $('close').onclick=close;$('more').onclick=()=>{const b=$('card').getBoundingClientRect();openCard(n,{left:b.left+b.width/2,right:b.left+b.width/2,width:0,top:b.top+b.height/2,bottom:b.top+b.height/2,height:0},null,1)}}
+function fill(n){
+  const v=st.view, i=isP()?1:0, p=L.id[n.p], cr=n.pic&&CREDITS[n.pic[0]];
+  const name=(m,k)=>`<li><b>${KIND[k][i]||KIND[k][0]||KIND[k][1]}</b> ${esc(L.id[m].name)}</li>`;
+  const ties=[...(p?[name(n.p,v==='waves'?'g':n.k)]:[]),...(n.more||[]).filter(([m])=>L.id[m]).map(([m,k])=>name(m,k))].join('');
+  const led=[...n.kids.filter(k=>k.on).map(k=>[k,k.k]),...n.out].sort((a,b)=>a[0].s-b[0].s), few=led.slice(0,7);
+  const when=v==='people'?n.life:(n.s<200||v==='waves'?'From about ':'From ')+fy(n.s)+(n.e?' to '+fy(n.e):'');
+  let pos='';if(v==='doctrines'){const d=DOCTRINES[st.doctrines],c=d[1][(n.doc||'').split(',')[{grace:0,baptism:1,gifts:2}[st.doctrines]]];pos=`<p><b>${d[0]}:</b> ${c?c[0]:'not placed'}.</p>`}
+  const pic=n.pic?`<div class="pic" role="img" aria-label="${esc(n.pic[1]||n.name)}" style="background-image:url(p/${n.pic[0]/8|0}.webp);background-position:${n.pic[0]%8*100/7}% 0"></div>`:`<div class="pic none" style="--c:${colour(n)}" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4v32M20 14c0 9 10 8 10 22M20 8c0 12-10 12-10 28"/></svg></div>`;
+  const flags=[n.nd&&'Start date still to be confirmed.',n.nl&&(p?`The link to ${esc(p.name)} is not confirmed on Wikipedia, so treat it as provisional.`:'')].filter(Boolean).join(' ');
+  $('card').innerHTML=`<button id="close" aria-label="Close">×</button><div class="top">${pic}<div><h2>${esc(n.name)}</h2><p class="m">${when}${n.pl===undefined?'':'<br>'+where(n.pl)}</p></div></div>${ties?`<ul class="ties">${ties}</ul>`:''}${pos}${n.verse?`<p class="v">${n.verse}</p>`:''}<p>${n.text}</p>${judged(n)}${n.why?`<h3>${n.k==='b'||n.k==='d'?'What the split was about':'How the link came about'}</h3><p>${esc(n.why)}</p>${unsure(n)}`:''}${n.ev?`<h3>Timeline</h3><ul class="tl">${n.ev.map(e=>`<li><b>${e[0]}</b><span>${esc(e[1])}</span></li>`).join('')}</ul>`:''}${whyHere(n)}${led.length?`<p class="m">Leads on to ${few.map(([k,q])=>`${esc(k.name)} (${KIND[q][2]})`).join(', ')}${led.length>7?` and ${led.length-7} more`:''}.</p>`:''}${flags?`<p class="m">${flags}</p>`:''}<div class="row"><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a>${follow()===n?'':'<button id="fl">Follow this line</button>'}</div>${n.pic&&(n.pic[1]||cr)?`<p class="cr">${n.pic[1]?'Picture: '+esc(n.pic[1])+'. ':''}${cr?`<a href="https://en.wikipedia.org/wiki/File:${encodeURIComponent(cr[2])}" target="_blank" rel="noopener">Photo by ${esc(cr[0])}, ${cr[1]}</a>, cropped.`:''}</p>`:''}`;
+  $('close').onclick=close;
+  if($('fl'))$('fl').onclick=()=>{const below=$('tree').getBoundingClientRect().bottom<innerHeight*.6;followLine(n,below||n.ye<posY())}}
+// at: the place on screen it belongs to. q: one point of the line, or nothing for the whole story.
+function openCard(n,at,q,keys){
+  cardOf=n;dec=evOn=null;W.auto=true;W.event=q&&!q.why?n.ev[q.i]:null;q?fillPoint(n,q):fill(n);const c=$('card');c.hidden=false;c.scrollTop=0;c.style.cssText='';
+  const base=innerHeight-(innerWidth<800&&$('world').getBoundingClientRect().top<innerHeight?$('jump').offsetHeight+stripH():0);
+  if(innerWidth<600)c.style.cssText=`bottom:${innerHeight-base+8}px;max-height:${Math.min(innerHeight*.64,base-70)}px`;
+  if(innerWidth>=600){const w=c.offsetWidth,h=c.offsetHeight,lim=$('world').getBoundingClientRect().top<innerHeight?innerWidth-worldW():innerWidth,x=Math.max(8,Math.min(lim-w-8,at.left+at.width/2-w/2)),up=at.top-h-10,dn=at.bottom+10;
+    const y=up>=8?up:dn+h<base-8?dn:null;
+    if(y!==null)c.style.cssText=`left:${x}px;top:${y}px`;
+    else{const right=at.right+12+w<lim;c.style.cssText=`left:${right?at.right+12:Math.max(8,at.left-w-12)}px;top:${Math.max(8,Math.min(base-h-8,at.top-h/2))}px`}}
+  if(keys)$('close').focus({preventScroll:true});
+  shown=n;tick()}
+// the card for ten years: everything that began in them, and how that compares
+const HOW={b:'broke away',d:'came from a split',g:'grew out of another',r:'began as a renewal',i:'were inspired by another',p:'were planted',u:'united with Rome',s:'became self-governing or succeeded',m:'came from a union',t:'were taught or mentored',c:'came to faith through another',w:'worked with another',x:'have no recorded mentor',j:'joined'};
+const span=d=>d+10>NOW?`${fy(d)} to ${NOW}`:d<1000?`AD ${d||1} to ${d+9}`:`${d} to ${d+9}`, short=d=>(d<1000?'AD ':'')+d+'s', count=d=>L.tens.get(d)?.l.length||0;
+function openTen(d,keys){
+  const q=L.tens.get(d)||{l:[],on:0}, v=st.view, one=q.l.length===1, what=v==='people'?one?'person':'people':v==='waves'?one?'move':'moves':one?'church or movement':'churches and movements', c=$('card'), first=Math.floor(T0()/10)*10, last=Math.floor(NOW/10)*10;
+  const how={};q.l.forEach(n=>{how[n.k]=(how[n.k]||0)+1});const nd=q.l.filter(n=>n.nd).length, near=[d-10,d+10].filter(e=>e>=first&&e<=last);
+  cardOf=shown=evOn=null;W.event=null;dec=d;W.auto=true;
+  c.innerHTML=`<button id="close" aria-label="Close">×</button><h2>${span(d)}</h2><p class="big">${q.l.length||'No'} ${q.l.length?what:v==='people'?'people':v==='waves'?'moves':'churches or movements'} ${v==='people'?'joined the tree':'began'}</p>
+   <p class="m">${near.map(e=>`${short(e)}: ${count(e)}`).join('. ')}.${q.on<q.l.length?` ${q.on||'None'} of the ${q.l.length} ${q.on===1?'is':'are'} on the tree in this test version.`:''}</p>
+   ${q.l.length>1&&v!=='waves'?`<p>${Object.entries(how).sort((a,b)=>b[1]-a[1]).map(([k,n])=>n+' '+(n===1?HOW[k].replace(/^were /,'was ').replace(/^have /,'has '):HOW[k])).join(', ')}.</p>`:''}
+   ${q.l.length?`<ul class="tl ten">${q.l.map(n=>`<li><b>${fy(n.s)}</b>${L.id[n.id]?`<button data-n="${n.id}" style="--c:${colour(L.id[n.id])}">${esc(n.name)}</button>`:`<span class="off">${esc(n.name)}</span>`}</li>`).join('')}</ul>`:''}
+   ${nd?`<p class="m">${nd} of these dates ${nd===1?'is':'are'} not confirmed.</p>`:''}
+   <div class="row">${near.map(e=>`<button data-d="${e}">${e<d?'‹ ':''}${short(e)}${e>d?' ›':''}</button>`).join('')}</div>
+   ${L.busy.length?`<h3>Busiest decades in this view</h3><div class="row">${L.busy.map(b=>`<button data-d="${b.d}"${b.d===d?' aria-current="true"':''}>${short(b.d)}: ${b.l.length}</button>`).join('')}</div>`:''}`;
+  c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=$('bar').getBoundingClientRect().bottom;
+  c.style.cssText=innerWidth<600?`bottom:${innerHeight-base+8}px;max-height:${Math.min(innerHeight*.5,base-70)}px`:`left:${leftW()+10}px;top:${bar+10}px;width:310px;max-height:${base-bar-20}px`;
+  $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
+$('card').addEventListener('click',e=>{const a=e.target.closest('.ten [data-n]'),b=e.target.closest('[data-d]');
+  if(a){const r=a.getBoundingClientRect();openCard(L.id[a.dataset.n],{left:r.left,right:r.right,width:r.width,top:r.top,bottom:r.bottom,height:r.height},null,1)}
+  else if(e.target.closest('[data-e]')){const i=+e.target.closest('[data-e]').dataset.e;goYear(Math.min(NOW,EVENTS[i].y+(EVENTS[i].y<1500?25:8)));openEvent(i,1)}
+  else if(b){const d=+b.dataset.d;goYear(Math.min(NOW,d+10));openTen(d,1)}});
+// the card for a major event: what happened, what followed from it, and which lines began just before and after
+function openEvent(i,keys){
+  const e=EVENTS[i], v=st.view, span=e.y<1000?100:e.y<1500?50:25, c=$('card'), near=L.nodes.filter(n=>n.on&&n.p), old=near.filter(n=>n.s<e.y&&n.s>=e.y-span), young=near.filter(n=>n.s>=e.y&&n.s<=e.y+span);
+  const list=(l,t)=>{const k=l.slice().sort((a,b)=>(b.main||0)-(a.main||0)||Math.abs(a.s-e.y)-Math.abs(b.s-e.y)).slice(0,5).sort((a,b)=>a.s-b.s);return`<h4>${t}: ${l.length||'none'}</h4>${k.length?`<ul class="tl ten">${k.map(n=>`<li><b>${fy(n.s)}</b><button data-n="${n.id}" style="--c:${colour(n)}">${esc(n.name)}</button></li>`).join('')}</ul>${l.length>k.length?`<p class="m">and ${l.length-k.length} more</p>`:''}`:''}`};
+  const step=d=>{for(let j=i+d;EVENTS[j];j+=d)if(EV[EVENTS[j].k]&&EVENTS[j].y>=T0())return j;return-1}, a=step(-1), b=step(1);
+  cardOf=shown=dec=null;W.event=null;evOn=i;W.auto=true;
+  c.innerHTML=`<button id="close" aria-label="Close">×</button><p class="kind ${e.k}">${e.k==='c'?'Church history':'World history'}</p><h2>${esc(e.n)}</h2><p class="m">${fy(e.y)}. ${where(e.pl)}</p><p>${esc(e.t)}</p><h3>What it led to in the church</h3><p>${esc(e.c)}</p><h3>What it led to in the wider world</h3><p>${esc(e.w)}</p>${e.d?`<h3>What to be careful with</h3><p>${esc(e.d)}</p>`:''}
+   <h3>${v==='people'?'People':v==='waves'?'Moves':'Churches'} that ${v==='people'?'joined the tree':'began'} around it</h3>${list(old,`In the ${span} years before`)}${list(young,`In the ${span} years after`)}<p class="m">Being close in time does not prove that one caused the other.</p>
+   <div class="row">${a<0?'':`<button data-e="${a}">‹ ${EVENTS[a].y}</button>`}${b<0?'':`<button data-e="${b}">${EVENTS[b].y} ›</button>`}<a class="btn" href="${esc(e.u[0])}" target="_blank" rel="noopener">Wikipedia</a></div>`;
+  c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=$('bar').getBoundingClientRect().bottom, lim=innerWidth-worldW();
+  c.style.cssText=innerWidth<600?`bottom:${innerHeight-base+8}px;max-height:${Math.min(innerHeight*.56,base-70)}px`:`left:${lim-Math.min(380,innerWidth-16)-10}px;top:${bar+10}px;max-height:${base-bar-20}px`;
+  $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
+$('evs').addEventListener('click',e=>{const a=e.target.closest('[data-e]');if(!a||moved)return;const i=+a.dataset.e;if(evOn===i)return close();openEvent(i,!e.detail);from=a});
+$('evs').addEventListener('focusin',e=>{if(e.target.matches(':focus-visible')){evHot=+e.target.dataset.e;tick()}});$('evs').addEventListener('focusout',()=>{evHot=null;tick()});
+const evAt=e=>{const y=e.clientY-sg.getBoundingClientRect().top;if(!G0||e.clientX<G0.mw||e.clientX>G0.w)return null;let b=null,d=7;evHits.forEach(([Y,i])=>{const q=Math.abs(Y-y);if(q<d){d=q;b=i}});return b};
+const setEv=i=>{if(i!==evHot){evHot=i;tick()}};
+const rul=$('ruler'), tenAt=e=>{const y=e.clientY-rul.getBoundingClientRect().top+$('bar').offsetHeight-G0.py+G0.y;if(y<0||y>S(NOW+1)-L.y0)return null;return Math.floor(inv(y+L.y0)/10)*10};
+rul.addEventListener('click',e=>{const d=tenAt(e);if(d===null||d===dec)return close();from=rul;openTen(d)});
+rul.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();from=rul;openTen(Math.floor(Math.min(NOW,Math.max(T0(),inv(posY()+L.y0)))/10)*10,1)}});
+rul.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const d=tenAt(e);if(d!==decHot){decHot=d;tick()}});
+rul.addEventListener('pointerleave',()=>{decHot=null;tick()});
+// A click on a name opens its card. Names are buttons and not links, so nothing can open Wikipedia except the link in the card.
+for(const box of[$('names'),$('list'),$('wl')])box.addEventListener('click',e=>{const a=e.target.closest('[data-n]');if(!a||moved)return;
+  const n=L.id[a.dataset.n];if(cardOf===n)return close();from=a;openCard(n,a.getBoundingClientRect(),null,!e.detail)});
+// the event mark or splitting point under the pointer
+const hitAt=e=>{const r=sg.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,d=1;for(const q of hits){const u=Math.max(0,Math.abs(x-q.x)-(q.w||0))/(q.w?6:q.r),v=(y-q.Y)/q.r,k=Math.hypot(u,v);if(k<d){d=k;b=q}}return b};
+
+// ---------- moving around ----------
+let drag=null, moved=false;
+function pan(dx){const y=posY();if(L.half[Math.min(L.R-1,y/ROW|0)]*2*Z<viewW()-60&&!cam.off&&!cam.path)return;const h=L.half[Math.min(L.R-1,y/ROW|0)];aim(Math.max(-h,Math.min(h,camX(y)+dx/Z)))}
+function aim(x){ // hold the nearest living line, so scrolling through time stays with it
+  const y=posY();let b,d=1e9;L.nodes.forEach(n=>{if(n.y>y||n.ye<y)return;const q=Math.abs(X(n,y)-x);if(q<d){d=q;b=n}});
+  if(!b)b=L.root;cam={path:chain(b),off:x-X(tip(chain(b),y),y)};tick()}
+const sg=$('stage');
+sg.addEventListener('pointerdown',e=>{moved=false;if(e.button||e.target.closest('#map,#ruler,#world,#jump,button:not(.n)'))return;drag={x:e.clientX,y:e.clientY,id:e.pointerId}});
+addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x;if(!moved&&Math.abs(dx)<6)return;if(!moved){moved=true;hideCard();sg.classList.add('drag')}pan(-dx);drag.x=e.clientX;
+  if(e.pointerType==='mouse'){scrollBy(0,drag.y-e.clientY);drag.y=e.clientY}});
+const drop=()=>{drag=null;sg.classList.remove('drag');setTimeout(()=>{moved=false},0)};
+addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+sg.addEventListener('dragstart',e=>e.preventDefault());
+sg.addEventListener('wheel',e=>{if(e.ctrlKey&&!e.target.closest('#world')){e.preventDefault();zoomTree(Z*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.01));return}if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();pan(e.deltaX)}},{passive:false});
+sg.addEventListener('click',e=>{if(e.target.closest('a,button,#map,#ruler,#world')||moved)return;const q=hitAt(e)||(l=>l&&{n:l})(lineAt(e));if(!q){const i=evAt(e);if(i===null||i===evOn)return close();from=null;return openEvent(i)}from=null;openCard(q.n,{left:e.clientX-8,right:e.clientX+8,width:16,top:e.clientY-8,bottom:e.clientY+8,height:16},q.x===undefined?null:q)});
+// the line under the pointer
+const lineAt=e=>{const r=sg.getBoundingClientRect(),x=e.clientX-r.left,Y=e.clientY-r.top;if(!G0||x<G0.mw||x>G0.w||Y>G0.py+8)return null;
+  const v=Math.max(0,Math.min(G0.y,G0.y-(G0.py-Y)));let b=null,d=11;for(const n of L.nodes){if(n.y>v||n.ye<v-6)continue;const q=Math.abs(G0.ox+Z*X(n,v)-x);if(q<d||q===d&&n.s>b.s){d=q;b=n}}return b};
+const setHot=(n,at)=>{if(n===hot&&!at===!hotAt&&(!at||!pool.get(n)?.classList.contains('float')))return;hot=n;hotAt=at;tick()};
+sg.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;if(drag&&moved)return setHot(null,null);
+  const E=e.target.closest('.ev');if(E){setHot(null,null);return setEv(+E.dataset.e)}
+  const a=e.target.closest('.n');if(a){setEv(null);return setHot(L.id[a.dataset.n],null)}
+  if(e.target.closest('#world'))return; // the map looks after itself
+  if(e.target.closest('button,#map,#ruler,#jump')){setEv(null);return setHot(null,null)}
+  const q=hitAt(e),n=q?q.n:lineAt(e),r=sg.getBoundingClientRect(),i=n?null:evAt(e);setEv(i);sg.style.cursor=n||i!==null?'pointer':'';setHot(n,n?[e.clientX-r.left,e.clientY-r.top]:null)});
+sg.addEventListener('pointerleave',()=>{setHot(null,null);setEv(null)});
+$('names').addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))setHot(L.id[e.target.dataset.n],null)});
+$('names').addEventListener('focusout',()=>setHot(null,null));
+// ---------- world map controls ----------
+$('win').onclick=()=>zoom(1.7);$('wout').onclick=()=>zoom(1/1.7);$('wfit').onclick=()=>{W.auto=true;$('win').focus({preventScroll:true});tick()};
+const wc=$('wc'), fingers=new Map();let wmoved=0;
+const dotAt=e=>{const r=wc.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,d=1;W.dots.forEach(q=>{const k=Math.hypot(q.x-x,q.y-y)/Math.max(q.r,e.pointerType==='touch'?22:0);if(k<d){d=k;b=q}});return b};
+wc.addEventListener('wheel',e=>{e.preventDefault();const r=wc.getBoundingClientRect();zoom(Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*(e.ctrlKey?.012:.005)),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+wc.addEventListener('pointerdown',e=>{if(e.button)return;wc.setPointerCapture(e.pointerId);fingers.set(e.pointerId,[e.clientX,e.clientY]);if(fingers.size===1)wmoved=0});
+wc.addEventListener('pointermove',e=>{const p=fingers.get(e.pointerId);
+  if(!p){const q=dotAt(e);wc.style.cursor=q?'pointer':'';setHot(q?q.ns.includes(hot)?hot:q.ns.slice().sort((a,b)=>b.s-a.s)[0]:null,null);return}
+  const dx=e.clientX-p[0],dy=e.clientY-p[1];wmoved+=Math.abs(dx)+Math.abs(dy);if(wmoved<5)return;
+  if(fingers.size===2){const o=[...fingers].find(([i])=>i!==e.pointerId)[1],r=wc.getBoundingClientRect(),a=Math.hypot(p[0]-o[0],p[1]-o[1]),b=Math.hypot(e.clientX-o[0],e.clientY-o[1]);if(a>9)zoom(b/a,(e.clientX+o[0])/2-r.left,(e.clientY+o[1])/2-r.top)}
+  else{W.auto=false;W.x-=dx/W.k;W.y-=dy/W.k;tick()}
+  fingers.set(e.pointerId,[e.clientX,e.clientY])});
+const lift=e=>fingers.delete(e.pointerId);wc.addEventListener('pointerup',lift);wc.addEventListener('pointercancel',lift);
+wc.addEventListener('pointerleave',()=>setHot(null,null));
+let turn=0; // several lines can share a dot: each click shows the next one
+wc.addEventListener('click',e=>{if(wmoved>=5)return;const q=dotAt(e);if(!q)return close();turn=q.ns.includes(shown)?(q.ns.indexOf(shown)+1)%q.ns.length:0;const r=$('world').getBoundingClientRect();from=null;openCard(q.ns[turn],{left:r.left-200,right:r.left-200,width:0,top:e.clientY,bottom:e.clientY,height:0})});
+$('wl').addEventListener('pointerover',e=>{const a=e.target.closest('[data-n]');if(a&&e.pointerType==='mouse')setHot(L.id[a.dataset.n],null)});
+$('wl').addEventListener('pointerleave',()=>setHot(null,null));
+const map=$('map');let onMap=false, side=null;
+// the sides of the box stretch it, and the main tree widens or narrows to show the same part
+for(const [id,right] of [['bl',0],['br',1]]){const e=$(id);
+  e.addEventListener('pointerdown',v=>{v.stopPropagation();v.preventDefault();side={right,x0:M.x0,x1:M.x1};e.setPointerCapture(v.pointerId)});
+  e.addEventListener('pointermove',v=>{if(!side)return;v.stopPropagation();const x=Math.max(0,Math.min(M.w,v.clientX-$('mapc').getBoundingClientRect().left));
+    const a=side.right?side.x0:Math.min(x,side.x1-6), b=side.right?Math.max(x,side.x0+6):side.x1;zoomTree(viewW()*M.kx/(b-a),((a+b)/2-M.cx)/M.kx)});
+  for(const t of ['pointerup','pointercancel'])e.addEventListener(t,v=>{v.stopPropagation();side=null})}
+$('zout').onclick=()=>zoomTree(Z/1.4);$('zin').onclick=()=>zoomTree(Z*1.4);
+$('zre').onclick=()=>{Z=1;hideCard();const f=follow();cam={path:f?chain(f):null,off:0};tick()};
+// two fingers on the tree
+const two=new Map();
+sg.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!e.target.closest('#map,#ruler,#world,#jump'))two.set(e.pointerId,[e.clientX,e.clientY])},true);
+addEventListener('pointermove',e=>{if(!two.has(e.pointerId))return;if(two.size===2){const o=[...two].find(([i])=>i!==e.pointerId)[1],p=two.get(e.pointerId),a=Math.hypot(p[0]-o[0],p[1]-o[1]),b=Math.hypot(e.clientX-o[0],e.clientY-o[1]);drag=null;moved=true;if(a>9)zoomTree(Z*b/a)}two.set(e.pointerId,[e.clientX,e.clientY])});
+for(const t of ['pointerup','pointercancel'])addEventListener(t,e=>two.delete(e.pointerId));
+const mapTo=e=>{const r=$('mapc').getBoundingClientRect();goY(Math.max(0,Math.min(L.H,(e.clientY-r.top-M.top)/M.ky+12)));const x=(e.clientX-r.left-M.cx)/M.kx,h=L.half[Math.min(L.R-1,posY()/ROW|0)];if(h*2*Z>viewW()-60)aim(Math.max(-h,Math.min(h,x)));else if(!follow())cam={path:null,off:0};tick()};
+map.addEventListener('pointerdown',e=>{if(e.target.closest('#zb'))return;onMap=true;map.setPointerCapture(e.pointerId);hideCard();mapTo(e)});
+map.addEventListener('pointermove',e=>{if(onMap)mapTo(e)});
+map.addEventListener('pointerup',()=>{onMap=false});map.addEventListener('pointercancel',()=>{onMap=false});
+$('jump').innerHTML=[30,325,451,1054,1517,1738,1906,NOW].map(y=>`<button data-y="${y}">${y===NOW?'Today':y===30?'AD 30':y}</button>`).join('');
+$('jump').addEventListener('click',e=>{const b=e.target.closest('button');if(b)goYear(+b.dataset.y,1)});
+$('start').onclick=()=>$('story').scrollIntoView({behavior:calm()?'auto':'smooth'});$('skip').onclick=()=>goYear(T0());
+// every nation in gold light, behind the last verses
+function nations(){const [c,w,h]=fit($('nat')),k=Math.max(w,h*1.3),z=k/1000;c.translate(w/2-k*.5,h*.5-k*.39);c.scale(z,z);c.fillStyle=GOLD;c.globalAlpha=.3;c.fill(LAND)}
+addEventListener('keydown',e=>{if(!$('how').hidden){if(e.key==='Escape')how(false);return}if(e.key==='Escape')close();
+  else if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.target.closest('input,select')&&$('tree').getBoundingClientRect().top<=0)pan(e.key==='ArrowLeft'?-80:80)});
+addEventListener('scroll',tick,{passive:true});
+let rw=innerWidth,rh0=viewH(); // a taller frame must not make the page taller without end
+addEventListener('resize',()=>{if(innerWidth!==rw){rw=innerWidth;scale();Z=Math.max(Z,zMin());overview();nations();W.auto=true;size()}if(viewH()!==rh0){rh0=viewH();size()}drawMap();tick()});
+// The page of rules and sources lies over the tree, so that closing it returns to the same place.
+let howFrom=null;
+function how(on){const h=$('how');if(on===!h.hidden)return;h.hidden=!on;document.body.classList.toggle('howon',on);
+  for(const e of document.body.children)if(e!==h&&e.tagName!=='SCRIPT')e.inert=on;
+  if(on){close();h.scrollTop=0;$('howx').focus()}else{try{history.replaceState(null,'','#'+st.view)}catch{}howFrom?.focus({preventScroll:true});howFrom=null}}
+document.querySelectorAll('a.how').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();howFrom=a;how(true);try{history.replaceState(null,'','#how')}catch{}}));
+$('howx').onclick=$('howy').onclick=()=>how(false);
+document.querySelector('.hn').addEventListener('click',e=>{const b=e.target.closest('button');if(b)$(b.dataset.h).scrollIntoView({behavior:calm()?'auto':'smooth'})});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='how')how(true);else if(VIEWS[v]){how(false);setView(v)}});
+const h0=location.hash.slice(1);if(VIEWS[h0])st.view=h0;
+$('full').textContent=CHURCHES.length<FULL[0]?`This is a light test version with ${CHURCHES.length} of ${FULL[0]} churches and ${PEOPLE.length} of ${FULL[1]} people. The rest are saved and will come back.`:'No tree can hold every church. Most local, independent and national churches are not here.';
+document.querySelectorAll('.ic').forEach(e=>{e.innerHTML=`<path d="${ICON[e.dataset.i]}"/>`});render();nations();drift();$('boot').remove();if(h0==='how')how(true);
+// The fonts come from another site, so they are fetched after the page is drawn and never hold it up.
+const fl=document.createElement('link');fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap';
+fl.onload=()=>Promise.all(['400 13px Figtree','500 14px Figtree','italic 400 36px Spectral'].map(f=>document.fonts.load(f))).then(()=>{L.nodes.forEach(n=>{n.tw=0});drawMap();draw()}).catch(()=>{});
+document.head.append(fl);
+}

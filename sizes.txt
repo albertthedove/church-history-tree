@@ -1,0 +1,355 @@
+c:anti|BL|about 4.3 million members||r|Greek Orthodox Patriarchate of Antioch
+c:jeru|BL|200,000 to 500,000 members||r|Greek Orthodox Patriarchate of Jerusalem
+c:syrc|B|153,415 members|2018|r|Syriac Catholic Church
+c:misc|BS|about 35,000 members|2026|o|Malabar Independent Syrian Church
+c:gpin|BL|3.1 million members||r|Protestant Church in Indonesia
+c:basg|L|1,015,174 members|2019|r|Presbyterian Church of Ghana
+c:leso|L|340,500 members||r|Lesotho Evangelical Church in Southern Africa
+c:metg|L||||Methodist Church Ghana
+c:telu|L|844,150 members|2023|o|Samavesam of Telugu Baptist Churches
+c:cbne|L|1.5 million members|2023|o|Council of Baptist Churches in Northeast India
+c:pcin|L|1,467,529 members|2018|r|Presbyterian Church of India
+c:aelc|S||||Andhra Evangelical Lutheran Church
+c:goss|L|about 500,000 members||r|Gossner Evangelical Lutheran Church in Chotanagpur and Assam
+c:ceyl|L|54,200 members|2017|r|Church of Ceylon
+c:pcng|L|about 7 million members||r|Presbyterian Church of Nigeria
+c:epgh|S|600,000 members||r|Evangelical Presbyterian Church, Ghana
+c:nigb|L|9,015,000 members|2025|o|Nigerian Baptist Convention
+c:prpk|L|about 500,000 members|2025|r|Presbyterian Church of Pakistan
+c:meci|L|648,000 members||r|Methodist Church in India
+c:egyp|L|about 250,000 members||r|Evangelical Church of Egypt (Synod of the Nile)
+c:nias|S||||Protestant Christian Church of Nias
+c:ptai|L|238,372 members||r|Presbyterian Church in Taiwan
+c:malg|L|5,356,456 members|2023|r|Malagasy Lutheran Church
+c:elcn|L|853,522 members|2023|r|Evangelical Lutheran Church in Namibia
+c:cbco|L|1,050,000 members|2023|o|Baptist Community of Congo
+c:ieca|L|about 1 million members||r|Evangelical Congregational Church in Angola
+c:kang|L|5 million, or about 2 million by a stricter count||o|Anglican Church of Kenya
+c:pccm|L|about 1 million members||r|Presbyterian Church in Cameroon
+c:qibo|S|500,000 members||r|QIC-United Evangelical Church
+c:shon|L|about 100,000 members|2019|r|Reformed Church in Zimbabwe
+c:rczm|L|464,053 members|2022|r|Reformed Church in Zambia
+c:ssud|L|about 3.5 million members||r|Province of the Episcopal Church of South Sudan
+c:psud|L|about 1 million members||r|Presbyterian Church in Sudan
+c:coci|L|over 8 million members|2022|r|Church of Christ in Nations
+c:iem|B||||Evangelical Methodist Church in the Philippine Islands
+c:viet|BL|about 500,000 members|1997|r|Protestantism in Vietnam
+c:lccn|L|2.2 million members||r|Lutheran Church of Christ in Nigeria
+c:agin|L|5,200 churches|2016|r|General Council of the Assemblies of God of India
+c:apng|L|4.5 million members|2018|r|The Apostolic Church Nigeria
+c:telc|L|about 500,000 members||r|Tamil Evangelical Lutheran Church
+c:gpdi|BL|over 1 million members||o|Pentecostal Church in Indonesia
+c:aogn|L|3.6 million members||r|General Council of the Assemblies of God Nigeria
+c:akur|BL|about 3 million members||r|Holy Ghost Church of East Africa
+c:kale|L|9 million members|2020|r|Ethiopian Kale Heywet Church
+c:cchi|S|about 130,000 members|1937|r|Church of Christ in China
+c:sibm|L|over 500,000 members||o|Borneo Evangelical Church
+c:gmim|L|830,107 members|2023|r|Christian Evangelical Church in Minahasa
+c:cctt|L|about 160,000 members|2011|r|Church of Christ in Thailand
+c:uccj|L|152,074 members|2024|r|United Church of Christ in Japan
+c:sojc|BL|433,108 members claimed, but far fewer were active|1989|o|Spirit of Jesus Church
+c:brea|B|33,132 members in Taiwan|2005|r|Bread of Life Church
+c:kosi|BS||||Kosin Presbyterian Church in Korea
+c:gmit|L|2 million members||r|Christian Evangelical Church in Timor
+c:uccp|L|1.5 million by its own count, 470,792 in the 2020 census|2020|o|United Church of Christ in the Philippines
+c:kiha|BS|335,000 members|2006|r|Presbyterian Church in the Republic of Korea
+c:hapd|BL|over 2.2 million members||r|Presbyterian Church in Korea (HapDong)
+c:tong|BL|about 2.14 million members||r|Presbyterian Church of Korea (TongHap)
+c:stec|BL|over 100,000 members||r|St. Thomas Evangelical Church of India
+c:wmsc|B||||World Mission Society Church of God
+c:efgb|BL|4.5 million members|2015|r|Ethiopian Full Gospel Believers' Church
+c:zamb|L|4 million members|2024|r|United Church in Zambia
+c:ecwa|L|over 8 million members||r|Evangelical Church Winning All
+c:eync|L|nearly 1 million members||r|Church of the Brethren in Nigeria
+c:fjkm|L|over 6 million members||r|Church of Jesus Christ in Madagascar
+c:eccg|L|about 30 to 49 million, counting all its member churches|2025|r|Church of Christ in the Congo
+c:cnic|L|about 2.3 million members||r|Church of North India
+c:pkis|L|1.9 million members||o|Church of Pakistan
+c:tanz|L|between 2 and 3.3 million members|2017|r|Anglican Church of Tanzania
+c:gbic|L|3 million members|2012|r|Indonesian Bethel Church
+c:born|BL|an estimated 3 million followers|1998|r|Born Again Movement
+c:fang|BL|an estimated 10 million members|2010|r|Fangcheng Fellowship
+c:tang|BL|about 5 million members||r|China Gospel Fellowship
+c:ccpa|B||||Chinese Catholic Patriotic Association
+c:elsh|L|8 million members|2005|r|El Shaddai (movement)
+c:jilc|L|over 1 million members|2023|o|Jesus Is Lord Church
+c:actc|BS|about 8,000 members|1995|r|Action Chapel International
+c:sara|LS|about 40,000 at worship each Sunday|2010|r|SaRang Community Church
+c:myun|L|the largest Presbyterian congregation in the world||r|Myungsung Presbyterian Church
+c:manm|L|120,000 members worldwide||o|Manmin Central Church
+c:ncsg|S||||New Creation Church
+c:shin|BL|about 300,000 members|2026|r|Shincheonji Church of Jesus
+c:ccff|L|75,000 members|2015|r|Christ's Commission Fellowship
+c:kojc|B|8 million claimed, but outsiders say as few as 7,000|2024|o|Kingdom of Jesus Christ (church)
+c:onnu|L|41,500 at worship each Sunday|2006|r|Onnuri Community Church
+c:fcbc|BS||||Faith Community Baptist Church
+c:ligh|L|over 7,500 churches||r|United Denomination: Lighthouse Group of Churches
+c:scoa|L|over 50,000 at worship each week||r|Synagogue Church of All Nations
+c:chcs|L|33,000 people at its peak|2010|r|City Harvest Church
+c:grii|S|over 7,000 members||r|Indonesian Reformed Evangelical Church
+c:mira|L|about 15,000 at worship each week|2017|r|Miracle Centre Cathedral
+c:eali|BL|3 to 4 million by government estimates||r|Eastern Lightning
+c:beli|BL|3.5 million members||o|Believers Eastern Church
+c:shou|S|about 1,000 members|2011|r|Shouwang Church
+c:duna|L|seats 100,000 people|2018|r|Dunamis International Gospel Centre
+c:cthy|L|225,000 members|2019|r|Satish Kumar (pastor)
+c:earl|S||||Early Rain Covenant Church
+c:ufic|S||||United Family International Church
+c:ecgj|L|over 95,000 at its largest services|2017|r|Jesus Nation Church
+c:mcgi|B||||Members Church of God International
+c:jamb||40,132 members||r|Jamaica Baptist Union
+c:cypr|L|688,075 members||r|Church of Cyprus
+c:maro|L|3,498,707 members|2017|r|Maronite Church
+c:geor|L|3.5 million members||r|Georgian Orthodox Church
+c:denm|L|4,217,476 members|2026|r|Church of Denmark
+c:chal|L|616,639 members|2018|r|Chaldean Catholic Church
+c:ruth|L|417,795 members||r|Ruthenian Greek Catholic Church
+c:melk|L|1,568,239 members||r|Melkite Greek Catholic Church
+c:armc|L|757,726 members|2017|r|Armenian Catholic Church
+c:cump||33,223 active members|2023|r|Cumberland Presbyterian Church
+c:wels||12,938 members||r|Presbyterian Church of Wales
+c:burm|L|1,723,500 members|2025|r|Myanmar Baptist Convention
+c:amez|L|over 1.4 million members||r|African Methodist Episcopal Zion Church
+c:lcms|L|1,674,315 baptised members|2024|r|Lutheran Church – Missouri Synod
+c:wisc|L|322,000 baptised members||r|Wisconsin Evangelical Lutheran Synod
+c:crc|L|189,753 members|2024|r|Christian Reformed Church in North America
+c:gksa||about 70,000 members|2025|r|Reformed Churches in South Africa
+c:free|L|1,200,797 members||r|Free Methodist Church
+c:coch|L|250,000 members||r|Community of Christ
+c:bata|L|over 6.5 million members|2024|r|Batak Christian Protestant Church
+c:japo||9,044 members|2023|r|Orthodox Church in Japan
+c:rusb||68,166 members||r|Russian Union of Evangelical Christians-Baptists
+c:cme|L|1.2 million members||r|Christian Methodist Episcopal Church
+c:naga|L|716,495 members||r|Nagaland Baptist Church Council
+c:rece||8,520 members|2025|r|Reformed Episcopal Church
+c:tson||30,000 members|2004|r|Evangelical Presbyterian Church in South Africa
+c:drmc|L|1.23 million members||r|Uniting Reformed Church in Southern Africa
+c:coga|L|887,000 members|2020|r|Church of God (Anderson, Indiana)
+c:mart|L|about 1 to 1.6 million members||r|Mar Thoma Syrian Church
+c:pcsa|L|500,000 members||r|Uniting Presbyterian Church in Southern Africa
+c:pncc||30,000 members||r|Polish National Catholic Church
+c:iphc|L|2 million members||r|International Pentecostal Holiness Church
+c:mari||23,436 members in Poland|2011|r|Mariavite Church
+c:apfp||over 5,000 members||r|Apostolic Faith Church
+c:ccb|L|2.8 million members|2016|r|Christian Congregation in Brazil
+c:incr|L|2.8 million members in the Philippines|2020|r|Iglesia ni Cristo
+c:nbca|L|225,776 members||r|National Baptist Convention of America International
+c:cogp|L|800,000 members||r|Church of God of Prophecy
+c:rpcs||52,000 members||r|Reformed Presbyterian Church in Southern Africa
+c:ccap|L|3,128,574 members|2024|r|Church of Central Africa Presbyterian
+c:ucan|L|325,315 baptised members||r|United Church of Canada
+c:smal|L|458,015 members||r|Syro-Malankara Catholic Church
+c:opc||33,941 members|2025|r|Orthodox Presbyterian Church
+c:cesa|L|100,000 members||r|Reformed Evangelical Anglican Church of South Africa
+c:icab|L|560,781 members|2010|r|Brazilian Catholic Apostolic Church
+c:cope|L|over 5.2 million members||r|The Church of Pentecost
+c:ucc|L|651,659 members|2025|r|United Church of Christ
+c:meka|L|15 million members|2025|r|Ethiopian Evangelical Church Mekane Yesus
+c:ugan|L|16,297,000 baptised members|2020|r|Church of Uganda
+c:elct|L|7,916,253 members|2020|r|Evangelical Lutheran Church in Tanzania
+c:uccs|L|about 1 million members||r|United Congregational Church of Southern Africa
+c:anci||about 75,000 members||r|Ancient Church of the East
+c:pca|L|405,634 members|2025|r|Presbyterian Church in America
+c:elcs|L|589,582 members||r|Evangelical Lutheran Church in Southern Africa
+c:ucau|L|243,000 members|2016|r|Uniting Church in Australia
+c:nige|L|18 to 25 million members|2025|r|Church of Nigeria
+c:apk||35,000 members||r|Afrikaans Protestant Church
+c:elca|L|2,588,700 baptised members|2025|r|Evangelical Lutheran Church in America
+c:cbf|L|750,000 members||r|Cooperative Baptist Fellowship
+c:erit|L|3 million members||r|Eritrean Orthodox Tewahedo Church
+c:acna|L|129,997 members|2025|r|Anglican Church in North America
+c:roma|L|16 to 19 million members||r|Romanian Orthodox Church
+c:bulg|L|7 to 8 million members||r|Bulgarian Orthodox Church
+c:serb|L|8 million members||r|Serbian Orthodox Church
+c:unif|L|about 10 million members|2022|o|Unification Church
+c:pnbc|L|1.5 million members|2022|o|Progressive National Baptist Convention
+c:ipbr|L|702,949 members||r|Presbyterian Church of Brazil
+c:ecbr|L|1.02 million people, 634,286 of them registered||r|Evangelical Church of the Lutheran Confession in Brazil
+c:ielb|L|243,093 members||r|Evangelical Lutheran Church of Brazil
+c:cbbr|L|1,814,158 members|2025|o|Brazilian Baptist Convention
+c:cbnb|L|403,318 members|2023|o|National Baptist Convention, Brazil
+c:bpcr|S|||r|Brazil for Christ Pentecostal Church
+c:ipda|L|800,000 members|2001|r|God Is Love Pentecostal Church
+c:iigd|B|||r|International Grace of God Church
+c:impd|L|6,000 temples in 24 countries||r|World Church of God's Power
+c:rena|L|over 2 million members|2007|r|Reborn in Christ Church
+c:lago|S|||r|Lagoinha Church
+c:mexp|L|almost 2.8 million members|2010|r|National Presbyterian Church in Mexico
+c:lldm|BL|between 1 and 5 million members||o|La Luz del Mundo
+c:aafc|BL|about 220,000 members||r|Apostolic Assembly of the Faith in Christ Jesus
+c:elms|L|more than 80,000 people each week in San Salvador|2015|r|Misión Cristiana Elim Internacional
+c:mfra|L|about 20,000 people each week|2016|r|Fraternidad Cristiana de Guatemala
+c:casa|L|over 25,000 people each week|2011|r|Casa de Dios
+c:mita|BL|about 100,000 members||r|Mita Congregation
+c:idmj|L|over 1,000 places of worship in more than 50 countries||r|Church of God Ministry of Jesus Christ International
+c:mcib|LS|more than 250,000 members worldwide|2008|r|International Charismatic Mission Church
+c:cpwi|L|about 425,000 members||r|Church in the Province of the West Indies
+c:iepc|B|||r|Pentecostal revival movement in Chile
+c:cgse|B|||r|Church of God (Seventh Day)
+c:pawo|BL|about 2 million members|2022|o|Pentecostal Assemblies of the World
+c:pcgd|L|620,000 members worldwide|2010|r|Pentecostal Church of God
+c:fgbf|BL|about 2 million members|2020|o|Full Gospel Baptist Church Fellowship
+c:nmbc|L|more than 400,000 members|2024|o|National Missionary Baptist Convention of America
+c:bbfi|L|1.2 million members|2000|r|Baptist Bible Fellowship International
+c:abcu|L|about 2.6 million adults in the USA|2025|r|American Baptist Churches USA
+c:conv|L|324,163 members|2023|o|Converge (United States)
+c:nalc|L|about 125,000 baptised members|2025|o|North American Lutheran Church
+c:lcmc|L|350,000 members|2014|o|Lutheran Congregations in Mission for Christ
+c:efca|L|371,191 people each week|2014|o|Evangelical Free Church of America
+c:ecov|L|129,015 members||r|Evangelical Covenant Church
+c:disc|L|277,864 members|2022|r|Christian Church (Disciples of Christ)
+c:indc|L|1,379,041 members in the USA|2020|r|Christian churches and churches of Christ
+c:lake|LS|about 45,000 people each week||r|Lakewood Church
+c:lifc|L|about 85,000 people each week|2025|r|Life.Church
+c:sadl|LS|about 30,000 people each week|2024|r|Saddleback Church
+c:wcre|LS|about 18,000 people each week|2020|r|Willow Creek Community Church
+c:hghl|L|about 60,000 people each week|2025|r|Church of the Highlands
+c:beth|S|more than 8,000 people each week||r|Bethel Church (Redding)
+c:potd|L|about 16,140 people each week|2018|r|The Potter's House (Dallas)
+c:phcf|B|||r|Potter's House Christian Fellowship
+c:finl|L|3.4 million members|2025|r|Evangelical Lutheran Church of Finland
+c:icel|L|||r|Church of Iceland
+c:esto|L|180,000 members|2014|r|Estonian Evangelical Lutheran Church
+c:latv|L|250,000 members|2013|r|Evangelical Lutheran Church of Latvia
+c:ekdg|L|17.4 million members|2025|r|Evangelical Church in Germany
+c:pknn|L|about 1.4 million members|2023|r|Protestant Church in the Netherlands
+c:epuf|L|250,000 people|2025|r|United Protestant Church of France
+c:pcir|L|about 185,000 members||o|Presbyterian Church in Ireland
+c:coir|L|126,414 members in the Republic, and about 260,000 in Northern Ireland|2016|r|Church of Ireland
+c:waln|L|42,441 on its electoral roll|2018|r|Church in Wales
+c:polo|L|about 500,000 members|2021|r|Polish Orthodox Church
+c:albo|L|||r|Albanian Orthodox Church
+c:mkdo|L|||r|Macedonian Orthodox Church
+c:uocm|L|||r|Ukrainian Orthodox Church (Moscow Patriarchate)
+c:rogc|L|504,280 members|2016|r|Romanian Greek Catholic Church
+c:slgc|L|about 350,000 members|2008|r|Slovak Greek Catholic Church
+c:czbr|L|69,715 members|2019|r|Evangelical Church of Czech Brethren
+c:rere|L|495,380 members|2021|r|Reformed Church in Romania
+c:rope|L|about 404,000 people|2021|r|Pentecostal Union of Romania
+c:ukrb|L|112,000 members|2025|o|All-Ukrainian Union of Churches of Evangelical Christian Baptists
+c:adit|L|150,000 members|2013|r|Assemblies of God in Italy
+c:gyps|LS|over 130,000 members in France|2025|r|Gypsy Evangelical Mission in France (Life and Light)
+c:fahu|L|about 70,000 people each week|2016|r|Faith Church, Hungary
+c:emba|L|25,000 members in Kyiv|2013|o|Embassy of the Blessed Kingdom of God for All Nations
+c:wols|S|about 1,000 churches started worldwide|2023|o|Word of Life (Sweden)
+c:kicc|L|up to 12,000 people each week||r|Kingsway International Christian Centre
+c:alph|S|more than 24 million people have taken it|2018|o|Alpha course
+c:newf|S|||r|Newfrontiers
+c:taiz|BS|about 100 brothers||r|Taizé Community
+c:foco|L|140,440 members||r|Focolare Movement
+c:neoc|L|about 1 million people|2007|r|Neocatechumenal Way
+c:libe|BL|about 120,000 members|2016|r|Reformed Churches in the Netherlands (Liberated)
+c:fiji|L|212,860 members|2015|r|Methodist Church of Fiji and Rotuma
+c:fwct|L|||r|Free Wesleyan Church of Tonga
+c:fcot|B|||r|Free Church of Tonga
+c:ctng|B|||r|Church of Tonga
+c:samo|L|over 150,000 members in Samoa||r|Congregational Christian Church of Samoa
+c:cook|L|about 18,000 members||r|Cook Islands Christian Church
+c:tuva|L|about 86% of Tuvalu’s 10,632 people|2022|r|Church of Tuvalu
+c:kiri|L|about 25,000 members||r|Kiribati Uniting Church
+c:maoh|L|130,000 members||r|Maohi Protestant Church
+c:elpn|L|about 900,000 members||r|Evangelical Lutheran Church of Papua New Guinea
+c:ucpn|L|600,000 members|2026|r|United Church in Papua New Guinea and Solomon Islands
+c:ucsi|B|50,000 members|2026|r|United Church in Solomon Islands
+c:ssec|L|about 17% of people in Solomon Islands||r|South Seas Evangelical Church
+c:mela|L|about 244,000 members||r|Anglican Church of Melanesia
+c:vanu|L|about 78,000 members|2006|r|Presbyterian Church of Vanuatu
+c:pcnz|L|about 29,000 members|2006|r|Presbyterian Church of Aotearoa New Zealand
+c:acau|L|about 3.8 million members|2017|r|Anglican Church of Australia
+c:plsh|LS|more than 21,000 members|2022|o|Planetshakers Church
+c:mars|L|about 40,000 members||r|United Church of Christ – Congregational in the Marshall Islands
+c:ccig|L|over 100,000 members worldwide||r|Emmanuel Iren
+c:fuli|L|about 10,000 people each week||r|Full Life Christian Centre
+c:wlbc|L|about 30,000 people each week|2025|r|Word of Life Bible Church
+c:pere|L|50,000 members in Accra|2013|r|Perez Chapel International
+c:doxa|LS|about 30,000 people|2023|r|Doxa Deo Church
+c:crcb|L|about 32,000 people each week||r|https://africanchristian.info/biggest-churches-in-africa/ AfricanChristian.info
+c:gbcs|N|||r| 
+c:strj|LS|about 50,000 people each week, 20,000 of them in Abuja||o|https://outreachmagazine.com/features/78593-joyful-watchman-pastor-jerry-eze.html Outreach magazine
+c:lcho|L|about 30,000 people each week||r|https://africanchristian.info/biggest-churches-in-africa/ AfricanChristian.info
+c:orie|L|about 72 million members|2020|r|Oriental Orthodox Churches
+c:copt|L|about 17 million members|2023|o|Coptic Orthodox Church
+c:syri||about 1.5 million members||r|Syriac Orthodox Church
+c:orth|L|about 220 million members||r|Eastern Orthodox Church
+c:wald||about 50,000 members||r|Waldensians
+c:swed|L|5,365,542 members|2025|r|Church of Sweden
+c:angl|L|about 110 million members|2025|r|Anglicanism
+c:menn|L|1.45 million members|2025|r|Mennonites
+c:hung|L|more than 1.6 million members||r|Reformed Church in Hungary
+c:brest|L|about 4.2 million members|2022|r|Ukrainian Greek Catholic Church
+c:syrm|L|4.53 million members|2023|r|Syro-Malabar Church
+c:rca||fewer than 84,000 members|2024|r|Reformed Church in America
+c:ngk|L|1.1 million members|2013|o|Dutch Reformed Church in South Africa (NGK)
+c:oldb|L|about 2 million members|2018|r|Old Believers
+c:amis|L|more than 421,000 people|2026|r|Amish
+c:oldc|L|115,000 members|2016|r|Old Catholic Church
+c:mora|L|more than 1.1 million members||r|Moravian Church
+c:bic||about 80,000 members||r|Brethren in Christ Church
+c:epis|L|about 1.4 million active members|2025|r|Episcopal Church (United States)
+c:msa|L|between 2 and 3 million members||r|Methodist Church of Southern Africa
+c:ame|L|about 2.5 million members||r|African Methodist Episcopal Church
+c:bsa||36,591 members|2023|r|Baptist Union of Southern Africa
+c:plym|L|2.7 million people|2020|r|Plymouth Brethren
+c:gerb||75,767 members|2023|r|Union of Evangelical Free Churches in Germany
+c:wesc|L|140,954 members in North America|2017|r|Wesleyan Church
+c:sbc|L|12,331,954 members|2025|o|Southern Baptist Convention
+c:nghk|L|about 130,000 members||r|Dutch Reformed Church in South Africa (NHK)
+c:nzan|L|469,036 members|2024|r|Anglican Church in Aotearoa, New Zealand and Polynesia
+c:adve|L|more than 24 million members||r|Seventh-day Adventist Church
+c:newa|L|about 9 million members|2018|o|New Apostolic Church
+c:ring||16,000 members|2006|r|Ringatū
+c:cpsa|L|between 3 and 3.6 million members||o|Anglican Church of Southern Africa
+c:jw|L|about 9.2 million active members|2025|o|Jehovah's Witnesses
+c:cogc|L|9.2 million members|2024|o|Church of God (Cleveland, Tennessee)
+c:cma|L|6.7 million members|2024|r|Alliance World Fellowship
+c:pcea|L|about 4 million members||r|Presbyterian Church of East Africa
+c:nbc|L|8,415,100 members|2023|o|National Baptist Convention, USA
+c:cogic|L|5.5 million members|2016|r|Church of God in Christ
+c:agli|L|1,458,992 people|2020|r|Philippine Independent Church
+c:frik|L|about 180,000 Friends in Africa||r|Quakers in Africa
+c:chco|L|between 1.7 and 2 million members|2022|r|Churches of Christ
+c:naza|L|2,640,216 members|2020|r|Church of the Nazarene
+c:afm|L|1.2 million members||r|Apostolic Faith Mission of South Africa
+c:adbr|L|12 million members|2013|r|Assembleias de Deus
+c:swpe||87,392 members|2017|r|Swedish Pentecostal Movement
+c:ag|L|88.9 million people|2025|o|Assemblies of God
+c:elim||about 50,000 people each week in the UK||r|Elim Pentecostal Church
+c:onen|L|about 30 million people||r|Oneness Pentecostalism
+c:apcw|L|about 15 million members||r|Apostolic Church (1916 denomination)
+c:tjc|L|up to 3 million members||r|True Jesus Church
+c:paoc|L|271,893 people|2022|r|Pentecostal Assemblies of Canada
+c:czhu||about 60,000 members|2020|r|Czechoslovak Hussite Church
+c:kimb|L|about 6 million members||r|Kimbanguism
+c:loca|L|between 500,000 and 2 million members||r|Local churches (affiliation)
+c:zcc|L|4.97 million members|2001|r|Zion Christian Church
+c:olda|L|about 2 million members||r|Old Apostolic Church
+c:four|L|8.8 million members|2022|r|Foursquare Church
+c:kome|L|about 1.5 million members||r|Korean Methodist Church
+c:mara|L|more than 300,000 members||r|Apostles of Johane Maranke
+c:aoga|L|more than 225,000 people||o|Australian Christian Churches
+c:nine|L|about 100,000 members|1970|r|African Israel Church Nineveh
+c:upci|L|6.1 million people|2025|r|United Pentecostal Church International
+c:csi|L|between 4.5 and 5 million members||r|Church of South India
+c:cele|L|nearly 500,000 members in Benin|2001|r|Celestial Church of Christ
+c:mese|L|370,909 members|2022|r|Meserete Kristos Church
+c:rccg|L|more than 9 million members||r|Redeemed Christian Church of God
+c:yoid|L|about 870,000 members||r|Yoido Full Gospel Church
+c:ethio|L|between 38 and 51 million members||r|Ethiopian Orthodox Tewahedo Church
+c:legi|L|248,000 members|1980|r|Legio Maria
+c:ccr|L|more than 160 million people|2013|r|Catholic Charismatic Renewal
+c:umc|L|9.98 million members|2022|r|United Methodist Church
+c:oca||74,415 people in the USA|2020|r|Orthodox Church in America
+c:deep|L|more than 800,000 members in Nigeria||o|Deeper Christian Life Ministry
+c:iurd|L|more than 12 million members||o|Universal Church of the Kingdom of God
+c:winn|L|more than 6 million members||r|Living Faith Church Worldwide
+c:vine|L|about 200,000 members in the USA|2018|r|Association of Vineyard Churches
+c:hill|L|about 150,000 people each week|2022|r|Hillsong Church
+c:icgc|L|about 50,000 people each week||r|International Central Gospel Church
+c:icoc|L|112,000 members|2024|r|International Churches of Christ
+c:jcck|L|more than 10,000 members||r|Wilfred Lai
+c:hotr|N|more than 50 branches||r|House on the Rock (church)
+c:salm|L|about 50,000 people each week at its main church|2017|r|Salvation Ministries
+c:rcnm|N|||r|Remnant Christian Network
+c:koin|N|||r|Joshua Selman
+c:ejmi|N|||r|Encounter Jesus Ministries
+c:mmus|N|a congregation of thousands||r|https://iono.fm/e/1542933 iono.fm

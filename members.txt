@@ -1,0 +1,34 @@
+first|p:peter p:johna p:paul p:mark p:thom p:jame p:barn p:titu p:luke p:timo p:pris
+fathers|p:poly p:iren p:pant p:clea p:orig p:grth p:anth p:clem p:igna p:papi p:just p:tati p:hipp p:tert p:cypr
+council|c:early p:atha p:basi p:ambr p:augu p:cass p:bend p:greg p:pach p:hila p:grna p:macr p:mart p:grny p:chry p:thmo p:jero p:cyri p:patr p:finn p:colm p:cobn p:auca
+medieval|p:fraa p:domg p:albe p:eckh p:taul p:aida p:hild p:bede p:boni p:alcu p:anse p:bern p:hibi p:clar p:bona p:aqui p:ruys p:sien p:juli p:groo p:kemp p:sava
+cath|c:cath c:bene c:fran c:jesu p:stau c:maro c:clun c:cist c:begu c:domi c:breco c:capu c:chal c:brest c:syrm c:ruth c:melk c:armc c:smal c:opus c:ccr c:sspx p:loyo p:xavi p:tere p:jocr p:newm p:lisi p:chst p:day p:mott p:mert p:jpii p:romr p:fpop c:syrc c:elsh c:rogc c:slgc c:foco c:neoc
+orth|c:orth c:russ c:cypr c:bulg c:serb c:geor c:gree c:roma c:oca c:roco c:ocuk c:japo c:oldb c:oldk c:anti c:jeru c:polo c:albo c:mkdo c:uocm
+orie|c:orie c:copt c:arme c:ethio c:east c:syri c:mala c:erit c:anci c:misc
+luth|c:luth c:swed c:meka p:luthm p:arnd p:spen p:fran p:bonh c:denm c:norw c:piet c:haug c:oldl c:laes c:lcms c:wisc c:bata c:elct c:elcs c:elca p:mela p:katv p:niem c:aelc c:goss c:nias c:malg c:elcn c:lccn c:telc c:ecbr c:ielb c:nalc c:lcmc c:finl c:icel c:esto c:latv c:elpn
+refo|c:refo c:drcn c:ngk p:calv p:naud c:hugu c:hung c:rca c:nghk c:gksa c:crc c:gkn c:drmc c:tson c:apk p:zwin p:bull p:beza p:kuyp p:murr c:gpin c:basg c:leso c:epgh c:ieca c:pccm c:shon c:rczm c:gmim c:gmit c:fjkm c:grii c:pknn c:epuf c:czbr c:rere c:libe
+pres|c:pres c:puri c:sepa p:knox p:edwa c:pcus c:cump c:sece c:frsc c:wels c:pcea c:pckr c:pcsa c:rpcs c:ccap c:opc c:pca p:cart p:perk p:ames p:owen p:soga p:spro p:kell p:scha c:pcin c:pcng c:prpk c:egyp c:ptai c:psud c:cchi c:kosi c:kiha c:hapd c:tong c:sara c:myun c:onnu c:ipbr c:mexp c:pcir c:vanu c:pcnz
+angl|c:angl c:epis c:nzan c:cpsa c:ugan c:nige c:cont c:acna c:orde c:oxfo c:ceyl c:kang c:ssud c:tanz c:cpwi c:coir c:waln c:alph c:mela c:acau
+meth|c:meth c:meus c:msa c:ame c:holi p:wesl p:asbu p:alle p:palm c:prim c:amez c:wesc c:mesw c:free c:cme c:umc c:gmc c:kome p:chwe p:flet p:coke p:jlee p:booc c:metg c:meci c:iem c:fiji c:fwct c:fcot c:ctng
+mora|c:mora c:unit p:zinz p:bohl
+bapt|c:bapt c:amb c:sbc p:care c:fwb c:silv c:jamb c:burm c:bsa c:prib c:gerb c:naga c:rusb c:nbc c:nbca c:pnbc c:ifb c:cbf p:spur p:buny p:helw p:rogw p:juds p:grah p:pipe p:liel p:hamm p:warr c:telu c:cbne c:nigb c:cbco c:cbbr c:cbnb c:fgbf c:nmbc c:bbfi c:abcu c:conv c:sadl c:ukrb
+menn|c:anab c:menn c:hutt c:amis c:mbre c:mese p:greb p:satt p:menno c:eync
+pent|c:pent c:ag c:adbr c:yoid c:agsa c:fgc c:elim c:paoc c:aogb c:four c:cogc c:cogic c:iphc c:cogp c:ipc c:cope c:apcw c:swpe p:bhen p:dupl p:jeff p:pett p:barr p:maso p:cash p:letw p:lero p:bonn p:chom c:agin c:apng c:gpdi c:aogn c:efgb c:gbic c:bpcr c:ipda c:pcgd c:phcf c:rope c:adit c:gyps c:plsh
+byz|p:maxi p:joda p:phot p:cyme p:vlad p:pala
+predeb|c:monta c:novat c:dona c:paul c:bogo c:cathar p:nest p:wald
+angm|p:cran p:kebl p:newt p:sime p:wilb p:crow p:stot p:pack p:hudd p:tutu p:cslw p:bodd p:benn p:whit p:law p:hunt p:ajon
+afmt|c:afm p:chik c:doxa
+evnt|c:evna
+vint|c:vine p:wimb
+calt|c:calv p:smit
+c3t|c:c3
+chet|c:chem
+icgt|c:icgc
+wint|c:winn p:oyed
+deet|c:deep
+watt|c:wato
+rhet|c:rhem p:mcca
+cmat|c:cma p:simp p:tozr
+aimt|c:aic
+zaot|c:zaog
+rcct|p:adeb p:akin

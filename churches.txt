@@ -1,0 +1,431 @@
+marci|Marcionites|144|early|b|root|eu,as|||Marcionism|Marcion of Sinope rejected the Old Testament and drew up his own short canon. His challenge pushed the wider church to define its Scriptures.|500
+gnos|Gnostic groups|130|early|b|root|as,af|||Gnosticism|Varied teachers who offered salvation through secret knowledge. Irenaeus and others wrote at length against them.|500
+monta|Montanists|165|early|b|root|as,af|||Montanism|A prophetic movement from Phrygia led by Montanus, Priscilla and Maximilla. Tertullian joined it.|550
+novat|Novatianists|251|early|b|root|eu|||Novatianism|Split over whether Christians who had denied the faith under persecution could return.|600
+dona|Donatists|311|early|b|root|af|||Donatism|North African church that refused clergy who had given way under persecution. Augustine argued against it.|700
+arian|Arian churches|325|early|b|root|eu|||Arianism|Followers of Arius, who taught that the Son was created. Condemned at Nicaea in 325, but held by many Gothic peoples for centuries.|700
+cypr|Church of Cyprus|431|early|s|orth|eu|||Church of Cyprus|Its independence was recognised at the Council of Ephesus.|
+geor|Georgian Orthodox|480|early|s|orth|as|||Georgian Orthodox Church|Georgia became Christian in the 300s. Its church became self-governing in the late 400s.|
+copt|Coptic Orthodox|457|orie|d|orth|af|a,a,a|1|Coptic Orthodox Church|Egypt’s church, traditionally founded by Mark. After Chalcedon most Egyptians followed their own patriarch.|
+arme|Armenian Apostolic|506|orie|d|orth|as|a,a,a|1|Armenian Apostolic Church|Armenia was the first nation to adopt Christianity, around 301. Its church turned from Chalcedon at a council in Dvin.|
+syri|Syriac Orthodox|518|orie|d|orth|as|||Syriac Orthodox Church|The church of Antioch that kept Syriac worship and followed Severus after he was driven out in 518.|
+bene|Benedictines|529|early|r|cath|eu|||Benedictines|Monks living by Benedict’s Rule. They kept learning and prayer alive across Europe.|
+paul|Paulicians|650|early|b|root|as|||Paulicianism|A dissenting movement in Armenia and the Byzantine Empire that rejected images and church hierarchy.|900
+maro|Maronite|685|early|g|cath|as|||Maronite Church|Lebanese church that looks to Saint Maron. It affirmed its communion with Rome in 1182.|
+clun|Cluniac reform|910|bene|r|cath|eu|||Cluniac Reforms|Monastic renewal that began at Cluny in France.|1790
+bulg|Bulgarian Orthodox|927|early|s|orth|eu|||Bulgarian Orthodox Church|The first Slavic church to be recognised as self-governing.|
+bogo|Bogomils|950|paul|i|root|eu|||Bogomilism|Balkan dissenters who saw the material world as evil.|1450
+cist|Cistercians|1098|bene|r|cath|eu|||Cistercians|Monks who left Molesme for a stricter Benedictine life. Bernard of Clairvaux was their great voice.|
+cathar|Cathars|1143|bogo|i|root|eu|||Catharism|A dualist movement in southern France, crushed by a crusade and the Inquisition.|1350
+begu|Beguines|1200|cath|r|cath|eu|||Beguines and Beghards|Lay women who lived in prayer and service without lifelong vows.|1900
+fran|Franciscans|1209|cath|r|cath|eu,am|||Franciscans|Followers of Francis of Assisi, committed to poverty and preaching.|
+domi|Dominicans|1216|cath|r|cath|eu,am|||Dominican Order|Dominic’s order of preachers and teachers. Thomas Aquinas belonged to it.|
+serb|Serbian Orthodox|1219|orth|s|orth|eu|||Serbian Orthodox Church|Saint Sava won self-government for the Serbian church.|
+breco|Brethren of the Common Life|1374|cath|r|cath|eu|||Brethren of the Common Life|Dutch lay communities that taught schools and copied books. Thomas à Kempis came from their circle.|1600
+loll|Lollards|1381|cath|b|angl|eu|||Lollardy|Followers of John Wycliffe who read the Bible in English and questioned church wealth.|1550
+huss|Hussites|1415|cath|b|luth|eu|b,a,c|1|Hussites|Bohemia rose in anger after Jan Hus was burned. Hussites gave the people the cup as well as the bread at communion.|1620
+swed|Church of Sweden|1527|luth|g|luth|eu|||Church of Sweden|Sweden’s church broke with Rome under Gustav Vasa and became Lutheran.|
+hutt|Hutterites|1528|anab|g|bapt|eu,am|||Hutterites|Anabaptists who share their goods in common, named after Jakob Hutter.|
+capu|Capuchins|1528|fran|r|cath|eu|||Order of Friars Minor Capuchin|Franciscans who returned to a simpler, stricter life.|
+denm|Church of Denmark|1536|luth|g|luth|eu|||Church of Denmark|Became Lutheran under Christian III.|
+norw|Church of Norway|1537|luth|g|luth|eu|||Church of Norway|Lutheran since the Reformation reached the Danish crown’s lands.|
+jesu|Jesuits|1540|cath|r|cath|eu,as,am|||Jesuits|Ignatius of Loyola’s order, known for schools and world mission.|
+hugu|Huguenots|1559|refo|g|ref|eu,sa|||Huguenots|French Reformed Christians. Persecution scattered them, and some settled at the Cape in 1688.|1800
+puri|Puritans|1564|angl|r|angl|eu,am|b,a,c|1|Puritans|English Protestants who wanted the national church reformed further.|1700
+soci|Polish Brethren|1565|refo|b|other|eu|||Polish Brethren|Anti-Trinitarian church in Poland, driven out in 1658.|1660
+hung|Reformed Church in Hungary|1567|refo|g|ref|eu|||Reformed Church in Hungary|Adopted the Second Helvetic Confession at Debrecen.|
+drcn|Dutch Reformed (Netherlands)|1571|refo|g|ref|eu|||Dutch Reformed Church|The national Reformed church of the Netherlands, organised at the Synod of Emden.|2004
+sepa|English Separatists|1581|puri|b|angl|eu|b,a,c|1|English Dissenters|Robert Browne and others gave up on reforming the national church and formed their own congregations. The Pilgrims came from them.|1660
+syrm|Syro-Malabar Catholic|1599|east|u|cath|as|||Syro-Malabar Church|Many of India’s Saint Thomas Christians were brought under Rome at the Synod of Diamper.|
+remo|Remonstrants|1619|drcn|b|ref|eu|||Remonstrants|Followers of Jacob Arminius, expelled after the Synod of Dort.|
+cong|Congregationalists|1620|sepa|g|ref|eu,am,sa|b,a,c|1|Congregationalism|Each local church governs itself under Christ. The Pilgrims took this to New England in 1620.|
+rca|Reformed Church in America|1628|drcn|p|ref|am|||Reformed Church in America|Began with Dutch settlers in New Amsterdam.|
+amb|Baptists in America|1638|bapt|g|bapt|am|b,b,c|1|Baptists in the United States|Roger Williams helped found the first Baptist church in America at Providence.|
+ruth|Ruthenian Greek Catholic|1646|orth|u|cath|eu|||Ruthenian Greek Catholic Church|Entered communion with Rome at the Union of Uzhhorod.|
+anto|Antonian movement|1704|cath|b|other|af|||Antonianism|Kimpa Vita led a renewal in the Kingdom of Kongo and was burned as a heretic in 1706.|1710
+schw|Schwarzenau Brethren|1708|piet|g|bapt|eu,am|||Schwarzenau Brethren|German believers who joined Pietist devotion to Anabaptist baptism. The Church of the Brethren comes from them.|
+melk|Melkite Greek Catholic|1724|orth|u|cath|as|||Melkite Greek Catholic Church|Part of the church of Antioch entered communion with Rome.|
+fwb|Free Will Baptists|1727|amb|g|bapt|am|||Free Will Baptist|Baptists who teach that anyone may freely respond to grace.|
+sece|Scottish Secession|1733|pres|b|ref|eu|||First Secession|Ebenezer Erskine and others left the Church of Scotland over patronage.|1847
+armc|Armenian Catholic|1742|arme|u|cath|as|||Armenian Catholic Church|Armenians in communion with Rome.|
+shak|Shakers|1747|quak|g|other|am|||Shakers|Known for ecstatic worship, celibacy and fine craftsmanship. Ann Lee led them to America.|
+molo|Molokans|1765|russ|b|other|eu|||Molokan|Russian peasants who set the Bible above Orthodox ritual.|
+silv|Silver Bluff Baptist|1773|amb|g|bapt|am|b,b,c|1|Silver Bluff Baptist Church|One of the first Black churches in America, in South Carolina.|
+unir|Unitarians|1774|angl|b|other|eu,am|||Unitarianism|Theophilus Lindsey opened England’s first openly Unitarian chapel. Unitarians do not accept the Trinity.|
+bic|Brethren in Christ|1778|menn|g|bapt|am|||Brethren in Christ Church|Pennsylvania Mennonites touched by Pietist revival.|
+jamb|Jamaican Baptists|1783|silv|p|bapt|am|||Jamaica Baptist Union|Founded by George Liele, a freed slave and the first Baptist missionary from America.|
+meus|Methodist Episcopal (USA)|1784|meth|s|meth|am|c,a,c|1|Methodist Episcopal Church|American Methodists organised as a separate church at the Christmas Conference in Baltimore.|1968
+newc|New Church (Swedenborgian)|1787|luth|i|other|eu,am|||The New Church (Swedenborgian)|Based on the visions of Emanuel Swedenborg.|
+pcus|Presbyterian Church (USA)|1789|pres|p|ref|am|b,a,c|1|Presbyterian Church in the United States of America|The first Presbyterian General Assembly met in Philadelphia. Later mergers formed today’s PC(USA).|
+haug|Haugean revival|1796|norw|r|luth|eu|||Haugean movement|Hans Nielsen Hauge’s lay revival in Norway.|1900
+cump|Cumberland Presbyterian|1810|pcus|b|ref|am|||Cumberland Presbyterian Church|Split during the frontier revivals over predestination and training for ministers.|
+prim|Primitive Methodist|1811|meth|b|meth|eu|||Primitive Methodist Church|Working-class revivalists put out for holding camp meetings.|1932
+wels|Presbyterian Church of Wales|1811|meth|b|ref|eu|||Presbyterian Church of Wales|The Calvinistic Methodists of Wales began to ordain their own ministers.|
+burm|Baptists in Myanmar|1813|amb|p|bapt|as|||Myanmar Baptist Convention|Began with Adoniram and Ann Judson.|
+prus|Prussian Union|1817|luth|m|luth|eu|||Prussian Union of Churches|The king joined Lutheran and Reformed churches in one body.|2003
+amez|AME Zion|1821|meus|b|meth|am|||African Methodist Episcopal Zion Church|Black Methodists of New York. Harriet Tubman and Frederick Douglass belonged to it.|
+plym|Plymouth Brethren|1827|angl|b|other|eu,am|,b,c|1|Plymouth Brethren|John Nelson Darby and others met simply around the Lord’s table, without ordained clergy.|
+prib|Primitive Baptists|1827|amb|b|bapt|am|||Primitive Baptists|Opposed mission boards and other bodies they did not find in Scripture.|
+hick|Hicksite Quakers|1828|quak|b|other|am|||Hicksite|Followed Elias Hicks in stressing the inward light.|
+lds|Latter Day Saints|1830|meus|i|other|am|||Latter Day Saint movement|Joseph Smith’s movement arose amid the American revivals. It adds other scriptures, and most churches place it outside historic Christianity.|
+oldl|Old Lutherans|1830|prus|b|luth|eu|||Old Lutherans|Refused to join the Prussian Union.|
+oxfo|Oxford Movement|1833|angl|r|angl|eu|||Oxford Movement|Keble, Pusey and Newman called the Church of England back to its Catholic heritage.|1900
+mill|Millerites|1833|amb|g|other|am|||Millerism|Expected Christ’s return in 1844.|1845
+gerb|German Baptists|1834|bapt|p|bapt|eu|||Union of Evangelical Free Churches in Germany|Johann Oncken’s Hamburg church spread Baptist life through Europe.|
+capo|Catholic Apostolic Church|1835|pres|g|other|eu|||Catholic Apostolic Church|Formed around prophecy and restored apostles in the circle of Edward Irving.|1901
+wesc|Wesleyan Church|1843|meus|b|meth|am|||Wesleyan Church|Left the Methodists over slavery.|
+frsc|Free Church of Scotland|1843|pres|b|ref|eu|||Free Church of Scotland (1843–1900)|Over 400 ministers walked out of the Church of Scotland to keep the church free of the state.|1900
+laes|Laestadianism|1844|swed|r|luth|eu|||Laestadianism|Lars Levi Laestadius’ revival among the Sámi.|
+mesw|Methodist Episcopal, South|1845|meus|b|meth|am|||Methodist Episcopal Church, South|Split over slavery and reunited in 1939.|1939
+lcms|Lutheran Church–Missouri Synod|1847|luth|g|luth|am|||Lutheran Church – Missouri Synod|Founded by German immigrants who wanted a strictly confessional church.|
+excl|Exclusive Brethren|1848|plym|b|other|eu|||Exclusive Brethren|Split with the Open Brethren over discipline.|
+gree|Church of Greece|1850|orth|s|orth|eu|||Church of Greece|Declared itself independent in 1833 and was recognised in 1850.|
+wisc|Wisconsin Synod|1850|luth|g|luth|am|||Wisconsin Evangelical Lutheran Synod|A conservative German-American Lutheran church.|
+taip|Taiping movement|1851|bapt|i|other|as|||Taiping Heavenly Kingdom|Hong Xiuquan’s rebellion in China mixed Christian ideas with his own visions.|1864
+nghk|Hervormde Kerk (NHKA)|1853|drcn|g|ref|sa|||Dutch Reformed Church in South Africa (NHK)|The church of the Transvaal Voortrekkers.|
+crc|Christian Reformed Church|1857|rca|b|ref|am|||Christian Reformed Church in North America|Dutch immigrants who left the Reformed Church in America.|
+nzan|Anglicans in New Zealand|1857|angl|s|angl|oc|||Anglican Church in Aotearoa, New Zealand and Polynesia|Became self-governing under Bishop Selwyn.|
+gksa|Reformed Churches in SA (Doppers)|1859|nghk|b|ref|sa|||Reformed Churches in South Africa|Left the Hervormde Kerk, mainly over hymns. Its members are known as Doppers.|
+free|Free Methodist|1860|meus|b|meth|am|||Free Methodist Church|B. T. Roberts stood for free pews, freedom for slaves and holiness.|
+mbre|Mennonite Brethren|1860|menn|b|bapt|eu,am|||Mennonite Brethren Church|Began in revival among Mennonites in Russia.|
+coch|Community of Christ|1860|lds|b|other|am|||Community of Christ|Latter Day Saints who followed Joseph Smith III instead of Brigham Young.|
+bata|Batak Church (HKBP)|1861|luth|p|luth|as|||Batak Christian Protestant Church|Indonesia’s largest Lutheran church, linked with Ludwig Nommensen’s mission.|
+japo|Orthodox Church in Japan|1861|russ|p|orth|as|||Japanese Orthodox Church|Began with Nicholas of Japan’s mission at Hakodate.|
+newa|New Apostolic Church|1863|capo|b|other|eu,sa|||New Apostolic Church|Split from the Catholic Apostolic Church over calling new apostles.|
+rusb|Russian Baptists|1867|gerb|p|bapt|eu|||Russian Union of Evangelical Christians-Baptists|Dated from the baptism of Nikita Voronin in Tiflis.|
+ring|Ringatū|1868|angl|i|other|oc|||Ringatū|Māori faith founded by the prophet Te Kooti.|
+cme|Christian Methodist Episcopal|1870|mesw|g|meth|am|||Christian Methodist Episcopal Church|Formed by freed Black Methodists in the South.|
+jw|Jehovah’s Witnesses|1872|mill|i|other|am|||Jehovah's Witnesses|Began with Charles Taze Russell’s Bible Students. They do not accept the Trinity, and most churches place them outside historic Christianity.|
+naga|Nagaland Baptists|1872|amb|p|bapt|as|||Nagaland Baptist Church Council|American Baptists’ mission helped make Nagaland one of the most Baptist places on earth.|
+rece|Reformed Episcopal|1873|epis|b|angl|am|||Reformed Episcopal Church|Evangelicals who left over Anglo-Catholic practice.|
+kesw|Keswick movement|1875|holi|i|meth|eu|||Keswick Convention|English conventions that taught victory over sin by yielding to Christ.|
+tson|Swiss Mission (EPCSA)|1875|refo|p|ref|sa|||Evangelical Presbyterian Church in South Africa|Swiss Reformed mission among the Tsonga.|
+csci|Christian Science|1879|cong|b|other|am|||Christian Science|Mary Baker Eddy taught healing through prayer alone. Most churches place it outside historic Christianity.|
+coga|Church of God (Anderson)|1881|holi|g|meth|am|||Church of God (Anderson, Indiana)|Daniel S. Warner’s Evening Light Saints. William Seymour was among those they touched.|
+roma|Romanian Orthodox|1885|orth|s|orth|eu|||Romanian Orthodox Church|Recognised as self-governing by Constantinople.|
+cogc|Church of God (Cleveland)|1886|holi|g|pent|am|c,b,b|1|Church of God (Cleveland, Tennessee)|Began as the Christian Union in the Tennessee hills and became Pentecostal around 1908.|
+cma|Christian and Missionary Alliance|1887|holi|i|meth|am,as|||Christian and Missionary Alliance|A. B. Simpson’s mission movement, with Christ as Saviour, Sanctifier, Healer and coming King.|
+mart|Mar Thoma Syrian Church|1889|syri|b|angl|as|||Mar Thoma Syrian Church|Reform-minded Saint Thomas Christians of Kerala.|
+pcea|Presbyterian Church of East Africa|1891|pres|p|ref|af|||Presbyterian Church of East Africa|Grew from the Scottish mission in Kenya.|
+gkn|Reformed Churches in the Netherlands|1892|drcn|b|ref|eu|||Reformed Churches in the Netherlands|Abraham Kuyper’s breakaway from the national church.|2004
+aic|Africa Inland Church|1895|pres|i|other|af|||Africa Inland Church|Began with Peter Cameron Scott’s Africa Inland Mission in Kenya.|
+pcsa|Presbyterians in South Africa|1897|pres|p|ref|sa|||Uniting Presbyterian Church in Southern Africa|Settler and mission congregations joined in one assembly.|
+pncc|Polish National Catholic|1897|cath|b|cath|am|||Polish National Catholic Church|Polish immigrants in Scranton broke with Irish-led bishops.|
+iphc|Pentecostal Holiness Church|1898|holi|g|pent|am|||International Pentecostal Holiness Church|A Holiness body that accepted Pentecostal teaching through G. B. Cashwell.|
+orde|Order of Ethiopia|1900|ethi|b|angl|sa|||Order of Ethiopia|James Dwane led part of the Ethiopian Church into fellowship with the Anglicans.|
+muky|Nonchurch movement (Japan)|1901|meth|i|other|as|||Nonchurch movement|Uchimura Kanzō taught Bible groups without clergy or sacraments.|
+agli|Philippine Independent Church|1902|cath|b|cath|as|||Philippine Independent Church|Filipino clergy broke with Rome after the revolution against Spain.|
+frik|Friends in Kenya|1902|quak|p|other|af|||Quakers in Kenya|Kenya now has more Quakers than any other country.|
+chco|Churches of Christ|1906|rest|b|other|am|||Churches of Christ|Known for unaccompanied singing. Listed separately from the Disciples from the 1906 census.|
+mari|Mariavites|1906|cath|b|cath|eu|||Mariavite Church|Polish movement founded on Feliksa Kozłowska’s visions.|
+apfp|Apostolic Faith (Portland)|1907|pent|b|pent|am|||Apostolic Faith Church|Florence Crawford left Azusa Street and built her own church in Oregon.|
+pckr|Presbyterian Church in Korea|1907|pcus|p|ref|as|||Presbyterianism in South Korea|Formed in the year of the great Pyongyang revival.|
+apfb|Apostolic Faith Church (Bournemouth)|1908|pent|g|pent|eu|||Apostolic Faith Church|Britain’s first Pentecostal denomination.|
+chil|Methodist Pentecostal (Chile)|1909|meth|b|pent|am|||Methodist Pentecostal Church of Chile|Willis Hoover’s Methodists in Valparaíso were put out after a Pentecostal revival.|
+ccb|Christian Congregation in Brazil|1910|pent|p|pent|am|||Christian Congregation in Brazil|Founded by the Italian-American Luigi Francescon.|
+adbr|Assemblies of God (Brazil)|1911|pent|p|pent|am|,b,b|1|Assembleias de Deus|Started in Belém by the Swedes Daniel Berg and Gunnar Vingren. Now one of the largest Pentecostal churches anywhere.|
+mala|Malankara Orthodox|1912|syri|s|orth|as|||Malankara Orthodox Syrian Church|Kerala’s Orthodox church with its own Catholicos.|
+harr|Harrist Church|1913|meth|g|other|af|||Harrist Church|William Wadé Harris preached along the Ivory Coast and baptised over 100,000 people.|
+swpe|Swedish Pentecostal movement|1913|bapt|b|pent|eu|||Swedish Pentecostal Movement|Lewi Pethrus’ Stockholm church was put out of the Baptist union.|
+incr|Iglesia ni Cristo|1914|adve|b|other|as|||Iglesia ni Cristo|Founded by Felix Manalo in the Philippines. It does not accept the Trinity.|
+nomi|Nomiya Church|1914|angl|b|angl|af|||Nomiya Church|One of Kenya’s first independent churches.|
+elim|Elim Pentecostal|1915|pent|g|pent|eu|||Elim Pentecostal Church|George Jeffreys’ evangelistic band, begun in Monaghan, Ireland.|
+apcw|Apostolic Church (Wales)|1916|apfb|b|pent|eu,af|||Apostolic Church (denomination)|Born after the Welsh Revival, with a strong mission to Africa.|
+nbca|National Baptist of America|1915|nbc|b|bapt|am|||National Baptist Convention of America International, Inc.|Split over control of the publishing board.|
+tjc|True Jesus Church|1917|pent|i|pent|as|||True Jesus Church|A Chinese Oneness church that keeps the Saturday Sabbath.|
+paoc|Pentecostal Assemblies of Canada|1919|pent|g|pent|am|||Pentecostal Assemblies of Canada|Canada’s largest Pentecostal church.|
+brud|Bruderhof|1920|anab|i|bapt|eu,am|||Bruderhof Communities|Eberhard Arnold’s community of shared goods, inspired by the Hutterites.|
+czhu|Czechoslovak Hussite Church|1920|cath|b|other|eu|||Czechoslovak Hussite Church|Catholic modernists who looked back to Hus.|
+roco|Russian Church Outside Russia|1920|russ|b|orth|eu,am|||Russian Orthodox Church Outside of Russia|Formed by exiles after the Revolution and reunited with Moscow in 2007.|
+jesf|Jesus Family|1921|pent|i|pent|as|||Jesus Family|Chinese rural communities that shared everything.|1952
+loca|Local Churches (Little Flock)|1922|plym|i|other|as|||Local churches (affiliation)|Watchman Nee and later Witness Lee: one church in each city.|
+tpm|The Pentecostal Mission|1923|pent|g|pent|as|||The Pentecostal Mission|Founded by Pastor Paul in Ceylon, with celibate, communal ministers.|
+cogp|Church of God of Prophecy|1923|cogc|b|pent|am|||Church of God of Prophecy|Followed A. J. Tomlinson after a dispute over leadership.|
+rpcs|Reformed Presbyterian (SA)|1923|pres|s|ref|sa|||Reformed Presbyterian Church in Southern Africa|Began as the Bantu Presbyterian Church, from the Scottish mission.|1999
+aogb|Assemblies of God (Britain)|1924|pent|g|pent|eu|||Assemblies of God in Great Britain|Formed in Birmingham.|
+ccap|CCAP (Malawi)|1924|pres|p|ref|af|||Church of Central Africa Presbyterian|From the Livingstonia and Blantyre missions.|
+ipc|Indian Pentecostal Church|1924|pent|g|pent|as|||Indian Pentecostal Church of God|K. E. Abraham’s Indian-led church in Kerala.|
+oldk|Old Calendarists|1924|gree|b|orth|eu|||Old Calendarists|Refused the new church calendar.|
+cher|Cherubim and Seraphim|1925|alad|g|pent|af|||Cherubim and Seraphim (Nigerian church)|Founded by Moses Orimolade and Abiodun Akinsowon, with white robes and prophecy.|
+rata|Rātana|1925|angl|b|other|oc|||Rātana|Māori church founded on the healing ministry of T. W. Rātana.|
+ucan|United Church of Canada|1925|meth|m|meth|am|||United Church of Canada|A union of Methodists, Congregationalists and most Presbyterians.|
+zccz|ZCC (Zimbabwe)|1925|zafm|g|pent|af|||Samuel Mutendi|Samuel Mutendi’s church, with its own Zion City.|
+olda|Old Apostolic Church|1926|newa|b|other|sa|||Old Apostolic Church|Formed in South Africa under Carl Klibbe.|
+opus|Opus Dei|1928|cath|r|cath|eu|||Opus Dei|Josemaría Escrivá’s call to holiness in daily work.|
+latr|Latter Rain Mission (SA)|1928|afm|b|pent|sa|||Apostolic Faith Mission of South Africa|Maria Fraser led members out of the AFM.|
+eare|East African Revival|1929|angl|r|angl|af|||East African Revival|Began at Gahini in Rwanda and spread through Uganda, Kenya and Tanzania with public confession and testimony.|
+clal|Church of the Lord (Aladura)|1930|alad|g|pent|af|||Church of the Lord (Aladura)|Founded by Josiah Ositelu.|
+smal|Syro-Malankara Catholic|1930|mala|u|cath|as|||Syro-Malankara Catholic Church|Mar Ivanios led part of the Malankara Church into communion with Rome.|
+kome|Korean Methodist Church|1930|meus|p|meth|as|||Korean Methodist Church|Northern and Southern missions united as one Korean church.|
+maso|Masowe Apostles|1932|angl|b|pent|af|||Johane Masowe|Johane Masowe’s white-robed churches, many of which meet outdoors.|
+ifb|Independent Fundamental Baptists|1932|amb|b|bapt|am|||Independent Baptist|Left the larger conventions over liberal theology.|
+conf|Confessing Church|1934|prus|r|luth|eu|||Confessing Church|Resisted Nazi control of the churches. Barth and Bonhoeffer belonged to it.|1948
+opc|Orthodox Presbyterian|1936|pcus|b|ref|am|||Orthodox Presbyterian Church|J. Gresham Machen’s stand against liberal theology.|
+aoga|Australian Christian Churches|1937|pent|g|pent|oc|||Australian Christian Churches|The Assemblies of God in Australia.|
+cesa|REACH South Africa|1938|cpsa|b|angl|sa|||REACH South Africa|Evangelical Anglicans, long called the Church of England in South Africa.|
+stjo|St John’s Apostolic Faith Mission|1939|afm|b|pent|sa|||Christina Nku|Christina Nku’s healing church, known for blessed water.|
+cac|Christ Apostolic Church|1941|alad|g|pent|af|||Christ Apostolic Church|Grew from Joseph Ayo Babalola’s 1930 revival.|
+nine|African Israel Church Nineveh|1942|pent|g|pent|af|||African Israel Nineveh Church|Founded by Zakayo Kivuli in western Kenya.|
+upci|United Pentecostal Church|1945|onen|m|pent|am|||United Pentecostal Church International|The largest Oneness body, formed by merger.|
+icab|Brazilian Catholic Apostolic Church|1945|cath|b|cath|am|||Brazilian Catholic Apostolic Church|Bishop Carlos Duarte Costa broke with Rome.|
+csi|Church of South India|1947|angl|m|angl|as|||Church of South India|Anglicans, Methodists, Congregationalists and Presbyterians became one church.|
+cele|Celestial Church of Christ|1947|meth|b|pent|af|||Celestial Church of Christ|Samuel Oshoffa’s white-robed church began in Porto-Novo.|
+lrai|Latter Rain movement|1948|pent|r|pent|am|||Latter Rain (post–World War II movement)|A revival in Saskatchewan that stressed laying on of hands and modern apostles.|1970
+mese|Meserete Kristos|1951|menn|p|bapt|af|||Meserete Kristos Church|Ethiopia’s Mennonite church grew greatly under persecution.|
+cope|Church of Pentecost|1953|apcw|b|pent|af|,b,b|1|Church of Pentecost|James McKeown’s work became Ghana’s largest Protestant church.|
+lump|Lumpa Church|1953|pres|b|other|af|||Lumpa Church|Alice Lenshina’s movement in Zambia, banned in 1964.|1964
+tspm|Three-Self Church (China)|1954|pres|m|other|as|||Three-Self Patriotic Movement|China’s state-approved Protestant body.|
+unif|Unification Church|1954|pckr|b|other|as|||Unification Church|Sun Myung Moon’s movement. Most churches place it outside historic Christianity.|
+hous|Chinese house churches|1955|tspm|b|other|as|,b,b|1|House church (China)|Unregistered congregations that kept meeting under pressure. They now hold tens of millions.|
+ucc|United Church of Christ|1957|cong|m|ref|am|||United Church of Christ|Congregational Christians joined the Evangelical and Reformed Church.|
+yoid|Yoido Full Gospel|1958|ag|g|pent|as|,b,b|1|Yoido Full Gospel Church|David Yonggi Cho’s church in Seoul, built on home cell groups. Often called the largest congregation in the world.|
+meka|Mekane Yesus (Ethiopia)|1959|luth|p|luth|af|||Ethiopian Evangelical Church Mekane Yesus|One of the largest Lutheran churches in the world.|
+zaog|ZAOGA Forward in Faith|1960|afm|b|pent|af|||ZAOGA|Ezekiel Guti’s Zimbabwean church, now international.|
+pnbc|Progressive National Baptist|1961|nbc|b|bapt|am|||Progressive National Baptist Convention|Formed by supporters of Martin Luther King Jr. and the civil rights struggle.|
+ugan|Church of Uganda|1961|angl|s|angl|af|||Church of Uganda|Self-governing Anglican province with deep roots in the East African Revival.|
+ihpc|International Pentecost Holiness Church|1962|zcc|b|pent|sa|||International Pentecost Holiness Church|Frederick Modise’s church near Zuurbekom, which keeps the Sabbath.|
+elct|Lutherans in Tanzania|1963|luth|p|luth|af|||Evangelical Lutheran Church in Tanzania|Seven churches united to form one of the largest Lutheran bodies.|
+legi|Legio Maria|1963|cath|b|cath|af|||Legio Maria|An African Catholic breakaway in Kenya.|
+calv|Calvary Chapel|1965|four|b|pent|am|,b,b|1|Calvary Chapel|Chuck Smith’s Costa Mesa church welcomed the hippies of the Jesus movement.|
+jesm|Jesus movement|1967|char|i|pent|am|||Jesus movement|Hippies who turned to Christ, and gave birth to modern worship music.|1980
+uccs|United Congregational (SA)|1967|cong|m|ref|sa|||United Congregational Church of Southern Africa|Unites the London Missionary Society’s churches. Its story goes back to 1799.|
+umc|United Methodist|1968|meus|m|meth|am,af|c,a,c|1|United Methodist Church|Methodists joined the Evangelical United Brethren.|
+hchm|British New Church Movement|1970|char|g|pent|eu|||British New Church Movement|House churches that grew into networks such as Newfrontiers.|
+oca|Orthodox Church in America|1970|russ|s|orth|am|||Orthodox Church in America|Granted self-government by Moscow.|
+sspx|Society of Saint Pius X|1970|cath|b|cath|eu|||Society of Saint Pius X|Marcel Lefebvre’s priests, who reject parts of Vatican II.|
+pca|Presbyterian Church in America|1973|pcus|b|ref|am|||Presbyterian Church in America|Conservatives who left the Southern Presbyterian church.|
+deep|Deeper Christian Life|1973|holi|i|pent|af|||Deeper Christian Life Ministry|William Kumuyi’s Lagos Bible study became a vast holiness church.|
+elcs|Lutherans in Southern Africa|1975|luth|m|luth|sa|||Evangelical Lutheran Church in Southern Africa|Four regional mission churches united.|
+iurd|Universal Church (Brazil)|1977|pent|g|pent|am,af,sa|,b,b|1|Universal Church of the Kingdom of God|Edir Macedo’s church, known for prosperity teaching and exorcism.|
+cont|Continuing Anglicans|1977|epis|b|angl|am|||Continuing Anglican movement|Left over women’s ordination and a new prayer book.|
+ucau|Uniting Church in Australia|1977|meth|m|meth|oc|||Uniting Church in Australia|Methodists, Presbyterians and Congregationalists joined.|
+nige|Church of Nigeria|1979|angl|s|angl|af|||Church of Nigeria|One of the largest Anglican provinces in the world.|
+c3|C3 Church|1980|char|g|pent|oc|||C3 Church Global|Phil Pringle’s Sydney church became a worldwide movement.|
+winn|Living Faith (Winners’ Chapel)|1981|wof|i|pent|af|,b,b|1|Living Faith Church Worldwide|David Oyedepo’s church, with a huge sanctuary at Ota, Nigeria.|
+hill|Hillsong|1983|aoga|g|pent|oc|,b,b|1|Hillsong Church|Brian and Bobbie Houston’s Sydney church, known around the world for its songs.|
+icgc|ICGC (Ghana)|1984|char|g|pent|af|||International Central Gospel Church|Mensa Otabil’s church in Accra.|
+wato|Watoto Church|1984|paoc|p|pent|af|||Watoto Church|Gary and Marilyn Skinner’s church in Kampala.|
+apk|Afrikaanse Protestantse Kerk|1987|ngk|b|ref|sa|||Afrikaans Protestant Church|Left the NGK when it turned away from apartheid.|
+chem|Christ Embassy|1987|wof|i|pent|af|||Christ Embassy|Chris Oyakhilome’s church, active on television worldwide.|
+elca|Evangelical Lutheran (ELCA)|1988|luth|m|luth|am|b,a,c|1|Evangelical Lutheran Church in America|Three American Lutheran churches merged.|
+mfm|Mountain of Fire and Miracles|1989|cac|g|pent|af|||Mountain of Fire and Miracles|D. K. Olukoya’s Nigerian church, known for deliverance prayer.|
+cbf|Cooperative Baptist Fellowship|1991|sbc|b|bapt|am|||Cooperative Baptist Fellowship|Moderates who left after conservatives won control of the Southern Baptists.|
+shof|Shofar Christian Church|1992|char|g|pent|sa|||Shofar Christian Church|Began among students in Stellenbosch.|
+icoc|International Churches of Christ|1993|chco|b|other|am|||International Churches of Christ|A strict discipling movement that came out of the Churches of Christ.|
+erit|Eritrean Orthodox|1993|ethio|s|orth|af|||Eritrean Orthodox Tewahedo Church|Became self-governing after Eritrea’s independence.|
+toro|Toronto Blessing|1994|vine|r|pent|am|||Toronto Blessing|A revival at an airport Vineyard church. The Vineyard soon parted ways with it.|2006
+evna|Every Nation|1994|char|g|pent|as,am,sa|||Every Nation|A church network with roots in the Philippines and the United States.|
+nar|New Apostolic Reformation|1996|vine|i|pent|am|||New Apostolic Reformation|C. Peter Wagner’s name for churches led by modern apostles.|
+ocuk|Orthodox Church of Ukraine|2019|orth|s|orth|eu|||Orthodox Church of Ukraine|Recognised by Constantinople, but not by Moscow.|
+gmc|Global Methodist Church|2022|umc|b|meth|am,af|c,a,c|1|Global Methodist Church|Traditionalists who left over sexuality and church discipline.|
+ptem|Peoples Temple|1955|pent|i|other|am|||Peoples Temple|Jim Jones’s church in Indianapolis mixed Pentecostal healing services with racial equality and, later, communism. It moved to California and then to Guyana, where it ended in mass death.|1978
+anti|Antiochian Orthodox|518|early|s|orth|as|||Greek Orthodox Patriarchate of Antioch|The part of the ancient church of Antioch that accepted the Council of Chalcedon. Its patriarch now lives in Damascus.|
+jeru|Orthodox Church of Jerusalem|451|early|s|orth|as|||Greek Orthodox Patriarchate of Jerusalem|The Orthodox church of the Holy Land, based at the Church of the Holy Sepulchre.|
+syrc|Syriac Catholic|1662|syri|u|cath|as|||Syriac Catholic Church|Syriac Christians who joined Rome and kept their own West Syriac worship.|
+misc|Malabar Independent Syrian|1772|syri|b|orth|as|||Malabar Independent Syrian Church|A small church in Kerala that several times consecrated bishops for larger churches when their own line of bishops was in danger.|
+gpin|Protestant Church in Indonesia|1605|drcn|p|ref|as|||Protestant Church in Indonesia|The first Protestant church founded in Asia. It began on Ambon and is now a family of regional churches.|
+basg|Presbyterian Church of Ghana|1828|refo|p|ref|af|||Presbyterian Church of Ghana|The oldest church in Ghana that has continued without a break. It was started by the Basel Mission.|
+leso|Lesotho Evangelical Church|1833|refo|p|ref|af|||Lesotho Evangelical Church in Southern Africa|One of the oldest Protestant churches in Africa. The first mission station was at Morija.|
+metg|Methodist Church Ghana|1835|meth|p|meth|af|||Methodist Church Ghana|One of the largest and oldest Protestant churches in Ghana.|
+telu|Telugu Baptists (India)|1836|amb|p|bapt|as|||Samavesam of Telugu Baptist Churches|Baptist churches among Telugu-speaking people in south-east India.|
+cbne|North-East India Baptists|1836|amb|p|bapt|as|||Council of Baptist Churches in Northeast India|A family of Baptist churches among the hill peoples of north-east India. The Nagaland Baptists grew from the same mission.|
+pcin|Presbyterian Church of India|1841|wels|p|ref|as|||Presbyterian Church of India|Mostly in north-east India. Its largest synod is in Mizoram.|
+aelc|Andhra Evangelical Lutheran|1842|luth|p|luth|as|||Andhra Evangelical Lutheran Church|The Lutheran church among Telugu Christians in south-east India.|
+goss|Gossner Lutheran (India)|1845|luth|p|luth|as|||Gossner Evangelical Lutheran Church in Chotanagpur and Assam|A Lutheran church mostly among the tribal peoples of central India.|
+ceyl|Church of Ceylon|1845|angl|p|angl|as|||Church of Ceylon|The Anglican church of Sri Lanka and the country’s second-largest Christian body, after the Catholics.|
+pcng|Presbyterian Church of Nigeria|1846|pres|p|ref|af|||Presbyterian Church of Nigeria|Began at Calabar and became one of Nigeria’s large Protestant churches.|
+epgh|Evangelical Presbyterian (Ghana)|1847|refo|p|ref|af|||Evangelical Presbyterian Church, Ghana|The church of the Ewe people in the Volta Region of Ghana.|
+nigb|Nigerian Baptist Convention|1850|sbc|p|bapt|af|||Nigerian Baptist Convention|One of the largest Baptist bodies in the world.|
+prpk|Presbyterian Church of Pakistan|1855|pcus|p|ref|as|||Presbyterian Church of Pakistan|Pakistan’s second-largest Protestant church. It stayed outside the united Church of Pakistan.|
+meci|Methodist Church in India|1856|meus|p|meth|as|||Methodist Church in India|It grew from American Methodist missions. It stayed out of the united churches of north and south India.|
+egyp|Evangelical Church of Egypt|1854|pcus|p|ref|af|||Evangelical Church of Egypt (Synod of the Nile)|The largest Protestant church in Egypt, usually called the Synod of the Nile.|
+nias|Protestant Church of Nias (BNKP)|1865|luth|p|luth|as|||Protestant Christian Church of Nias|The main church of the island of Nias, off Sumatra.|
+ptai|Presbyterian Church in Taiwan|1865|pres|p|ref|as|||Presbyterian Church in Taiwan|Taiwan’s largest Protestant church. Many of its members supported the movement for democracy.|
+malg|Malagasy Lutheran|1866|norw|p|luth|af|||Malagasy Lutheran Church|One of the fastest-growing Lutheran churches. A home-grown revival movement is part of its life.|
+elcn|Lutherans in Namibia (ELCIN)|1870|luth|p|luth|af|||Evangelical Lutheran Church in Namibia|The largest Lutheran church in northern Namibia. It opposed apartheid.|
+cbco|Baptist Community of Congo|1878|bapt|p|bapt|af|||Baptist Community of Congo|One of the largest Baptist churches in the Democratic Republic of the Congo.|
+ieca|Congregational Church in Angola|1880|cong|p|ref|af|||Evangelical Congregational Church in Angola|One of the largest Protestant churches in Angola.|
+kang|Anglican Church of Kenya|1884|angl|p|angl|af|||Anglican Church of Kenya|One of Kenya’s largest churches.|
+pccm|Presbyterian Church in Cameroon|1886|refo|p|ref|af|||Presbyterian Church in Cameroon|The largest church in the English-speaking part of Cameroon.|
+qibo|United Evangelical Church (Qua Iboe)|1887|pres|i|other|af|||QIC-United Evangelical Church|It was founded as the Qua Iboe Church, in south-east Nigeria.|
+shon|Reformed Church in Zimbabwe|1891|ngk|p|ref|af|||Reformed Church in Zimbabwe|It grew from the Dutch Reformed mission at Morgenster.|
+rczm|Reformed Church in Zambia|1898|ngk|p|ref|af|||Reformed Church in Zambia|One of the largest Reformed churches in Zambia.|
+ssud|Episcopal Church of South Sudan|1899|angl|p|angl|af|||Province of the Episcopal Church of South Sudan|One of the largest churches in South Sudan. It grew through decades of war.|
+psud|Presbyterian Church in South Sudan|1902|pcus|p|ref|af|||Presbyterian Church in Sudan|A major church in South Sudan, strongest along the upper Nile.|
+coci|COCIN (Nigeria)|1904|refo|p|ref|af|||Church of Christ in Nations|A large church of central and northern Nigeria. It closed more than 70 churches in 2023 because of violence.|
+iem|Evangelical Methodist (Philippines)|1909|meus|b|meth|as|||Evangelical Methodist Church in the Philippine Islands|The first Protestant church in the Philippines led by Filipinos.|
+viet|Evangelical Church of Vietnam|1911|cma|p|other|as|||Protestantism in Vietnam|Vietnam’s main Protestant church. Growth has been strongest among the peoples of the highlands.|
+lccn|Lutherans in Nigeria|1913|denm|p|luth|af|||Lutheran Church of Christ in Nigeria|Nigeria’s main Lutheran church.|
+agin|Assemblies of God (India)|1916|ag|p|pent|as|||General Council of the Assemblies of God of India|Wikipedia calls it India’s largest Protestant church.|
+apng|The Apostolic Church Nigeria|1931|apcw|p|pent|af|||The Apostolic Church Nigeria|A large Pentecostal church with roots in a Nigerian prayer group. The Christ Apostolic Church later left it.|
+telc|Tamil Evangelical Lutheran|1919|luth|m|luth|as|||Tamil Evangelical Lutheran Church|Its bishop is called the Bishop of Tranquebar, after the first Protestant mission in India.|
+gpdi|Pentecostal Church in Indonesia|1921|pent|p|pent|as|||Pentecostal Church in Indonesia|The first large Pentecostal church in Indonesia. The Bethel Church and others came out of it.|
+aogn|Assemblies of God Nigeria|1934|ag|g|pent|af|||General Council of the Assemblies of God Nigeria|One of Nigeria’s largest Pentecostal churches.|
+akur|Akurinu (Kenya)|1926|pcea|i|other|af|||Holy Ghost Church of East Africa|A Kikuyu church whose members wear white robes and turbans.|
+kale|Kale Heywet (Ethiopia)|1927|pres|i|other|af|||Ethiopian Kale Heywet Church|The name means Word of Life. It is one of Ethiopia’s two largest Protestant churches.|
+cchi|Church of Christ in China|1927|pres|m|ref|as|||Church of Christ in China|A union of mostly Presbyterian and Congregational churches in China. Only the Hong Kong part remains.|
+sibm|Borneo Evangelical Church (SIB)|1928|angl|i|other|as|||Borneo Evangelical Church|Malaysia’s largest Protestant church, strongest among the peoples of inland Borneo.|
+gmim|Christian Church in Minahasa (GMIM)|1934|gpin|s|ref|as|||Christian Evangelical Church in Minahasa|The main church of North Sulawesi in Indonesia.|
+cctt|Church of Christ in Thailand|1934|pcus|m|ref|as|||Church of Christ in Thailand|Thailand’s largest Protestant church. About half of its members now come from tribal peoples.|
+uccj|United Church of Christ in Japan|1941|meth|m|other|as|||United Church of Christ in Japan|Japan’s largest Protestant church, usually called the Kyodan.|
+sojc|Spirit of Jesus Church (Japan)|1941|tjc|i|pent|as|||Spirit of Jesus Church|A Japanese church founded by Murai Jun after a vision.|
+brea|Bread of Life Church|1942|cma|b|pent|as|||Bread of Life Church|A Chinese church that moved from Shanghai to Hong Kong and Taipei. It later became charismatic.|
+kosi|Kosin Presbyterian (Korea)|1952|pckr|b|ref|as|||Kosin Presbyterian Church in Korea|A church built on the witness of Christians who refused to bow at Japanese shrines.|
+gmit|Christian Church in Timor (GMIT)|1947|gpin|s|ref|as|||Christian Evangelical Church in Timor|One of Indonesia’s largest Protestant churches.|
+uccp|United Church (Philippines)|1948|pcus|m|other|as|||United Church of Christ in the Philippines|A union of Presbyterians, Congregationalists, Disciples and some Methodists.|
+kiha|Presbyterian Church in the Republic of Korea|1953|pckr|b|ref|as|||Presbyterian Church in the Republic of Korea|A more liberal Korean church that was active in social and political questions.|
+hapd|Hapdong Presbyterian (Korea)|1959|pckr|b|ref|as|||Presbyterian Church in Korea (HapDong)|One of the two largest Protestant churches in South Korea.|
+tong|Tonghap Presbyterian (Korea)|1959|pckr|b|ref|as|||Presbyterian Church of Korea (TongHap)|One of the two largest Protestant churches in South Korea.|
+stec|St Thomas Evangelical (India)|1961|mart|b|angl|as|||St. Thomas Evangelical Church of India|A Kerala church that left the Mar Thoma Church to keep its reform teaching.|
+wmsc|World Mission Society Church of God|1964|adve|i|other|as|||World Mission Society Church of God|A Korean movement that honours its founder as the returned Christ and a living woman as God the Mother.|
+efgb|Full Gospel Believers (Ethiopia)|1967|pent|i|pent|af|||Ethiopian Full Gospel Believers' Church|Ethiopia’s first large home-grown Pentecostal church.|
+zamb|United Church of Zambia|1965|pres|m|ref|af|||United Church in Zambia|Zambia’s largest Protestant church.|
+ecwa|ECWA (Nigeria)|1954|pres|i|other|af|||Evangelical Church Winning All|One of Nigeria’s largest Protestant churches, strongest in the middle and north.|
+eync|Church of the Brethren in Nigeria|1923|schw|p|bapt|af|||Church of the Brethren in Nigeria|A peace church in north-east Nigeria that has suffered greatly from Boko Haram.|
+fjkm|Church of Jesus Christ in Madagascar|1968|cong|m|ref|af|||Church of Jesus Christ in Madagascar|Madagascar’s largest Protestant church.|
+eccg|Church of Christ in Congo|1934|bapt|m|other|af|||Church of Christ in the Congo|A union of 100 Protestant churches in the Democratic Republic of the Congo. Each keeps its own teaching.|
+cnic|Church of North India|1970|angl|m|angl|as|||Church of North India|The united Protestant church of northern India.|
+pkis|Church of Pakistan|1970|angl|m|angl|as|||Church of Pakistan|Pakistan’s largest Protestant church. It includes Lutherans, which is rare for a union of this kind.|
+tanz|Anglican Church of Tanzania|1970|kang|s|angl|af|||Anglican Church of Tanzania|A large church with both evangelical and more Catholic-minded dioceses.|
+gbic|Bethel Church of Indonesia (GBI)|1970|gpdi|b|pent|as|||Indonesian Bethel Church|Indonesia’s largest Pentecostal family. It is linked to the Church of God (Cleveland).|
+born|Born Again Movement (China)|1968|hous|i|pent|as|||Born Again Movement|A network of house churches, also called the Word of Life Church.|
+fang|Fangcheng Fellowship (China)|1970|hous|i|pent|as|||Fangcheng Fellowship|One of the largest house church networks in China, also called China for Christ.|
+tang|China Gospel Fellowship|1980|hous|i|other|as|||China Gospel Fellowship|A large house church network, also called the Tanghe Fellowship.|
+ccpa|Catholic Patriotic Association (China)|1957|cath|b|cath|as|||Chinese Catholic Patriotic Association|The body through which the Chinese state controls the Catholic Church. Many Catholics met underground instead.|
+elsh|El Shaddai (Philippines)|1984|ccr|g|cath|as|||El Shaddai (movement)|The largest Catholic charismatic movement in the Philippines, led by the lay preacher Mike Velarde.|
+jilc|Jesus Is Lord Church|1978|char|g|pent|as|||Jesus Is Lord Church|One of the largest Pentecostal churches in the Philippines.|
+actc|Action Chapel (Ghana)|1979|char|g|pent|af|||Action Chapel International|Often called the first Ghanaian charismatic church. It opened the way for many others.|
+sara|SaRang Church (Seoul)|1978|hapd|g|ref|as|||SaRang Community Church|A Seoul church known for training ordinary members to lead.|
+myun|Myungsung Church (Seoul)|1980|tong|g|ref|as|||Myungsung Presbyterian Church|Known for its early morning prayer meetings.|
+manm|Manmin Central Church (Korea)|1982|holi|b|other|as|||Manmin Central Church|A Korean church built around its founder, Jaerock Lee.|
+ncsg|New Creation Church (Singapore)|1983|char|g|pent|as|||New Creation Church|The church from which Joseph Prince spread the grace message around the world.|
+shin|Shincheonji|1984|pckr|i|other|as|||Shincheonji Church of Jesus|A Korean movement built around Lee Man-hee. Mainstream churches call it a cult.|
+ccff|Christ’s Commission Fellowship|1984|char|i|other|as|||Christ's Commission Fellowship|A large church in the Philippines that began as home Bible studies for business people.|
+kojc|Kingdom of Jesus Christ (Philippines)|1985|upci|b|other|as|||Kingdom of Jesus Christ (church)|A Philippine group whose leader, Apollo Quiboloy, calls himself the Appointed Son of God. He was arrested in 2024 and has pleaded not guilty to human trafficking.|
+onnu|Onnuri Church (Seoul)|1985|tong|g|ref|as|||Onnuri Community Church|One of Korea’s largest churches, known for sending missionaries.|
+fcbc|Faith Community Baptist (Singapore)|1986|bapt|b|pent|as|||Faith Community Baptist Church|A Singapore church that helped to spread cell groups in Asia.|
+ligh|Lighthouse Chapel (Ghana)|1987|char|g|pent|af|||United Denomination: Lighthouse Group of Churches|A worldwide church founded by Dag Heward-Mills.|
+scoa|Synagogue Church of All Nations|1987|char|i|pent|af|||Synagogue Church of All Nations|The Lagos church of T. B. Joshua, known for its healing services.|
+chcs|City Harvest Church (Singapore)|1989|ag|g|pent|as|||City Harvest Church|A Singapore megachurch founded by Kong Hee.|
+grii|Reformed Evangelical (Indonesia)|1989|refo|i|ref|as|||Indonesian Reformed Evangelical Church|The church of the evangelist Stephen Tong.|
+mira|Miracle Centre (Kampala)|1991|char|g|pent|af|||Miracle Centre Cathedral|One of the largest churches in East Africa.|
+eali|Eastern Lightning (Church of Almighty God)|1991|loca|b|other|as|||Eastern Lightning|A Chinese movement that says Jesus has returned as a Chinese woman. The state bans it and has jailed many members.|
+beli|Believers Eastern Church|1993|csi|i|angl|as|||Believers Eastern Church|It grew from the mission Gospel for Asia, which K. P. Yohannan led. It has bishops and older forms of worship.|
+shou|Shouwang Church (Beijing)|1993|hous|g|ref|as|||Shouwang Church|A Beijing house church of students and professionals that asked to meet openly.|
+duna|Dunamis (Nigeria)|1996|char|g|pent|af|||Dunamis International Gospel Centre|A church in Abuja led by Paul and Becky Enenche. Its Glory Dome is one of the largest church halls in the world.|
+cthy|Calvary Temple (Hyderabad)|2005|char|i|pent|as|||Satish Kumar (pastor)|One of the largest single congregations in the world, led by Satish Kumar.|
+earl|Early Rain Covenant Church (Chengdu)|2005|hous|g|ref|as|||Early Rain Covenant Church|A Reformed house church whose pastor, Wang Yi, was jailed for his public stand.|
+ufic|United Family International (Zimbabwe)|2008|afm|b|pent|af|||United Family International Church|A Zimbabwean church led by Emmanuel Makandiwa, known for its prophetic ministry.|
+ecgj|Jesus Nation Church (Bushiri)|2008|char|i|pent|af,sa|||Jesus Nation Church|The church of Shepherd Bushiri, once called Enlightened Christian Gathering. It began in Malawi and grew large in South Africa.|
+mcgi|Members Church of God International|1977|incr|i|other|as|||Members Church of God International|A Philippine church known for the programme Ang Dating Daan and its preacher Eli Soriano.|
+ipbr|Presbyterian Church of Brazil|1859|pcus|p|refo|am|||Presbyterian Church of Brazil|The largest Presbyterian church in Brazil.|
+ecbr|Lutherans in Brazil (IECLB)|1824|luth|g|luth|am|||Evangelical Church of the Lutheran Confession in Brazil|The larger of Brazil’s two main Lutheran churches.|
+ielb|Evangelical Lutheran Church of Brazil|1904|lcms|p|luth|am|||Evangelical Lutheran Church of Brazil|A confessional Lutheran church that holds to the Book of Concord.|
+cbbr|Brazilian Baptist Convention|1907|sbc|p|bapt|am|||Brazilian Baptist Convention|The main Baptist body in Brazil.|
+cbnb|National Baptist Convention (Brazil)|1965|cbbr|g|bapt|am|||National Baptist Convention, Brazil|Baptists in Brazil who accept the charismatic gifts of the Holy Spirit.|
+bpcr|Brazil for Christ|1956|heal|i|pent|am|||Brazil for Christ Pentecostal Church|An early Pentecostal church begun by a Brazilian and not by foreign missionaries.|
+ipda|God Is Love Church|1962|heal|i|pent|am|||God Is Love Pentecostal Church|A Brazilian Pentecostal church that has spread to many countries.|
+iigd|International Grace of God Church|1980|iurd|b|pent|am|||International Grace of God Church|A Brazilian church founded by the preacher R. R. Soares.|
+impd|World Church of God’s Power|1998|iurd|b|pent|am|||World Church of God's Power|A Brazilian church known for its healing meetings.|
+rena|Reborn in Christ (Renascer)|1986|char|i|pent|am|||Reborn in Christ Church|A Brazilian church founded by Estevam and Sônia Hernandes.|
+lago|Lagoinha Church|1957|cbbr|g|bapt|am|||Lagoinha Church|A charismatic Baptist church whose worship group Diante do Trono is known across Brazil. It belongs to the National Baptist Convention.|
+mexp|National Presbyterian Church in Mexico|1872|pcus|p|refo|am|||National Presbyterian Church in Mexico|The largest Reformed church in Mexico, strongest in the south.|
+lldm|La Luz del Mundo|1926|pent|i|other|am|||La Luz del Mundo|A Mexican church led by men it regards as living apostles of Jesus.|
+aafc|Apostolic Assembly|1925|pent|g|pent|am|||Apostolic Assembly of the Faith in Christ Jesus|A Oneness Pentecostal church begun by Mexican Americans in California.|
+elms|Elim Mission (El Salvador)|1977|pent|i|pent|am|||Misión Cristiana Elim Internacional|One of the largest congregations in Latin America.|
+mfra|Fraternidad Cristiana (Guatemala)|1979|char|i|pent|am|||Fraternidad Cristiana de Guatemala|A large Pentecostal church near Guatemala City, also called Mega Frater.|
+casa|Casa de Dios (Guatemala)|1994|char|i|pent|am|||Casa de Dios|The church led by Cash and Sonia Luna.|
+mita|Mita Congregation|1940|pent|b|other|am|||Mita Congregation|A church from Puerto Rico that spread across Latin America.|
+idmj|Church of God Ministry of Jesus Christ|1972|pent|b|pent|am|||Church of God Ministry of Jesus Christ International|A church from Colombia led by María Luisa Piraquive.|
+mcib|International Charismatic Mission (Bogotá)|1983|yoid|i|pent|am|||International Charismatic Mission Church|The Colombian church that developed the G12 plan, in which each leader trains twelve others.|
+cpwi|Anglicans in the West Indies|1883|angl|s|angl|am|||Church in the Province of the West Indies|The Anglican church of the English-speaking Caribbean.|
+iepc|Evangelical Pentecostal Church (Chile)|1933|chil|b|pent|am|||Pentecostal revival movement in Chile|One of the churches that came from Chile’s Pentecostal revival.|
+cgse|Church of God (Seventh Day)|1858|mill|g|other|am|||Church of God (Seventh Day)|Christians who keep Saturday as the Sabbath but did not join the Seventh-day Adventists.|
+pawo|Pentecostal Assemblies of the World|1914|pent|g|pent|am|||Pentecostal Assemblies of the World|The oldest Oneness Pentecostal church, mostly African American.|
+pcgd|Pentecostal Church of God|1919|ag|b|pent|am|||Pentecostal Church of God|A Pentecostal church formed by ministers who did not want a binding statement of belief.|
+fgbf|Full Gospel Baptist Fellowship|1992|nbc|g|bapt|am|||Full Gospel Baptist Church Fellowship|African American Baptists who welcome the gifts of the Spirit.|
+nmbc|National Missionary Baptist Convention|1988|nbca|b|bapt|am|||National Missionary Baptist Convention of America|One of the main African American Baptist conventions.|
+bbfi|Baptist Bible Fellowship|1950|ifb|b|bapt|am|||Baptist Bible Fellowship International|A large fellowship of independent Baptist churches.|
+abcu|American Baptist Churches USA|1907|amb|g|bapt|am|||American Baptist Churches USA|The northern branch of the Baptists in the United States.|
+conv|Converge (Swedish Baptists)|1879|bapt|g|bapt|am|||Converge (United States)|A church begun by Swedish immigrants, once called the Baptist General Conference.|
+nalc|North American Lutheran Church|2010|elca|b|luth|am|||North American Lutheran Church|Lutherans who left the ELCA to keep more traditional teaching.|
+lcmc|Lutheran Congregations in Mission|2001|elca|b|luth|am|||Lutheran Congregations in Mission for Christ|A loose association of self-governing Lutheran congregations.|
+efca|Evangelical Free Church of America|1884|piet|g|other|am|||Evangelical Free Church of America|A church with roots among Scandinavian immigrants.|
+ecov|Evangelical Covenant Church|1885|swed|b|other|am|||Evangelical Covenant Church|A church begun by Swedish immigrants known as Mission Friends.|
+disc|Disciples of Christ|1832|rest|g|other|am|||Christian Church (Disciples of Christ)|The branch of the Restoration movement that took a denominational structure.|
+indc|Independent Christian Churches|1968|disc|b|other|am|||Christian churches and churches of Christ|Churches of the Restoration movement with no denominational structure.|
+lake|Lakewood Church (Houston)|1959|sbc|b|pent|am|||Lakewood Church|One of the largest congregations in the United States, led by Joel Osteen.|
+lifc|Life.Church|1996|ecov|p|other|am|||Life.Church|A church with many locations, led by Craig Groeschel.|
+sadl|Saddleback Church|1980|sbc|g|bapt|am|||Saddleback Church|The church founded by Rick Warren.|
+wcre|Willow Creek Church|1975|jesm|i|other|am|||Willow Creek Community Church|A church that shaped many others with services planned for people who don’t usually go to church.|
+hghl|Church of the Highlands|2001|char|i|other|am|||Church of the Highlands|The largest congregation in Alabama.|
+beth|Bethel Church (Redding)|1952|ag|b|pent|am|||Bethel Church (Redding)|A church whose worship music and teaching on healing have reached many countries.|
+potd|The Potter’s House (Dallas)|1996|pent|i|pent|am|||The Potter's House (Dallas)|The church founded by T. D. Jakes.|
+phcf|Potter’s House Fellowship|1970|four|b|pent|am|||Potter's House Christian Fellowship|A Pentecostal fellowship that spreads by planting small churches.|
+finl|Church of Finland|1527|luth|g|luth|eu|||Evangelical Lutheran Church of Finland|The national Lutheran church of Finland.|
+icel|Church of Iceland|1540|luth|g|luth|eu|||Church of Iceland|The national Lutheran church of Iceland.|
+esto|Estonian Lutheran Church|1917|luth|s|luth|eu|||Estonian Evangelical Lutheran Church|The Lutheran church of Estonia.|
+latv|Latvian Lutheran Church|1922|luth|s|luth|eu|||Evangelical Lutheran Church of Latvia|The Lutheran church of Latvia.|
+ekdg|Protestant Church in Germany (EKD)|1948|prus|m|luth|eu|||Evangelical Church in Germany|A union of twenty Lutheran, Reformed and United regional churches.|
+pknn|Protestant Church in the Netherlands|2004|drcn|m|refo|eu|||Protestant Church in the Netherlands|The largest Protestant church in the Netherlands.|
+epuf|United Protestant Church of France|2013|hugu|m|refo|eu|||United Protestant Church of France|The largest historic Protestant church in France.|
+pcir|Presbyterian Church in Ireland|1840|pres|m|refo|eu|||Presbyterian Church in Ireland|The largest Protestant church in Northern Ireland.|
+coir|Church of Ireland|1536|angl|g|angl|eu|||Church of Ireland|The Anglican church of Ireland, north and south.|
+waln|Church in Wales|1920|angl|s|angl|eu|||Church in Wales|The Anglican church of Wales.|
+polo|Polish Orthodox Church|1924|russ|s|orth|eu|||Polish Orthodox Church|The Orthodox church of Poland.|
+albo|Albanian Orthodox Church|1922|orth|s|orth|eu|||Albanian Orthodox Church|The Orthodox church of Albania.|
+mkdo|Macedonian Orthodox Church|1967|serb|b|orth|eu|||Macedonian Orthodox Church|The Orthodox church of North Macedonia.|
+uocm|Ukrainian Orthodox Church (UOC)|1990|russ|s|orth|eu|||Ukrainian Orthodox Church (Moscow Patriarchate)|The Ukrainian church long tied to the Moscow Patriarchate.|
+rogc|Romanian Greek Catholic|1698|orth|u|cath|eu|||Romanian Greek Catholic Church|Romanians who joined Rome and kept Eastern worship.|
+slgc|Slovak Greek Catholic|1818|ruth|g|cath|eu|||Slovak Greek Catholic Church|Slovaks in union with Rome who keep Eastern worship.|
+czbr|Czech Brethren (united church)|1918|refo|m|refo|eu|||Evangelical Church of Czech Brethren|The largest Protestant church in the Czech Republic.|
+rere|Reformed Church in Romania|1920|hung|s|refo|eu|||Reformed Church in Romania|The largest Protestant church in Romania, mostly Hungarian-speaking.|
+rope|Pentecostals in Romania|1922|pent|g|pent|eu|||Pentecostal Union of Romania|Romania’s fourth-largest religious body.|
+ukrb|Baptists in Ukraine|1918|rusb|g|bapt|eu|||All-Ukrainian Union of Churches of Evangelical Christian Baptists|The main Baptist church in Ukraine.|
+adit|Assemblies of God in Italy|1948|pent|g|pent|eu|||Assemblies of God in Italy|The main Pentecostal church in Italy.|
+gyps|Life and Light (Roma mission)|1952|pent|r|pent|eu|||Gypsy Evangelical Mission in France (Life and Light)|A Pentecostal church among Roma and Travellers, now one of the largest Protestant churches in France.|
+fahu|Faith Church (Hungary)|1979|char|i|pent|eu|||Faith Church, Hungary|A large charismatic church led by Sándor Németh.|
+emba|Embassy of God (Kyiv)|1994|char|i|pent|eu|||Embassy of the Blessed Kingdom of God for All Nations|A Ukrainian church founded by the Nigerian pastor Sunday Adelaja.|
+wols|Word of Life (Sweden)|1983|wof|i|pent|eu|||Word of Life (Sweden)|The church that brought Word of Faith teaching to Sweden and to parts of Eastern Europe.|
+kicc|KICC (London)|1992|char|i|pent|eu|||Kingsway International Christian Centre|A church in England founded by the Nigerian pastor Matthew Ashimolowo.|
+alph|Alpha course|1977|angl|r|angl|eu|||Alpha course|A course on the basics of the Christian faith, begun in an Anglican church and now used by many churches.|
+newf|Newfrontiers|1980|hchm|g|pent|eu|||Newfrontiers|A network of churches that joins charismatic worship with evangelical teaching.|
+taiz|Taizé Community|1940|refo|g|other|eu|||Taizé Community|A community of Protestant and Catholic brothers whose simple songs are sung around the world.|
+foco|Focolare Movement|1943|cath|r|cath|eu|||Focolare Movement|A Catholic movement for unity that also welcomes people of other churches.|
+neoc|Neocatechumenal Way|1964|cath|r|cath|eu|||Neocatechumenal Way|A Catholic path that takes baptised adults through the basics of the faith again.|
+libe|Reformed Churches (Liberated)|1944|gkn|b|refo|eu|||Reformed Churches in the Netherlands (Liberated)|A strict Dutch Reformed church. It merged into a new church in 2023.|2023
+fiji|Methodist Church in Fiji|1835|meth|p|meth|oc|||Methodist Church of Fiji and Rotuma|The largest church in Fiji.|
+fwct|Free Wesleyan Church of Tonga|1826|meth|p|meth|oc|||Free Wesleyan Church of Tonga|The largest church in Tonga, closely tied to its royal family.|
+fcot|Free Church of Tonga|1885|fwct|b|meth|oc|||Free Church of Tonga|A Tongan church first set up by the king.|
+ctng|Church of Tonga|1929|fcot|b|meth|oc|||Church of Tonga|A smaller Tongan church that stayed out of the 1924 union.|
+samo|Congregational Church of Samoa|1830|cong|p|refo|oc|||Congregational Christian Church of Samoa|The largest church in Samoa.|
+cook|Cook Islands Christian Church|1821|cong|p|refo|oc|||Cook Islands Christian Church|The largest church in the Cook Islands.|
+tuva|Church of Tuvalu|1865|cong|p|refo|oc|||Church of Tuvalu|The church of most people in Tuvalu.|
+kiri|Kiribati Uniting Church|1857|cong|p|refo|oc|||Kiribati Uniting Church|The largest Protestant church in Kiribati.|
+maoh|Maohi Protestant Church (Tahiti)|1797|cong|p|refo|oc|||Maohi Protestant Church|The largest Protestant church in French Polynesia.|
+elpn|Lutherans in Papua New Guinea|1886|luth|p|luth|oc|||Evangelical Lutheran Church of Papua New Guinea|One of the largest churches in Papua New Guinea.|
+ucpn|United Church (Papua New Guinea)|1968|cong|m|other|oc|||United Church in Papua New Guinea and Solomon Islands|A union of Congregational, Methodist and Presbyterian churches.|
+ucsi|United Church (Solomon Islands)|1996|ucpn|s|other|oc|||United Church in Solomon Islands|The Solomon Islands branch of the United Church.|
+ssec|South Seas Evangelical Church|1904|kesw|i|other|oc|||South Seas Evangelical Church|A church begun by islanders who met Christ while working on Australian sugar farms.|
+mela|Anglican Church of Melanesia|1849|angl|p|angl|oc|||Anglican Church of Melanesia|The largest church in Solomon Islands, also present in Vanuatu and New Caledonia.|
+vanu|Presbyterian Church of Vanuatu|1841|pres|p|refo|oc|||Presbyterian Church of Vanuatu|The largest church in Vanuatu.|
+pcnz|Presbyterian Church (New Zealand)|1901|pres|m|refo|oc|||Presbyterian Church of Aotearoa New Zealand|The largest Presbyterian church in New Zealand.|
+acau|Anglican Church of Australia|1788|angl|p|angl|oc|||Anglican Church of Australia|The second-largest church in Australia.|
+plsh|Planetshakers (Melbourne)|2004|aoga|g|pent|oc|||Planetshakers Church|A church known for its worship bands.|
+mars|Marshall Islands Congregational|1857|cong|p|refo|oc|||United Church of Christ – Congregational in the Marshall Islands|The largest church in the Marshall Islands.|
+ccig|Celebration Church International|2012|winn|i|pent|af|||Celebration Church International|A young Nigerian church led by Emmanuel Iren, with campuses in Britain and North America.|
+fuli|Full Life Christian Centre|2000|char|i|pent|af|||Full Life Christian Centre|One of the largest congregations in the south of Nigeria.|
+wlbc|Word of Life Bible Church (Warri)|1987|pent|i|pent|af|||Word of Life Bible Church|The church founded by Ayo Oritsejafor.|
+pere|Perez Chapel (Ghana)|1987|char|i|pent|af|||Perez Chapel International|A Ghanaian church first called Word Miracle Church.|
+doxa|Doxa Deo|1996|afm|g|pent|sa|||Doxa Deo Church|A church with many campuses that works for the good of its cities. It belongs to the Apostolic Faith Mission.|
+crcb|CRC (Bloemfontein)|1994|char|i|pent|sa||||A large South African church led by At Boshoff.|
+gbcs|Grace Bible Church (Soweto)|1982|rhem|p|pent|sa||||A large church in Soweto led by Bishop Mosa Sono.|
+strj|Streams of Joy|2013|char|i|pent|af||||The church led by Jerry Eze, whose online prayer meetings have a very large following.|
+lcho|The Lord’s Chosen|2002|pent|b|pent|af||||A Nigerian church founded by Lazarus Muoka, known for healing meetings.|
+jcck|Jesus Celebration Centre (Mombasa)|1986|pent|g|pent|af|||Wilfred Lai|The church led by Wilfred Lai in Mombasa, Kenya.|
+hotr|House on the Rock|1994|char|i|pent|af|||House on the Rock (church)|A church in Lagos known for The Experience, a very large yearly gospel concert.|
+salm|Salvation Ministries|1997|winn|i|pent|af|||Salvation Ministries|The church led by David Ibiyeomie in Port Harcourt.|
+rcnm|Remnant Christian Network|2006|char|i|pent|af||||A Nigerian network led by Arome Osayi that calls for a return to the Christianity of the apostles.|
+koin|Koinonia (Eternity Network)|2011|char|i|pent|af|||Joshua Selman|The ministry led by Joshua Selman, whose teaching is followed far beyond Nigeria.|
+ejmi|Encounter Jesus Ministries|2020|rcnm|g|pent|af||||The ministry led by Michael Orokpo in Abuja.|
+mmus|Mmuso Church (Pretoria)|2020|char|i|pent|sa||||A church in Pretoria with campuses in Silverton and Moreleta. Mmuso is the Setswana word for kingdom.|

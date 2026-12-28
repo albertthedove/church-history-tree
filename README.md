@@ -1,0 +1,34 @@
+# Church history tree
+
+An interactive tree of church history, from Pentecost to today: churches and movements, the people who shaped them, why each branch began, and the events around them.
+
+`index.html` is the finished page and `p/` holds its pictures. Together they are the whole website; nothing else is needed to run it.
+
+## Changing the content
+
+Edit the text files, not `data.js` or `index.html`, which are made from them.
+
+| File | What it holds |
+| --- | --- |
+| `churches.txt`, `people.txt` | One row for each church, movement or person |
+| `events.txt` | Dated events on each line |
+| `reasons.txt` | Why each line branched off |
+| `history.txt` | Church and world events drawn across the tree |
+| `marks.txt`, `traditions.txt`, `members.txt` | Answers for the four belief yardsticks, with sources |
+| `conduct.txt` | Harm found by a court or inquiry, or in a group's own record, with sources |
+| `sizes.txt` | Why a church is included, and its size |
+| `places.txt`, `gazetteer.txt` | Places on the world map |
+| `unsure.txt` | Links and dates that are not confirmed |
+| `lite.txt` | The names shown in the small test version |
+| `before-map-version/data.js` | The first 71 churches, which the build still reads |
+
+`tree.js` draws the tree and `build/page.html` is the page around it. To rebuild with [Node.js](https://nodejs.org):
+
+```
+node build/build.js full
+node build/pack.js
+```
+
+## Pictures
+
+The pictures come from Wikimedia Commons. Each card on the page credits the author and licence of its picture.

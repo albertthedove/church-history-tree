@@ -1,0 +1,773 @@
+p:jame|50 Speaks at the Council of Jerusalem;62 Stoned to death in Jerusalem
+p:paul|50 Attends the Council of Jerusalem;57 Writes to the Romans
+p:clem|96 Letter to the Corinthians
+p:poly|155 Burned at the stake in Smyrna
+p:just|165 Beheaded in Rome
+p:iren|177 Carries a letter to Rome during persecution in Lyon;180 Writes Against Heresies
+p:tert|207 Drawn to Montanism
+p:orig|231 Ordained a priest in Caesarea;250 Tortured in the Decian persecution
+p:cypr|249 Elected bishop of Carthage;251 Council of Carthage on the lapsed;258 Beheaded at Carthage
+p:hipp|235 Exiled to Sardinia
+p:anth|311 Goes to Alexandria to support martyrs
+p:pach|323 Founds his first monastery
+p:atha|325 At the Council of Nicaea;328 Becomes bishop of Alexandria;335 First exile;367 Lists the 27 New Testament books
+p:hila|356 Banished to Phrygia
+p:mart|361 Founds a monastery at Ligugé;371 Made bishop of Tours
+p:basi|370 Becomes bishop of Caesarea
+p:grna|361 Ordained a priest;379 Preaches in Constantinople;381 Presides at the Council of Constantinople
+p:grny|372 Becomes bishop of Nyssa;381 At the Council of Constantinople
+p:chry|386 Ordained a priest in Antioch;397 Appointed archbishop of Constantinople;403 Deposed at the Synod of the Oak
+p:thmo|392 Becomes bishop of Mopsuestia
+p:nest|428 Becomes archbishop of Constantinople;431 Condemned at the Council of Ephesus
+p:cyri|412 Becomes patriarch of Alexandria;431 Leads the Council of Ephesus
+p:jero|382 Begins revising the Latin Gospels;405 Finishes the Vulgate Old Testament
+p:ambr|374 Acclaimed bishop of Milan;390 Calls Emperor Theodosius to penance
+p:augu|387 Baptised by Ambrose;395 Becomes bishop of Hippo;410 Rome sacked, which prompts City of God;418 Pelagianism condemned
+p:cass|415 Founds monasteries at Marseille
+p:bend|529 Founds Monte Cassino
+p:colm|563 Lands on Iona
+p:cobn|590 Founds Luxeuil;614 Founds Bobbio
+p:greg|590 Becomes pope;596 Sends Augustine to England
+p:auca|597 Lands in Kent
+p:maxi|645 Debates Pyrrhus;649 At the Lateran Council;662 Tortured and exiled
+p:aida|635 Becomes bishop of Lindisfarne
+p:hild|657 Founds Whitby Abbey;664 Hosts the Synod of Whitby
+p:bede|731 Finishes his Ecclesiastical History
+p:boni|723 Fells Donar's Oak;744 Founds Fulda monastery;754 Martyred in Frisia
+p:alcu|782 Joins Charlemagne's palace school;796 Becomes abbot of Tours
+p:phot|858 Becomes patriarch;867 Council condemns Pope Nicholas;877 Restored as patriarch
+p:cyme|863 Mission to Great Moravia;869 Cyril dies in Rome;885 Methodius dies
+p:vlad|988 Baptised at Chersonesus;989 Builds the Church of the Tithes
+p:anse|1078 Elected abbot of Bec;1093 Becomes archbishop of Canterbury;1098 Finishes Cur Deus Homo
+p:bern|1115 Founds Clairvaux Abbey;1128 At the Council of Troyes;1146 Preaches the Second Crusade
+p:hibi|1150 Moves her nuns to Rupertsberg;1165 Founds Eibingen
+p:wald|1179 Meets Pope Alexander III in Rome;1184 Excommunicated
+p:fraa|1209 Gains the pope's approval;1219 Meets the Sultan of Egypt;1223 Sets up the first Nativity scene;1224 Receives the stigmata
+p:clar|1212 Joins Francis on Palm Sunday
+p:domg|1206 Preaches to the Cathars;1216 Order approved by the pope
+p:albe|1245 Master of theology in Paris;1260 Made bishop of Regensburg
+p:aqui|1256 Master of theology in Paris;1265 Begins the Summa Theologiae;1273 Stops writing
+p:bona|1257 Elected head of the Franciscans;1274 At the Council of Lyon
+p:eckh|1302 Teaches in Paris;1326 Charged with heresy
+p:pala|1341 Councils uphold his teaching;1347 Made archbishop of Thessalonica
+p:ruys|1343 Withdraws to Groenendaal
+p:sien|1376 Pleads with Pope Gregory XI in Avignon;1377 Papal court returns to Rome
+p:wycl|1377 Summoned to answer for his teaching;1381 Questions transubstantiation;1382 Bible in English
+p:juli|1373 Receives her visions
+p:groo|1374 Gives his house to poor women
+p:kemp|1413 Ordained a priest;1427 The Imitation of Christ circulates
+p:hus|1402 Preaches at Bethlehem Chapel;1410 Excommunicated;1415 Burned at the stake in Constance
+p:sava|1494 Medici fall in Florence;1497 Bonfire of the vanities;1498 Hanged and burned
+p:eras|1511 The Praise of Folly;1516 Publishes the Greek New Testament;1524 Debates Luther on free will
+p:stau|1512 Hands Luther his Bible chair
+p:luthm|1517 Posts the Ninety-five Theses;1521 Stands before the Diet of Worms;1525 Marries Katharina von Bora;1534 Full German Bible
+p:mela|1521 Publishes the Loci communes;1530 Writes the Augsburg Confession
+p:buce|1523 Arrives in Strasbourg;1549 Exiled to England
+p:karl|1519 Debates Eck at Leipzig;1521 First evangelical Christmas communion
+p:munt|1521 Writes the Prague Manifesto;1525 Leads peasants at Frankenhausen
+p:katv|1523 Escapes the convent;1525 Marries Martin Luther
+p:zwin|1519 Begins preaching in Zürich;1523 Zürich disputations;1529 Meets Luther at Marburg;1531 Killed at Kappel
+p:bull|1531 Succeeds Zwingli in Zürich;1549 Consensus Tigurinus with Calvin;1566 Second Helvetic Confession
+p:greb|1525 Performs the first adult baptism
+p:satt|1527 Schleitheim Confession, then executed
+p:menno|1536 Leaves the Catholic priesthood
+p:tynd|1526 Prints the English New Testament;1530 Translates the Pentateuch;1536 Executed near Brussels
+p:cran|1533 Archbishop of Canterbury;1549 First Book of Common Prayer;1556 Burned at Oxford
+p:calv|1536 First edition of the Institutes;1541 Returns to Geneva;1559 Founds the Geneva academy
+p:knox|1554 Pastor to English refugees in Geneva;1559 Returns to Scotland;1560 Scots Confession
+p:beza|1559 Rector of the Geneva academy;1561 Speaks at Poissy;1564 Succeeds Calvin
+p:loyo|1521 Wounded at Pamplona;1534 Vows at Montmartre;1540 Jesuits approved;1548 Spiritual Exercises published
+p:xavi|1534 Vows with Ignatius at Montmartre;1542 Reaches Goa;1549 Arrives in Japan
+p:tere|1562 Founds St Joseph's convent;1577 Writes The Interior Castle
+p:jocr|1577 Imprisoned in Toledo;1578 Escapes from prison
+p:cart|1569 Lady Margaret's professor at Cambridge;1570 Deprived of his post
+p:brow|1581 Gathers a church in Norwich;1582 Publishes on reformation without tarrying
+p:armi|1588 Ordained in Amsterdam;1603 Professor at Leiden;1608 Defends his Declaration of Sentiments
+p:perk|1584 Elected fellow of Christ's College
+p:ames|1622 Professor at Franeker
+p:arnd|1605 First book of True Christianity;1611 Superintendent at Celle
+p:smyt|1609 Baptises himself and others
+p:helw|1611 Writes a Baptist confession;1612 Returns to England and founds a church
+p:bunt|1620 Sails on the Mayflower;1621 Elected governor of Plymouth
+p:rogw|1636 Founds Providence;1638 First Baptist church in America;1644 The Bloudy Tenent of Persecution
+p:owen|1651 Dean of Christ Church, Oxford;1658 Helps write the Savoy Declaration
+p:baxt|1641 Minister at Kidderminster;1656 The Reformed Pastor;1662 Leaves the Church of England;1685 Imprisoned for libel
+p:fox|1652 Vision on Pendle Hill;1669 Marries Margaret Fell;1671 Travels to America
+p:buny|1660 Arrested for preaching;1672 Released and made pastor;1678 The Pilgrim's Progress
+p:spen|1675 Publishes Pia Desideria;1686 Court chaplain at Dresden
+p:penn|1668 Imprisoned in the Tower;1681 Receives the charter for Pennsylvania;1701 Charter of Privileges
+p:fran|1695 Opens a school for the poor
+p:zinz|1722 Shelters Moravian refugees;1727 Renewal at Herrnhut;1741 Visits Pennsylvania
+p:law|1729 A Serious Call to a Devout and Holy Life
+p:edwa|1734 Revival in Northampton;1741 Sinners in the Hands of an Angry God;1751 Missionary at Stockbridge;1758 President at Princeton
+p:bohl|1738 Meets John Wesley in London
+p:wesl|1738 Heart warmed at Aldersgate;1739 Preaches in the open air at Bristol;1744 First conference;1784 Ordains ministers for America
+p:chwe|1739 Writes Hark! The Herald Angels Sing;1749 Marries Sarah Gwynne
+p:whit|1739 Preaches to miners at Kingswood;1740 Tours New England;1770 Dies at Newburyport
+p:hunt|1761 Opens a chapel in Brighton;1768 Founds Trevecca College;1783 Connexion leaves the Church of England
+p:newt|1764 Curate at Olney;1779 Olney Hymns, with Amazing Grace;1788 Thoughts upon the Slave Trade
+p:flet|1760 Vicar of Madeley;1771 Checks to Antinomianism
+p:asbu|1771 Sails to America;1784 Made superintendent at the Christmas Conference
+p:liel|1783 Arrives in Jamaica
+p:coke|1784 Set apart by Wesley for America;1814 Dies on the way to India
+p:sime|1783 Vicar of Holy Trinity, Cambridge;1799 Helps found the Church Missionary Society
+p:care|1792 Enquiry on missions, and a mission society;1793 Sails for India;1801 Bengali New Testament;1818 Founds Serampore College
+p:schl|1799 Publishes On Religion;1810 University of Berlin opens;1821 The Christian Faith
+p:alle|1787 Free African Society;1794 Opens Bethel Church;1816 First bishop of the AME Church
+p:wilb|1787 Takes up the slave trade cause;1807 Slave Trade Act passed;1833 Slavery Abolition Act
+p:ajon|1787 Free African Society
+p:vand|1799 Arrives at the Cape;1803 Settlement at Bethelsdorp
+p:jlee|1819 Allowed to preach by Richard Allen;1836 Publishes her autobiography
+p:camp|1823 Starts the Christian Baptist;1832 Unites with Stone's followers;1840 Founds Bethany College
+p:juds|1813 Arrives in Burma;1824 Imprisoned during the war;1834 Completes the Burmese Bible
+p:kebl|1827 The Christian Year;1833 Sermon on National Apostasy
+p:moff|1816 Sent to South Africa
+p:finc|1821 Conversion;1830 Revival in Rochester;1835 Teaches at Oberlin
+p:irvi|1822 Preaches in London;1833 Deposed from the ministry
+p:crow|1843 Ordained in London;1864 First African Anglican bishop
+p:darb|1848 Split with Bethesda, Bristol
+p:newm|1833 Tracts for the Times begin;1841 Tract 90;1845 Joins the Catholic Church;1879 Made a cardinal
+p:mull|1834 Scriptural Knowledge Institution;1836 Opens a home for orphans;1849 First house at Ashley Down;1875 Begins world preaching tours
+p:palm|1837 Experiences entire sanctification;1843 The Way of Holiness
+p:livi|1841 Arrives in southern Africa;1855 Sees Victoria Falls;1871 Met by Stanley at Ujiji
+p:kier|1843 Either/Or and Fear and Trembling;1849 The Sickness Unto Death
+p:boow|1865 Christian Revival Society in London;1878 Salvation Army named;1890 In Darkest England
+p:soga|1856 Ordained in Scotland
+p:murr|1860 Revival at Worcester;1889 Helps found the South African General Mission
+p:hudt|1854 Arrives in China;1865 Founds the China Inland Mission
+p:spur|1850 Conversion;1854 Called to New Park Street;1861 Opens the Metropolitan Tabernacle;1887 Downgrade Controversy
+p:macd|1858 Publishes Phantastes;1872 The Princess and the Goblin
+p:moll|1871 Great Chicago Fire destroys his church;1873 Campaign in Britain with Sankey;1886 Chicago Evangelization Society
+p:booc|1855 Marries William Booth;1859 Defends women in ministry
+p:kuyp|1880 Founds the Free University;1886 Leads the Doleantie;1898 Stone Lectures at Princeton;1901 Prime minister
+p:dowi|1888 Moves to the United States;1896 Founds his church;1901 City of Zion, Illinois
+p:simp|1881 Leaves his Presbyterian church;1882 Starts a missionary training school
+p:scof|1883 Pastor in Dallas;1909 Scofield Reference Bible
+p:wood|1885 Healing meetings in Indiana;1912 Preaches for F. F. Bosworth in Dallas;1918 Founds a tabernacle in Indianapolis
+p:rama|1889 Opens a home for widows;1896 Rescues famine victims;1905 Revival at Mukti
+p:raus|1907 Christianity and the Social Crisis;1917 A Theology for the Social Gospel
+p:sund|1891 Leaves baseball;1917 New York campaign
+p:lisi|1888 Enters Carmel at fifteen
+p:torr|1889 Leads Moody's Bible institute;1902 World preaching tour;1910 Edits The Fundamentals
+p:keny|1898 Founds Bethel Bible Institute
+p:carm|1895 Goes to India;1901 Founds Dohnavur;1912 Queen Mary recognises the work
+p:parh|1900 Opens a Bible school in Topeka;1907 Arrested in San Antonio
+p:chst|1908 Publishes Orthodoxy;1922 Joins the Catholic Church;1925 The Everlasting Man
+p:evro|1904 Welsh Revival
+p:seym|1906 Azusa Street revival begins;1908 Loses the mailing list
+p:craw|1907 Founds a mission in Portland
+p:cash|1906 Goes to Azusa Street
+p:barr|1906 Baptised in the Spirit in New York;1916 Founds Filadelfia church in Oslo
+p:shem|1910 Founds the Nazareth Baptist Church
+p:maso|1907 Goes to Azusa Street;1945 Mason Temple opens
+p:durh|1910 Teaches the finished work
+p:lake|1908 Sails to South Africa;1913 Returns to America;1915 Healing rooms in Spokane
+p:bodd|1907 Revival at Sunderland;1908 Starts the magazine Confidence
+p:pett|1911 Pastor of Filadelfia, Stockholm;1945 Starts the newspaper Dagen;1964 Christian Democrats founded
+p:frau|1910 Founds the church in Brazil
+p:wigg|1907 Baptised in the Spirit at Sunderland
+p:mcph|1908 Marries Robert Semple;1923 Opens Angelus Temple;1924 Radio station;1926 Disappears for five weeks
+p:jeff|1915 Founds the Elim Evangelistic Band;1939 Leaves Elim
+p:leka|1924 Breaks from Edward Lion
+p:harrw|1910 Vision in prison;1913 Begins his walk through Ivory Coast
+p:bart|1919 The Epistle to the Romans;1932 First volume of Church Dogmatics;1934 Writes the Barmen Declaration
+p:kimb|1921 Healing ministry begins, then arrest;1951 Dies in prison
+p:orim|1925 Prays for Abiodun, and the Seraphim society begins
+p:tozr|1928 Pastor in Chicago;1948 The Pursuit of God;1950 Edits the Alliance magazine
+p:nee|1928 Publishes The Spiritual Man;1952 Arrested;1972 Dies in a labour camp
+p:wang|1937 Christian Tabernacle opens in Beijing;1955 Arrested;1980 Released from prison
+p:mute|1925 Founds the ZCC in Zimbabwe
+p:kuhl|1962 I Believe in Miracles;1975 Last meeting in Los Angeles
+p:bonh|1931 Lectures in Berlin;1935 Leads the Finkenwalde seminary;1937 The Cost of Discipleship;1943 Arrested;1945 Executed at Flossenbürg
+p:thur|1944 Co-founds a church in San Francisco;1949 Jesus and the Disinherited;1953 Dean at Boston University
+p:song|1927 Conversion in New York, then returns to China;1935 Campaign in Singapore
+p:lloy|1927 Pastor in Aberavon;1939 Joins Campbell Morgan at Westminster Chapel;1966 Calls evangelicals to unite;1968 Retires from Westminster Chapel
+p:day|1927 Baptised a Catholic;1933 Starts the Catholic Worker;1952 The Long Loneliness
+p:baba|1928 Hears a call while driving a steamroller;1930 Revival at Oke-Ooye, Ilesa
+p:mott|1928 Leaves home to join the Loreto sisters;1948 Begins work in the slums;1950 Missionaries of Charity;1979 Nobel Peace Prize;2016 Made a saint
+p:bhen|1950 Back to God Crusade
+p:cslw|1931 Returns to Christianity;1942 The Screwtape Letters;1950 The Lion, the Witch and the Wardrobe;1952 Mere Christianity
+p:niem|1933 Pastors' Emergency League;1937 Arrested;1945 Freed, then the Stuttgart Declaration;1961 President of the World Council of Churches
+p:bran|1946 Healing campaigns begin;1965 Dies after a car crash
+p:grah|1949 Los Angeles crusade;1954 London crusade at Harringay;1957 New York crusade;1973 Rallies in South Africa;1974 Lausanne Congress
+p:scha|1948 Moves to Switzerland;1955 Founds L'Abri;1976 How Should We Then Live?
+p:dupl|1936 Prophecy from Smith Wigglesworth;1962 Loses his Assemblies of God credentials
+p:stot|1950 Rector of All Souls;1958 Basic Christianity;1974 Lausanne Covenant
+p:mert|1941 Enters Gethsemani Abbey;1948 The Seven Storey Mountain;1968 Dies in Thailand
+p:naud|1960 Cottesloe Consultation after Sharpeville;1963 Leads the Christian Institute;1977 Banned by the government;1985 Heads the South African Council of Churches
+p:jpii|1946 Ordained a priest;1978 Elected pope;1979 Visits Poland;1981 Shot in St Peter's Square;2000 Asks pardon for the Church's sins
+p:romr|1977 Archbishop of San Salvador;1980 Shot while saying Mass;2018 Made a saint
+p:hudd|1943 Sent to Sophiatown;1956 Naught for Your Comfort;1981 President of the Anti-Apartheid Movement
+p:pack|1973 Knowing God;1979 Moves to Regent College, Vancouver
+p:orob|1947 Healing ministry begins;1963 Founds Oral Roberts University;1968 Joins the United Methodist Church;1981 City of Faith opens
+p:mlk|1954 Pastor in Montgomery;1955 Bus boycott;1963 I Have a Dream;1964 Nobel Peace Prize;1968 Assassinated in Memphis
+p:aaal|1950 Miracle Magazine;1958 Miracle Valley, Arizona
+p:tutu|1961 Ordained a priest;1978 Heads the South African Council of Churches;1984 Nobel Peace Prize;1986 Archbishop of Cape Town;1996 Chairs the Truth and Reconciliation Commission
+p:hagi|1937 Baptised in the Spirit;1966 Moves to Tulsa;1974 Founds Rhema Bible Training Center
+p:fpop|1969 Ordained a priest;1998 Archbishop of Buenos Aires;2013 Elected pope;2015 Laudato si'
+p:chom|1958 Tent church in Seoul
+p:benn|1960 Tells his parish he spoke in tongues
+p:bonn|1967 Missionary in Lesotho;1974 Founds Christ for all Nations;2000 Huge crowds in Lagos;2017 Farewell crusade
+p:spro|1971 Ligonier Valley Study Center;1985 The Holiness of God
+p:smit|1965 Pastor at Calvary Chapel, Costa Mesa;1971 Maranatha! Music
+p:cope|1967 Kenneth Copeland Ministries
+p:idah|1968 Church of God Mission;1981 Archbishop
+p:fris|1967 Conversion
+p:pipe|1980 Pastor of Bethlehem Baptist;1986 Desiring God;1994 Desiring God Ministries;2013 Retires as pastor
+p:kell|1989 Founds Redeemer in New York;2005 Co-founds The Gospel Coalition;2008 The Reason for God;2017 Steps down at Redeemer
+p:adeb|1973 Joins the Redeemed church;1981 General Overseer
+p:hinn|1983 Orlando Christian Center;1990 Good Morning, Holy Spirit
+p:warr|1980 Starts Saddleback Church;2002 The Purpose Driven Life;2009 Prays at Obama's inauguration
+p:chik|1985 Kairos Document;1987 Heads the South African Council of Churches;1989 Poisoned by the police
+p:dunc|1977 Meets Benson Idahosa at a crusade;1979 Founds Christian Action Faith Ministries
+p:wimb|1977 Starts a church in Yorba Linda;1982 Joins the Vineyard;1986 Power Evangelism
+p:oyed|1981 Meeting that leads to Winners' Chapel;1999 Faith Tabernacle opens;2002 Covenant University
+p:wagn|1971 Professor at Fuller
+p:doll|1986 World Changers begins in a school;1995 World Dome opens;2015 Appeals for a private jet
+p:prin|1990 Senior pastor of New Creation
+p:thom|52 Said to reach India
+p:igna|107 Taken to Rome and martyred
+p:clea|202 Flees persecution in Alexandria
+p:macr|379 Visited by Gregory before her death
+p:finn|520 Founds Clonard Abbey
+p:patr|432 Arrives in Ireland, by tradition
+p:taul|1339 Leaves Strasbourg for Basel
+p:ntsi|1815 Conversion and first Xhosa hymns
+p:bosw|1912 Revival in Dallas;1924 Christ the Healer
+p:farr|1906 Carries the message to Azusa Street
+p:cull|1864 Opens a home for consumptives
+c:early|50 Council of Jerusalem;64 Nero persecutes Christians in Rome;313 Edict of Milan allows Christianity;325 Council of Nicaea;380 State religion of the Roman Empire;451 Council of Chalcedon
+c:gnos|140 Valentinus teaches in Rome;1945 Nag Hammadi library found
+c:marci|144 Marcion expelled from the church in Rome
+c:monta|177 Churches in Gaul write about it;207 Tertullian joins its cause
+c:novat|251 Novatian made rival bishop of Rome;325 Discussed at Nicaea
+c:dona|314 Council of Arles rules against them;411 Conference at Carthage;429 Vandals conquer Africa
+c:arian|325 Condemned at Nicaea;381 Condemned at Constantinople;589 Visigoths turn Catholic at Toledo
+c:east|431 Council of Ephesus;635 Missionaries reach China;1552 Schism
+c:cypr|431 Independence recognised at Ephesus;478 Tomb of Barnabas found;1191 Richard the Lionheart takes Cyprus;1960 Archbishop Makarios becomes president
+c:orie|451 Rejects the Council of Chalcedon;1965 Addis Ababa conference
+c:copt|451 Splits after Chalcedon;641 Arab conquest of Egypt;1971 Shenouda III becomes pope;2012 Tawadros II becomes pope
+c:geor|1811 Russia ends its independence;1917 Declares its independence again;1977 Ilia II becomes patriarch;1990 Independence recognised by Constantinople
+c:arme|506 Council of Dvin rejects Chalcedon;1441 Catholicos returns to Etchmiadzin;1915 Armenian genocide;1999 Karekin II elected
+c:syri|518 Severus of Antioch exiled;1665 Ties with Christians in India;1959 Moves to Damascus
+c:bene|529 Monte Cassino founded;1893 Benedictine Confederation
+c:paul|843 Massacre under Empress Theodora;872 Defeat at Bathys Ryax;970 Moved to Philippopolis
+c:maro|1182 Renews its tie with Rome;1584 Maronite College in Rome;1736 Synod of Mount Lebanon;1860 Massacres on Mount Lebanon
+c:clun|910 Cluny Abbey founded
+c:bulg|870 Council gives Bulgaria a church;927 Patriarchate recognised;1393 Ottomans end the patriarchate;1870 Bulgarian Exarchate;1953 Patriarchate restored
+c:bogo|1118 Basil burned at Constantinople;1211 Council condemns the Bogomils
+c:orth|1054 Split with Rome;1204 Crusaders sack Constantinople;1453 Fall of Constantinople;2016 Council in Crete
+c:cath|1095 Urban II calls the First Crusade;1215 Fourth Lateran Council;1309 Popes move to Avignon;1378 Western Schism;1545 Council of Trent opens;1870 Papal infallibility;1962 Second Vatican Council;2013 Francis elected pope
+c:cist|1098 Cîteaux Abbey founded;1119 Constitution approved;1892 Trappists become separate
+c:cathar|1167 Council at Saint-Félix;1209 Albigensian Crusade begins;1244 Montségur falls;1321 Last known leader executed
+c:wald|1184 Declared heretics;1532 Joins the Reformation;1655 Piedmont massacre;1848 Given civil rights;1975 Unites with Italian Methodists
+c:begu|1310 Marguerite Porete burned;1311 Council of Vienne condemns them;2013 Last Beguine dies
+c:fran|1209 Pope approves the first rule;1223 Final rule approved;1517 Observants and Conventuals split;1897 Leo XIII unites the branches
+c:domi|1216 Approved by the pope;1221 Dominic dies;1511 Montesinos defends the native people
+c:serb|1219 Sava makes it independent;1346 Raised to a patriarchate;1557 Patriarchate of Peć restored;1766 Patriarchate abolished;1920 Patriarchate reunited
+c:breco|1374 Groote starts the community
+c:loll|1395 Twelve Conclusions sent to Parliament;1401 Law to burn heretics;1414 Oldcastle's revolt
+c:huss|1415 Jan Hus burned;1419 Defenestration of Prague;1420 First crusade against them;1434 Defeat at Lipany;1620 Battle of White Mountain
+c:russ|1448 Moscow elects its own metropolitan;1589 Raised to a patriarchate;1666 Council approves Nikon's reforms;1721 Peter the Great sets up the Holy Synod;1917 Patriarchate restored;1988 Thousand years since the baptism of Rus
+c:luth|1517 Ninety-five Theses;1530 Augsburg Confession;1555 Peace of Augsburg;1580 Book of Concord;1947 Lutheran World Federation;1999 Joint declaration with Rome
+c:refo|1519 Zwingli preaches in Zürich;1536 Calvin's Institutes;1563 Heidelberg Catechism;1618 Synod of Dort
+c:anab|1525 First adult baptisms in Zürich;1527 Schleitheim Confession;1534 Münster rebellion
+c:swed|1527 Breaks with Rome;1531 Laurentius Petri becomes archbishop;1593 Uppsala Synod;1958 Women can become priests;2000 Separates from the state;2013 First woman archbishop
+c:hutt|1533 Jacob Hutter becomes leader;1536 Hutter burned;1770 Moves to Ukraine;1874 Moves to North America
+c:capu|1525 Matteo da Bascio's reform begins;1528 Approved by the pope;1542 Ochino leaves for the Protestants;1619 Independent order
+c:angl|1534 Henry VIII breaks with Rome;1549 Book of Common Prayer;1563 Thirty-nine Articles;1867 First Lambeth Conference;1930 Allows birth control
+c:denm|1536 Denmark becomes Lutheran;1849 Constitution brings freedom of religion;1948 First women priests;2012 Same-sex weddings
+c:norw|1537 Norway becomes Lutheran;1961 First woman priest;1993 First woman bishop;2017 Separates from the state
+c:menn|1536 Menno Simons joins;1632 Dordrecht Confession;1683 Settle at Germantown;1860 Mennonite Brethren split;1925 First world conference
+c:jesu|1540 Approved by the pope;1773 Suppressed by the pope;1814 Restored;2013 First Jesuit pope
+c:chal|1552 Sulaqa elected patriarch;1830 One patriarch for all Chaldeans;2008 Archbishop Rahho killed
+c:hugu|1559 First national synod;1562 Massacre of Vassy;1572 St Bartholomew's Day massacre;1598 Edict of Nantes;1685 Edict of Nantes revoked;1787 Edict of Versailles
+c:pres|1560 Scottish Reformation;1647 Westminster Confession;1690 Church of Scotland made Presbyterian;1706 First presbytery in America
+c:puri|1604 Hampton Court Conference;1630 Sail to Massachusetts Bay;1643 Westminster Assembly;1662 Ministers ejected
+c:soci|1565 Splits from the Reformed;1605 Racovian Catechism;1658 Expelled from Poland
+c:hung|1567 Synod of Debrecen;1881 One united church
+c:drcn|1571 Synod of Emden;1618 Synod of Dort;1834 First secession;1886 Doleantie split;2004 Merges into the Protestant Church
+c:sepa|1620 Pilgrims sail on the Mayflower
+c:brest|1596 Union of Brest;1946 Banned under Stalin;1989 Legal again;2005 Head office moves to Kyiv
+c:syrm|1599 Synod of Diamper;1653 Coonan Cross Oath;1887 Own vicariates formed;1923 Hierarchy restored;1992 Major archbishop appointed
+c:bapt|1609 First church in Amsterdam;1612 First church in England;1689 London confession;1792 Missionary society formed;1905 Baptist World Alliance
+c:remo|1610 The Remonstrance;1619 Expelled by the Synod of Dort;1795 Officially recognised;1986 Blesses same-sex couples
+c:cong|1620 Pilgrims land at Plymouth;1636 Harvard College;1648 Cambridge Platform;1658 Savoy Declaration
+c:rca|1628 First congregation in New Amsterdam;1766 Queen's College chartered;1857 Christian Reformed split;1979 Women ordained as ministers
+c:amb|1638 First church in Providence;1814 Triennial Convention;1845 North and South split;1895 National Baptist Convention
+c:ruth|1646 Union of Uzhhorod;1771 Eparchy of Mukacheve
+c:quak|1652 George Fox gathers followers;1656 Quakers reach Boston;1682 Pennsylvania settled;1827 Hicksite split;1947 Nobel Peace Prize
+c:ngk|1652 Dutch settle at the Cape;1665 First congregation in Cape Town;1982 Suspended by the world Reformed alliance;1986 Opens membership to all races
+c:oldb|1666 Council condemns the old rites;1682 Avvakum burned;1905 Religious freedom in Russia;1971 Moscow lifts the old curses
+c:piet|1675 Spener's Pia Desideria;1694 University of Halle founded;1727 Herrnhut renewal
+c:amis|1693 Jakob Ammann's split;1972 US Supreme Court protects their schooling;2006 School shooting at Nickel Mines
+c:anto|1704 Kimpa Vita's vision;1706 Kimpa Vita burned
+c:schw|1708 First baptisms in the Eder;1719 First group sails to America;1883 Brethren Church splits off
+c:oldc|1724 Utrecht consecrates its own bishop;1870 Rejects papal infallibility;1889 Union of Utrecht
+c:melk|1724 Cyril VI elected patriarch
+c:mora|1722 Refugees settle at Herrnhut;1727 Renewal at Herrnhut;1732 First missionaries leave for St Thomas;1741 Bethlehem, Pennsylvania, founded;1957 Unity Synod at Bethlehem
+c:fwb|1727 Paul Palmer's church in North Carolina;1780 Benjamin Randall's church in New Hampshire;1911 Northern group joins other Baptists;1935 National association formed
+c:sece|1733 Ebenezer Erskine leaves;1747 Splits over the Burgher oath;1847 United Presbyterian Church
+c:gena|1738 Georg Schmidt starts the mission;1792 Moravians return;1838 First training college for teachers;1995 Mandela names his home after it
+c:meth|1738 Wesley at Aldersgate;1784 American church formed;1791 John Wesley dies;1932 British Methodists unite;1968 United Methodist Church
+c:armc|1742 Abraham Ardzivian recognised by Rome;2021 Raphaël Minassian elected
+c:shak|1747 Starts in Manchester;1774 Ann Lee sails to New York;1787 Community at New Lebanon
+c:molo|1830 Moved to the Caucasus;1905 Many leave for Los Angeles
+c:silv|1773 Church founded in South Carolina
+c:unir|1774 Lindsey opens Essex Street Chapel;1819 Channing's Baltimore sermon;1825 American Unitarian Association;1961 Merges with the Universalists
+c:bic|1778 Starts in Pennsylvania
+c:meus|1784 Christmas Conference;1787 Richard Allen walks out;1844 Splits over slavery;1939 North and South reunite;1968 Joins the United Methodist Church
+c:newc|1787 First New Church in London;1817 American convention formed
+c:epis|1784 Samuel Seabury consecrated;1789 First constitution and prayer book;1976 Women can be priests;1989 First woman bishop;2003 Gene Robinson elected bishop
+c:pcus|1789 First General Assembly;1837 Old School and New School split;1869 Old and New School reunite;1936 Machen leaves
+c:haug|1796 Hauge's conversion and preaching
+c:cump|1810 Presbytery formed in Tennessee;1874 Black members form their own church;1906 Many rejoin the Presbyterians
+c:prim|1807 Camp meeting at Mow Cop;1932 British Methodists unite
+c:wels|1735 Howell Harris is converted;1811 First ministers ordained;1823 Confession of Faith;1904 Welsh revival
+c:burm|1813 Judson arrives;1865 Convention formed
+c:msa|1883 Own conference;2020 First woman presiding bishop
+c:ame|1787 Allen and Jones leave St George's;1816 Independent church formed;1863 Buys Wilberforce University;2000 Vashti McKenzie, first woman bishop;2015 Nine killed at Mother Emanuel
+c:prus|1817 King unites Lutherans and Reformed;1834 Old Lutherans resist;1934 Confessing synod at Barmen;1953 Becomes the Evangelical Church of the Union
+c:bsa|1877 Union formed;1892 Missionary society formed
+c:amez|1796 Black members leave John Street;1821 Independent church formed;1879 Livingstone College begins;1894 Women can be ordained
+c:plym|1827 Breaking bread in Dublin;1831 First assembly at Plymouth;1848 Open and Exclusive split
+c:prib|1827 Kehukee declaration;1832 Black Rock Address
+c:lds|1830 Book of Mormon and first church;1844 Joseph Smith killed;1847 Brigham Young reaches Utah;1890 Ends plural marriage;1978 Priesthood open to Black men
+c:oldl|1830 Rejects the Prussian prayer book;1835 Many leave for Australia and America;1845 Recognised by the king
+c:rest|1801 Cane Ridge revival;1804 Stone's group takes the name Christians;1809 Declaration and Address;1832 Stone and Campbell groups unite;1906 Churches of Christ listed separately
+c:oxfo|1833 Keble's sermon;1841 Tract 90;1845 Newman becomes Catholic
+c:mill|1833 Miller licensed to preach;1844 Great Disappointment;1845 Albany Conference
+c:gerb|1834 Oncken baptised in Hamburg;1941 Union formed under pressure
+c:capo|1835 Apostles set apart;1901 Last apostle dies
+c:wesc|1843 Splits over slavery;1848 Hosts the Seneca Falls convention;1968 Merges with the Pilgrim Holiness Church
+c:frsc|1843 The Disruption;1846 New College opens;1876 Reformed Presbyterians join;1900 Union forms the United Free Church
+c:laes|1844 Laestadius meets Milla Clementsdotter;1852 Kautokeino rebellion;1861 Laestadius dies
+c:sbc|1845 Splits over slavery;1859 First seminary;1888 Woman's Missionary Union;1925 Baptist Faith and Message;1979 Conservative takeover begins;1995 Apologises for slavery;2012 Fred Luter, first Black president
+c:mesw|1844 Dispute over Bishop Andrew's slaves;1870 Black members form their own church;1939 Reunites with the North
+c:lcms|1847 Founded in Chicago;1872 Synodical Conference;1930 Lutheran Hour on radio;1974 Seminex walkout
+c:excl|1848 Split with the Open Brethren;1881 Kelly divides from Darby;1970 Split after Aberdeen
+c:gree|1833 Declares its own independence;1850 Independence recognised by Constantinople;1998 Christodoulos elected archbishop
+c:wisc|1850 Synod founded near Milwaukee;1892 Joins with Minnesota and Michigan;1961 Breaks with Missouri
+c:taip|1843 Hong Xiuquan starts preaching;1851 Kingdom declared;1853 Captures Nanjing;1864 Nanjing falls
+c:nghk|1853 Dirk van der Hoff arrives
+c:crc|1857 Four churches leave the RCA;1876 Theological school at Grand Rapids;1924 Hoeksema leaves;1995 Women can be ministers
+c:nzan|1814 Marsden preaches on Christmas Day;1857 Constitution signed;1928 First Māori bishop;1989 First woman to lead a diocese;1992 Three tikanga constitution
+c:gksa|1859 Founded at Rustenburg;1869 Theological school at Burgersdorp
+c:free|1860 Founded at Pekin, New York;1866 Roberts Wesleyan begins
+c:mbre|1860 Founded in Molotschna
+c:coch|1860 Joseph Smith III becomes president;1984 Women can be priests;1994 Independence Temple dedicated;2001 New name adopted
+c:bata|1861 Missionaries meet in Sipirok
+c:japo|1861 Nicholas arrives in Hakodate;1891 Tokyo cathedral opens;1970 Made autonomous by Moscow
+c:adve|1844 Great Disappointment;1863 Church organised;1874 First missionary, J. N. Andrews;1957 Questions on Doctrine
+c:newa|1863 Splits in Hamburg;1930 Current name taken
+c:salv|1865 Begins in East London;1878 Name adopted;1880 Reaches America and Australia;1929 First High Council;1934 Evangeline Booth is General
+c:holi|1835 Tuesday meetings start;1843 Wesleyan Methodists formed;1867 Camp meeting at Vineland
+c:rusb|1867 Voronin baptised in Tiflis;1944 Baptists and Evangelicals unite
+c:ring|1868 Te Kooti escapes the Chathams;1883 Te Kooti pardoned
+c:cpsa|1847 Robert Gray, first bishop;1870 Own province formed;1986 Desmond Tutu leads;1992 Women can be priests;2012 First women bishops
+c:cme|1870 Founded at Jackson, Tennessee;1882 Lane College begins;1954 Name changed from Colored;2010 First woman bishop
+c:jw|1879 First Watch Tower magazine;1931 Name adopted;1933 Persecuted in Nazi Germany;1943 US Supreme Court flag salute ruling;1975 Expected end does not come;2017 Banned in Russia
+c:naga|1937 Renamed Naga Hills Baptist Church Council
+c:rece|1873 Bishop Cummins leaves;2009 Joins the Anglican Church in North America
+c:kesw|1875 First convention
+c:csci|1866 Eddy's fall and healing;1875 Science and Health;1879 Church founded in Boston;1908 Christian Science Monitor
+c:drmc|1881 Dutch Reformed Mission Church;1982 Belhar Confession drafted;1986 Belhar Confession adopted;1994 Uniting Reformed Church formed
+c:coga|1881 Warner leaves the old structures
+c:roma|1872 Two churches unite;1885 Independence recognised;1925 Raised to a patriarchate;2007 Daniel elected patriarch
+c:cogc|1886 Christian Union at Barney Creek;1896 Revival with tongues at Shearer Schoolhouse;1907 Name adopted;1909 Tomlinson leads;1923 Tomlinson removed
+c:cma|1887 Two alliances founded;1897 Alliances merge;1975 World fellowship formed
+c:mart|1836 Abraham Malpan reforms the liturgy;1889 Court case lost;1895 First Maramon Convention
+c:pcea|1891 Mission starts at Kibwezi;1898 Moves to Kikuyu
+c:ethi|1892 Mokone's church in Pretoria;1896 Joins the AME Church
+c:gkn|1892 Two groups unite;1944 Split led by Schilder;2004 Merges into the Protestant Church
+c:nbc|1895 Three groups merge in Atlanta;1915 Split over the publishing board;1961 Split over civil rights
+c:aic|1895 Peter Cameron Scott's party arrives;1903 Moves to Kijabe
+c:dowi|1896 Founded in Chicago;1901 City of Zion begins;1906 Voliva takes over;1937 Temple burns down
+c:cogic|1897 Founded in Mississippi;1907 Mason reorganises it as Pentecostal;1945 Mason Temple opens;1968 King's last speech at Mason Temple
+c:pcsa|1999 Two churches unite
+c:pncc|1897 Hodur leads a Scranton parish;1907 Hodur consecrated bishop;2003 Leaves the Union of Utrecht
+c:iphc|1898 Fire-Baptized association formed;1907 Azusa message spreads South;1911 Two churches merge
+c:muky|1901 Uchimura's magazine;1930 Uchimura dies
+c:agli|1902 Proclaimed in Manila;1906 Supreme Court returns church buildings;1940 Aglipay dies;1961 Full communion with Episcopalians
+c:frik|1902 Missionaries reach Kaimosi
+c:pent|1901 Tongues at Topeka;1906 Azusa Street revival;1914 Assemblies of God formed;1947 First World Pentecostal Conference;1960 Charismatic renewal;1994 Memphis Miracle
+c:chco|1906 Listed apart in the US census
+c:mari|1893 Kozłowska's first vision;1906 Excommunicated;1909 Joins the Old Catholics;1935 Splits in two
+c:apfp|1911 Crawford's break with Seymour is complete
+c:pckr|1884 Horace Allen arrives;1907 Pyongyang revival and first presbytery;1959 Tonghap and Hapdong split
+c:naza|1895 Bresee's church in Los Angeles;1908 Union at Pilot Point;1919 Drops Pentecostal from its name;2005 First African general superintendent
+c:afm|1908 Lake and Hezmalhalch arrive;1913 Registered;1996 White and Black churches unite
+c:chil|1910 Hoover leaves the Methodists
+c:shem|1910 Isaiah Shembe founds the church;1935 Isaiah Shembe dies;1976 Church splits
+c:ccb|1910 Francescon in São Paulo and Paraná
+c:adbr|1911 Starts in Belém;1930 First general convention
+c:mala|1653 Coonan Cross Oath;1912 Own Catholicos in India;1934 Constitution adopted;1958 Church factions reconciled;2017 Supreme Court ruling
+c:harr|1913 Mass baptisms in Ivory Coast
+c:swpe|1913 Stockholm church expelled by Baptists
+c:ag|1914 Founded at Hot Springs;1988 World fellowship formed;1995 Brownsville revival
+c:incr|1914 Registered by Felix Manalo;1963 Eraño Manalo leads;1984 Central Temple completed;2009 Eduardo Manalo leads;2014 Philippine Arena opens
+c:elim|1915 Founded in Monaghan;1939 George Jeffreys leaves
+c:nbca|1915 Split over the publishing board;1988 Split over the publishing house
+c:onen|1913 Baptism sermon at Arroyo Seco;1916 Leaves the Assemblies of God;1945 United Pentecostal Church formed
+c:apcw|1904 Welsh revival;1916 Breaks from Bournemouth
+c:tjc|1917 Starts in Beijing;1967 World conference in Taiwan
+c:alad|1918 Prayer group at Ijebu-Ode;1925 Seraphim society;1930 Babalola's revival
+c:paoc|1919 Chartered;1925 Leaves the American body
+c:brud|1920 Eberhard Arnold's community at Sannerz;1937 Expelled by the Nazis;1941 Moves to Paraguay;1954 Woodcrest, New York
+c:czhu|1920 Breaks from Rome
+c:roco|1920 Patriarch Tikhon's decree;1950 Moves to New York;2007 Reunites with Moscow
+c:kimb|1921 Kimbangu's healings and arrest;1959 Recognised by the Belgians;2001 Simon Kimbangu Kiangani leads
+c:jesf|1921 Starts in Mazhuang, Shandong;1952 Shut down by the state
+c:loca|1922 First meeting in Fuzhou;1949 Witness Lee sent to Taiwan;1962 Witness Lee moves to America
+c:tpm|1923 Paul founds it in Ceylon
+c:cogp|1923 Tomlinson forms his own church;1943 Milton Tomlinson leads;1952 Name adopted
+c:rpcs|1923 Bantu Presbyterian Church formed;1999 Two churches unite
+c:aogb|1924 Founded in Birmingham
+c:ccap|1875 Livingstonia mission begins;1924 Livingstonia and Blantyre unite;1926 Nkhoma joins
+c:ipc|1924 K. E. Abraham starts the church;1935 Registered
+c:oldk|1924 Greek church changes its calendar;1935 Three bishops join
+c:zcc|1948 Founder dies, and sons disagree
+c:cher|1925 Founded by Orimolade
+c:rata|1918 Rātana's vision;1925 Church established;1936 Alliance with the Labour Party
+c:ucan|1925 Three churches unite;1936 First woman ordained;1968 Evangelical United Brethren join;1986 Apology to First Nations;1988 Gay and lesbian ministers
+c:zccz|1925 Mutendi starts the church;1976 Mutendi dies
+c:four|1923 Angelus Temple opens;1927 Incorporated;1944 Rolf McPherson leads
+c:opus|1928 Founded by Escrivá;1930 Opens to women;1950 Final approval from Rome;1982 Becomes a personal prelature;2002 Escrivá made a saint
+c:eare|1929 Revival at Gahini
+c:clal|1930 Ositelu founds the church;1975 Joins the World Council of Churches
+c:smal|1930 Mar Ivanios joins Rome;2005 Major archbishop;2007 Baselios Cleemis leads
+c:kome|1885 Appenzeller arrives;1930 Korean Methodists unite
+c:mara|1932 Johane Maranke starts the church
+c:maso|1932 Visions at Marimba;1973 Masowe dies
+c:ifb|1932 Regular Baptists association;1950 Baptist Bible Fellowship
+c:conf|1933 Pastors' Emergency League;1934 Barmen Declaration;1937 Niemöller arrested;1945 Stuttgart Declaration of Guilt
+c:opc|1936 Founded by Machen;1937 Bible Presbyterians split off
+c:aoga|1937 Assemblies unite in Sydney;1977 Andrew Evans leads;2018 Hillsong leaves
+c:cesa|1938 Constitution adopted;1993 St James Church massacre;2013 Named REACH SA
+c:cac|1918 Prayer group at Ijebu-Ode;1930 Oke-Ooye revival;1941 Name adopted
+c:nine|1942 Kivuli founds the church;1975 Joins the World Council of Churches
+c:upci|1945 Two groups merge;1972 Name adds International
+c:icab|1945 Bishop Duarte Costa founds it;1961 Duarte Costa dies
+c:heal|1946 Branham's campaigns;1947 Oral Roberts begins;1948 Voice of Healing magazine
+c:csi|1947 Anglicans, Methodists and others unite;2013 First woman bishop
+c:cele|1947 Oshoffa's vision;1985 Oshoffa dies
+c:lrai|1948 Revival at North Battleford;1949 Rejected by the Assemblies of God
+c:mese|1951 First baptisms
+c:rccg|1952 Akindayomi founds the church;1981 Enoch Adeboye leads
+c:cope|1937 James McKeown arrives;1953 Split from the Apostolic Church;1962 Name adopted;1982 First Ghanaian chairman
+c:lump|1953 Alice Lenshina's vision;1964 Clash with the state, and ban;1978 Lenshina dies
+c:tspm|1950 Christian Manifesto;1954 Movement formed;1966 Banned in the Cultural Revolution;1979 Restored
+c:unif|1954 Founded in Seoul;1971 Moon moves to America;1982 Mass wedding in New York;2012 Sun Myung Moon dies
+c:hous|1949 Communists take power;2018 Early Rain church raided
+c:ucc|1957 Two churches unite;1972 First openly gay minister ordained;2005 Supports same-sex marriage
+c:yoid|1958 Starts in a tent;2008 Lee Young-hoon leads
+c:ethio|1959 Independent from the Coptic church;1974 Emperor overthrown;1991 Synod split in exile;2018 Synods reunite
+c:meka|1959 Founded;1979 Gudina Tumsa murdered;2013 Ends ties with American Lutherans
+c:char|1960 Dennis Bennett speaks in tongues;1967 Catholic renewal begins
+c:zaog|1960 Guti founds the church;2023 Guti dies
+c:pnbc|1961 Formed in Cincinnati
+c:ugan|1877 First missionaries arrive;1885 Uganda martyrs;1961 Own province formed;1977 Archbishop Luwum murdered
+c:ihpc|1962 Vision in hospital;1998 Modise dies
+c:wof|1974 Rhema Bible training starts
+c:elct|1963 Seven churches merge
+c:legi|1963 Breaks from the Catholic Church
+c:calv|1965 Chuck Smith in Costa Mesa;2012 Association formed
+c:ccr|1967 Duquesne weekend;1975 Paul VI greets the renewal;2019 CHARIS begins
+c:jesm|1971 Time magazine cover;1972 Explo '72 in Dallas
+c:uccs|1967 Three groups unite
+c:anci|1964 Dispute over the calendar;1968 Own patriarch;2022 Yacob Danil elected
+c:umc|1968 Two churches unite;1972 Homosexuality ruling;1980 First woman bishop;2019 Special conference;2024 Lifts its ban on gay clergy
+c:oca|1794 Missionaries reach Alaska;1970 Independence from Moscow;2012 Tikhon elected
+c:sspx|1970 Lefebvre founds it;1975 Loses approval;1988 Bishops consecrated, then excommunications;2009 Excommunications lifted
+c:pca|1973 Founded in Birmingham, Alabama;1982 Reformed Presbyterians join
+c:deep|1973 Kumuyi's Bible study;1982 Becomes Deeper Life Bible Church;2018 New Gbagada headquarters
+c:elcs|1975 Four churches merge
+c:iurd|1977 Edir Macedo starts it in Rio;1989 Buys the Record network;1995 Kicking of the saint;2014 Temple of Solomon opens
+c:cont|1977 Congress of St Louis;2017 Four churches in full communion
+c:ucau|1977 Three churches unite;2018 Allows same-sex marriage
+c:nige|1842 Mission starts at Badagry;1864 Crowther made bishop;1979 Own province;2000 Peter Akinola leads
+c:c3|1980 Phil and Chris Pringle start the church
+c:winn|1981 Oyedepo's vision;1983 First church in Kaduna;1999 Faith Tabernacle opens
+c:vine|1974 Gulliksen's Bible studies;1982 Wimber's church joins;1995 Parts with the Toronto church
+c:hill|1983 Brian and Bobbie Houston start it;1999 Merges with Sydney Christian Life Centre;2018 Leaves the ACC;2022 Brian Houston resigns
+c:icgc|1984 Mensa Otabil starts the church
+c:wato|1984 Gary and Marilyn Skinner start it
+c:apk|1987 Breaks from the NGK
+c:chem|1987 Oyakhilome starts the church
+c:elca|1988 Three churches merge;1999 Full communion with Episcopalians;2009 Allows gay clergy;2013 Elizabeth Eaton elected
+c:mfm|1989 Olukoya's prayer meeting;1994 Moves to Onike
+c:cbf|1991 Moderate Baptists organise
+c:icoc|1993 Separates from the Churches of Christ;2002 Kip McKean resigns
+c:erit|1993 Independence from Ethiopia;2006 Patriarch Antonios removed
+c:toro|1994 Revival at the airport church;1995 Vineyard withdraws support
+c:evna|1994 Formed as Morning Star
+c:acna|2009 Founded at Bedford, Texas;2014 Foley Beach elected;2019 New prayer book
+c:ocuk|2018 Unification council in Kyiv;2019 Tomos of independence
+c:gmc|2022 Church launched;2024 First general conference
+c:unit|1457 Community at Kunvald;1579 Kralice Bible;1620 Defeat at White Mountain
+c:ptem|1955 First church building in Indianapolis;1978 Mass deaths at Jonestown
+p:mrcn|144 Put out of the church in Rome
+p:ariu|318 Dispute with his bishop begins;325 Condemned at Nicaea
+p:joss|1830 Founds his church;1844 Killed by a mob in jail
+p:byou|1847 Becomes president of the church
+p:wmil|1844 Expected return does not come
+p:ctru|1879 First Watch Tower magazine
+p:jonj|1955 Joint meetings with Branham;1978 Mass deaths at Jonestown
+c:jamb|1814 British Baptists send their first missionary;1843 Calabar college opens;1849 Jamaica Baptist Union founded;2018 Karen Kirlew is its first woman president
+c:olda|1926 Court settlement separates it from the New Apostolic Church
+c:orde|1900 Agreement with the Anglican bishops;1911 Dwane ordained priest;1999 Renamed the Ethiopian Episcopal Church
+c:hchm|1976 Leaders divide into two streams
+c:rhem|1985 Hagin dedicates its hall in Randburg;2024 Ray McCauley dies
+c:nar|1996 Wagner holds a national symposium
+p:brai|1743 Begins his mission work;1746 Moves with his church to Cranbury;1747 Dies at 29
+p:hamm|1901 Enters the ministry;1936 Begins preaching on radio
+p:mcca|1979 Founds Rhema in South Africa;1985 New hall opens in Randburg;2024 Dies at 75
+w:w1|50 Council of Jerusalem;64 Nero persecutes the church in Rome
+w:w2|325 Council of Nicaea;367 Athanasius lists the New Testament books;381 Council of Constantinople;451 Council of Chalcedon
+w:w3|910 Cluny founded;1054 East and West part;1098 Cistercians founded;1415 Hus burned at Constance
+w:w4|1517 Luther's Ninety-five Theses;1525 First Anabaptist baptisms;1536 Calvin's Institutes;1618 Synod of Dort
+w:w5|1738 Wesley at Aldersgate;1739 Wesley preaches outdoors near Bristol;1801 Cane Ridge camp meeting
+w:w6|1787 Free African Society;1816 AME Church formed;1895 National Baptist Convention;1968 Martin Luther King Jr. killed
+w:w7|1835 Tuesday Meetings begin;1843 Wesleyan Methodists organise;1858 Boardman's The Higher Christian Life;1867 National camp meeting association
+w:w8|1902 Le Roux joins Dowie's movement;1903 Dowie sends Daniel Bryant;1908 AFM begins in Doornfontein;1996 AFM unites Black and white churches
+w:w9|1906 Azusa Street revival begins;1907 Its paper prints 40,000 copies;1914 Assemblies of God formed
+w:w10|1946 Branham's campaigns begin;1948 Latter Rain begins;1953 Assemblies of God withdraw support;1956 The revival peaks
+w:w11|1960 Dennis Bennett tells his parish;1962 Reaches Lutherans and Presbyterians;1967 Catholic renewal begins at Duquesne
+w:w12|1967 Hagin begins his radio broadcast;1979 Farah publishes an early critique;1988 McConnell's A Different Gospel
+c:anti|518 Patriarch Severus is deposed;1517 Damascus comes under Ottoman rule;1724 A large group enters communion with Rome;1860 Christians are massacred in Damascus
+c:jeru|451 Its bishop is made a patriarch;2005 Patriarch Irenaios is removed after a land sale
+c:syrc|1662 Andrew Akijan becomes patriarch;1782 The present line of patriarchs begins
+c:misc|1772 Kurien is made a bishop in secret;1862 A court confirms that it is independent
+c:gpin|1605 Begins on Ambon;1619 Its base moves to Batavia;1934 Minahasa becomes a church of its own;1935 Maluku becomes a church of its own
+c:basg|1828 Basel missionaries arrive;1843 Moravians from the West Indies join the work;1848 A seminary opens at Akropong;1917 The Basel missionaries have to leave
+c:leso|1833 French missionaries arrive;1898 A synod is opened;1964 The church becomes independent
+c:metg|1835 Joseph Dunwell lands at Cape Coast;1961 Becomes independent of the British church
+c:telu|1836 American Baptists begin work;1840 The first Telugu convert is baptised at Nellore
+c:cbne|1836 Missionaries reach Sadiya;1867 The first church in the Garo Hills;1872 The first church among the Nagas
+c:pcin|1841 Welsh missionaries reach the Khasi Hills
+c:aelc|1842 John Heyer begins the mission;1927 The church is formed
+c:goss|1845 Four missionaries reach Ranchi;1846 The first baptism
+c:ceyl|1845 The first bishop of Colombo;1950 A second diocese at Kurunegala
+c:pcng|1846 The first church at Calabar;1858 The Presbytery of Biafra is formed;1960 Takes its present name;1987 A general assembly is formed
+c:epgh|1847 German missionaries reach Peki;1922 The first synod of the Ewe Church
+c:nigb|1850 Thomas Bowen lands at Badagry;1914 The convention is formed;2002 Bowen University opens
+c:prpk|1855 Andrew Gordon begins work;1859 The Presbytery of Sialkot is formed;1904 The Sialkot Conventions begin;1993 Two Presbyterian bodies join
+c:meci|1856 William Butler arrives;1981 Becomes self-governing
+c:egyp|1957 Becomes self-governing;1958 Becomes fully independent
+c:nias|1865 Ludwig Denninger begins work;1936 The first synod
+c:ptai|1865 James Maxwell begins work;1970 The government makes it leave the World Council of Churches
+c:malg|1866 Norwegian missionaries arrive;1894 The convert Rainisoalambo starts a revival;1950 The churches unite
+c:elcn|1870 Finnish missionaries arrive;1954 The church becomes independent;1971 An open letter challenges South African rule
+c:cbco|1878 A British mission begins;1884 American Baptists take over;1946 The church is founded
+c:ieca|1880 Missionaries reach the highlands;1957 The mission work is united;1975 Independence, then civil war
+c:kang|1844 The first Anglican missionary arrives;1885 The first Africans are ordained;1970 Becomes its own province
+c:pccm|1886 The Basel Mission takes over from English Baptists;1957 Becomes self-governing
+c:qibo|1887 The mission begins;1984 Church and mission become separate
+c:shon|1891 Andrew Louw begins at Morgenster
+c:rczm|1898 The mission begins
+c:ssud|1899 A mission begins at Omdurman;1974 Becomes its own province;2017 Takes its present name
+c:psud|1902 The first church at Dolleib Hill;1962 The missionaries leave
+c:coci|1904 The Sudan United Mission begins;1966 Takes the name Church of Christ in Nigeria;2023 Closes over 70 churches because of violence
+c:iem|1909 Nicolás Zamora founds the church;1914 Zamora dies
+c:viet|1911 The mission begins at Da Nang;1963 The northern church is recognised;1975 The state takes church property
+c:lccn|1913 Danish missionaries arrive;1948 The first five Nigerian pastors are ordained;1956 Becomes independent
+c:agin|1916 The mission begins at Chennai;1995 The national council is formed
+c:apng|1918 A prayer group forms at Ijebu-Ode;1931 Joins the Apostolic Church;2011 Opens a temple with 100,000 seats
+c:telc|1919 Several missions join;1921 The first bishop;1956 The first Indian bishop
+c:gpdi|1921 Two missionary families arrive;1924 The government recognises the church
+c:aogn|1917 The roots of the church begin;1934 The council is formed
+c:akur|1926 Begins at Limuru;1934 Joseph Ng’ang’a is shot dead by British soldiers;1959 The church is registered
+c:kale|1927 The mission begins in the south
+c:cchi|1927 The first general assembly in Shanghai;1953 The Hong Kong council is reorganised
+c:sibm|1928 The Borneo Evangelical Mission begins;1959 The church is organised
+c:gmim|1934 The first synod
+c:cctt|1934 Founded as the Church in Siam;2004 Helps after the tsunami
+c:uccj|1941 Thirty-three churches are merged;1946 Many groups leave again
+c:sojc|1941 Murai Jun meets the True Jesus Church in Taiwan;1950 Builds a church in Tokyo
+c:brea|1942 Timothy Dzao starts it in Shanghai;1954 The base moves to Taipei;1990 Opens a seminary
+c:kosi|1938 Presbyterians accept shrine worship;1952 Forms its own general assembly
+c:gmit|1821 Steady mission work begins;1947 Becomes self-governing
+c:uccp|1901 The Evangelical Union is formed;1929 A first union of churches;1948 The present church is formed
+c:kiha|1953 The split
+c:hapd|1959 The split from Tonghap;1979 A further division;2024 Agrees to let women preach
+c:tong|1959 The split from Hapdong
+c:stec|1952 A group forms to defend the reform;1961 The church is formed
+c:wmsc|1964 Ahn Sahng-hong founds the Church of God;1985 Ahn dies and the group divides
+c:efgb|1966 A prayer conference in Addis Ababa;1967 The church is founded
+c:zamb|1945 A first union of missions;1965 The united church is formed
+c:ecwa|1893 The Sudan Interior Mission begins;1918 Opens a school at Igbaja;1954 Becomes an independent church;2011 Takes its present name
+c:eync|1985 Joins the World Council of Churches;2009 Its buildings in Maiduguri are destroyed
+c:fjkm|1968 Three churches unite;2002 A group of 300,000 leaves
+c:eccg|1902 Missions start to work together;1934 Takes its present name;1970 The state makes it the one Protestant body
+c:cnic|1929 Talks about union begin;1970 The churches unite
+c:pkis|1970 Four churches unite;2001 The first women are ordained as deacons
+c:tanz|1960 The Province of East Africa is formed;1970 Becomes its own province
+c:gbic|1946 A group leaves the Pentecostal Church;1967 Links up with the Church of God;1970 Registered under its present name
+c:born|1968 Peter Xu begins the network;1998 Xu is arrested;2000 Xu is set free
+c:fang|1970 Begins in Henan
+c:tang|2002 Eastern Lightning is said to have kidnapped 34 of its leaders;2004 More than 100 leaders are arrested
+c:ccpa|1957 Founded in Beijing
+c:elsh|1978 Velarde recovers from heart surgery;1984 The movement begins;1992 Moves onto television
+c:jilc|1978 Eddie Villanueva starts with 15 students
+c:actc|1977 Duncan-Williams meets Benson Idahosa;1979 The church begins
+c:sara|1978 Oak Han-heum begins the church;2013 Opens a large underground chapel
+c:myun|1980 The church begins;2004 Opens a hospital in Addis Ababa
+c:manm|1982 Jaerock Lee founds the church;2018 Lee is sent to prison;2023 Lee dies
+c:ncsg|1983 A small group begins;1990 Joseph Prince becomes senior pastor
+c:shin|1984 Lee Man-hee founds the group;2020 An outbreak of COVID-19 spreads among its members
+c:ccff|1982 Peter Tan-Chi begins home Bible studies;1984 The first worship service
+c:kojc|1979 Quiboloy is expelled from the United Pentecostal Church;1985 Quiboloy starts the group
+c:onnu|1985 Ha Yong-jo begins with 12 families
+c:fcbc|1986 Lawrence Khong starts the church;1988 Becomes a cell group church
+c:ligh|1987 Dag Heward-Mills founds the church
+c:scoa|1987 T. B. Joshua founds the church;2014 A guesthouse collapses and 116 people die;2021 Joshua dies
+c:chcs|1989 Kong Hee founds the church;2015 Six leaders are found guilty of breach of trust;2017 The sentences are reduced
+c:grii|1989 Stephen Tong founds the church
+c:mira|1991 Robert Kayanja founds the church;2004 The cathedral opens
+c:eali|1991 Zhao Weishan’s group begins;1995 China bans the group;2001 Its leaders get asylum in the United States
+c:beli|1993 The church is founded;2003 K. P. Yohannan is made a bishop
+c:shou|1993 Jin Tianming begins the church;2011 Members are held after they worship outdoors
+c:duna|1996 The church begins in Abuja;2018 The Glory Dome opens
+c:cthy|2005 Satish Kumar founds the church
+c:earl|2005 Begins as a Bible study in Wang Yi’s home;2018 Police close the church and arrest Wang Yi;2019 Wang Yi is sentenced to nine years
+c:ufic|2008 The first service in Harare;2022 Opens a large auditorium at Chitungwiza
+c:ecgj|2008 Begins in Mzuzu;2016 Draws over 95,000 people to FNB Stadium;2022 Changes its name
+c:mcgi|1977 Eli Soriano leaves to form a separate group;2004 Takes its present name
+c:ipbr|1859 Missionary Ashbel Green Simonton arrives;1863 The first church is organised in Rio;1888 Leaves the care of the American church
+c:ecbr|1824 The first German Lutherans arrive;1952 Joins the Lutheran World Federation
+c:ielb|1904 Founded in Rio Grande do Sul;1980 Becomes an independent church
+c:cbbr|1882 The first Baptist church opens in Salvador;1907 The convention is founded
+c:cbnb|1965 52 churches join together
+c:bpcr|1956 Manoel de Mello starts the church;1986 Mello steps down
+c:ipda|1962 David Miranda founds the church;1995 Has reached 30 other countries
+c:iigd|1978 Soares and Macedo part ways;1980 Soares founds the church
+c:impd|1998 Valdemiro Santiago founds the church
+c:rena|1986 Founded in São Paulo
+c:lago|1957 José Rego founds the church;1972 Márcio Valadão becomes senior pastor;1997 Diante do Trono is formed
+c:mexp|1872 American missionaries begin work;1885 The first presbytery is organised;1919 The church is formed
+c:lldm|1926 Aarón Joaquín says God called him in a vision
+c:aafc|1912 Francisco Llorente is baptised;1925 The assembly is formed;1930 It is incorporated in California
+c:elms|1977 Founded in Ilopango;1983 Separates from the Elim church in Guatemala;1997 Mario Vega becomes senior pastor
+c:mfra|1979 The church is founded;2001 Building of its large hall begins
+c:casa|1994 Cash and Sonia Luna found the church;2008 Building of a new hall begins
+c:mita|1940 Founded in Arecibo
+c:idmj|1972 Luis Eduardo Moreno begins the church
+c:mcib|1983 Begins with 12 people
+c:cpwi|1883 Becomes a self-governing province
+c:cgse|1852 Gilbert Cranmer learns of the Sabbath from Joseph Bates;1858 Cranmer’s group separates;1884 Its general conference is organised
+c:pawo|1914 The oldest part is founded;1917 Two groups merge under this name;1924 White leaders leave and form another church
+c:pcgd|1919 Formed in Chicago
+c:nmbc|1988 Formed at a meeting in Dallas
+c:bbfi|1950 100 pastors form the fellowship in Fort Worth
+c:abcu|1814 The Triennial Convention is formed;1845 Southern Baptists leave;1907 The northern churches reorganise
+c:conv|1852 Gustaf Palmquist comes from Sweden;1871 A Swedish Baptist seminary opens in Chicago;1879 The general conference is formed
+c:nalc|2010 The church is formed
+c:lcmc|2001 Begins with 31 congregations
+c:efca|1884 The Swedish mission is formed in Iowa;1912 The Norwegian and Danish churches unite;1950 The two bodies merge
+c:ecov|1878 The Mission Church is formed in Sweden;1885 The covenant is formed in Chicago
+c:disc|1958 Peaks at just under 2 million members;1968 Adopts a denominational structure
+c:indc|1968 Taken out of the Disciples’ yearbook
+c:lake|1959 John and Dodie Osteen found the church;1999 Joel Osteen becomes pastor
+c:lifc|1996 Begins with 40 people in a garage;2001 Merges with MetroChurch
+c:sadl|1980 Begins as a Bible study in a home;2023 Is no longer part of the Southern Baptists
+c:wcre|1975 The church begins
+c:hghl|2001 Chris Hodges begins with 34 people
+c:beth|1952 Robert Doherty founds the church;1996 Bill Johnson becomes pastor;2006 Leaves the Assemblies of God
+c:potd|1996 T. D. Jakes founds the church
+c:phcf|1970 Wayman Mitchell starts in Prescott;1983 Leaves the Foursquare Church;1990 About 100 churches split away
+c:finl|1527 The Reformation begins in the Swedish kingdom;1686 A church law sets the rules for schooling
+c:icel|1540 The Reformation is established;2012 Agnes Sigurðardóttir is the first woman bishop
+c:esto|1917 The first church congress meets;1944 70,000 Estonians have fled, with their bishop;2010 The churches at home and abroad unite
+c:latv|1922 Becomes an independent church;1989 Revived after Soviet rule
+c:ekdg|1922 A first church federation is formed;1948 The present church is organised;1969 The churches in East Germany leave
+c:pknn|1961 Talks about union begin;2004 Three churches merge
+c:epuf|2013 The Reformed and Lutheran churches unite
+c:pcir|1840 The General Assembly is formed
+c:coir|1536 The Irish Parliament makes Henry VIII head of the church;1871 Stops being the state church
+c:waln|1920 Separates from the Church of England
+c:polo|1924 Becomes self-governing
+c:albo|1908 Fan Noli is ordained in the United States;1922 Declares itself independent;1937 Constantinople recognises it
+c:mkdo|1959 Granted self-rule under the Serbian church;1967 Declares itself independent
+c:uocm|1990 Formed with self-rule under Moscow;2022 Declares its independence from Moscow
+c:rogc|1698 The act of union is signed;1700 A synod confirms it;2005 Raised to a major church under Rome
+c:slgc|1818 The diocese of Prešov is created;1968 Allowed to return to Rome during the Prague Spring
+c:czbr|1918 Lutherans and Calvinists unite;1950 Peaks at 402,000 members
+c:rere|2021 The census counts 495,380 members
+c:rope|1950 The state recognises the church
+c:ukrb|1918 The Ukrainian union is founded;1990 Becomes independent of the Russian union
+c:adit|1907 Italian immigrants in Chicago have a Pentecostal revival;1948 The church is founded
+c:gyps|1952 Clément Le Cossec begins the mission
+c:fahu|1979 Seven people begin the church;1989 The state recognises it
+c:emba|1994 Founded in Kyiv
+c:wols|1983 Ulf Ekman founds the church;2012 A worldwide association is formed
+c:kicc|1992 Begins with 200 adults and 100 children
+c:alph|1977 Charles Marnham starts it at Holy Trinity Brompton;1981 John Irvine gives it ten weeks
+c:newf|1980 Terry Virgo founds the network
+c:taiz|1940 Brother Roger founds the community;1962 The Church of Reconciliation opens
+c:foco|1943 Chiara Lubich begins the movement
+c:neoc|1964 Kiko Argüello and Carmen Hernández begin in Madrid
+c:libe|1944 Breaks away in the Liberation;2023 Merges into the Dutch Reformed Churches
+c:fiji|1835 Cargill and Cross begin work in Lakeba;1964 Becomes an independent church
+c:fwct|1924 Queen Sālote reunites it with the Free Church
+c:fcot|1885 King George Tupou I sets up the church;1924 Most members reunite with the Wesleyans
+c:ctng|1929 The church is established
+c:samo|1830 The first missionaries arrive;1839 Samoans leave as missionaries themselves
+c:cook|1821 The London Missionary Society begins work;1968 Becomes self-governing
+c:tuva|1865 The missionary A. W. Murray arrives;1969 Becomes independent
+c:kiri|1857 Hiram Bingham begins work;1870 The London Missionary Society arrives;2014 Takes its present name
+c:maoh|1797 The first missionaries arrive;1815 Most people become Christian;1863 French Protestants take over the mission
+c:elpn|1886 German missionaries begin work;1956 The local church is formed;1975 Takes its present name
+c:ucpn|1968 Three missions unite;1996 The Solomon Islands church separates
+c:ucsi|1902 Methodist missionaries arrive;1996 Separates from Papua New Guinea
+c:ssec|1886 Florence Young starts a mission to workers in Queensland;1904 The mission follows them home to the islands
+c:mela|1849 Bishop Selwyn begins the mission;1918 The school on Norfolk Island closes
+c:vanu|1841 Two island teachers are placed on Futuna;1948 Becomes self-governing
+c:pcnz|1901 The northern and southern churches unite
+c:acau|1847 Australia is divided into four dioceses;1981 Takes its present name
+c:plsh|1997 Begins as a youth conference in Adelaide;2004 The church starts in Melbourne
+c:mars|1857 American missionaries begin work;1946 The churches are revived after the war
+c:ccig|2008 Begins as a student fellowship at Covenant University;2012 The church is founded;2014 Takes its present name
+c:fuli|2000 Ntia I. Ntia founds the church
+c:wlbc|1987 Begins in a warehouse
+c:pere|1987 Charles Agyinasare founds it in Tamale;1994 Moves its base to Accra;2011 Opens the 14,000-seat Perez Dome
+c:doxa|1996 Alan Platt founds the church;2023 Jean Symons takes over the leadership
+c:crcb|1994 At and Nyretta Boshoff found the church;2006 Starts in Pretoria;2014 Opens its Pretoria building;2019 Opens a 6,000-seat hall in Johannesburg
+c:gbcs|1982 Rhema starts a church in Soweto;1983 Mosa Sono takes over;1984 Takes its present name;2001 Moves into its own building in Pimville
+c:strj|2013 The church is founded;2020 The daily online prayers begin
+c:lcho|1994 Muoka says a vision told him to leave his church;2002 The church is founded
+p:guti|1960 ZAOGA begins under a gum tree in Bindura;2023 Dies at 100
+p:kumu|1964 Is born again;1973 Starts a Bible study with 15 students;1975 Is put out of the Apostolic Faith Church;1982 Deeper Life Bible Church begins
+p:buch|1980 Starts Shalom Ministries;1998 Writes Faith Like Potatoes;2006 The book becomes a film
+p:agyi|1980 Comes to faith in the Church of Pentecost;1983 Enters full-time ministry;1987 Founds Word Miracle Church
+p:sono|1982 Helps to start the church in Soweto;1983 Takes over as its leader
+p:otab|1984 Starts ICGC in Accra
+p:laiw|1982 Is called to ministry while working in a bank;1986 Becomes senior pastor in Mombasa
+p:oyak|1987 Sets up Christ Embassy in Lagos
+p:orit|1972 Is born again at a crusade in Sapele;1987 Starts Word of Life Bible Church;2010 Elected president of the Christian Association of Nigeria
+p:tbjo|2006 Emmanuel TV begins;2021 Dies at 57
+p:hewa|1988 Starts Lighthouse Chapel
+p:jake|1996 Founds The Potter’s House
+p:bakr|1974 Becomes a Christian;1989 Founds the Latter Rain Assembly
+p:ashi|1992 Founds KICC
+p:adef|1994 Starts House on the Rock in his mother’s living room;2013 The Rock Cathedral opens
+p:adel|1986 Becomes a Christian and leaves to study in Minsk;1994 Founds the church in Kyiv
+p:bosh|1994 Starts CRC in Bloemfontein;2019 CRC Johannesburg opens
+p:enen|1996 Founds Dunamis;2018 The Glory Dome opens
+p:ibiy|1995 Enrols in Oyedepo’s Bible school;1997 Starts Salvation Ministries
+p:sule|2004 Starts Omega Fire Ministries
+p:osay|2002 Says he received his calling as an apostle;2006 Founds the Remnant Christian Network
+p:maka|2002 Finishes at the AFM’s Bible school;2008 Leaves the AFM and starts his own meetings
+p:selm|2011 Founds Eternity Network International
+p:emir|2008 Leads a student fellowship at Covenant University;2012 Opens his church in Lagos
+p:ezej|2009 Begins to minister at Abia State University;2013 Founds Streams of Joy;2020 The online prayers begin
+p:lube|2005 Returns to his faith at university;2014 Founds Phaneroo
+p:orok|2006 Meets God at a crusade in his village;2019 Ordained at the Remnant Christian Network
+p:mola|2020 Starts Mmuso Church during the COVID-19 lockdown
+c:jcck|1986 Wilfred Lai becomes senior pastor
+c:hotr|1994 Begins in a living room in Lagos;2013 The Rock Cathedral opens
+c:salm|1997 Begins with 34 people;2011 Starts 14 branches in Port Harcourt
+c:rcnm|2002 Osayi says he received his calling;2006 The network is founded
+c:koin|2011 The network is founded
+c:mmus|2020 Begins in a parking lot during lockdown
+p:akpa|1987 Begins the Christian Teaching Centre in Zaria
+p:watk|1970 Starts a storefront church;1988 Founds Higher Ground Always Abounding Assemblies

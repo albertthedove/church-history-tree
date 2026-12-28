@@ -1,0 +1,71 @@
+early|Early Christianity
+east|Church of the East
+orie|Oriental Orthodox Churches
+orth|Eastern Orthodox Church
+cath|Catholic Church
+wald|Waldensians
+russ|Russian Orthodox Church
+unit|Unity of the Brethren
+luth|Lutheranism
+refo|Reformed Christianity
+anab|Anabaptism
+angl|Anglicanism
+menn|Mennonites
+chal|Chaldean Catholic Church
+pres|Presbyterianism
+brest|Ukrainian Greek Catholic Church
+bapt|Baptists
+quak|Quakers
+ngk|Dutch Reformed Church in South Africa (NGK)
+oldb|Old Believers
+piet|Pietism
+amis|Amish
+oldc|Old Catholic Church
+mora|Moravian Church
+gena|Genadendal
+meth|Methodism
+epis|Episcopal Church (United States)
+msa|Methodist Church of Southern Africa
+ame|African Methodist Episcopal Church
+bsa|Baptist Union of Southern Africa
+rest|Restoration Movement
+sbc|Southern Baptist Convention
+adve|Seventh-day Adventist Church
+salv|Salvation Army
+holi|Holiness movement
+cpsa|Anglican Church of Southern Africa
+drmc|Uniting Reformed Church in Southern Africa
+tile|Nehemiah Tile
+ethi|Ethiopian movement
+nbc|National Baptist Convention, USA, Inc.
+dowi|Christ Community Church (Zion, Illinois)
+cogic|Church of God in Christ
+zion|Zionist churches
+pent|Pentecostalism
+naza|Church of the Nazarene
+afm|Apostolic Faith Mission of South Africa
+agsa|Assemblies of God in South Africa
+fgc|Full Gospel Church of God in Southern Africa
+shem|Nazareth Baptist Church
+ag|Assemblies of God
+onen|Oneness Pentecostalism
+alad|Aladura
+zafm|Zion Apostolic Faith Mission Church
+kimb|Kimbanguism
+zcc|Zion Christian Church
+four|Foursquare Church
+mara|Apostles of Johane Maranke
+heal|Healing revival
+steg|St. Engenas Zion Christian Church
+rccg|Redeemed Christian Church of God
+ppc|Pentecostal Protestant Church
+ethio|Ethiopian Orthodox Tewahedo Church
+char|Charismatic movement
+wof|Word of Faith
+ccr|Catholic charismatic renewal
+anci|Ancient Church of the East
+rhem|Rhema Bible Church
+vine|Association of Vineyard Churches
+grac|Hyper-Grace theology
+acna|Anglican Church in North America
+phan|Phaneroo Ministries International

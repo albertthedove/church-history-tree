@@ -1,0 +1,763 @@
+c:gnos|Gnostic teachers said the material world was a mistake and that hidden knowledge saves. Bishops such as Irenaeus answered that God made the world good and that the apostles taught in public.
+c:marci|Marcion taught that the God of the Old Testament was not the Father of Jesus. The church in Rome rejected this and returned his large gift of money in 144.
+c:monta|Montanus and two women prophets claimed new revelation from the Holy Spirit and called for a stricter life. Bishops objected to their ecstatic prophecy. Supporters said the church had grown lax.
+c:novat|After the Decian persecution, Pope Cornelius let Christians who had denied the faith return after penance. Novatian said the church had no power to forgive them and became a rival bishop.
+c:dona|Some clergy had handed over Scriptures during persecution. The Donatists said that sacraments from such men did not count. Their opponents, later led by Augustine, said the sacraments depend on Christ and not on the minister.
+c:arian|Arius taught that the Son was made by the Father and was not eternal. Alexander and Athanasius answered that only one who is fully God can save. Nicaea sided with them.
+c:east|Distance and politics came first. Christians in Persia were suspected of loyalty to Rome, so their church declared itself independent. It later refused to condemn Nestorius, which made the gap one of doctrine too.
+c:cypr|Antioch claimed the right to appoint Cyprus’ bishops. The Cypriots appealed to the Council of Ephesus, which upheld their right to choose their own.
+c:orie|Chalcedon said Christ is one person in two natures. The Oriental churches heard this as dividing him, and held to Cyril’s wording of one united nature. Imperial pressure hardened the break. Many on both sides now say the dispute was largely about words.
+c:copt|The Council of Chalcedon deposed Alexandria’s patriarch, Dioscorus. Most Egyptians stayed loyal to him, and emperors’ efforts to impose their own patriarch deepened the break.
+c:geor|King Vakhtang wanted a church that ran its own affairs. Antioch agreed that Georgia could have its own Catholicos.
+c:arme*|Armenia was at war with Persia and had no part in Chalcedon. Its bishops later judged that the council leaned towards Nestorius and rejected it at Dvin.
+c:syri|Emperor Justin I enforced Chalcedon and drove out Severus of Antioch in 518. His followers kept their own bishops, and Jacob Baradaeus later ordained many more in secret.
+c:bene|Benedict left Rome, unhappy with the life he saw there. He wrote a balanced rule of prayer, work and reading for monks who live together.
+c:paul|Paulicians rejected images, the cross as an object and the church hierarchy. Byzantine writers accused them of believing in two gods. How far that is true is debated, since most of what we know comes from their enemies.
+c:maro|A community around the monastery of Saint Maron chose its own patriarch while the Arab conquests cut it off from Byzantium. Whether it once held that Christ had only one will is disputed. Maronites say that they were always in communion with Rome.
+c:clun|Local lords controlled many monasteries. Cluny’s founder gave up all rights over it and placed it under the pope, so the monks could keep Benedict’s Rule more faithfully.
+c:bulg*|Tsar Boris wanted a church that was not run from Constantinople, and bargained with both Rome and Constantinople. Bulgaria’s victories under Simeon led to recognition of its own patriarch.
+c:bogo|The priest Bogomil spoke against wealthy clergy and lords. His followers taught that the visible world was the devil’s work. Paulicians settled in the Balkans are thought to have influenced them.
+c:orth|The two sides disagreed over the pope’s authority, the words “and the Son” added to the creed, and customs such as unleavened bread. In 1054 envoys of Rome and the patriarch excommunicated each other. The East says Rome added claims of power. Rome says the East refused Peter’s successor.
+c:cath|The two sides disagreed over the pope’s authority, the words “and the Son” added to the creed, and customs such as unleavened bread. In 1054 envoys of Rome and the patriarch excommunicated each other. The sack of Constantinople by crusaders in 1204 made healing much harder.
+c:cist|Robert of Molesme and his companions felt that Benedictine houses had grown rich and comfortable. They went to Cîteaux to keep the Rule simply, with manual work and plain churches.
+c:cathar|Cathars believed in a good God of spirit and an evil maker of matter. Many admired their simple preachers beside wealthy clergy. Links with the Bogomils are widely accepted, though some historians doubt that they were one organised church.
+c:wald|Waldo wanted lay people to preach and to hear Scripture in their own language. Church leaders forbade him to preach without permission. He answered that he had to obey God, and was excommunicated.
+c:begu|Many women wanted a life of prayer and service but could not, or did not wish to, enter a convent. They lived together and supported themselves by their work.
+c:fran|Francis heard the Gospel command to go out with nothing and took it literally. He sent brothers to preach in the growing towns, and the pope gave his approval.
+c:domi|Dominic saw that the Cathars would not listen to well-dressed, poorly taught clergy. He gathered preachers who were trained to teach and who lived in poverty.
+c:serb|Sava wanted a church free from the Greek archbishop of Ohrid. The patriarch, in exile at Nicaea, agreed to consecrate him as the first archbishop.
+c:breco|Geert Groote called people to a sincere inner life after a sharp conversion of his own. His followers shared their goods without taking monastic vows.
+c:loll|Wycliffe taught that Scripture stands above the pope and that the bread remains bread. He also attacked church wealth. The English church and crown treated his followers as heretics.
+c:huss|Hus preached against indulgences and corrupt clergy. He went to Constance under a promise of safe conduct and was burned there. Bohemia saw it as a betrayal, and crusades against the Hussites followed.
+c:russ*|The Greek church had accepted union with Rome at the Council of Florence to gain help against the Turks. Moscow rejected the union and its bishop Isidore, and elected Jonah without asking Constantinople.
+c:unit*|They felt that the main Hussite party had compromised by war and politics. Inspired by Petr Chelčický, they wanted a peaceful church that lived by the Sermon on the Mount.
+c:luth|Luther protested against the sale of indulgences and then taught that people are made right with God by faith alone. Rome demanded that he take it back and excommunicated him in 1521. He said his conscience was captive to the Word of God.
+c:refo|Zwingli wanted worship to hold only what Scripture teaches. He agreed with Luther on faith, but at Marburg in 1529 they could not agree whether Christ is bodily present in the Lord’s Supper.
+c:anab|Zwingli’s younger followers found no infant baptism in the New Testament and wanted a church of committed believers. Zurich’s council ruled against them, so they baptised one another.
+c:swed*|King Gustav Vasa needed money and wanted control of a wealthy church. Preachers such as Olaus Petri had brought Lutheran ideas from Wittenberg. The parliament at Västerås in 1527 cut the tie with Rome.
+c:hutt|Fleeing Anabaptists pooled their goods to survive in Moravia. They came to see it as the pattern of the church in Acts and made it a rule under Jacob Hutter.
+c:capu|Matteo da Bascio felt that the Franciscans had drifted from the way Francis lived. He wanted to go back to poverty, solitude and preaching.
+c:angl|Henry VIII wanted his marriage to Catherine of Aragon annulled, and the pope would not agree. Parliament then made the king head of the church. Reformers such as Cranmer also wanted change in doctrine, which came under Edward VI.
+c:denm|Christian III had met Luther’s teaching as a young man. After winning a civil war he removed the Catholic bishops, took church lands and brought in a Lutheran order.
+c:norw|Norway was ruled from Denmark. Christian III imposed the Lutheran church order there, and Archbishop Olav Engelbrektsson fled. Change came from the crown more than from the people.
+c:menn|After the violent Anabaptist kingdom at Münster fell, Menno gathered those who were left. He taught them peace, believers’ baptism and a disciplined life.
+c:jesu|Ignatius was changed by reading about Christ and the saints while recovering from a war wound. He and his friends offered themselves to the pope for any mission.
+c:chal|The post of patriarch had been passing from uncle to nephew. Bishops who opposed this chose Sulaqa and sent him to Rome to be confirmed.
+c:hugu|French readers of Calvin formed secret congregations with elders and synods. The crown and Catholic nobles saw them as a threat, and decades of war followed.
+c:pres|Scottish nobles and preachers opposed French and Catholic control. Knox had seen Calvin’s Geneva and brought home its teaching and its rule by elders.
+c:puri|They felt that the Elizabethan settlement had stopped halfway and kept vestments, set ceremonies and bishops that Scripture does not require.
+c:soci|Peter of Goniądz and others denied the Trinity and infant baptism, and argued from Scripture alone. The other Polish Reformed churches would not stay with them.
+c:hung*|Hungarian students came home from Wittenberg and then turned towards Swiss teaching, above all on the Lord’s Supper. Péter Méliusz Juhász led the synod at Debrecen.
+c:drcn*|Calvinist preaching spread as the Dutch rose against Catholic Spain. Refugees organised the church at Emden, outside Spanish control.
+c:sepa|Browne argued that a true church is made of willing believers and should not wait for the state to reform it. The law punished people who stayed away from the parish church.
+c:brest*|The bishops hoped for protection and equal standing in a Catholic state, and wanted freedom from Constantinople. Opponents, including many Cossacks and lay brotherhoods, saw it as a betrayal of the Orthodox faith.
+c:syrm|Portuguese church leaders suspected the Saint Thomas Christians of Nestorian error and wanted them under Rome. Many resented it, and in 1653 a large part swore to resist the Jesuits.
+c:bapt|Smyth came to believe that baptism belongs to believers only, so his baptism as an infant did not count. Whether this came from his own study or from Dutch Mennonites is debated.
+c:remo|They taught that God’s grace can be resisted and that Christ died for everyone. The Synod of Dort condemned these views, and their ministers were banished.
+c:cong|They wanted each congregation to govern itself, without bishops above it. In England that brought prosecution, so some went to Holland and then to America.
+c:rca|Dutch traders and settlers wanted worship in their own language and faith. Jonas Michaelius came to serve them in 1628.
+c:amb|Roger Williams was banished from Massachusetts for saying that the state has no right to rule conscience. In Providence he and others adopted believers’ baptism.
+c:ruth|Local clergy wanted relief from Protestant lords and the same rights as Catholic priests. They accepted the pope and kept their Eastern worship and married clergy.
+c:quak|Fox was disappointed by the clergy of his day. He became sure that Christ himself teaches people by an inner light, so no priest or set ceremony was needed.
+c:ngk*|It began as part of the Dutch church, for the Dutch East India Company’s settlement. There was no quarrel at the start. It became separate as rule of the Cape passed to Britain.
+c:oldb|Patriarch Nikon changed the texts and gestures of worship to match Greek practice, such as crossing with three fingers and not two. The Old Believers said that this damaged the true faith. The state enforced the changes harshly.
+c:piet*|After the Thirty Years’ War many felt that Lutheran church life was correct but cold. Spener asked for Bible groups, a changed life and practical love.
+c:amis|Ammann wanted members who were banned from the church to be shunned socially too, and communion twice a year. Hans Reist and others thought this too harsh. Ammann later apologised for acting rashly, but the split stayed.
+c:anto|Kongo was torn by civil war. Kimpa Vita said that Saint Anthony had possessed her, taught that Jesus was Kongolese and called for peace. Capuchin missionaries and the king had her tried.
+c:schw|Eight people led by Alexander Mack wanted to obey the New Testament fully, including baptism as believers. The state church did not allow it.
+c:oldc|Rome had suspended Utrecht’s archbishop on suspicion of Jansenist views, and Utrecht defended its right to choose its own bishops. In 1870 others joined because they could not accept that the pope is infallible.
+c:melk|Cyril VI favoured Rome and was elected patriarch in Damascus. Constantinople feared losing control, declared the election invalid and named a rival.
+c:mora|Refugees from Moravia, heirs of the old Bohemian Brethren, quarrelled at Herrnhut. Zinzendorf drew them into an agreement, and a deeply felt communion service on 13 August 1727 united them.
+c:fwb|Paul Palmer in the South and Benjamin Randall in the North taught that Christ died for all and that people may freely respond. Calvinist Baptists disagreed.
+c:sece|The dispute was over patronage, which let landowners choose the minister. Erskine said that this right belonged to the congregation.
+c:gena|Georg Schmidt was sent from Herrnhut to teach the Khoi, whom settlers had neglected. Dutch clergy objected when he baptised converts, and he had to leave.
+c:meth|Wesley wanted to renew the Church of England and not to leave it. Many pulpits were closed to him, so he preached outdoors and organised societies. The need for clergy in America led him to ordain ministers in 1784, which bishops did not accept.
+c:armc|Abraham Ardzivian had become Catholic and was elected patriarch by Armenians who favoured Rome. The Armenian Apostolic Church did not accept him.
+c:shak|The Wardleys and Ann Lee worshipped with trembling and expected Christ’s return. Lee taught that celibacy was the way to holiness.
+c:molo|They rejected icons, fasts and priests, and held that the Bible is spiritual milk. They drank milk on fast days, which may be how they got their name.
+c:silv|Enslaved people in South Carolina heard Baptist preachers and gathered their own congregation, with David George among its first leaders.
+c:unir|Lindsey left the Church of England because he could no longer pray to the Trinity in good conscience.
+c:bic|They were moved by revival preaching about a personal new birth and wanted it together with Mennonite plain living. They baptised by dipping three times.
+c:jamb*|Liele had been freed and left America with the British after the war. He preached to enslaved people in Kingston and formed a church there.
+c:meus*|After the War of Independence many Anglican clergy had left, and few could give communion. Wesley sent Thomas Coke to set up a church with its own ministers.
+c:newc|Readers of Swedenborg believed that the Second Coming had taken place in a spiritual sense and that he had been shown the true meaning of Scripture.
+c:epis|After independence, clergy could no longer swear loyalty to the British king. American Anglicans needed their own bishops and prayer book.
+c:pcus|Growing Presbyterian churches needed one national body for the new country.
+c:haug|Hauge had a deep spiritual experience while ploughing. He preached although the law kept lay people from holding meetings, and was jailed for it.
+c:cump|Frontier revivals needed many preachers quickly. The Cumberland presbytery ordained men without full training who also questioned strict predestination. The synod objected.
+c:prim|Hugh Bourne and William Clowes held open-air camp meetings. Wesleyan leaders feared disorder and expelled them. They had not planned to start a church.
+c:wels|The Welsh revival shared Methodist zeal but followed Whitefield’s Calvinist views. For years they stayed in the Church of England, until they needed their own ordained ministers for the sacraments.
+c:burm|The Judsons set out as Congregationalists, became convinced of believers’ baptism on the voyage, and went on to Burma with Baptist support.
+c:msa*|British soldiers and settlers asked for Methodist ministers. Barnabas Shaw then began a mission in Namaqualand.
+c:ame|White officials pulled Black worshippers from their knees during prayer at St George’s Church in Philadelphia. Allen and Jones led them out. Later the courts confirmed the right of Allen’s church to its own property.
+c:prus|Frederick William III was Reformed and his wife was Lutheran, and they could not take communion together. He joined the churches for the 300th anniversary of the Reformation.
+c:bsa*|Baptists among the 1820 British settlers met for worship without a minister at first and then formed their own churches.
+c:amez|Black members of John Street Church in New York were kept apart and could not be fully ordained. They formed their own chapel and later their own church.
+c:plym|They were troubled that Christians were divided by denominations and that only clergy could lead communion. They met as believers only, to break bread.
+c:prib|They saw mission societies, seminaries and Sunday schools as human inventions. They also held that God alone brings the elect to faith.
+c:hick*|Elias Hicks put the inner light above Scripture and creeds. Orthodox Friends, who were closer to evangelicals, said that he denied Christ’s saving death. Tension between country and city Quakers added to it.
+c:lds|Joseph Smith said that God told him all existing churches were wrong and that he had translated new scripture from golden plates. Other churches rejected these claims.
+c:oldl|The king imposed one prayer book on Lutherans and Reformed. The Old Lutherans said this gave up Luther’s teaching on the Lord’s Supper. Some of their pastors were jailed.
+c:rest|Stone and the Campbells wanted to end divisions by dropping creeds and names and following only the New Testament. Presbyterian bodies disapproved of their teaching and their open communion.
+c:oxfo|The government planned to cut Irish bishoprics. Keble called it national apostasy. The group argued that the church’s authority comes from the apostles and not from the state.
+c:mill|William Miller worked out from the book of Daniel that Christ would come about 1843 to 1844. Most churches rejected setting a date.
+c:gerb*|Oncken became convinced of believers’ baptism from reading the Bible. An American, Barnas Sears, baptised him in the Elbe. The Lutheran state church and the police opposed him.
+c:capo|People around Irving believed that prophecy and tongues had returned and that God was restoring twelve apostles before Christ’s return. Irving had been put out of his Presbyterian church.
+c:wesc|Orange Scott and others held that slavery was sin. Bishops of the Methodist Episcopal Church tried to silence the debate. They also wanted a church without powerful bishops.
+c:frsc|Landowners could force a minister on a congregation, and the courts backed them. Thomas Chalmers and others gave up their homes and salaries so that the church could govern itself.
+c:laes|Laestadius was renewed after meeting a Sámi woman, Milla Clementsdotter. He preached repentance and fought the drinking that was ruining communities.
+c:sbc|Mission boards would not appoint slaveholders as missionaries. Southern Baptists defended slavery and left. The convention later said plainly that slavery played a role in its founding.
+c:mesw|Bishop James Andrew had come to own slaves. The 1844 conference told him to stop serving as bishop until he gave them up. Southern delegates refused to accept this.
+c:lcms|Saxon immigrants led by C. F. W. Walther had left Germany because of rationalism and the forced union with the Reformed. They wanted to hold the full Lutheran confessions.
+c:excl*|Darby said the Bethesda assembly in Bristol had received people linked to false teaching by B. W. Newton. George Müller’s side said each assembly could judge for itself. Darby’s followers cut off all who stayed with Bethesda.
+c:gree*|Greece had won freedom from the Ottomans, but the patriarch still lived under the sultan. The new state wanted a church free of that influence. Constantinople accepted it only in 1850.
+c:wisc*|German immigrants in Wisconsin needed pastors. The synod began with a mild outlook and then became strictly Lutheran under Johannes Bading and Adolf Hoenecke.
+c:taip*|Hong read a Christian tract after failing his exams and decided from an old vision that he was Jesus’ younger brother. An American Baptist, Issachar Roberts, taught him but declined to baptise him.
+c:nghk|The Voortrekkers had left British rule. The Cape church had not blessed the Great Trek, and the Transvaal wanted a church free of a synod under the British.
+c:crc|They felt that the Reformed Church in America had grown lax. Their complaints included the singing of hymns, open communion and neglect of preaching from the catechism.
+c:nzan|Settlers and Māori were far from England and the state had no church there. Bishop Selwyn drew up a constitution so that clergy and lay people could govern the church together.
+c:gksa|Paul Kruger and others left the Hervormde Kerk mainly because its evangelical hymns had in effect become compulsory. They held that only psalms and Scripture should be sung.
+c:free|Roberts protested against renting pews, which shut out the poor, and against silence on slavery. His conference expelled him. Founders said that they were keeping true Methodism.
+c:mbre|The group in Molotschna was touched by the Pietist preacher Eduard Wüst. They wanted communion with converted people only, and later baptism by immersion.
+c:coch|After Joseph Smith was killed, members disagreed over who should lead. This group held that leadership should pass to his son, and it rejected plural marriage.
+c:bata|German missionaries of the Rhenish Mission met in Sipirok to begin work among the Batak. Nommensen won trust by living in their villages and using their language.
+c:japo|Nicholas came as chaplain to the Russian consulate. He learned Japanese, and one of his first converts, Takuma Sawabe, had come to him in anger.
+c:adve|Christ did not return in 1844. This group concluded that the date marked the start of a judgement in heaven. They also took up the seventh-day Sabbath and trusted the visions of Ellen White.
+c:newa|The apostles were dying and the English leaders would not appoint new ones. In Hamburg the prophet Heinrich Geyer called new apostles, and the congregation followed.
+c:salv|The Booths found that chapels did not welcome the poorest people of East London, so they set up their own mission. The army style came later and made it well known.
+c:holi|Phoebe Palmer and others felt that Methodists were losing Wesley’s teaching that a Christian can be made holy in this life. Camp meetings spread the message. Some later left when Methodist leaders resisted them.
+c:rusb*|Nikita Voronin came from the Molokans and wanted baptism as a believer. Martin Kalweit, a German Baptist, baptised him in Tiflis.
+c:ring|Te Kooti was sent to the Chatham Islands without trial. He studied the Bible there, had visions, and led his people home with a faith that likened Māori to Israel in exile.
+c:cpsa*|Bishop Robert Gray and Bishop John Colenso clashed over Colenso’s views on the Bible. English courts ruled that the bishops had no legal power there, so the church drew up its own constitution. Some parishes refused to join.
+c:cme|After emancipation, Black members wanted their own church. The white Methodist Episcopal Church, South, agreed to it. Critics at the time said that it was too close to its former masters.
+c:jw|Russell was drawn to Adventist teaching on the end times and rejected hell and the Trinity. After his death Rutherford reshaped the movement, and some Bible Students left.
+c:naga*|Edward and Mary Clark, American Baptists in Assam, were invited by the Ao Naga. An Assamese evangelist, Godhula, had gone first.
+c:rece|Bishop Cummins was criticised for sharing communion with other Protestants. He believed that Anglo-Catholic ritual was hiding the gospel.
+c:kesw*|Speakers from the American Higher Life movement stirred British Christians at Oxford and Brighton. Canon Harford-Battersby then held a convention in his own parish.
+c:tson*|Swiss missionaries Paul Berthoud and Ernest Creux came from the Paris mission in Lesotho to people whom no one else was serving.
+c:csci*|Eddy recovered from a fall in 1866 while reading the Gospels. She concluded that sickness is not finally real and can be healed by prayer. Existing churches did not accept this.
+c:drmc|In 1857 the Dutch Reformed synod let congregations worship apart because of “the weakness of some” white members. That became a separate church in 1881. Its critics call this a root of church apartheid.
+c:coga|Warner believed that denominations themselves were the sin that divided Christians. He wanted holiness and unity without membership rolls.
+c:tile*|The Methodists criticised Tile for his part in Thembu politics. He wanted a church under African leadership that served his own nation.
+c:roma|Romania had gained independence and wanted a church to match. Constantinople objected at first and recognised it in 1885.
+c:cogc|R. G. Spurling felt that the local Baptists’ creeds and rules had pushed aside the law of love. He invited people to take the New Testament as their only rule.
+c:cma|Simpson had been healed and wanted to reach immigrants and other nations. His wealthy New York church was not willing, so he resigned.
+c:mart|Abraham Malpan wanted worship in Malayalam and an end to prayers to the saints. The Syriac patriarch’s party resisted. In 1889 the court gave the property to that side.
+c:pcea|Scottish missionaries came at the invitation of directors of the Imperial British East Africa Company. The work moved from Kibwezi to Kikuyu for health and better results.
+c:ethi|White ministers met separately, and Black ministers were passed over for leadership. Mokone listed his complaints in 1892 and left. The name came from Psalm 68, “Ethiopia shall stretch out her hands unto God.”
+c:gkn|Kuyper wanted a church bound by the Reformed confessions and free from state control. In Amsterdam the dispute came to a head over members who did not hold orthodox belief.
+c:nbc|Black Baptists wanted their own missions and publishing. White Baptist publishers had withdrawn an offer to use Black writers after Southern Baptist objections.
+c:aic|Scott had served in the Congo and lost his brother there. He wanted a line of mission stations from the coast to Lake Chad.
+c:dowi|Dowie believed that Christ still heals and that doctors and medicine were not needed. He wanted a city run by God’s law. He broke with other healing evangelists who would not join him.
+c:cogic|Baptists in Mississippi expelled Mason and Jones for preaching entire sanctification. In 1907 they parted from each other, since Mason accepted tongues as the sign of Spirit baptism and Jones did not.
+c:pcsa|Scattered Presbyterian congregations and missions wanted one general assembly. Some Scottish mission leaders stayed out because they feared that settlers would dominate.
+c:pncc|Polish parishioners wanted Polish priests and a say over the property they had paid for. The bishops, mostly Irish and German, refused. Francis Hodur was excommunicated.
+c:iphc|Holiness people left Methodism as it turned against the second blessing. In 1907 Cashwell’s preaching persuaded most of them that tongues are the sign of Spirit baptism.
+c:orde*|Dwane doubted that the AME Church had true bishops in line from the apostles. He asked the Anglicans to receive his followers as an order.
+c:muky|Uchimura had been hurt by missionaries’ rivalries and disliked depending on foreign money. He held that faith needs no institution.
+c:zion*|Le Roux was convinced by Dowie’s magazine that prayer heals and that baptism should be by immersion. The Dutch Reformed Church would not accept this. Black members later formed their own churches as white leaders turned to the AFM.
+c:agli|Spanish friars held the parishes and Filipino priests were passed over. Isabelo de los Reyes proclaimed a national church with Gregorio Aglipay at its head. Rome treated it as schism.
+c:frik*|Three young American Friends came with the idea of an industrial mission that taught trades as well as faith.
+c:pent|Holiness people were seeking a fuller baptism with the Spirit. Parham’s students concluded from Acts that tongues were the sign. Many Holiness leaders rejected this, so new churches formed.
+c:chco|They would not accept missionary societies or instruments in worship, because the New Testament does not mention them. The larger group saw these as matters of freedom. Differences after the Civil War also played a part.
+c:mari|Kozłowska’s visions called priests to a stricter life and daily adoration. Bishops were alarmed at her influence, and in 1906 Rome judged the visions false and excommunicated her.
+c:apfp|Crawford objected to Seymour’s marriage in 1908, as she believed the time was too short. She held strongly to entire sanctification. Clara Lum took the mailing list to Portland, which hurt Azusa Street.
+c:pckr*|Four missions, American, Canadian and Australian, joined their work. The first seven Korean ministers were ordained in the same year.
+c:naza|Bresee wanted to work among the poor of Los Angeles, and Methodist leaders would not appoint him to it. Similar Holiness groups in the East and South then joined his.
+c:afm*|Lake had heard Dowie’s and Parham’s message and felt called to Africa. Le Roux’s Zionist congregations gave the mission a ready start. Black Zionists soon left over white control.
+c:apfb*|William Hutchinson was baptised in the Spirit in 1908 at Sunderland’s meetings and built his own hall in Bournemouth. Other leaders wanted to stay within the older churches.
+c:agsa*|Independent Pentecostal missionaries, among them Charles Chawner and Henry Turney, worked apart from the AFM. They later linked themselves to the American Assemblies of God.
+c:chil|Hoover’s church spoke in tongues, laughed and wept. The Methodist conference called this irrational and against Methodism. Most of the congregation left with him in 1910.
+c:fgc*|George Bowie was sent by Bethel Pentecostal Assembly in New Jersey. His mission grew separately from the AFM, with its own leaders.
+c:shem*|Shembe said that a voice called him from his old life. William Leshega, a Baptist, baptised him. They later differed over practice, such as taking off shoes in worship and keeping the Sabbath.
+c:ccb|Francescon believed that God had told him to go to South America. A small group in Paraná and members of a Presbyterian church in São Paulo followed him.
+c:adbr|Berg and Vingren felt called by a prophecy to a place named Pará. They joined a Baptist church in Belém, which put out those who accepted their teaching on tongues.
+c:mala|One side recognised the Patriarch of Antioch’s control over church property. The other backed Vattasseril Mar Dionysius and set up a Catholicos in India. The dispute still reaches the courts.
+c:harr|Harris said that the angel Gabriel had called him while he was in prison. French officials expelled him in 1914. Methodist missionaries took in many converts, and others kept a church of their own.
+c:swpe|The Baptists expelled the Stockholm church for sharing communion with people who were not baptised as Baptists. Its supporters say that speaking in tongues was the real reason.
+c:ag*|Independent Pentecostals wanted shared doctrine, trained workers and support for missions. Most of the founders were white ministers, and some had held credentials from the mainly Black Church of God in Christ.
+c:incr|Manalo had moved through several churches and left the Adventists after disputes over teaching and authority. He then taught that the true church had vanished and was being restored through him.
+c:nomi*|Johana Owalo had visions and taught a faith that joined Christian and other practices, including circumcision. He left the mission churches, which did not accept his teaching.
+c:elim|Jeffreys had been changed in the Welsh Revival and was invited to preach in Ireland. A small band of friends met in Monaghan to plan evangelism there.
+c:nbca|R. H. Boyd had built up the publishing house and held it as his own legal body. Convention leaders wanted control of it. Boyd’s side kept it and formed a new convention.
+c:onen|From 1913 some preachers held that Acts teaches baptism in Jesus’ name alone, and that Father, Son and Spirit are one person, Jesus. In 1916 the Assemblies of God adopted a statement on the Trinity, and about a quarter of the ministers left.
+c:apcw|Hutchinson claimed final authority as Chief Apostle. Daniel Powell Williams and the Welsh churches held that apostles must lead together and can be wrong.
+c:tjc|Paul Wei and others met Pentecostal teaching and also took up the Sabbath and baptism in Jesus’ name. They wanted a Chinese church that was free of Western denominations.
+c:alad|During the influenza epidemic of 1918 mission churches seemed to have little to offer. A prayer group turned to prayer alone for healing. Its members left the Anglican church over infant baptism and medicine.
+c:zafm*|Black members had little say in the AFM’s white leadership. Lion’s followers also wanted to keep the name Zion and its healing practice.
+c:paoc|Canadian Pentecostals first resisted any organisation. They needed a legal body to hold property and support missionaries.
+c:brud*|Arnold was shaken by the First World War. He read the Sermon on the Mount and the early Christians and started a community. He later joined it to the Hutterites in North America.
+c:czhu*|Czech priests asked Rome for worship in Czech and an end to compulsory celibacy. Rome refused, and national feeling after independence was strong.
+c:roco|Bishops in exile could not speak freely with Moscow after the Revolution. In 1927 Metropolitan Sergius declared loyalty to the Soviet state, and they refused to follow him.
+c:kimb|Kimbangu’s healings drew thousands of people from work. Belgian officials feared an uprising and sentenced him to death, later changed to life in prison. His followers met in secret and became a church.
+c:jesf|Jing Dianying had met Pentecostal revival and wanted believers to live as one family. Poverty and war in Shandong drew many people to its shared farms.
+c:loca|Nee read Brethren writers and concluded that denominations divide Christ’s body. He held that there should be one church in each city. He later parted from the Exclusive Brethren over sharing communion with others.
+c:tpm|Pastor Paul was a convert from Hinduism who sought a holier life. He taught that ministers should give up property and marriage to serve full time.
+c:cogp|The elders of the Church of God charged Tomlinson with mishandling money and removed him. He said that he had been given authority for life and that the charges were unjust.
+c:rpcs|The Scottish mission wanted its African congregations to govern themselves. They did not join the settlers’ Presbyterian Church, where they feared that white members would control them. Critics said that it kept the races apart.
+c:aogb|British Pentecostals had no shared body and feared that false teaching would spread. The Assemblies of God formed as a fellowship of self-governing churches.
+c:ccap|Two Scottish missions, one from the Free Church and one from the Church of Scotland, had worked side by side. They chose to form one African church.
+c:ipc|Abraham wanted Indian leaders and churches free of foreign missionaries’ control and money.
+c:oldk*|In 1924 the Church of Greece moved fixed feasts to the new calendar. Old Calendarists saw this as a break with tradition and a step towards union with the West.
+c:zcc|Lekganyane and Edward Lion disagreed over leadership and practice. Accounts mention Lekganyane’s wish to marry a second wife. The ZCC itself points to a calling from God on a mountain in 1910.
+c:cher*|Abiodun fell into a trance and Orimolade was called to pray for her. A praying society formed around them. It left the Anglican church when members were told to choose.
+c:rata|Rātana had a vision in 1918, after the influenza epidemic, and healed many. Anglican bishops objected to the place given to angels and to him as God’s mouthpiece.
+c:ucan|On the prairies small towns could not support three churches each. Leaders also hoped to serve the whole nation together. About a third of the Presbyterians stayed out.
+c:zccz|Mutendi had met Zionist preachers while working in the Transvaal. He was sent home with Lekganyane’s blessing to preach there.
+c:olda*|Carl Klibbe was put out of the New Apostolic Church in Africa after a dispute with its leaders in Germany over authority.
+c:four|McPherson’s campaigns drew huge crowds, and her converts and branch churches needed a home. She had already given up her Assemblies of God credentials.
+c:opus|Escrivá said that he saw on 2 October 1928 that ordinary work can be a way to holiness. Supporters value this. Some critics have objected to its strictness.
+c:latr*|A renewal of prophecy and tongues troubled AFM leaders. They judged that it gave too much weight to prophecy, and Maria Fraser’s group was put out.
+c:eare|Joe Church and Simeoni Nsibambi prayed together for renewal in a church that they felt was weak. Open confession of sin spread from Gahini.
+c:clal|Ositelu was a church teacher who had visions and used seal words and holy names. The Anglicans dismissed him. He parted from other Aladura leaders over these practices.
+c:smal|Mar Ivanios was tired of the lawsuits between the Malankara parties and wanted unity with Rome. He was allowed to keep the Syriac worship.
+c:kome|American Methodists had split over slavery and brought two missions to Korea. Koreans wanted one self-governing church.
+c:mara*|Maranke said that a light and a voice named him an apostle, and he baptised his family. His church keeps the Sabbath and rejects medicine.
+c:maso|Masowe fell ill, prayed on a hill and came to believe that God had sent him as a John the Baptist for Africa. He told followers to leave mission churches and to rely on the Spirit rather than books.
+c:ifb|They believed that the northern and southern conventions put up with modernist teaching. They left so that each church could be fully independent.
+c:conf*|The German Christians wanted to fit the church to Nazi ideas and remove clergy of Jewish descent. The Confessing Church answered at Barmen that Christ alone is the church’s Lord.
+c:opc|Machen thought that the mission board tolerated liberal teaching and set up another. The church ordered him to stop and suspended him when he refused.
+c:aoga|State Pentecostal bodies in Australia joined so that they could work as one.
+c:cesa|Some parishes had never joined the province formed in 1870. They wanted to keep the evangelical Church of England teaching and feared Anglo-Catholic control.
+c:stjo*|Christina Nku had visions from youth and a healing ministry of her own. The AFM objected to some of her practices, and she led her followers separately.
+c:cac*|Babalola’s group had invited missionaries of the Apostolic Church from Britain. They parted when they learned that the missionaries used medicine such as quinine.
+c:nine|Kivuli had a strong experience of the Spirit and drew many followers. He parted from the Pentecostal mission on good terms.
+c:upci|Two Oneness bodies held almost the same beliefs. They joined to share missions and publishing.
+c:icab|Duarte Costa criticised the Vatican for its dealings with fascist states and objected to clerical celibacy. Rome excommunicated him in 1945.
+c:heal|Branham said that an angel had given him a gift of healing. Older Pentecostal churches were settling down, and people were hungry for signs. Magazines and tents spread it.
+c:csi|Indian Christians saw no reason to keep divisions imported from Europe. The hard question was bishops, and the churches agreed to keep them in a new form.
+c:cele|Oshoffa was lost in the forest during an eclipse in 1947 and said that he received a vision. He began to heal and to teach against traditional charms.
+c:lrai|Students and teachers at Sharon in North Battleford fasted and prayed after hearing Branham. The Assemblies of God rejected their teaching on modern apostles and on giving gifts by laying on hands.
+c:steg*|When Engenas died in 1948 his sons Edward and Joseph each claimed to lead. Most followed Edward. Joseph’s followers kept the dove and took their father’s name.
+c:mese*|Mennonites came to give relief after the war with Italy. Ethiopians later took over leadership, and the church grew when it was driven underground from 1982.
+c:rccg*|Akindayomi was unhappy with practices in the Cherubim and Seraphim and wanted a church closer to the Bible. He said that the name was shown to him in a vision.
+c:cope*|McKeown disagreed with the British Apostolic Church’s plan to bring in American Latter Rain preachers and with its rules about race and authority. Most of the Gold Coast churches stayed with him.
+c:lump*|Lenshina said that she died and came back with a message. She called people to give up witchcraft, drink and polygamy, and left the Presbyterian mission as her own following grew. Conflict with the ruling party led to the ban.
+c:tspm*|After 1949 the new government wanted churches free from foreign ties. Y. T. Wu and others agreed and joined them in one body. Others saw it as state control.
+c:unif|Moon said that Jesus had asked him to finish his work. Presbyterians in Korea expelled him for his teaching.
+c:hous*|Wang Mingdao and others would not join the state-approved body, because they held that Christ alone rules the church. Many were jailed and met in homes.
+c:ucc|Both churches came from earlier unions and believed that Christians should show their unity. Some Congregationalists stayed out to protect each church’s independence.
+c:ppc*|Members felt that the AFM was becoming too much like the Dutch Reformed Church and too close to politics, above all through Gerrie Wessels, who became a senator. They wanted freer Pentecostal worship.
+c:yoid|Cho and Choi Ja-shil began with a handful of people in a tent in a poor part of Seoul. Healing, hope after war and home groups led by women made it grow.
+c:ethio|Egypt’s Coptic patriarch had always sent Ethiopia its bishop. Ethiopians under Haile Selassie wanted leaders of their own, and Pope Cyril VI agreed.
+c:meka|Lutheran missions had wanted to renew the Ethiopian Orthodox Church. When their converts were put out, they formed a church of their own.
+c:char|Bennett and others wanted the Pentecostal experience without leaving their own churches. Some parishes welcomed it and others split. Bennett had to resign from his.
+c:zaog*|Guti was disciplined by the AFM and then worked with the South African Assemblies of God under Bhengu. He left again over leadership and founded his own church.
+c:pnbc|Joseph H. Jackson led the National Baptists and opposed civil disobedience. King’s supporters also wanted limits on how long a president could serve. They lost the vote and left.
+c:ugan|Colonies were becoming independent, and African Anglicans wanted their own archbishop.
+c:ihpc*|Modise said that he was healed in hospital after a voice spoke to him. He left the ZCC to teach the Sabbath and his own form of worship.
+c:wof|Hagin taught that believers receive what they speak in faith. He drew on E. W. Kenyon and on his own healing as a youth. Supporters see it as taking God at his word, and some critics disagree.
+c:elct*|German, Scandinavian and American missions had left seven churches. They joined soon after Tanganyika became independent.
+c:legi|Simeo Ondetto and Gaudencia Aoko healed, cast out spirits and led African worship. Catholic leaders did not accept this, and the group kept the Mass while setting up its own clergy.
+c:calv|Smith had tired of Foursquare’s contests and rules. He wanted simple teaching through the Bible, verse by verse, and freedom for the local church.
+c:ccr|Duquesne lecturers had read The Cross and the Switchblade and prayed with Protestants. At a student retreat in February 1967 many had the same experience.
+c:jesm|Many young people had tried drugs and Eastern religion and found them empty. Coffee houses and beach baptisms met them where they were.
+c:uccs|Congregational churches from the London Missionary Society, from settlers and from an American mission shared one way of church life.
+c:anci*|Patriarch Shimun XXIII took up the new calendar and shortened Lent. Many also objected that the post passed within one family. They chose their own patriarch, Thoma Darmo.
+c:umc|The two churches shared Wesleyan roots and a hope of unity. The union also ended the separate conference for Black Methodists.
+c:hchm*|Leaders such as Arthur Wallis and Bryan Jones thought that renewal could not last inside the old denominations. They wanted churches built on the New Testament pattern.
+c:oca|The Russian mission in America could not be run from the Soviet Union. Moscow granted self-government in 1970. Constantinople does not recognise its right to do so.
+c:sspx|Lefebvre believed that Vatican II went wrong on the Mass, religious freedom and other faiths. He consecrated four bishops in 1988 without the pope’s consent. Rome called it a schismatic act.
+c:pca|They objected to liberal theology and women’s ordination in the Southern church, and to plans for union with the Northern church. Some critics add resistance to civil rights, which the PCA has since repented of.
+c:deep|Kumuyi held a Bible study for students. His church, the Apostolic Faith, expelled him in 1975 for preaching without credentials.
+c:elcs|Apartheid had kept missions apart by area and language. Four Black regional churches united. The white Lutheran churches stayed outside.
+c:iurd|Macedo and his brother-in-law R. R. Soares left another Pentecostal church and began in a former funeral home. Soares later left after a dispute over how to lead.
+c:cont|The Episcopal Church approved women priests in 1976 and was revising the prayer book. These Anglicans said that it had left the historic faith.
+c:ucau|The three churches wanted a church that was truly Australian and showed the unity of Christ. About a third of the Presbyterians stayed out.
+c:rhem*|McCauley and his wife Lyndie trained under Hagin in Tulsa in 1978 and 1979 and brought his teaching home.
+c:nige|The Church in West Africa had grown too large for one province, and Nigeria had more than enough dioceses for its own.
+c:c3|Pringle was converted in New Zealand’s charismatic renewal. He moved to Sydney to start a church with modern music and media.
+c:winn*|Oyedepo said that in an 18-hour vision in 1981 God told him to free people from the devil’s oppression through the word of faith. He was influenced by Hagin and Copeland.
+c:vine|Wimber wanted healing and prophecy practised openly in services. Calvary Chapel leaders thought this went too far and suggested he use another name, so he joined Gulliksen’s Vineyard.
+c:hill|Brian Houston wanted a church for young people in Sydney’s north-west. He had come from his father’s Assemblies of God church. In 2018 Hillsong left to ordain its own ministers.
+c:icgc*|Otabil wanted practical teaching and African self-respect in a charismatic church. It began with a small prayer group.
+c:wato*|The Skinners came from Canada to a country hurt by war and AIDS. They wanted a church that would also care for orphans.
+c:apk|In 1986 the NGK’s document Church and Society said that apartheid could not be defended from the Bible. This group disagreed and formed a church for white Afrikaners.
+c:chem*|Oyakhilome led a student fellowship that grew into a church. He taught faith, healing and miracles and was influenced by Hagin and Idahosa.
+c:elca|The three churches wanted one Lutheran voice in the United States. One of them had itself broken from the Missouri Synod over how to read the Bible.
+c:mfm|Olukoya, a scientist, held a prayer meeting at home that stressed deliverance from evil powers. He had grown up in the Christ Apostolic Church.
+c:cbf|Conservatives had won control of the Southern Baptist Convention. Moderates objected over women in ministry, freedom of conscience and the running of seminaries.
+c:shof*|Fred May began a student outreach in Stellenbosch, which grew into a church. No quarrel with a parent church is on record.
+c:icoc|Kip McKean’s churches required one-to-one discipling and taught that only their members were truly baptised disciples. The older Churches of Christ objected to this control.
+c:erit|Eritrea became independent from Ethiopia in 1993 and asked for a church of its own. The Coptic pope, Shenouda III, agreed.
+c:toro|Randy Clark preached in January 1994 and people laughed, wept and fell. Vineyard leaders later objected to unusual behaviour, such as animal noises, being promoted. Supporters pointed to changed lives.
+c:evna|Rice Broocks, Phil Bonasso and Steve Murrell joined their ministries to plant churches and reach universities.
+c:nar*|Wagner believed that God was restoring apostles and prophets to govern the church. He had seen signs and wonders through Wimber. Many Pentecostals and evangelicals reject such authority.
+c:grac*|Prince says that God told him he was not preaching grace, so people’s lives were not being blessed. He keeps much from Word of Faith but rests blessing on Christ’s finished work. Some critics say that it plays down repentance.
+c:acna|Many objected when Gene Robinson, who lives with a male partner, became a bishop in 2003. They said that Scripture was being set aside. The Episcopal Church saw it as a matter of justice.
+c:phan*|Lubega began with a fellowship in Kampala that taught the mystery of Christ and grace. No formal break from another church is on record.
+c:ocuk*|After Russia’s actions in Ukraine from 2014 many Ukrainians wanted a church free of Moscow. Constantinople granted it in 2019. Moscow says that this was outside its rights.
+c:gmc|Methodists had argued for decades over same-sex marriage and gay clergy. Traditionalists said that the rules were not being kept. Others wanted them removed.
+p:peter|Jesus called him from his fishing boat and kept him among his closest disciples.
+p:johna*|He left his nets to follow Jesus and stood at the cross.
+p:thom|One of the Twelve. He doubted the resurrection until he saw Jesus.
+p:jame|He did not believe at first. Paul writes that the risen Jesus appeared to him.
+p:paul|He was on his way to arrest Christians when the risen Christ stopped him.
+p:barn|He sold a field and gave the money to the apostles in Jerusalem, and worked under them.
+p:mark*|Peter calls him “my son”. Papias says that Mark wrote down what Peter taught.
+p:titu*|A Greek convert whom Paul took to Jerusalem and sent on difficult errands.
+p:luke*|He joined Paul’s journeys, and Paul calls him “the beloved physician”.
+p:timo|Paul chose him in Lystra as a young man and trained him on the road.
+p:pris*|They shared Paul’s trade and home in Corinth, and travelled with him to Ephesus.
+p:clem|Early lists name him as a bishop of Rome after Peter. Irenaeus says that he had known the apostles.
+p:igna|Later tradition makes him John’s pupil. His own letters do not say so.
+p:papi|Irenaeus says that he heard John. Eusebius thought that this was a different John.
+p:poly|Irenaeus, who knew him, says that he was taught by John and others who had seen the Lord.
+p:iren|He writes that he remembered as a boy where Polycarp sat and how he spoke of John.
+p:tati|He studied under Justin in Rome. After Justin’s death he left and took a harsher view of marriage.
+p:clea|He travelled in search of a teacher and settled in Alexandria when he found Pantaenus.
+p:hipp|Photius says that he was a pupil of Irenaeus. His work against heresies uses Irenaeus’ book.
+p:tert*|He used Irenaeus’ book Against Heresies in his own writing.
+p:orig|He led the same school in Alexandria and took up Clement’s way of joining Greek learning to Scripture. Eusebius calls him Clement’s pupil.
+p:grth|He came to Caesarea on the way to study law and stayed about five years to learn from Origen.
+p:cypr|Jerome says that he read Tertullian daily and would ask for “the master”.
+p:anth|He heard the words “sell what you have” read in church and obeyed.
+p:pach|He began as a hermit in Anthony’s way of life and then gathered hermits under one roof and rule.
+p:atha|He knew Anthony and wrote his life, which spread monasticism.
+p:hila|Exile in the East brought him into the fight that Athanasius led over Christ’s deity.
+p:basi|His grandmother Macrina taught him the sayings of Gregory Thaumaturgus.
+p:grna|They studied together in Athens and later defended the Trinity side by side. Their friendship was strained when Basil made him bishop of a small town.
+p:macr|She persuaded Basil to give up a proud career for a life of prayer.
+p:mart|He went to Hilary at Poitiers, who gave him land for a monastery.
+p:grny|He calls Basil his teacher. Basil made him a bishop.
+p:chry|He read Paul’s letters constantly and preached through most of them.
+p:thmo|They were fellow students in Antioch. Chrysostom wrote to call him back when he left the monastic life.
+p:ambr|He learned Greek and drew on Basil’s books in his own preaching.
+p:jero|He heard Gregory lecture in Constantinople and calls him his teacher.
+p:augu|Ambrose’s sermons in Milan answered his objections to the Bible, and Ambrose baptised him.
+p:cass|He lived for years among the monks of Egypt, who followed Anthony’s way.
+p:cyri|He saw himself as keeping Athanasius’ teaching on the Word made flesh.
+p:nest|He came from the school of Antioch, where Theodore’s teaching was followed.
+p:bend|His Rule tells monks to read Cassian.
+p:colm|He studied at Clonard, Finnian’s school.
+p:greg|He turned his home into a monastery and wrote the life of Benedict.
+p:auca|Gregory chose him, prior of his own monastery in Rome, to lead the mission.
+p:maxi|He wrote long notes on difficult passages in Gregory’s sermons.
+p:aida|He was a monk of Iona, the monastery that Columba founded.
+p:hild|Aidan called her back to Northumbria to live as a nun and guided her.
+p:bede|He used Gregory’s books and letters and tells the story of his mission.
+p:joda*|He built on Maximus’ teaching about Christ’s two natures and wills.
+p:alcu*|His teacher at York, Egbert, had been Bede’s pupil.
+p:cyme|Cyril studied and taught in Constantinople, where Photius was a leading scholar. Photius sent the brothers on mission.
+p:anse|He says that he wrote nothing that did not agree with Augustine.
+p:bern|He entered Cîteaux to keep Benedict’s Rule in its first strictness.
+p:hibi|She wrote to him about her visions, and he encouraged her.
+p:wald|A song about Saint Alexis and the words of Christ to the rich young man moved him to give his wealth away.
+p:fraa|He heard Christ speak from the cross at San Damiano: “rebuild my church”.
+p:domg|He lived under Augustine’s Rule as a canon at Osma and gave it to his order.
+p:clar|She heard him preach in Assisi and left home at night to join him.
+p:albe*|He joined the Dominicans as a student in Padua, drawn by the preaching of Jordan of Saxony.
+p:bona|He believed that Francis’ prayers had healed him as a child, and wrote his life.
+p:aqui|He studied under Albert in Cologne. Albert said that the quiet student’s voice would be heard around the world.
+p:eckh|He came through the Dominican school in Cologne that Albert had founded.
+p:taul|He belonged to the same order in Strasbourg and preached Eckhart’s themes in simpler words.
+p:pala*|He draws on Maximus when he writes of God’s energies.
+p:ruys*|His writing takes up Eckhart’s themes, but he argued against those who carried them too far.
+p:sien|She joined the lay followers of Dominic’s order as a young woman.
+p:wycl|He leaned on Augustine for his teaching on grace and on the church. Friends called him “John, son of Augustine”.
+p:groo*|He visited Ruusbroec at Groenendaal and translated some of his books.
+p:kemp|He was schooled at Deventer by Groote’s followers and wrote Groote’s life.
+p:hus|Czech students brought Wycliffe’s books from Oxford to Prague, and Hus copied and taught from them.
+p:sava|He was a Dominican and studied Aquinas closely.
+p:eras|The Brethren of the Common Life taught him at school. He kept their stress on inner devotion but disliked their strictness.
+p:stau|He led the Augustinian friars and preached God’s mercy from Augustine.
+p:luthm|Staupitz heard his long confessions, pointed him to Christ’s wounds and told him to teach the Bible. Luther said that without him he would have sunk into hell.
+p:zwin|He read Erasmus’ Greek New Testament and copied out Paul’s letters. Later they disagreed about free will.
+p:karl|He gave out bread and wine, removed images and dropped vestments while Luther was away. Luther said that he moved too fast for people’s consciences. They later broke over the Lord’s Supper.
+p:mela|He came to Wittenberg to teach Greek at 21 and became Luther’s closest helper.
+p:buce|He heard Luther debate at Heidelberg in 1518 and was won over.
+p:munt|He held that God speaks directly by the Spirit and that the godly must fight unjust rulers. Luther rejected both.
+p:greb|He wanted infant baptism ended at once. Zwingli chose to move only as fast as the city council allowed.
+p:loyo|He valued The Imitation of Christ and recommended it to others.
+p:tynd|He used Erasmus’ Greek text for his translation. He is said to have echoed Erasmus’ wish that a ploughboy should know Scripture.
+p:katv|She fled her convent after reading Luther’s writings, and they married in 1525.
+p:bull|He was chosen to follow Zwingli after the battle of Kappel.
+p:satt*|He worked among the Swiss Brethren that Grebel and his friends had begun.
+p:xavi|He shared a room with Ignatius in Paris and was slowly won over.
+p:cran|He met Lutherans in Nuremberg and drew on their services for the Prayer Book.
+p:calv|Luther’s writings reached Paris when he was a student. He called Luther a father in the faith, but differed on the Lord’s Supper.
+p:tere|Reading Augustine’s Confessions brought her to a deeper conversion.
+p:menno|The death of an Anabaptist beheaded for rebaptism made him search Scripture about infant baptism.
+p:beza|He taught beside Calvin in Geneva, wrote his life and took over his work.
+p:knox|He lived in Geneva as an exile and called it the most perfect school of Christ since the apostles.
+p:cart|He went to Geneva after losing his post at Cambridge and taught there beside Beza.
+p:jocr|She met him when he was thinking of leaving the Carmelites and won him to her reform.
+p:brow|He studied in Cambridge when Cartwright’s ideas were being argued over, and took them further.
+p:armi|He studied in Geneva. Asked later to defend strict predestination, he came to doubt that it matched Scripture.
+p:perk|He passed on Beza’s teaching on predestination in a famous chart.
+p:ames|He studied under Perkins at Cambridge and was converted through his preaching.
+p:arnd|He loved Tauler’s sermons and used them in his own book.
+p:smyt*|He led a separate congregation of the kind that Browne had argued for.
+p:bunt|As a boy he joined the Separatists at Scrooby.
+p:helw|Smyth came to regret baptising himself and asked to join the Mennonites. Helwys thought his baptism was valid and that believers should return to England despite the danger.
+p:rogw|He shared the Baptist view that the state must not rule over faith.
+p:owen|He held Calvin’s teaching on grace and defended it against Arminians.
+p:baxt|Perkins’ books helped him as a young man.
+p:buny*|An old copy of Luther on Galatians spoke to his own despair.
+p:spen|He wrote Pia Desideria as a preface to Arndt’s sermons.
+p:penn|He heard the Quaker preacher Thomas Loe and later travelled with Fox.
+p:fran|He met Spener in Dresden and became his closest ally.
+p:zinz|He went to Francke’s school in Halle at ten years old.
+p:law|He read Thomas à Kempis and other writers on the inner life.
+p:edwa|He defended Calvin’s view of grace, though he said that he did not depend on Calvin.
+p:bohl|Zinzendorf ordained him and sent him to America by way of London.
+p:wesl|Boehler persuaded him in London that he lacked saving faith and told him to preach faith until he had it.
+p:chwe|He began the Holy Club at Oxford, which John then led. They worked together for fifty years.
+p:whit|Charles Wesley lent him a book, The Life of God in the Soul of Man, that led to his conversion. He later parted from the Wesleys over predestination.
+p:brai|He was cared for in Edwards’ home when he was dying.
+p:hunt|She made Whitefield her chaplain and brought nobles to hear him.
+p:newt*|He heard Whitefield preach in Liverpool and followed him so closely that people called him “young Whitefield”.
+p:flet|He was converted among the Methodists and helped Wesley. Wesley hoped that he would lead after him.
+p:asbu|He offered himself when Wesley asked in 1771 who would go to America.
+p:coke|He was put out of his parish for Methodist ways and became Wesley’s right hand.
+p:care|He read Edwards and Brainerd’s diary, and Edwards’ call to pray for the world.
+p:schl|The Moravian school gave him a warm faith. He then doubted its teaching on Christ’s death for sin and left, but called himself a Moravian “of a higher order”.
+p:alle|He was converted by Methodist preachers and Asbury asked him to travel with him. He declined, as he would have had to sleep in the carriage.
+p:wilb|He asked Newton in secret whether to leave politics. Newton told him to stay.
+p:ajon|They left St George’s together. Jones then chose the Episcopal Church and Allen stayed a Methodist.
+p:jlee|Allen first said that Methodists had no place for women preachers. He changed his mind after hearing her speak.
+p:camp|His father was a Presbyterian minister who had been censured for sharing communion too openly. Alexander read his defence and agreed.
+p:juds|He read a sermon on missions in the East, and reached Carey’s mission in India first.
+p:ntsi|He heard Van der Kemp preach as a boy.
+p:darb|He left because he thought that the church was tied to the state and that its clergy blocked the Spirit.
+p:newm|Keble’s sermon in 1833 moved him to act, and they worked on the Tracts together.
+p:mull|He visited Francke’s orphan houses at Halle and wanted to show in the same way that God answers prayer.
+p:palm|She took up Wesley’s teaching on holiness and gave a shorter way to it: lay all on the altar and believe.
+p:livi|He heard Moffat speak in London of the smoke of a thousand villages where no missionary had been.
+p:kier|He admired the young Luther but attacked the comfortable church that used Luther’s name.
+p:boow*|He was moved by American revivalism and read Finney’s Lectures on Revival.
+p:soga|His father was a councillor who had become a follower of Ntsikana, and he grew up with his hymns.
+p:murr|He read William Law and published selections from his writing.
+p:hudt|He copied Müller’s rule of asking God and not people for money. Müller gave to his mission.
+p:spur|He called Whitefield his model as a preacher.
+p:moll*|He visited Müller in Bristol and learned from his trust in prayer.
+p:booc|She defended Phoebe Palmer in print when a minister attacked her right to preach.
+p:cull*|He visited Müller’s homes and read of his work of faith.
+p:kuyp|He came back to Calvin after a liberal training, helped by simple believers in his first church.
+p:simp*|He was healed in 1881 after hearing Cullis speak at Old Orchard Beach.
+p:scof|He learned Darby’s scheme of history through James H. Brookes in St Louis.
+p:rama*|She read Müller’s life and ran her homes by prayer in the same way.
+p:lisi|She said that for a time she read only John of the Cross.
+p:torr|Moody chose him to lead his Bible institute in Chicago.
+p:keny*|He quoted Simpson and shared his teaching on healing.
+p:carm|She heard Taylor speak at Keswick and went to Asia as a missionary.
+p:lero*|He came from Andrew Murray’s circle in the Dutch Reformed Church. Murray had written on divine healing, and Le Roux went on to teach it.
+p:chst|Newman’s conversion opened a way for English writers to become Catholics.
+p:seym|He attended Parham’s Bible school in Houston in 1905. In 1906 Parham came to Los Angeles, condemned the mixed worship, and they broke.
+p:farr|She worked as governess for Parham’s family.
+p:craw|She disagreed with Seymour’s marriage and with his leadership.
+p:cash*|He went to Los Angeles full of prejudice and then asked Black believers to lay hands on him.
+p:barr|He read of Azusa Street while raising money in New York and wrote to its leaders.
+p:bosw|He lived in Zion, Illinois, when Parham preached there.
+p:maso|He stayed five weeks at Azusa Street in 1907 and spoke in tongues.
+p:durh*|He received Spirit baptism at Azusa Street in 1907. Seymour later locked him out over the finished work teaching.
+p:lake*|Parham preached in Zion in 1906, and Lake joined those who sought Spirit baptism.
+p:bodd*|He visited Barratt in Norway and invited him to Sunderland.
+p:pett|He went to Oslo in 1907 to see Barratt’s meetings.
+p:frau*|He received Spirit baptism at Durham’s mission in Chicago in 1907.
+p:wigg|He came to Sunderland in 1907, and Mary Boddy prayed for him.
+p:mcph|She worked with her first husband under Durham in Chicago. Durham prayed for her broken ankle.
+p:lion*|Lake’s mission reached him and he became known for healing.
+p:letw*|He heard Lake preach in 1908 and travelled with him.
+p:jeff|He was converted in 1904 during the Welsh Revival.
+p:leka|He led the Transvaal churches under Lion. They fell out over authority, and accounts mention his wish for a second wife.
+p:bart|He taught himself Reformed theology from Calvin when he was a new professor.
+p:tozr|He joined Simpson’s Alliance and wrote a life of him.
+p:nee|Margaret Barber lent him Darby’s and other Brethren books.
+p:prce*|He went to McPherson’s meetings meaning to criticise and was won over.
+p:mute|He was baptised in the Transvaal and worked with Lekganyane.
+p:kuhl*|She was linked through her sister’s husband to Price’s circle of healing evangelists.
+p:bonh|He read Barth as a student and called his theology a liberation, though he was critical of parts.
+p:lloy*|He found Edwards’ works in a second-hand shop and said that they helped him more than any others.
+p:day|She wrote a book about Thérèse and her little way.
+p:mott|She took her religious name from Thérèse of Lisieux.
+p:akin*|He was a prophet in the Cherubim and Seraphim before starting his own fellowship.
+p:cslw|He bought Phantastes at a station and said that it baptised his imagination.
+p:niem*|They worked together on the Confessing Church’s stand at Barmen.
+p:bran|Bosworth joined his campaigns from 1948 and helped lead them.
+p:grah|He was converted in 1934 at Hamm’s meetings in Charlotte.
+p:scha*|He took up Kuyper’s idea that Christ is Lord over every part of life.
+p:dupl|Wigglesworth prophesied to him in 1936 that a revival would reach the old churches.
+p:stot*|He admired Simeon’s preaching and wrote about him.
+p:mert*|He became a Trappist, a branch of Bernard’s Cistercians, and wrote on Bernard.
+p:naud*|Bonhoeffer’s stand against Hitler helped him to see what South Africa’s church had to do.
+p:jpii|He learned of him from a lay friend, Jan Tyranowski, and studied Spanish to read him.
+p:romr|He was trained by Jesuits and used Ignatius’ Exercises.
+p:pack|He found an uncut set of Owen’s works as a student librarian and said that Owen saved him.
+p:orob|He began when Branham was drawing crowds, and they appeared together.
+p:osbo*|He saw Branham’s meeting in Portland in 1947 and decided to pray for the sick.
+p:mlk*|He read Jesus and the Disinherited. Thurman had been at university with his father.
+p:aaal|He went to a Roberts tent meeting in 1949 and left sure of his own calling.
+p:tutu|Huddleston raised his hat to Tutu’s mother and visited him for months in hospital.
+p:hagi|He read Kenyon’s books and used their wording. He said that his teaching came from Scripture and the Spirit.
+p:fpop|He entered the Jesuits in 1958.
+p:bonn*|He called at Jeffreys’ house in London in 1961, and the old man prayed for him.
+p:spro|He taught from Edwards’ books on free will and God’s holiness.
+p:smit|He was a Foursquare pastor and found its rules and contests tiring.
+p:idah*|He met Osborn and took up his way of holding healing crusades.
+p:fris|Smith took him in and gave him a midweek meeting that drew thousands.
+p:kell*|He drew on Edwards for preaching to the heart.
+p:adeb|He joined as Akindayomi’s interpreter and was named by him as his successor.
+p:hinn|He went to a Kuhlman meeting in Pittsburgh in 1973. They never met in person.
+p:chik*|He followed Naudé as general secretary of the South African Council of Churches.
+p:dunc*|He trained at Idahosa’s Bible school in Benin City.
+p:wimb|He wanted healing and gifts in open worship. Smith’s Calvary Chapel leaders preferred to keep them quiet.
+p:mcca*|He studied at Hagin’s Bible school in Tulsa.
+p:wagn|They taught a course on signs and wonders together at Fuller Seminary.
+c:ptem|Jones preached in the healing revival and used its style and its well-known names to draw crowds. His own aims were more political, and he moved away from Christian teaching over time.
+p:mrcn|Marcion said that Paul was the only true apostle. He kept ten of Paul’s letters and a shortened Luke, and dropped the Old Testament. The church in Rome gave back his gift and put him out.
+p:byou|Young joined Smith’s church in 1832 after reading the Book of Mormon and meeting him. After Smith was killed, most members followed Young, while others followed different leaders.
+p:ctru|A talk by the Adventist preacher Jonas Wendell revived Russell’s faith. Other followers of Miller’s teaching then shaped his study group. The influence of Miller himself was indirect.
+p:jonj|Branham shared a platform with Jones from 1955, which helped to make Jones known. Jones later made similar claims to be a prophet like Elijah.
+w:w2|The apostles had died, persecution came and went, and rival teachings spread. The churches had to say clearly who Jesus is and which writings they trusted.
+w:w3|Rome’s power in the West collapsed, and monks kept learning and mission alive. As the church grew rich and powerful, voices such as Waldo, Wycliffe and Hus called it back to Scripture.
+w:w4|Luther objected to the sale of indulgences, then to the teaching behind it. He held that people are made right with God through faith, and that Scripture stands above popes and councils. Printing carried the argument across Europe.
+w:w5|Many Protestant churches had become formal. The Moravians and other Pietists taught a living, personal faith, and that shaped Wesley. He and Whitefield took the message outdoors to people the churches did not reach.
+w:w6*|The awakenings won many Black believers and let some preach. White churches still seated them apart and denied them authority, so they formed churches of their own.
+w:w7|Methodists feared that Wesley’s teaching on a holy life was being forgotten. Meetings, books and camp meetings called believers to give themselves fully to God.
+w:w8*|Le Roux was drawn by the healing message in Dowie’s magazine, and his Zulu congregation joined with him. Healing, baptism by immersion and freedom from mission control appealed to many Black Christians.
+w:w9|Holiness teachers were already looking for a baptism of the Spirit. Charles Parham taught that tongues were its sign, and William Seymour carried that teaching from Houston to Los Angeles.
+w:w10*|After the war, many Pentecostals longed for the power of the early days. Branham’s healing meetings drew great crowds, and other evangelists followed his pattern.
+w:w11|Healing evangelists and Pentecostal friends had made Spirit baptism better known. Members of older churches then received it and chose to stay where they were.
+w:w12|Hagin travelled in the same circles as the healing evangelists. As their campaigns faded, he taught believers to claim healing for themselves by faith, using ideas found earlier in E. W. Kenyon.
+w:w13*|Prince credits Hagin among his influences. He came to believe that preaching a mixture of law and grace left people in guilt, and he put the finished work of Christ at the centre.
+c:anti|The church of Antioch divided over the Council of Chalcedon. In 518 the emperor removed Patriarch Severus, who opposed the council. His supporters became the Syriac Orthodox, and those who accepted the council became this church.
+c:jeru*|The Council of Chalcedon raised the bishop of Jerusalem to patriarch in 451. It became one of the five leading churches, after Rome, Constantinople, Alexandria and Antioch.
+c:syrc|Catholic missionaries won over some Syriac Orthodox in the 1600s, and Andrew Akijan was elected patriarch in 1662. Rival patriarchs followed. The present line began in 1782, when Michael Jarweh declared himself in communion with Rome.
+c:misc|Bishop Gregorios, sent from the Middle East, felt badly treated by the Indian leader Dionysius I. In 1772 he secretly made the monk Kurien a bishop. Dionysius saw this as a threat and appealed to the rulers, and the group became a separate church.
+c:gpin*|The Dutch East India Company brought Reformed ministers with it to the Spice Islands. The church they began on Ambon in 1605 served as the state church of the Dutch colony.
+c:basg*|The Basel Mission, a Swiss and German society with Reformed and Lutheran members, landed on the Gold Coast in December 1828. Moravians from the West Indies strengthened the work from 1843.
+c:leso|The Paris Evangelical Missionary Society came in 1833 and had the support of the local king. The church grew under his protection.
+c:metg|British Methodists sent Joseph Dunwell to Cape Coast in 1835 to work with Christians who were already there. A later missionary, Freeman, carried the message inland to the Asante and on to Nigeria.
+c:telu|American Baptists began work among Telugu-speaking people in 1836. The first convert, Venkappa, was baptised in a river near Nellore in 1840.
+c:cbne|American Baptists sailed up the Brahmaputra and reached Sadiya in 1836. Early work was hard, but churches later spread quickly among the Garo, Naga and other peoples.
+c:pcin|A Welsh minister, Thomas Jones, was sent to the Khasi Hills by the Calvinistic Methodists of Wales, who are now the Presbyterian Church of Wales. Mizoram was reached by the same mission later in the century.
+c:aelc|American Lutherans sent John Christian Frederick Heyer, known as Father Heyer, to India. He began the mission in 1842, and it became a self-governing church in 1927.
+c:goss*|Johannes Gossner of Berlin sent four missionaries to India. They settled at Ranchi in November 1845.
+c:ceyl|Anglican services began on the island in 1796, when the British took over from the Dutch. It got its own bishop in 1845.
+c:pcng*|Scottish Presbyterians, many of them from the mission in Jamaica, began work at Calabar in 1846.
+c:epgh|The North German Mission of Bremen began work among the Ewe people at Peki in 1847. War and new borders later divided its field between British and French rule.
+c:nigb|American Southern Baptists appointed Thomas Jefferson Bowen in 1849, and he landed near Lagos in 1850. The churches formed their own convention in 1914.
+c:prpk|American Presbyterians opened work at Lahore and Sialkot in 1855. The Sialkot Conventions, held since 1904, helped to spread revival. The present church was formed by a merger in 1993.
+c:meci|William Butler of the Methodist Episcopal Church began the mission in 1856. When most Protestants in the north united in 1970, this church did not join them. It became self-governing in 1981.
+c:egyp*|American Presbyterians worked mostly among Coptic Christians, not Muslims. The converts formed a Protestant church beside the ancient Coptic one.
+c:nias|The Rhenish Mission of Germany began work on Nias in 1865. There were 706 baptised members in 1890 and more than 20,000 by 1910.
+c:ptai|English Presbyterians under James Maxwell worked in the south of Taiwan, and Canadians under George Mackay worked in the north.
+c:malg|The Norwegian Missionary Society sent its first men to Madagascar in 1866. American Lutherans followed in 1888. In 1894 a convert, Rainisoalambo, began the revival movement that still shapes the church.
+c:elcn|The Finnish Missionary Society began work among the Ovambo and Kavango people in 1870. In 1971 its leaders joined an open letter to South Africa’s prime minister against apartheid rule.
+c:cbco|The Livingstone Inland Mission from Britain began on the Congo River in 1878. American Baptists took it over in 1884.
+c:ieca|American and Canadian Congregationalists sent missionaries to the Angolan highlands in 1880.
+c:kang*|The Church Missionary Society had worked on the coast since 1844. The first diocese was formed in 1884. It shared a province with Tanzania until 1970.
+c:pccm|When Germany took over Cameroon, English Baptists left their field and the Basel Mission took it over in 1886.
+c:qibo|The Qua Iboe Mission came from Ireland and was not tied to one church. It is placed beside the Presbyterians as the nearest stream.
+c:shon|Missionaries of the Dutch Reformed Church in South Africa began work among the Shona people near Morgenster in 1891.
+c:rczm*|The Dutch Reformed Church in South Africa began this mission in 1898, mostly in the east of the country.
+c:ssud|The Church Missionary Society began work in Omdurman in 1899. The church grew most in the south. Sudan became a separate province in 2017.
+c:psud|American Presbyterians began at Dolleib Hill in 1902. After the missionaries left in 1962, the church spread quickly.
+c:coci*|The Sudan United Mission was shared by several churches. It aimed to reach the middle of Nigeria. The church calls itself Reformed today.
+c:iem|Nicolás Zamora, a Filipino preacher, left the American-led Methodist Episcopal Church in 1909. He and his followers wanted a church led by Filipinos.
+c:viet|Robert Jaffray and other missionaries of the Christian and Missionary Alliance began at Da Nang in 1911.
+c:lccn|The Danish branch of the Sudan United Mission sent its first missionaries in 1913. The church became independent in 1956.
+c:agin|The Assemblies of God in the United States began a mission at Chennai in 1916. A council for the whole country was formed in 1995.
+c:apng|A prayer group called Precious Stone began at Ijebu-Ode in 1918 and left the Anglican Church in 1922. It joined the Apostolic Church of Wales in 1931.
+c:telc|Tamil congregations of German, Danish and Swedish Lutheran missions joined to form one church in January 1919.
+c:gpdi|Two families from Bethel Temple in Seattle came to Bali in 1921 and moved to Surabaya the next year. The Dutch government recognised the church in 1924.
+c:aogn|A Nigerian group, the Church of Jesus Christ, joined with the Assemblies of God of the United States. The national council was formed in 1934.
+c:akur*|Joseph Ng’ang’a and others began to pray and prophesy at Limuru around 1926. They wanted a faith free of European customs. Its link to the Presbyterian mission nearby is only a guess from the place.
+c:kale*|Thomas Lambie and the Sudan Interior Mission began in southern Ethiopia in 1927. The Italians drove the missionaries out. When they came back, a handful of believers had become thousands. The mission was not tied to one church, so the line shown is the nearest stream.
+c:cchi|Chinese leaders such as Cheng Jingyi wanted one Protestant church in place of many foreign ones. Presbyterians, Congregationalists and others joined in 1927.
+c:sibm*|The Borneo Evangelical Mission worked among the Lun Bawang and Kelabit people from 1928. It was not tied to one church, so the line shown is the nearest stream.
+c:gmim|The Minahasa churches had been part of the Dutch colonial state church since 1876. They became the first region with a church of its own in 1934.
+c:cctt|American Presbyterian missions had founded most of the congregations. They wanted one church for all Protestants in the country, and Baptists and others joined.
+c:uccj|Japan’s wartime government forced 33 Protestant churches into one body in 1941. After the war, Anglicans, Lutherans, Baptists and others left to rebuild their own churches. It also had Presbyterian and Congregational roots.
+c:sojc*|Murai Jun visited Taiwan in 1941 and accepted the main teachings of the True Jesus Church. He left his old church and started a new one in Japan.
+c:brea|War cut off Western missions in Shanghai in 1941. Timothy Dzao, a pastor of the Christian and Missionary Alliance, started an independent Chinese church the next year.
+c:kosi*|Under Japanese rule, Korean Christians were told to bow at Shinto shrines. Most churches gave in and some leaders went to prison. After the war, those who had refused called for repentance, and the dispute led to a separate church.
+c:gmit|Dutch ministers had come to Timor since the 1600s, but steady work began only in 1821. The church became self-governing in 1947.
+c:uccp|Missions agreed in 1901 to divide the country between them and not compete. That led to unions in 1929 and 1948.
+c:kiha|Kim Jae-joon taught newer methods of Bible study. Conservatives saw this as a threat to Scripture, and his side saw it as honest study. The church split in 1953.
+c:hapd*|Presbyterians divided in 1959, mostly over whether to stay in the World Council of Churches. Hapdong thought the council was too liberal and left. Tonghap stayed.
+c:tong*|Presbyterians divided in 1959, mostly over whether to stay in the World Council of Churches. Tonghap wanted to work with other churches there. Hapdong thought the council was too liberal.
+c:stec|Some members felt that the Mar Thoma Church was moving away from the Bible teaching of its reformer, Abraham Malpan. They formed a new church in January 1961 with 20 ministers and 25,000 members.
+c:wmsc*|Ahn Sahng-hong had been an Adventist before he founded his own church in 1964. After he died in 1985, his followers divided over whether Zahng Gil-jah should be honoured as God the Mother.
+c:efgb|Students at the university in Addis Ababa met for prayer in 1966, and the church was founded the next year.
+c:zamb|Missions of the Church of Scotland, the London Missionary Society and the Methodists had worked side by side, along with the Church of Barotseland. They united in 1965, soon after independence.
+c:ecwa|The churches of the Sudan Interior Mission united as an independent Nigerian church in 1954. The mission was not tied to one church, so the line shown is the nearest stream.
+c:eync*|American Brethren began the mission at Garkida in 1923. They come from the Schwarzenau Brethren and teach peace.
+c:fjkm|Churches begun by the London Missionary Society, the French Protestants and the Quakers united in 1968.
+c:eccg|Protestant missions began to work together in 1902. In 1970 the government allowed only one Protestant body, so nearly all had to join. Baptists were among the founders, along with many others.
+c:cnic|Anglicans, Congregationalists, Presbyterians, Baptists, Brethren and Disciples united in November 1970, after talks that began in 1929.
+c:pkis|Anglicans, Methodists, Lutherans and Scottish Presbyterians united in 1970.
+c:tanz|It shared the Province of East Africa with Kenya. The two became separate provinces in 1970.
+c:gbic|A group left the Pentecostal Church in Indonesia in 1946. Its leaders disagreed about joining the American Church of God, and the present church was registered in 1970.
+c:born|Peter Xu Yongze started it when all churches in China were closed. Other house church leaders criticised it for expecting new believers to weep for days over their sins. That teaching has since been softened.
+c:fang|Li Tianen started it in the early 1970s, when churches in China were closed. It grew quickly in the 1980s.
+c:tang*|It began in Tanghe in Henan in the 1980s, as house churches there spread and sent out workers.
+c:ccpa*|The Communist government wanted a Catholic body free of Rome. Pope Pius XII rejected it, and Catholics loyal to him went underground. Later popes sought peace, and Pope Francis recognised bishops who had been chosen without Rome.
+c:elsh|Mike Velarde began a Bible programme on the radio after he recovered from heart surgery. Listeners started to meet for prayer and healing. It stayed within the Catholic Church.
+c:jilc|Eddie Villanueva had been an atheist and an activist. He began with 15 students in a Bible study in Manila in 1978. No mother church is on record, so the line shows the wider renewal.
+c:actc*|Nicholas Duncan-Williams trained at Benson Idahosa’s Bible school in Nigeria. He then began a prayer group in his father’s house in Accra in 1979.
+c:sara|Oak Han-heum started the church in 1978 and built it on small groups and training for members.
+c:myun|Kim Sam-whan began the church in Seoul in 1980.
+c:manm*|Jaerock Lee founded the church in 1982.
+c:ncsg|A small group that included Joseph Prince and Henry Yeo began the church in 1983. It had about 150 members when Prince became senior pastor in 1990.
+c:shin*|Lee Man-hee had belonged to earlier Korean movements, the Olive Tree and the Tabernacle Temple. He left and founded his own in 1984. The line shows the Korean church around it, not direct descent.
+c:ccff|Peter Tan-Chi, a business owner, began Bible studies in homes near Manila in 1982. No mother church is on record, so the line shows only the nearest stream.
+c:kojc|The United Pentecostal Church expelled Quiboloy in 1979 for unusual teachings, then took him back. He came under investigation again in 1985 and started his own group.
+c:onnu*|Ha Yong-jo began the church with 12 families in 1985.
+c:fcbc|Grace Baptist Church dismissed its pastor, Lawrence Khong, because he taught baptism in the Holy Spirit and speaking in tongues. He started a new church in 1986.
+c:ligh*|Dag Heward-Mills founded it in Accra in 1987, as charismatic churches were spreading in Ghana. No mother church is on record.
+c:scoa*|T. B. Joshua said that a vision from God told him to begin in 1987. No mother church is on record.
+c:chcs|It began as a youth ministry under Bethany Christian Centre, an Assemblies of God church, and became a church of its own.
+c:grii*|Stephen Tong wanted to join Reformed teaching with mass evangelism. He founded the church in Jakarta in 1989.
+c:mira|Robert Kayanja founded it in Kampala in 1991. No mother church is on record.
+c:eali|Zhao Weishan had belonged to the Shouters, whom China linked to the Local Churches. The Local Churches deny that link. Around 1991 he came to believe that a woman in his circle, Yang Xiangbin, was the returned Christ.
+c:beli|The mission Gospel for Asia formed its converts into a church in 1993. Bishops of the Church of South India and the Church of North India consecrated K. P. Yohannan in 2003.
+c:shou*|Jin Tianming, a graduate of Tsinghua University, began it as a Bible study in 1993. In 2011 it lost its meeting place, and members were detained for worshipping in public.
+c:duna*|Paul Enenche, a medical doctor, founded it in Abuja in 1996. No mother church is confirmed, so the line shows the wider renewal.
+c:cthy*|Satish Kumar founded it in Hyderabad in 2005. No mother church is on record, so the line shows only the nearest stream.
+c:earl|Wang Yi was a law teacher and writer who became a Christian in 2005. The church he led refused to register with the state and spoke openly about it.
+c:ufic|Emmanuel Makandiwa was an Apostolic Faith Mission pastor whose lunch-hour meetings in Harare grew. Its leaders asked him to choose between the two, and he resigned.
+c:ecgj*|Shepherd Bushiri founded it in Mzuzu in 2008. No mother church is on record, so the line shows only the nearest stream.
+c:mcgi*|Nicolas Perez led an earlier church that came from the same circles as Iglesia ni Cristo. When he died in 1975 a woman took over. Soriano believed that the Bible forbids this and left with some members.
+c:ipbr|Ashbel Green Simonton, a Presbyterian missionary from the United States, landed in Brazil in 1859. The church counts that day as its beginning. In 1888 it formed its own synod.
+c:ecbr|It grew from the congregations of German immigrants in southern Brazil, which date from 1824. Regional synods later joined into one church.
+c:ielb|It started as a mission of the Missouri Synod in the United States and was its Brazilian district until 1980.
+c:cbbr|American Baptist missionaries opened the first church in Salvador in 1882. The churches that followed formed the convention in 1907.
+c:cbnb|A group of 52 Baptist churches came together in 1965 because they accepted the charismatic gifts of the Holy Spirit.
+c:bpcr|Manoel de Mello was a construction worker who was converted in the Assemblies of God. He joined the healing movement and started his own church in 1956.
+c:ipda|David Miranda founded it in São Paulo in 1962. No mother church is on record, so the line shown is the nearest stream.
+c:iigd|R. R. Soares worked with Edir Macedo in the Universal Church. They parted in 1978 over teaching, and Soares founded his own church in 1980.
+c:impd*|Valdemiro Santiago had been a pastor in the Universal Church before he founded his own church in Sorocaba in 1998.
+c:rena|Estevam and Sônia Hernandes founded it in São Paulo in 1986. No mother church is on record, so the line shown is the nearest stream.
+c:lago|José Rego founded it as a Baptist church in the Lagoinha district of Belo Horizonte in 1957.
+c:mexp|Several American churches, mostly Presbyterian, began work in Mexico around 1872. They joined their efforts in the 1890s.
+c:lldm|Eusebio Joaquín served two wandering preachers named Saulo and Silas. In 1926 he said that God had renamed him Aarón in a vision and told him to leave them. He started his own church.
+c:aafc|Juan Navarro took part in the Azusa Street revival and baptised Francisco Llorente in 1912. Llorente became the first leader when the Spanish-speaking churches joined together in 1925.
+c:elms|Sergio Solórzano founded it in 1977 as part of the Elim mission from Guatemala. The two separated in 1983 over teaching.
+c:mfra|It was founded in 1979. No mother church is on record, so the line shown is the nearest stream.
+c:casa|Cash and Sonia Luna founded it in 1994. No mother church is on record, so the line shown is the nearest stream.
+c:mita|Juanita García Peraza said in 1940 that God had chosen her to found a church. Her followers call her Mita.
+c:idmj|Luis Eduardo Moreno had preached in several evangelical churches and disagreed with their leaders. He began his own church in 1972 with his mother and his wife, María Luisa Piraquive.
+c:mcib|César and Emma Claudia Castellanos began the church in 1983 with 12 people. That year they visited Yoido Full Gospel Church in Seoul to learn how its small groups worked.
+c:cpwi|It grew from Church of England missions in lands that had become British colonies, and became self-governing in 1883.
+c:iepc|A dispute over leadership in the 1930s divided the Methodist Pentecostal Church, and this church was formed.
+c:cgse|Gilbert Cranmer of Michigan did not accept the visions of Ellen White. His group separated in 1858, five years before the Seventh-day Adventist Church was formed.
+c:pawo|Two early Oneness Pentecostal groups merged in 1917. In 1924 its white leaders left and formed a separate church.
+c:pcgd|In 1916 the Assemblies of God adopted a statement of belief. Some ministers left over it, and others had never joined. They formed this church in Chicago in 1919.
+c:fgbf|Many Black Baptists taught that gifts such as tongues had ended. Paul S. Morton formed this fellowship for Baptists who believed that the gifts continue.
+c:nmbc|The National Baptist Convention of America disagreed over its ties with the National Baptist Publishing Board. Those who wanted to keep the ties formed this convention in 1988.
+c:bbfi|About 100 pastors of the World Baptist Fellowship thought that its leader held too much control. They left in 1950 and formed their own fellowship.
+c:abcu|After the Southern Baptists left in 1845, the northern Baptists worked through mission societies. They joined in one convention in 1907.
+c:conv|Swedish Baptists who moved to the United States started churches from 1852. By 1879 there were 65, and they formed a general conference.
+c:nalc|Lutherans disagreed over the authority of Scripture and whether to ordain clergy in same-sex relationships. Churches that left the ELCA formed this body in 2010.
+c:lcmc|It began in 2001 with 31 congregations that thought the ELCA had become too liberal.
+c:efca|Swedish, Norwegian and Danish immigrants shaped by Pietism wanted churches free of state control. Their two bodies merged in 1950.
+c:ecov|A Pietist revival in Sweden led people to meet outside the state church. Those who moved to America formed the covenant in Chicago in 1885.
+c:disc|It began as a loose association of churches that worked for Christian unity. Mission societies and conventions drew them closer over the 1800s.
+c:indc|Churches of the Restoration movement drifted apart over the 1900s. Some wanted a denominational structure, and others wanted every congregation to stay independent. In 1968 the independent churches were taken out of the Disciples’ yearbook.
+c:lake*|John Osteen was a Baptist pastor who came to believe in the baptism of the Holy Spirit. He and Dodie founded the church in 1959, and it later left its Baptist name behind.
+c:lifc|It began in 1996 as Life Covenant Church, with 40 people in a garage. It belongs to the Evangelical Covenant Church.
+c:sadl|Rick and Kay Warren began it in 1980 with a small Bible study in their home. It belonged to the Southern Baptist Convention until 2023.
+c:wcre|Bill Hybels and Dave Holmbo led a youth ministry at South Park Church in Illinois. Its success led them to start this church in 1975.
+c:hghl|Chris Hodges and 34 others began it in 2001. No mother church is on record, so the line shown is the nearest stream.
+c:beth|It belonged to the Assemblies of God from 1954. In 2006 it left to become independent.
+c:potd|T. D. Jakes moved from West Virginia to Dallas with 50 families, who formed the heart of the new church.
+c:phcf|Wayman Mitchell’s church in Prescott belonged to the Foursquare Church. It left in 1983 and formed its own fellowship.
+c:finl|Finland was part of the Swedish kingdom, so it became Lutheran when King Gustav Vasa brought in the Reformation from 1527.
+c:icel|Iceland was ruled from Denmark, and the Danish crown enforced the Lutheran Reformation there in 1540.
+c:esto|Lutherans in Estonia held their first church congress in 1917 and began to govern their own church.
+c:latv|After Latvia became a republic in 1918, its Lutherans set up an independent church in 1922.
+c:ekdg|After the Second World War, Germany’s regional Protestant churches set up a new body to work together, in place of the one that the Nazi years had broken.
+c:pknn|Most of the Dutch Reformed Church, most of the Reformed Churches in the Netherlands and the Dutch Lutherans merged in 2004, after a process that began in 1961.
+c:epuf|The Reformed Church of France, which came from the Huguenots, united with the Lutheran church in 2013.
+c:pcir|Scottish settlers brought Presbyterian worship to Ireland in the 1600s. After several splits and reunions, the General Assembly was formed in 1840.
+c:coir|The Irish Parliament followed England in 1536 and named Henry VIII head of the church in Ireland.
+c:waln|Most people in Wales did not belong to the state church. Parliament ended its official status, and it became a separate church in 1920.
+c:polo|Poland regained its independence after the First World War. Its Orthodox Christians, who had been under Moscow, received their own church in 1924.
+c:albo|Albanian Orthodox Christians wanted worship in their own language and freedom from Greek control. They declared their church independent in 1922.
+c:mkdo|It had self-rule under the Serbian church from 1959. In 1967 it declared full independence, which the Serbian church did not accept at the time.
+c:uocm|It replaced the Ukrainian branch of the Russian church in 1990. After Russia’s full invasion in 2022 it declared its independence from Moscow. Ukraine’s other main Orthodox church doubts that the break is complete.
+c:rogc|The Habsburgs took Transylvania in 1687. Metropolitan Atanasie Anghel then brought his church into union with Rome, and a synod confirmed it in 1700.
+c:slgc|It came from the Ruthenian Greek Catholics. Prešov became a diocese of its own in 1818.
+c:czbr|When Czechoslovakia was formed in 1918, its Lutheran and Calvinist churches united. They took the name of the old Bohemian Brethren.
+c:rere*|Transylvania passed from Hungary to Romania after the First World War, so its Hungarian Reformed churches became a separate church.
+c:rope|It began in the early 1920s and grew strongly under communist rule, even though many churches had no permit.
+c:ukrb|Ukrainian Baptists formed their own union in 1918. Under Soviet rule they were joined to the Russian Baptists, and they became independent again in 1990.
+c:adit|Italian immigrants in Chicago had a Pentecostal revival in 1907, led by Louis Francescon. The movement reached Italy, and the churches there united in 1948.
+c:gyps|Clément Le Cossec was a Pentecostal pastor in France with no family tie to the Roma. A mission among them grew out of his work in 1952.
+c:fahu|Sándor Németh and six others began it in 1979 under communist rule. No mother church is on record, so the line shown is the nearest stream.
+c:emba|Sunday Adelaja, a Nigerian, founded it in Kyiv in the 1990s. No mother church is on record, so the line shown is the nearest stream.
+c:wols*|Ulf Ekman studied at Kenneth Hagin’s school in Tulsa and founded the church in Uppsala in 1983.
+c:kicc|Matthew Ashimolowo started it in a school in north London in 1992. No mother church is on record, so the line shown is the nearest stream.
+c:alph|Charles Marnham began it in 1977 to teach church members the basics. It was later opened to people who were new to the faith.
+c:newf|Terry Virgo founded it in 1980. It came out of the charismatic movement of the 1970s in Britain.
+c:taiz|Roger Schütz, a Reformed Protestant, settled in the French village of Taizé in 1940. He wanted a community that would bring divided Christians together.
+c:foco|Chiara Lubich, a young schoolteacher, began it in Trento in 1943, during the war. She wanted to live by Jesus’ prayer that all may be one.
+c:neoc|Kiko Argüello moved to a poor shanty town in Madrid and gathered a small community there. With Carmen Hernández he formed a way of teaching based on the early church.
+c:libe|The synod required pastors to teach that baptised babies should be presumed born again. Klaas Schilder and many others refused, and they left in 1944.
+c:fiji|Teachers from Tahiti brought the faith to Fiji in 1830. The Methodist missionaries David Cargill and William Cross began work there in 1835.
+c:fwct|Wesleyan missionaries began a lasting work in Tonga in the 1820s. The church has long been close to the royal family.
+c:fcot|King George Tupou I wanted a church that was free of control from Australia. He set it up in 1885 with his adviser Shirley Baker.
+c:ctng|Its members did not accept the union of 1924 between the Wesleyans and the Free Church. They also disagreed with the Free Church that carried on, and set up their own church in 1929.
+c:samo|The London Missionary Society sent missionaries to Samoa in 1830, together with teachers from Tahiti and the Cook Islands.
+c:cook|The London Missionary Society began work in the islands in 1821.
+c:tuva|The London Missionary Society sent A. W. Murray to the islands in 1865, and Samoan pastors carried on the work.
+c:kiri|American missionaries, among them Hiram Bingham, began work there in 1857. The London Missionary Society followed in 1870.
+c:maoh|The first missionaries of the London Missionary Society landed in Tahiti in 1797. The church counts 1815 as its founding year.
+c:elpn|German missionaries from Neuendettelsau began work in 1886, and others from the Rhineland followed in 1887. Local leaders and missionaries formed one church in 1956.
+c:ucpn|The London Missionary Society churches, the Methodists and a small Presbyterian church united in 1968.
+c:ucsi|Papua New Guinea and the Solomon Islands had become separate countries. The Solomon Islands churches formed their own body in 1996.
+c:ssec|Florence Young taught islanders who worked on sugar farms in Queensland. When they were sent home, her mission followed them in 1904.
+c:mela|George Selwyn, the bishop of New Zealand, began the mission in 1849. Young islanders were taught on Norfolk Island and then returned home.
+c:vanu|The London Missionary Society sent the first teachers. Presbyterians from Scotland, Canada and elsewhere followed them. The church became self-governing in 1948.
+c:pcnz|Settlers from Scotland and Ireland brought Presbyterian worship to New Zealand. The southern churches, mostly of Free Church background, united with those in the north in 1901.
+c:acau*|The first British settlers and their chaplain brought the Church of England to Sydney in 1788.
+c:plsh|It began in 1997 as a conference and band at Paradise Community Church in Adelaide. The team moved to Melbourne in 2004 and started the church.
+c:mars|American Congregational missionaries began work there in 1857.
+c:ccig|Emmanuel Iren began a student fellowship in 2008 at Covenant University, which belongs to Winners’ Chapel. The church was founded in Lagos in 2012. He did not leave Winners’ Chapel in a dispute that is on record.
+c:fuli|Ntia I. Ntia founded it in Uyo in June 2000. No mother church is on record, so the line shown is the nearest stream.
+c:wlbc|Ayo and Stella Oritsejafor began it in a warehouse in 1987. No mother church is on record, so the line shown is the nearest stream.
+c:pere|Charles Agyinasare founded it in Tamale, in the north of Ghana, in 1987. No mother church is on record, so the line shown is the nearest stream.
+c:doxa|Alan Platt founded it in 1996 within the Apostolic Faith Mission of South Africa.
+c:crcb|At and Nyretta Boshoff began it in the Red Cross Hall in Bloemfontein in 1994. No mother church is on record, so the line shown is the nearest stream.
+c:gbcs|Rhema, under Ray McCauley, sent Andra’e and Edana Knoetze to start a church in Soweto in 1982. It was handed to Mosa Sono in September 1983.
+c:strj|Jerry Eze founded the church in 2013. No mother church is on record, so the line shown is the nearest stream.
+c:lcho|Lazarus Muoka served as a pastor in another church. He says that a vision in 1994 told him to leave, and he founded this church in December 2002. The sources read do not name the church he left.
+p:sono|Rhema, under Ray McCauley, sent a couple to start a church in Soweto in 1982. Sono served under them and took over in September 1983.
+p:orit*|He trained at All Nations for Christ Bible Institute in Benin City, the school that Benson Idahosa founded.
+p:oluk|His ministry was shaped by the work of Joseph Ayo Babalola, the prophet of the Christ Apostolic Church. Olukoya’s father was a pastor in that church.
+p:bakr|He was a legal adviser at Deeper Life. He then joined the Redeemed Christian Church of God, led by Enoch Adeboye, and helped to start its first Model Parish.
+p:adef|He calls T. D. Jakes his mentor and spiritual father.
+p:enen|He calls David Oyedepo his spiritual father. He first knew Oyedepo from a taped message, and says that he sought to be close to him for almost 20 years.
+p:ibiy|He trained at the Word of Faith Bible Institute, which belongs to David Oyedepo’s ministry.
+p:sule|He calls Enoch Adeboye his spiritual father. He also says that he grew up under the teaching of Benson Idahosa, and he once served under Ayo Oritsejafor.
+p:boat|Nicholas Duncan-Williams is his spiritual father and helped him to start Power Chapel.
+p:maka*|Victor Kusi Boateng of Ghana is described as his spiritual father.
+c:jcck|Wilfred Lai was assistant pastor of a Redeemed Gospel Church in Mombasa. He became its senior pastor in 1986, and it grew from about 60 people.
+c:hotr|Paul Adefarasin began it in his mother’s living room in 1994. No mother church is on record, so the line shown is the nearest stream.
+c:salm|David Ibiyeomie trained at the Bible school of David Oyedepo, who leads Winners’ Chapel. He started his own church in 1997.
+c:rcnm|Arome Osayi founded it in Makurdi in December 2006. Another account dates it to 2002, when he says he was called. No mother church is on record, so the line shown is the nearest stream.
+c:koin|Joshua Selman founded Eternity Network International in 2011, after he had studied in Zaria and led student meetings there. Koinonia is its gathering for worship and teaching. No mother church is on record, so the line shown is the nearest stream.
+c:ejmi|Michael Orokpo served in the Remnant Christian Network and was ordained there in 2019. He then started his own ministry. The exact year is not known.
+c:mmus|Koketso and Thato Molaolwe started it in 2020, during the COVID-19 lockdown. No mother church is on record, so the line shown is the nearest stream.
+p:osay*|Akpami’s own website says that Osayi has several times called him his spiritual father.
+p:jake*|In 2016 Jakes wrote on X, “We honor my spiritual father Bishop Sherman S. Watkins!” He had joined Watkins’s fellowship of churches in 1988.
+p:kaya*|When T. L. Osborn died in 2013, Kayanja’s ministry page called him “my very much beloved and great spiritual father”.
+p:hewa*|When David Yonggi Cho died in 2021, Heward-Mills wrote that Cho “has been more than a father to me for the most part of my ministry”.
+p:oyak*|Oyakhilome calls Benson Idahosa a model who changed his idea of ministry. He says that Idahosa sent for him, laid hands on him and prayed for him (Vanguard, 2020).
+p:agyi*|A history of Pentecostalism in Ghana says that he studied crusade planning under Idahosa in Nigeria in 1986, and that he links his own faith and boldness to Idahosa.
+p:otab*|A history of Pentecostalism in Ghana says that he has spoken of Duncan-Williams’s good effect on his life. He has also said that he changed his way of preaching after he heard Kenneth Hagin. This is influence and not mentoring.
+p:adel*|Asked in 2016 about his mentors, he said that he had been influenced by Myles Munroe, T. L. Osborn, Benson Idahosa, Enoch Adeboye and David Oyedepo.
+p:guti*|After Guti’s group was put out of the Apostolic Faith Mission in 1959, it joined Bhengu’s Assemblies of God. In 1971 Guti studied in Dallas at the Bible school that Gordon Lindsay founded.
+p:ezej*|An article in Vanguard in 2026 says that David Oyedepo mentored him. Legit.ng names Joshua Selman as his spiritual father instead. Neither quotes his own words.
+p:emir*|Two biography websites call him a spiritual son of Chris Oyakhilome. Neither quotes his own words.
+p:oyed|Idahosa ordained him as a bishop and is described as his life mentor. Oyedepo also names Kenneth Hagin and Kenneth Copeland among his mentors.
+p:warr*|He counts Billy Graham among his mentors. He says that he learned from Graham to build a ministry on a team.
+p:pipe*|He calls Jonathan Edwards his “most influential dead theologian”. Of the teachers he knew in person, he says that Daniel Fuller influenced him most.
+p:doll*|Copeland is described as his mentor.
+p:cope|He began his ministry in 1967, after he attended Hagin’s seminars for pastors.
+p:prin*|He credits Kenneth Hagin with helping believers to see further into God’s Word. He says that God later told him that he was not preaching grace.
+p:kumu*|A founding member of his church told The Sun, a Nigerian newspaper, that he was shaped by the writings of John Wesley, Charles Finney and Charles Spurgeon. He never met them, so this is influence and not mentoring.
+p:lube*|A biography says that he loves to read E. W. Kenyon and C. S. Lewis. This is influence through books. No personal mentor was found in the sources read.
+p:orok*|A profile names Arome Osayi as his spiritual father. He was ordained in Osayi’s network in 2019. It also says that he received from Paul Enenche and Chris Oyakhilome.

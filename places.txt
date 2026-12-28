@@ -1,0 +1,817 @@
+c:early|Jerusalem|64 Rome;313 Milan;325 Nicaea;380 Thessalonica;451 Chalcedon
+c:east|Seleucia-Ctesiphon|431 Ephesus;635 Xi’an;1552 Mosul
+c:orie|Alexandria|451 Chalcedon;1965 Addis Ababa
+c:copt|Alexandria|451 Chalcedon;1971 Cairo;2012 Cairo
+c:arme|Dvin|1441 Etchmiadzin;1915 Constantinople;1999 Etchmiadzin
+c:bene|Monte Cassino|1893 Rome
+c:orth|Constantinople|2016 Crete
+c:cath|Rome|1095 Clermont;1309 Avignon;1545 Trent
+c:wald|Lyon|1184 Verona;1532 Piedmont;1655 Piedmont;1848 Turin
+c:fran|Assisi|1209 Rome;1223 Rome;1517 Rome;1897 Rome
+c:huss|Prague|1415 Constance;1434 Lipany
+c:russ|Moscow|1721 Saint Petersburg
+c:unit|Kunvald|1579 Kralice;1620 Prague
+c:luth|Wittenberg|1530 Augsburg;1555 Augsburg;1947 Lund;1999 Augsburg
+c:refo|Zürich|1536 Basel;1563 Heidelberg;1618 Dordrecht
+c:anab|Zürich|1527 Schleitheim;1534 Münster
+c:swed|Uppsala|1527 Västerås
+c:angl|London|
+c:menn|Witmarsum|1632 Dordrecht;1683 Philadelphia;1860 Molotschna;1925 Basel
+c:jesu|Rome|
+c:pres|Edinburgh|1647 London;1706 Philadelphia
+c:puri|London|1630 Boston
+c:drcn|Emden|1618 Dordrecht;1834 Ulrum;1886 Amsterdam
+c:sepa|Norwich|1620 Plymouth
+c:bapt|Amsterdam|1612 London;1689 London;1792 Kettering;1905 London
+c:amb|Providence|1814 Philadelphia;1845 Augusta;1895 Atlanta
+c:quak|Pendle Hill|1656 Boston;1682 Philadelphia;1827 Philadelphia
+c:ngk|Cape Town|
+c:mora|Herrnhut|1732 Saint Thomas;1741 Bethlehem;1957 Bethlehem
+c:meth|London|1784 Baltimore;1968 Dallas
+c:meus|Baltimore|1787 Philadelphia;1844 New York;1939 Kansas City;1968 Dallas
+c:msa|Cape Town|
+c:ame|Philadelphia|1863 Wilberforce;2015 Charleston
+c:mill|Low Hampton|1845 Albany
+c:sbc|Augusta|1859 Greenville;1888 Richmond;1925 Memphis;1979 Houston;1995 Atlanta;2012 New Orleans
+c:adve|Battle Creek|
+c:salv|London|
+c:holi|New York|1843 Utica;1867 Vineland
+c:ethi|Pretoria|
+c:dowi|Chicago|1901 Zion;1906 Zion;1937 Zion
+c:zion|Wakkerstroom|
+c:pent|Los Angeles|1901 Topeka;1914 Hot Springs;1947 Zürich;1960 Van Nuys;1994 Memphis
+c:afm|Johannesburg|
+c:adbr|Belém|1930 Natal
+c:ag|Hot Springs|1995 Pensacola
+c:alad|Ijebu-Ode|1925 Lagos;1930 Ilesa
+c:zafm|Kolonyama|
+c:kimb|Nkamba|
+c:zcc|Moria|
+c:cher|Lagos|
+c:rata|Rātana Pā|
+c:aoga|Sydney|
+c:heal|St Louis|1947 Enid
+c:csi|Chennai|
+c:rccg|Lagos|
+c:tspm|Beijing|
+c:hous|Beijing|2018 Chengdu
+c:yoid|Seoul|
+c:ethio|Addis Ababa|
+c:meka|Addis Ababa|
+c:char|Van Nuys|1967 Pittsburgh
+c:wof|Tulsa|1974 Tulsa
+c:hill|Sydney|
+c:grac|Singapore|
+p:jesus|Jerusalem|
+p:peter|Rome|
+p:johna|Ephesus|
+p:paul|Rome|50 Jerusalem;57 Corinth
+p:mark|Alexandria|
+p:poly|Smyrna|
+p:iren|Lyon|
+p:pant|Alexandria|
+p:clea|Alexandria|
+p:orig|Caesarea|250 Tyre
+p:grth|Neocaesarea|
+p:anth|Egyptian desert|311 Alexandria
+p:atha|Alexandria|325 Nicaea
+p:basi|Caesarea in Cappadocia|
+p:ambr|Milan|
+p:augu|Hippo|387 Milan;410 Rome;418 Carthage
+p:cass|Marseille|
+p:bend|Monte Cassino|
+p:greg|Rome|
+p:fraa|Assisi|1209 Rome;1219 Damietta;1223 Greccio;1224 La Verna
+p:domg|Toulouse|1216 Rome
+p:albe|Cologne|1245 Paris;1260 Regensburg
+p:eckh|Erfurt|1302 Paris;1326 Cologne
+p:taul|Strasbourg|1339 Basel
+p:wycl|Oxford|1377 London
+p:hus|Prague|1415 Constance
+p:stau|Erfurt|1512 Wittenberg
+p:luthm|Wittenberg|1521 Worms
+p:calv|Geneva|1536 Basel
+p:knox|Edinburgh|1554 Geneva
+p:arnd|Celle|
+p:spen|Frankfurt|1686 Dresden
+p:fran|Halle|
+p:zinz|Herrnhut|1741 Bethlehem
+p:edwa|Northampton|1741 Enfield;1751 Stockbridge;1758 Princeton
+p:bohl|London|
+p:wesl|London|1739 Bristol;1784 Bristol
+p:asbu|Baltimore|1771 Philadelphia
+p:care|Serampore|1792 Kettering;1793 Kolkata
+p:alle|Philadelphia|
+p:finc|Oberlin|1821 Adams;1830 Rochester
+p:mull|Bristol|
+p:palm|New York|
+p:boow|London|
+p:hudt|Shanghai|1865 Brighton
+p:moll|Chicago|
+p:parh|Topeka|1907 San Antonio
+p:seym|Los Angeles|
+p:durh|Chicago|
+p:lake|Johannesburg|1915 Spokane
+p:mcph|Los Angeles|1908 Chicago
+p:lion|Kolonyama|
+p:leka|Moria|
+p:bart|Basel|1919 Safenwil;1932 Bonn;1934 Barmen
+p:kimb|Nkamba|1951 Lubumbashi
+p:bonh|Berlin|1935 Finkenwalde;1945 Flossenbürg
+p:naud|Johannesburg|
+w:w1|Jerusalem|
+w:w2|Nicaea|
+w:w3|Rome|
+w:w4|Wittenberg|
+w:w5|London|
+w:w6|Philadelphia|
+w:w7|New York|
+w:w8|Wakkerstroom|
+w:w9|Los Angeles|
+w:w10|St Louis|
+w:w11|Van Nuys|
+w:w12|Tulsa|
+w:w13|Singapore|
+c:gnos|Alexandria|140 Rome;1945 Nag Hammadi
+c:arian|Alexandria|325 Nicaea;381 Constantinople;589 Toledo
+c:lds|Fayette|1844 Carthage, Illinois;1847 Salt Lake City
+c:jw|Pittsburgh|
+c:onen|Los Angeles|1916 St Louis;1945 St Louis
+c:ptem|Indianapolis|1978 Jonestown
+p:mrcn|Sinope|144 Rome
+p:ariu|Alexandria|325 Nicaea
+p:joss|Fayette|1844 Carthage, Illinois
+p:byou|Salt Lake City|
+p:wmil|Low Hampton|
+p:ctru|Pittsburgh|
+p:bosw|Dallas|
+p:bran|Jeffersonville|
+p:jonj|Indianapolis|1978 Jonestown
+c:marci|Rome|
+c:monta|Phrygia|
+c:novat|Rome|
+c:dona|Carthage|
+c:cypr|Nicosia|
+c:geor|Mtskheta|
+c:syri|Antioch|
+c:paul|Tephrike|
+c:maro|Mount Lebanon|
+c:clun|Cluny|
+c:bulg|Preslav|
+c:bogo|Philippopolis|
+c:cist|Cîteaux|
+c:cathar|Albi|
+c:begu|Leuven|
+c:domi|Toulouse|
+c:serb|Žiča|
+c:breco|Deventer|
+c:loll|Oxford|
+c:hutt|Slavkov|
+c:capu|Camerino|
+c:denm|Copenhagen|
+c:norw|Trondheim|
+c:chal|Mosul|
+c:hugu|Paris|
+c:soci|Raków|
+c:hung|Debrecen|
+c:brest|Brest|
+c:syrm|Udayamperoor|
+c:remo|Dordrecht|
+c:cong|Plymouth|
+c:rca|New York|
+c:ruth|Uzhhorod|
+c:oldb|Moscow|
+c:piet|Frankfurt|
+c:amis|Sainte-Marie-aux-Mines|
+c:anto|M’banza-Kongo|
+c:schw|Schwarzenau|
+c:oldc|Utrecht|
+c:melk|Damascus|
+c:fwb|Greenville|
+c:sece|Stirling|
+c:gena|Genadendal|
+c:armc|Bzommar|
+c:shak|Manchester|
+c:molo|Tambov|
+c:silv|Beech Island|
+c:unir|London|
+c:bic|Lancaster|
+c:jamb|Kingston|
+c:newc|London|
+c:epis|Philadelphia|
+c:pcus|Philadelphia|
+c:haug|Oslo|
+c:cump|Burns, Tennessee|
+c:prim|Stoke-on-Trent|
+c:wels|Bala|
+c:burm|Yangon|
+c:prus|Berlin|
+c:bsa|Makhanda|
+c:amez|New York|
+c:plym|Dublin|
+c:prib|Baltimore|
+c:hick|Philadelphia|
+c:oldl|Wrocław|
+c:rest|Lexington, Kentucky|
+c:oxfo|Oxford|
+c:gerb|Hamburg|
+c:capo|London|
+c:wesc|Utica|
+c:frsc|Edinburgh|
+c:laes|Karesuando|
+c:mesw|Louisville|
+c:lcms|Chicago|
+c:excl|Bristol|
+c:gree|Athens|
+c:wisc|Milwaukee|
+c:taip|Nanjing|
+c:nghk|Rustenburg|
+c:crc|Grand Rapids|
+c:nzan|Auckland|
+c:gksa|Rustenburg|
+c:free|Pekin, New York|
+c:mbre|Molotschna|
+c:coch|Amboy, Illinois|
+c:bata|Tarutung|
+c:japo|Hakodate|
+c:newa|Hamburg|
+c:rusb|Tbilisi|
+c:ring|Wharekauri, Chatham Islands|
+c:cpsa|Cape Town|
+c:cme|Jackson, Tennessee|
+c:naga|Molungkimong|
+c:rece|New York|
+c:kesw|Keswick|
+c:tson|Valdezia|
+c:csci|Boston, Massachusetts|
+c:drmc|Wellington|
+c:coga|Anderson, South Carolina|
+c:tile|Mthatha|
+c:roma|Bucharest|
+c:cogc|Barney Creek, Tennessee|
+c:cma|New York|
+c:mart|Maramon|
+c:pcea|Kikuyu|
+c:gkn|Amsterdam|
+c:nbc|Atlanta|
+c:aic|Nzaui|
+c:cogic|Lexington, Mississippi|
+c:pcsa|Durban|
+c:pncc|Scranton|
+c:iphc|Anderson, South Carolina|
+c:orde|Makhanda|
+c:muky|Tokyo|
+c:agli|Manila|
+c:frik|Kaimosi|
+c:chco|Nashville|
+c:mari|Płock|
+c:apfp|Portland|
+c:pckr|Pyongyang|
+c:naza|Pilot Point, Texas|
+c:apfb|Bournemouth|
+c:agsa|Johannesburg|
+c:chil|Valparaíso|
+c:fgc|Durban|
+c:shem|Inanda|
+c:ccb|São Paulo|
+c:mala|Kottayam|
+c:harr|Grand-Lahou|
+c:swpe|Stockholm|
+c:incr|Manila|
+c:nomi|Kisumu|
+c:elim|Monaghan|
+c:nbca|Chicago|
+c:apcw|Penygroes|
+c:tjc|Beijing|
+c:paoc|Ottawa|
+c:brud|Sannerz|
+c:czhu|Prague|
+c:roco|Sremski Karlovci|
+c:jesf|Mazhuang|
+c:loca|Fuzhou|
+c:tpm|Colombo|
+c:cogp|Cleveland, Tennessee|
+c:rpcs|Mthatha|
+c:aogb|Birmingham|
+c:ccap|Livingstonia|
+c:ipc|Kumbanad|
+c:oldk|Athens|
+c:ucan|Toronto|
+c:zccz|Bikita|
+c:olda|Cape Town|
+c:four|Los Angeles|
+c:opus|Madrid|
+c:latr|Johannesburg|
+c:eare|Gahini|
+c:clal|Ogere|
+c:smal|Thiruvananthapuram|
+c:kome|Seoul|
+c:mara|Bocha|
+c:maso|Rusape|
+c:ifb|Chicago|
+c:conf|Barmen|
+c:opc|Philadelphia|
+c:cesa|Cape Town|
+c:stjo|Evaton|
+c:cac|Ilesa|
+c:nine|Kisumu|
+c:upci|St Louis|
+c:icab|Rio de Janeiro|
+c:cele|Porto-Novo|
+c:lrai|North Battleford|
+c:steg|Moria|
+c:mese|Addis Ababa|
+c:cope|Asamankese|
+c:lump|Kasomo, Chinsali|
+c:unif|Seoul|
+c:ucc|Cleveland, Ohio|
+c:ppc|Johannesburg|
+c:zaog|Harare|
+c:pnbc|Cincinnati|
+c:ugan|Kampala|
+c:ihpc|Zuurbekom|
+c:elct|Arusha|
+c:legi|Kisumu|
+c:calv|Costa Mesa|
+c:ccr|Pittsburgh|
+c:jesm|San Francisco|
+c:uccs|Durban|
+c:anci|Baghdad|
+c:umc|Dallas|
+c:hchm|London|
+c:oca|New York|
+c:sspx|Écône|
+c:pca|Birmingham, Alabama|
+c:deep|Lagos|
+c:elcs|Tembisa|
+c:iurd|Rio de Janeiro|
+c:cont|St Louis|
+c:ucau|Sydney|
+c:rhem|Johannesburg|
+c:nige|Lagos|
+c:c3|Sydney|
+c:winn|Kaduna|
+c:vine|Yorba Linda|
+c:icgc|Accra|
+c:wato|Kampala|
+c:apk|Pretoria|
+c:chem|Lagos|
+c:elca|Chicago|
+c:mfm|Lagos|
+c:cbf|Atlanta|
+c:shof|Stellenbosch|
+c:icoc|Los Angeles|
+c:erit|Asmara|
+c:toro|Toronto|
+c:evna|Manila|
+c:nar|Colorado Springs|
+c:acna|Bedford, Texas|
+c:phan|Kampala|
+c:ocuk|Kyiv|
+c:gmc|Dallas|
+p:thom|Chennai|
+p:jame|Jerusalem|
+p:barn|Antioch|
+p:titu|Crete|
+p:luke|Antioch|
+p:timo|Ephesus|
+p:pris|Corinth|
+p:clem|Rome|
+p:igna|Antioch|
+p:papi|Hierapolis|
+p:just|Rome|
+p:tati|Edessa|
+p:hipp|Rome|
+p:tert|Carthage|
+p:cypr|Carthage|
+p:pach|Tabennisi|
+p:hila|Poitiers|
+p:grna|Nazianzus|
+p:macr|Annisa|
+p:mart|Tours|
+p:grny|Nyssa|
+p:chry|Constantinople|
+p:thmo|Mopsuestia|
+p:jero|Bethlehem of Judea|
+p:cyri|Alexandria|
+p:nest|Constantinople|
+p:patr|Armagh|
+p:finn|Clonard|
+p:colm|Iona|
+p:cobn|Bobbio|
+p:auca|Canterbury|
+p:maxi|Constantinople|
+p:aida|Lindisfarne|
+p:hild|Whitby|
+p:bede|Jarrow|
+p:boni|Fulda|
+p:joda|Mar Saba|
+p:alcu|Tours|
+p:phot|Constantinople|
+p:cyme|Thessalonica|
+p:vlad|Kyiv|
+p:anse|Canterbury|
+p:bern|Clairvaux|
+p:hibi|Bingen|
+p:wald|Lyon|
+p:clar|Assisi|
+p:bona|Paris|
+p:aqui|Paris|
+p:pala|Mount Athos|
+p:ruys|Groenendaal|
+p:sien|Siena|
+p:juli|Norwich|
+p:groo|Deventer|
+p:kemp|Zwolle|
+p:sava|Florence|
+p:eras|Basel|
+p:zwin|Zürich|
+p:karl|Wittenberg|
+p:mela|Wittenberg|
+p:buce|Strasbourg|
+p:munt|Mühlhausen|
+p:greb|Zürich|
+p:loyo|Rome|
+p:tynd|Worms|
+p:katv|Wittenberg|
+p:bull|Zürich|
+p:satt|Schleitheim|
+p:xavi|Goa|
+p:cran|Canterbury|
+p:tere|Ávila|
+p:menno|Witmarsum|
+p:beza|Geneva|
+p:cart|Cambridge|
+p:jocr|Úbeda|
+p:brow|Norwich|
+p:armi|Leiden|
+p:perk|Cambridge|
+p:ames|Franeker|
+p:smyt|Amsterdam|
+p:bunt|Plymouth|
+p:helw|London|
+p:rogw|Providence|
+p:owen|Oxford|
+p:baxt|Kidderminster|
+p:fox|Pendle Hill|
+p:buny|Bedford|
+p:penn|Philadelphia|
+p:law|King’s Cliffe|
+p:chwe|London|
+p:whit|Bristol|
+p:brai|Cranbury, New Jersey|
+p:hunt|Bath|
+p:newt|Olney|
+p:flet|Madeley|
+p:liel|Kingston|
+p:coke|Baltimore|
+p:sime|Cambridge|
+p:schl|Berlin|
+p:wilb|London|
+p:ajon|Philadelphia|
+p:vand|Bethelsdorp|
+p:jlee|Cape May|
+p:camp|Bethany, West Virginia|
+p:juds|Yangon|
+p:ntsi|Hogsback|
+p:kebl|Hursley|
+p:moff|Kuruman|
+p:irvi|London|
+p:crow|Lagos|
+p:darb|Dublin|
+p:newm|Birmingham|
+p:livi|Ujiji|
+p:kier|Copenhagen|
+p:soga|Mgwali|
+p:murr|Wellington|
+p:spur|London|
+p:macd|Huntly|
+p:booc|London|
+p:cull|Boston, Massachusetts|
+p:kuyp|Amsterdam|
+p:dowi|Zion|
+p:simp|New York|
+p:moko|Pretoria|
+p:scof|Dallas|
+p:wood|Indianapolis|
+p:rama|Pune|
+p:raus|Rochester|
+p:sund|Winona Lake|
+p:lisi|Lisieux|
+p:torr|Chicago|
+p:keny|Worcester, Massachusetts|
+p:carm|Dohnavur|
+p:lero|Wakkerstroom|
+p:chst|Beaconsfield|
+p:hamm|Louisville|
+p:evro|Loughor|
+p:farr|Houston|
+p:craw|Portland|
+p:cash|Dunn, North Carolina|
+p:barr|Oslo|
+p:shem|Inanda|
+p:maso|Memphis|
+p:bodd|Sunderland|
+p:pett|Stockholm|
+p:frau|São Paulo|
+p:wigg|Bradford|
+p:letw|Potgietersrus|
+p:harrw|Grand-Lahou|
+p:jeff|Nottingham|
+p:orim|Lagos|
+p:tozr|Chicago|
+p:nee|Fuzhou|
+p:wang|Beijing|
+p:prce|Pasadena|
+p:mute|Bikita|
+p:kuhl|Pittsburgh|
+p:thur|San Francisco|
+p:song|Fuzhou|
+p:lloy|London|
+p:day|New York|
+p:baba|Ilesa|
+p:mott|Kolkata|
+p:bhen|East London|
+p:akin|Lagos|
+p:cslw|Oxford|
+p:niem|Berlin|
+p:grah|Los Angeles|
+p:scha|Huémoz|
+p:dupl|Oakland|
+p:stot|London|
+p:mert|Gethsemani Abbey, Kentucky|
+p:jpii|Kraków|
+p:romr|San Salvador|
+p:hudd|Johannesburg|
+p:pack|Vancouver|
+p:orob|Tulsa|
+p:osbo|Tulsa|
+p:mlk|Atlanta|
+p:aaal|Miracle Valley, Arizona|
+p:tutu|Cape Town|
+p:hagi|Tulsa|
+p:fpop|Rome|
+p:chom|Seoul|
+p:benn|Van Nuys|
+p:bonn|Frankfurt|
+p:spro|Orlando|
+p:smit|Costa Mesa|
+p:cope|Fort Worth|
+p:idah|Benin City|
+p:fris|Costa Mesa|
+p:pipe|Minneapolis|
+p:kell|New York|
+p:adeb|Lagos|
+p:hinn|Orlando|
+p:warr|Lake Forest, California|
+p:chik|Johannesburg|
+p:dunc|Accra|
+p:wimb|Yorba Linda|
+p:mcca|Johannesburg|
+p:oyed|Ota|
+p:wagn|Pasadena|
+p:doll|Atlanta|
+p:prin|Singapore|
+c:anti|Damascus|
+c:jeru|Jerusalem|
+c:syrc|Mount Lebanon|
+c:misc|Thozhiyur|
+c:gpin|Ambon|
+c:basg|Akropong|
+c:leso|Morija|
+c:metg|Cape Coast|
+c:telu|Nellore|
+c:cbne|Sadiya|
+c:pcin|Shillong|
+c:aelc|Guntur|
+c:goss|Ranchi|
+c:ceyl|Colombo|
+c:pcng|Calabar|
+c:epgh|Peki|
+c:nigb|Ibadan|
+c:prpk|Lahore|
+c:meci|Lucknow|
+c:egyp|Cairo|
+c:nias|Gunungsitoli|
+c:ptai|Tainan|
+c:malg|Antsirabe|
+c:elcn|Ondangwa|
+c:cbco|Kinshasa|
+c:ieca|Huambo|
+c:kang|Nairobi|
+c:pccm|Buea|
+c:qibo|Uyo|
+c:shon|Morgenster|
+c:rczm|Chipata|
+c:ssud|Juba|
+c:psud|Malakal|
+c:coci|Jos|
+c:iem|Manila|
+c:viet|Da Nang|
+c:lccn|Numan|
+c:agin|Chennai|
+c:apng|Lagos|
+c:telc|Tiruchirappalli|
+c:gpdi|Surabaya|
+c:aogn|Enugu|
+c:akur|Limuru|
+c:kale|Addis Ababa|
+c:cchi|Shanghai|
+c:sibm|Lawas|
+c:gmim|Tomohon|
+c:cctt|Bangkok|
+c:uccj|Tokyo|
+c:sojc|Tokyo|
+c:brea|Shanghai|
+c:kosi|Busan|
+c:gmit|Kupang|
+c:uccp|Manila|
+c:kiha|Seoul|
+c:hapd|Seoul|
+c:tong|Seoul|
+c:stec|Thiruvalla|
+c:wmsc|Busan|
+c:efgb|Addis Ababa|
+c:zamb|Lusaka|
+c:ecwa|Jos|
+c:eync|Garkida|
+c:fjkm|Antananarivo|
+c:eccg|Kinshasa|
+c:cnic|New Delhi|
+c:pkis|Lahore|
+c:tanz|Dodoma|
+c:gbic|Jakarta|
+c:born|Henan|
+c:fang|Fangcheng|
+c:tang|Tanghe|
+c:ccpa|Beijing|
+c:elsh|Parañaque|
+c:jilc|Bocaue|
+c:actc|Accra|
+c:sara|Seoul|
+c:myun|Seoul|
+c:manm|Seoul|
+c:ncsg|Singapore|
+c:shin|Gwacheon|
+c:ccff|Pasig|
+c:kojc|Davao|
+c:onnu|Seoul|
+c:fcbc|Singapore|
+c:ligh|Accra|
+c:scoa|Lagos|
+c:chcs|Singapore|
+c:grii|Jakarta|
+c:mira|Kampala|
+c:eali|Henan|
+c:beli|Thiruvalla|
+c:shou|Beijing|
+c:duna|Abuja|
+c:cthy|Hyderabad|
+c:earl|Chengdu|
+c:ufic|Harare|
+c:ecgj|Mzuzu|
+c:mcgi|Apalit|
+c:ipbr|Rio de Janeiro|
+c:ecbr|Porto Alegre|
+c:ielb|Porto Alegre|
+c:cbbr|Rio de Janeiro|
+c:cbnb|São Paulo|
+c:bpcr|São Paulo|
+c:ipda|São Paulo|
+c:iigd|Rio de Janeiro|
+c:impd|Sorocaba|
+c:rena|São Paulo|
+c:lago|Belo Horizonte|
+c:mexp|Mexico City|
+c:lldm|Guadalajara|
+c:aafc|Los Angeles|
+c:elms|San Salvador|
+c:mfra|Guatemala City|
+c:casa|Guatemala City|
+c:mita|Arecibo|
+c:idmj|Bogotá|
+c:mcib|Bogotá|
+c:cpwi|Bridgetown|
+c:iepc|Santiago|
+c:cgse|Battle Creek|
+c:pawo|Indianapolis|
+c:pcgd|Chicago|
+c:fgbf|New Orleans|
+c:nmbc|Dallas|
+c:bbfi|Fort Worth|
+c:abcu|Philadelphia|
+c:conv|Chicago|
+c:nalc|Columbus, Ohio|
+c:lcmc|Minneapolis|
+c:efca|Boone, Iowa|
+c:ecov|Chicago|
+c:disc|Lexington, Kentucky|
+c:indc|Cincinnati|
+c:lake|Houston|
+c:lifc|Oklahoma City|
+c:sadl|Lake Forest, California|
+c:wcre|South Barrington, Illinois|
+c:hghl|Birmingham, Alabama|
+c:beth|Redding|
+c:potd|Dallas|
+c:phcf|Prescott, Arizona|
+c:finl|Turku|
+c:icel|Reykjavík|
+c:esto|Tallinn|
+c:latv|Riga|
+c:ekdg|Eisenach|
+c:pknn|Utrecht|
+c:epuf|Paris|
+c:pcir|Belfast|
+c:coir|Dublin|
+c:waln|Cardiff|
+c:polo|Warsaw|
+c:albo|Tirana|
+c:mkdo|Ohrid|
+c:uocm|Kyiv|
+c:rogc|Blaj|
+c:slgc|Prešov|
+c:czbr|Prague|
+c:rere|Cluj-Napoca|
+c:rope|Bucharest|
+c:ukrb|Kyiv|
+c:adit|Rome|
+c:gyps|Brittany|
+c:fahu|Budapest|
+c:emba|Kyiv|
+c:wols|Uppsala|
+c:kicc|London|
+c:alph|London|
+c:newf|Brighton|
+c:taiz|Taizé|
+c:foco|Trento|
+c:neoc|Madrid|
+c:libe|The Hague|
+c:fiji|Lakeba|
+c:fwct|Nuku’alofa|
+c:fcot|Lifuka|
+c:ctng|Nuku’alofa|
+c:samo|Apia|
+c:cook|Rarotonga|
+c:tuva|Funafuti|
+c:kiri|Tarawa|
+c:maoh|Papeete|
+c:elpn|Lae|
+c:ucpn|Port Moresby|
+c:ucsi|Munda|
+c:ssec|Malaita|
+c:mela|Honiara|
+c:vanu|Port Vila|
+c:pcnz|Dunedin|
+c:acau|Sydney|
+c:plsh|Melbourne|
+c:mars|Majuro|
+c:ccig|Lagos|
+c:fuli|Uyo|
+c:wlbc|Warri|
+c:pere|Accra|
+c:doxa|Pretoria|
+c:crcb|Bloemfontein|
+c:gbcs|Soweto|
+c:strj|Umuahia|
+c:lcho|Lagos|
+p:guti|Bindura|
+p:kumu|Lagos|
+p:buch|Greytown|
+p:agyi|Accra|
+p:sono|Soweto|
+p:otab|Accra|
+p:laiw|Mombasa|
+p:oyak|Lagos|
+p:orit|Warri|
+p:tbjo|Lagos|
+p:hewa|Accra|
+p:jake|Dallas|
+p:oluk|Lagos|
+p:bakr|Lagos|
+p:kaya|Kampala|
+p:ashi|London|
+p:adef|Lagos|
+p:adel|Kyiv|
+p:bosh|Bloemfontein|
+p:enen|Abuja|
+p:ibiy|Port Harcourt|
+p:sule|Auchi|
+p:osay|Makurdi|
+p:boat|Kumasi|
+p:maka|Harare|
+p:selm|Zaria|
+p:emir|Lagos|
+p:ezej|Umuahia|
+p:lube|Kampala|
+p:orok|Abuja|
+p:mola|Pretoria|
+c:jcck|Mombasa|
+c:hotr|Lagos|
+c:salm|Port Harcourt|
+c:rcnm|Makurdi|
+c:koin|Zaria|
+c:ejmi|Abuja|
+c:mmus|Pretoria|
+p:akpa|Zaria|
+p:watk|Columbus, Ohio|

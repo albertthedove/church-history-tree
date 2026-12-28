@@ -1,0 +1,301 @@
+jesus|Jesus|-4|30||x|root|-4|Jesus|Every line in this tree starts from Him.|
+peter|Peter|28|64|jesus|t|cath||Saint Peter|Fisherman, apostle and the preacher at Pentecost.|
+johna|John the Apostle|28|100|jesus|t|orth||John the Apostle|Early tradition places his later years in Ephesus.|
+thom|Thomas|28|72|jesus|t|orth||Thomas the Apostle|Indian Christians trace their church to his preaching.|
+jame|James the Just|33|62|jesus|t|root||James, brother of Jesus|The Lord’s brother, who led the church in Jerusalem.|
+paul|Paul|35|64|jesus|c|luth||Paul the Apostle|Met the risen Christ on the Damascus road and carried the gospel of grace to the Gentiles.|
+barn|Barnabas|36|61|peter|w|root||Barnabas|Vouched for Paul when others feared him, and travelled with him.|paul:w
+mark|Mark|46|68|peter|t|root||Mark the Evangelist|Early writers say his Gospel records Peter’s preaching.|barn:w,paul:w
+luke|Luke|49|84|paul|w|root||Luke the Evangelist|Physician, and Paul’s travelling companion.|
+timo|Timothy|49|97|paul|t|root||Saint Timothy|Paul called him “my own son in the faith”.|
+titu|Titus|48|107|paul|t|root||Saint Titus|Paul left him to set the churches of Crete in order.|
+pris|Priscilla and Aquila|50|66|paul|w|root||Priscilla and Aquila|Tentmakers who worked beside Paul and taught Apollos.|
+clem|Clement of Rome|70|99|peter|s|cath||Pope Clement I|Leader in Rome and author of an early letter to Corinth.|
+igna|Ignatius of Antioch|70|108|johna|t|orth||Ignatius of Antioch|Wrote seven letters on his way to martyrdom. Tradition makes him John’s pupil.|
+papi|Papias|80|130|johna|t|orth||Papias of Hierapolis|Collected sayings from those who had known the apostles.|
+poly|Polycarp|90|155|johna|t|orth|69|Polycarp|Bishop of Smyrna and martyr. Irenaeus says he was taught by John.|igna:w
+just|Justin Martyr|130|165|paul|x|orth|100|Justin Martyr|Philosopher who defended Christians to the emperor.|
+iren|Irenaeus|140|202|poly|t|orth|130|Irenaeus|Heard Polycarp as a boy. Wrote Against Heresies about 180.|just:i
+tati|Tatian|155|180|just|t|orth|120|Tatian|Wove the four Gospels into one story.|
+tert|Tertullian|197|220|iren|i|cath|155|Tertullian|First great Latin theologian. He later joined the Montanists.|just:i
+hipp|Hippolytus|190|235|iren|i|cath|170|Hippolytus of Rome|Roman teacher whose writings preserve early worship.|
+pant|Pantaenus|180|200|mark|x|orth||Pantaenus|Led the Christian school at Alexandria.|
+clea|Clement of Alexandria|185|215|pant|t|orth|150|Clement of Alexandria|Brought Greek learning into the service of the faith.|
+orig|Origen|203|253|clea|i|orth|185|Origen|The early church’s greatest Bible scholar. Some of his ideas were later condemned.|
+grth|Gregory Thaumaturgus|233|270|orig|t|orth|213|Gregory Thaumaturgus|Studied five years under Origen, then evangelised Pontus.|
+cypr|Cyprian|246|258|tert|i|cath|210|Cyprian|Bishop of Carthage and martyr. He called Tertullian “the master”.|
+anth|Anthony the Great|270|356|jesus|c|orth|251|Anthony the Great|Heard “sell all you have” read in church and went to live in the desert.|
+pach|Pachomius|318|348|anth|i|orth|292|Pachomius the Great|Gathered desert hermits into the first monasteries.|
+atha|Athanasius|318|373|anth|i|orth|296|Athanasius of Alexandria|Stood for Christ’s full deity through five exiles.|orig:i
+hila|Hilary of Poitiers|356|367|atha|i|cath|310|Hilary of Poitiers|The West’s defender of the Trinity.|
+mart|Martin of Tours|361|397|hila|t|cath|316|Martin of Tours|Soldier turned monk and bishop.|
+basi|Basil the Great|357|379|grth|i|orth|330|Basil of Caesarea|Cappadocian theologian. His grandmother passed on Gregory Thaumaturgus’ teaching.|orig:i,atha:i
+grna|Gregory of Nazianzus|358|390|basi|w|orth|329|Gregory of Nazianzus|Basil’s friend from student days, called “the Theologian”.|orig:i
+grny|Gregory of Nyssa|362|395|basi|t|orth|335|Gregory of Nyssa|Basil’s younger brother.|orig:i
+macr|Macrina the Younger|358|379|basi|w|orth|327|Macrina the Younger|Elder sister and teacher of Basil and Gregory of Nyssa.|grny:t
+chry|John Chrysostom|370|407|paul|i|orth|347|John Chrysostom|“Golden mouth”, the greatest preacher of the East.|
+thmo|Theodore of Mopsuestia|371|428|chry|w|orth|350|Theodore of Mopsuestia|Chief teacher of the Church of the East.|
+nest|Nestorius|420|450|thmo|i|orth|386|Nestorius|Bishop of Constantinople, condemned at Ephesus in 431.|
+cyri|Cyril of Alexandria|412|444|atha|i|orth|376|Cyril of Alexandria|Led the case against Nestorius.|
+jero|Jerome|379|420|grna|t|cath|342|Jerome|Translated the Bible into Latin.|orig:i
+ambr|Ambrose|374|397|basi|i|cath|339|Ambrose|Bishop of Milan who faced down emperors.|orig:i
+augu|Augustine|386|430|ambr|c|cath|354|Augustine of Hippo|Converted while reading Romans 13. His writing on grace shaped the whole Western church.|paul:i
+cass|John Cassian|390|435|anth|i|cath|360|John Cassian|Carried the wisdom of the desert to Gaul.|chry:t
+patr|Patrick|432|461|mart|x|cath||Saint Patrick|Once a slave in Ireland, he returned to preach there.|
+bend|Benedict of Nursia|500|547|cass|i|cath|480|Benedict of Nursia|His Rule shaped Western monasticism.|
+finn|Finnian of Clonard|520|549|patr|x|cath|470|Finnian of Clonard|Taught the “Twelve Apostles of Ireland”.|
+colm|Columba|546|597|finn|t|cath|521|Columba|Founded Iona and took the gospel to the Picts.|
+cobn|Columbanus|570|615|bend|x|cath|543|Columbanus|Irish missionary to Gaul and Italy.|
+greg|Gregory the Great|574|604|bend|i|cath|540|Pope Gregory I|Monk who became pope and sent the mission to England.|augu:i
+auca|Augustine of Canterbury|596|604|greg|t|cath||Augustine of Canterbury|Sent by Gregory to convert the English.|
+aida|Aidan|635|651|colm|i|cath||Aidan of Lindisfarne|Came from Iona to evangelise Northumbria.|
+hild|Hilda of Whitby|647|680|aida|t|cath|614|Hilda of Whitby|Abbess who trained five bishops.|
+maxi|Maximus the Confessor|630|662|grna|i|orth|580|Maximus the Confessor|Lost his tongue and hand for confessing Christ’s two wills.|
+bede|Bede|690|735|greg|i|cath|673|Bede|Historian of the English church.|
+boni|Boniface|716|754|auca|x|cath|675|Saint Boniface|Apostle to the Germans.|
+joda|John of Damascus|720|749|maxi|i|orth|675|John of Damascus|Defended the use of icons.|
+alcu|Alcuin|755|804|bede|i|cath|735|Alcuin|Led Charlemagne’s school. His teacher had been Bede’s pupil.|
+phot|Photius|858|893|joda|x|orth|810|Photios I of Constantinople|Patriarch at the centre of an early quarrel with Rome.|
+cyme|Cyril and Methodius|863|885|phot|t|orth||Cyril and Methodius|Brothers who gave the Slavs an alphabet and Scripture.|
+vlad|Vladimir of Kyiv|988|1015|cyme|x|orth|958|Vladimir the Great|Brought his people to baptism in 988.|
+anse|Anselm|1060|1109|augu|i|cath|1033|Anselm of Canterbury|“Faith seeking understanding.”|
+bern|Bernard of Clairvaux|1113|1153|bend|i|cath|1090|Bernard of Clairvaux|Cistercian preacher of the love of God.|augu:i
+hibi|Hildegard of Bingen|1147|1179|bern|w|cath|1098|Hildegard of Bingen|Abbess, composer and visionary. Bernard supported her.|
+wald|Peter Waldo|1173|1205|jesus|c|ref|1140|Peter Waldo|Gave away his wealth and had Scripture put into the people’s language.|
+fraa|Francis of Assisi|1205|1226|jesus|c|cath|1181|Francis of Assisi|Embraced poverty after hearing Christ call him to rebuild His church.|
+clar|Clare of Assisi|1212|1253|fraa|t|cath|1194|Clare of Assisi|Founded the Poor Clares.|
+domg|Dominic|1206|1221|augu|i|cath|1170|Saint Dominic|Founded an order of preachers under Augustine’s Rule.|
+albe|Albert the Great|1223|1280|domg|i|cath|1200|Albertus Magnus|Dominican scholar and scientist.|
+aqui|Thomas Aquinas|1245|1274|albe|t|cath|1225|Thomas Aquinas|Joined Aristotle’s thought to Christian teaching.|augu:i
+bona|Bonaventure|1243|1274|fraa|i|cath|1221|Bonaventure|Franciscan leader and theologian.|
+eckh|Meister Eckhart|1294|1328|albe|i|cath|1260|Meister Eckhart|Dominican mystic.|
+taul|Johannes Tauler|1318|1361|eckh|i|cath|1300|Johannes Tauler|Preacher whose sermons Luther loved.|
+pala|Gregory Palamas|1330|1359|maxi|i|orth|1296|Gregory Palamas|Defended the prayer of stillness.|
+ruys|John of Ruusbroec|1343|1381|eckh|i|cath|1293|John of Ruusbroec|Flemish mystic.|
+sien|Catherine of Siena|1363|1380|domg|i|cath|1347|Catherine of Siena|Persuaded the pope to return to Rome.|
+groo|Geert Groote|1374|1384|ruys|t|cath|1340|Geert Groote|Founded the Brethren of the Common Life.|
+kemp|Thomas à Kempis|1399|1471|groo|i|cath|1380|Thomas à Kempis|The Imitation of Christ is linked with his name.|
+wycl|John Wycliffe|1370|1384|augu|i|angl|1328|John Wycliffe|Oxford scholar who put Scripture above church tradition.|
+juli|Julian of Norwich|1373|1416|augu|x|cath|1343|Julian of Norwich|“All shall be well.” Her book is the earliest known in English by a woman.|
+hus|Jan Hus|1400|1415|wycl|i|luth|1370|Jan Hus|Preached Wycliffe’s ideas in Prague and was burned at the stake on 6 July 1415.|
+sava|Girolamo Savonarola|1475|1498|aqui|i|cath|1452|Girolamo Savonarola|Dominican who called Florence to repent.|
+eras|Erasmus|1492|1536|kemp|i|cath|1466|Erasmus|Published the Greek New Testament. He was schooled by the Brethren of the Common Life.|
+stau|Johann von Staupitz|1497|1524|augu|i|cath|1460|Johann von Staupitz|Head of the Augustinians in Germany.|
+luthm|Martin Luther|1505|1546|stau|t|luth|1483|Martin Luther|An Augustinian friar who found justification by faith while teaching Romans.|augu:i,paul:i,hus:i,taul:i
+mela|Philip Melanchthon|1518|1560|luthm|w|luth|1497|Philip Melanchthon|Luther’s closest colleague, who wrote the Augsburg Confession.|eras:i
+buce|Martin Bucer|1518|1551|luthm|c|ref|1491|Martin Bucer|Won over at Heidelberg, he led reform in Strasbourg.|
+karl|Andreas Karlstadt|1517|1541|luthm|b|luth|1486|Andreas Karlstadt|Colleague who pushed reform faster than Luther would go.|
+munt|Thomas Müntzer|1519|1525|luthm|b|bapt|1489|Thomas Müntzer|First an ally, then a bitter critic. He died in the Peasants’ War.|
+katv|Katharina von Bora|1523|1552|luthm|w|luth|1499|Katharina von Bora|Former nun, Luther’s wife and partner.|
+zwin|Huldrych Zwingli|1516|1531|eras|i|ref|1484|Huldrych Zwingli|Reformer of Zurich.|
+bull|Heinrich Bullinger|1523|1575|zwin|t|ref|1504|Heinrich Bullinger|Took over in Zurich and wrote to reformers everywhere.|
+greb|Conrad Grebel|1521|1526|zwin|b|bapt|1498|Conrad Grebel|Broke with Zwingli and performed the first believer’s baptism of the Reformation.|
+satt|Michael Sattler|1525|1527|greb|w|bapt|1490|Michael Sattler|Main author of the Schleitheim Confession.|
+menno|Menno Simons|1536|1561|greb|i|bapt|1496|Menno Simons|Former priest who gathered peaceful Anabaptists.|
+tynd|William Tyndale|1522|1536|eras|i|angl|1494|William Tyndale|Gave England its New Testament and was executed for it.|luthm:i
+cran|Thomas Cranmer|1532|1556|luthm|i|angl|1489|Thomas Cranmer|Shaped the Book of Common Prayer.|buce:w
+calv|John Calvin|1533|1564|luthm|i|ref|1509|John Calvin|Gave reform an ordered form in the Institutes.|augu:i,buce:t
+knox|John Knox|1554|1572|calv|t|ref|1514|John Knox|Learned from Calvin in Geneva and led the reform of Scotland’s church.|
+beza|Theodore Beza|1548|1605|calv|s|ref|1519|Theodore Beza|Calvin’s successor at Geneva.|
+loyo|Ignatius of Loyola|1521|1556|kemp|i|cath|1491|Ignatius of Loyola|Wounded soldier who founded the Jesuits.|fraa:i
+xavi|Francis Xavier|1529|1552|loyo|t|cath|1506|Francis Xavier|Took the gospel to India and Japan.|
+tere|Teresa of Ávila|1535|1582|augu|i|cath|1515|Teresa of Ávila|Reformed the Carmelites and wrote on prayer.|
+jocr|John of the Cross|1567|1591|tere|t|cath|1542|John of the Cross|Poet of the dark night of the soul.|
+cart|Thomas Cartwright|1565|1603|beza|i|ref|1535|Thomas Cartwright (theologian)|Leader of the Elizabethan Puritans.|
+brow|Robert Browne|1579|1633|cart|i|angl|1550|Robert Browne (Brownist)|Called for “reformation without tarrying for any”.|
+armi|Jacobus Arminius|1582|1609|beza|b|ref|1560|Jacobus Arminius|Studied under Beza and then questioned his view of predestination.|
+perk|William Perkins|1584|1602|beza|i|ref|1558|William Perkins (theologian)|The most read of the early Puritans.|
+ames|William Ames|1596|1633|perk|t|ref|1576|William Ames|Carried Perkins’ teaching to the Netherlands and New England.|
+arnd|Johann Arndt|1597|1621|taul|i|luth|1555|Johann Arndt|His True Christianity fed later Pietism.|luthm:i,kemp:i
+smyt|John Smyth|1600|1612|brow|i|bapt|1554|John Smyth (English theologian)|Separatist who began the first Baptist church, in Amsterdam.|
+helw|Thomas Helwys|1607|1616|smyt|b|bapt|1575|Thomas Helwys|Parted from Smyth and brought the Baptists back to London.|
+bunt|William Bradford|1606|1657|brow|i|angl|1590|William Bradford (governor)|Governor of the Pilgrims at Plymouth.|
+rogw|Roger Williams|1631|1683|smyt|i|bapt|1603|Roger Williams|Founded Rhode Island on freedom of conscience.|
+baxt|Richard Baxter|1638|1691|perk|i|angl|1615|Richard Baxter|Puritan pastor of Kidderminster.|
+owen|John Owen|1637|1683|calv|i|ref|1616|John Owen (theologian)|Puritan theologian of the Holy Spirit.|
+fox|George Fox|1647|1691|jesus|x|other|1624|George Fox|Founder of the Quakers. He said that no human teacher could speak to his condition.|
+buny|John Bunyan|1653|1688|luthm|i|bapt|1628|John Bunyan|Wrote The Pilgrim’s Progress. He prized Luther on Galatians.|
+penn|William Penn|1667|1718|fox|c|other|1644|William Penn|Founded Pennsylvania as a refuge for the persecuted.|
+spen|Philipp Spener|1666|1705|arnd|i|luth|1635|Philipp Spener|Father of Pietism.|luthm:i
+fran|August Hermann Francke|1687|1727|spen|t|luth|1663|August Hermann Francke|Built the orphan house and schools at Halle.|
+zinz|Count Zinzendorf|1710|1760|fran|t|luth|1700|Nicolaus Zinzendorf|Schooled at Halle, and Spener’s godson. He sheltered the Moravians.|spen:i
+bohl|Peter Böhler|1737|1775|zinz|t|luth|1712|Peter Boehler|Moravian who counselled the Wesleys before Aldersgate.|
+law|William Law|1726|1761|kemp|i|angl|1686|William Law|A Serious Call moved Wesley, Whitefield and many others.|
+edwa|Jonathan Edwards|1729|1758|calv|i|ref|1703|Jonathan Edwards (theologian)|Preacher and thinker of the Great Awakening.|
+brai|David Brainerd|1743|1747|edwa|w|ref|1718|David Brainerd|Missionary to Native Americans. Edwards published his diary.|
+wesl|John Wesley|1738|1791|bohl|t|meth|1703|John Wesley|Moravian teachers, and a reading of Luther on Romans, led to his Aldersgate experience.|luthm:i,law:i,kemp:i
+chwe|Charles Wesley|1738|1788|wesl|w|meth|1707|Charles Wesley|Wrote thousands of hymns.|bohl:t
+whit|George Whitefield|1739|1770|chwe|t|angl|1714|George Whitefield|Charles Wesley drew him into the Holy Club at Oxford. He became the voice of the Awakening.|wesl:w,law:i
+hunt|Selina, Countess of Huntingdon|1748|1791|whit|w|angl|1707|Selina Hastings, Countess of Huntingdon|Paid for chapels and preachers.|
+flet|John Fletcher|1757|1785|wesl|t|meth|1729|John William Fletcher|Methodism’s theologian of holiness.|
+newt|John Newton|1755|1807|whit|i|angl|1725|John Newton|Former slave trader who wrote “Amazing Grace”.|
+wilb|William Wilberforce|1785|1833|newt|t|angl|1759|William Wilberforce|Fought the slave trade in Parliament.|
+sime|Charles Simeon|1782|1836|newt|x|angl|1759|Charles Simeon|Trained generations of preachers at Cambridge.|
+asbu|Francis Asbury|1771|1816|wesl|t|meth|1745|Francis Asbury|Wesley sent him to America, where he built Methodism on horseback.|
+coke|Thomas Coke|1776|1814|wesl|w|meth|1747|Thomas Coke (bishop)|First Methodist bishop and tireless mission builder.|
+liel|George Liele|1773|1828|whit|x|bapt|1750|George Liele|Freed slave who took the gospel to Jamaica in 1783.|
+alle|Richard Allen|1784|1831|asbu|t|meth|1760|Richard Allen (bishop)|First bishop of the AME Church.|
+ajon|Absalom Jones|1786|1818|alle|w|angl|1746|Absalom Jones|First Black priest in the Episcopal Church.|
+jlee|Jarena Lee|1807|1864|alle|t|meth|1783|Jarena Lee|First woman authorised to preach in the AME Church.|
+care|William Carey|1783|1834|edwa|i|bapt|1761|William Carey (missionary)|Missionary to India, often called the father of modern missions.|brai:i
+juds|Adoniram Judson|1812|1850|care|i|bapt|1788|Adoniram Judson|Pioneer missionary to Burma.|
+vand|J. T. van der Kemp|1799|1811|care|x|ref|1747|Johannes van der Kemp|First London Missionary Society missionary at the Cape.|
+ntsi|Ntsikana|1815|1821|vand|i|ref|1780|Ntsikana|Xhosa prophet and hymn writer.|
+soga|Tiyo Soga|1846|1871|ntsi|i|ref|1829|Tiyo Soga|First Black South African ordained minister. His father had followed Ntsikana.|
+moff|Robert Moffat|1816|1883|vand|x|ref|1795|Robert Moffat (missionary)|Translated the Bible into Setswana.|
+livi|David Livingstone|1840|1873|moff|i|ref|1813|David Livingstone|Missionary explorer who married Moffat’s daughter.|
+finc|Charles Finney|1821|1875|edwa|x|ref|1792|Charles Grandison Finney|Revivalist of the Second Great Awakening.|
+schl|Friedrich Schleiermacher|1783|1834|zinz|b|ref|1768|Friedrich Schleiermacher|Moravian-schooled father of liberal theology.|
+camp|Alexander Campbell|1809|1866|knox|b|other|1788|Alexander Campbell (minister)|Left Presbyterianism and led the Restoration movement.|
+crow|Samuel Ajayi Crowther|1825|1891|wilb|x|angl|1809|Samuel Ajayi Crowther|Freed from a slave ship, he became the first African Anglican bishop.|
+darb|John Nelson Darby|1827|1882|cran|b|other|1800|John Nelson Darby|Anglican priest who left to join the Brethren. He developed dispensational teaching.|
+irvi|Edward Irving|1822|1834|knox|x|other|1792|Edward Irving|Scottish preacher whose London church saw tongues and prophecy.|
+kebl|John Keble|1815|1866|law|x|angl|1792|John Keble|His 1833 sermon began the Oxford Movement.|
+newm|John Henry Newman|1828|1890|kebl|i|cath|1801|John Henry Newman|Anglican leader who became a Catholic cardinal.|atha:i
+mull|George Müller|1829|1898|fran|i|other|1805|George Müller|Cared for thousands of orphans in Bristol by prayer alone.|
+palm|Phoebe Palmer|1837|1874|wesl|i|meth|1807|Phoebe Palmer|Her meetings in New York spread Wesley’s teaching on holiness.|flet:i
+kier|Søren Kierkegaard|1843|1855|luthm|i|luth|1813|Søren Kierkegaard|Danish critic of easy Christianity.|
+moll|D. L. Moody|1855|1899|mull|i|ref|1837|Dwight L. Moody|Shoe salesman who became the great evangelist of his age.|spur:i
+spur|Charles Spurgeon|1850|1892|whit|i|bapt|1834|Charles Spurgeon|“Prince of preachers” in London.|buny:i
+hudt|Hudson Taylor|1849|1905|mull|i|other|1832|Hudson Taylor|Founded the China Inland Mission.|
+boow|William Booth|1844|1912|finc|i|meth|1829|William Booth|Founded the Salvation Army.|wesl:i
+booc|Catherine Booth|1855|1890|palm|i|meth|1829|Catherine Booth|“Mother of the Salvation Army” and defender of women preachers.|boow:w
+murr|Andrew Murray|1848|1917|law|i|ref|1828|Andrew Murray (minister)|South African Dutch Reformed pastor known for his books on prayer.|
+cull|Charles Cullis|1862|1892|mull|i|angl|1833|Charles Cullis|Boston doctor who began a faith-healing ministry.|palm:i
+simp|A. B. Simpson|1874|1919|cull|i|ref|1843|Albert Benjamin Simpson|Founded the Christian and Missionary Alliance.|
+dowi|John Alexander Dowie|1872|1907|knox|x|pent|1847|John Alexander Dowie|Healing evangelist who built the city of Zion, Illinois.|
+wood|Maria Woodworth-Etter|1880|1924|palm|x|pent|1844|Maria Woodworth-Etter|Healing evangelist who later became Pentecostal.|
+keny|E. W. Kenyon|1893|1948|simp|i|bapt|1867|E. W. Kenyon|Teacher whose books fed Word of Faith. How much New Thought influenced him is debated.|
+kuyp|Abraham Kuyper|1863|1920|calv|i|ref|1837|Abraham Kuyper|Dutch pastor, theologian and prime minister.|
+scof|C. I. Scofield|1879|1921|darb|i|other|1843|C. I. Scofield|His reference Bible spread dispensational teaching.|moll:w
+raus|Walter Rauschenbusch|1886|1918|schl|x|bapt|1861|Walter Rauschenbusch|Voice of the Social Gospel.|
+lisi|Thérèse of Lisieux|1888|1897|jocr|i|cath|1873|Thérèse of Lisieux|Taught a “little way” of trust and love.|tere:i
+rama|Pandita Ramabai|1883|1922|mull|i|other|1858|Pandita Ramabai|Led the Mukti Mission, where revival broke out in 1905.|
+torr|R. A. Torrey|1889|1928|moll|w|ref|1856|R. A. Torrey|Evangelist who taught a baptism with the Spirit.|
+carm|Amy Carmichael|1893|1951|hudt|i|other|1867|Amy Carmichael|Rescued children from temple service in India.|
+sund|Billy Sunday|1886|1935|moll|x|ref|1862|Billy Sunday|Baseball player turned evangelist.|
+moko|Mangena Mokone|1874|1931|soga|x|meth|1851|Mangena Maake Mokone|Founded the Ethiopian Church.|
+lero|Pieter le Roux|1893|1943|murr|i|pent|1865|Pieter Louis Le Roux|Left the Dutch Reformed mission for Zion, and later led the AFM.|dowi:i
+parh|Charles Parham|1895|1929|palm|x|pent|1873|Charles Fox Parham|Linked tongues with Spirit baptism in 1901. His racial views and later conduct damaged his standing.|dowi:i
+evro|Evan Roberts|1904|1951|wesl|x|other|1878|Evan Roberts (minister)|Young miner at the heart of the 1904 Welsh Revival.|
+seym|William J. Seymour|1905|1922|parh|t|pent|1870|William J. Seymour|Had to listen to Parham from outside the classroom because of segregation laws, then led the Azusa Street revival.|
+farr|Lucy Farrow|1905|1911|parh|w|pent|1851|Lucy F. Farrow|Introduced Seymour to Parham, and later took the message to Liberia.|seym:w
+maso|Charles H. Mason|1907|1961|seym|t|pent|1864|Charles Harrison Mason|Led the Church of God in Christ.|
+craw|Florence Crawford|1906|1936|seym|b|pent|1872|Florence L. Crawford|Left Azusa Street and founded the Apostolic Faith Church in Portland.|
+cash|G. B. Cashwell|1906|1916|seym|t|pent|1862|Gaston B. Cashwell|Took Pentecostalism to the American South.|
+barr|T. B. Barratt|1906|1940|seym|i|pent|1862|Thomas Ball Barratt|Brought Pentecostalism to Norway.|
+durh|William Durham|1907|1912|seym|c|pent|1873|William Howard Durham|Taught the “finished work of Calvary”.|
+lake|John G. Lake|1907|1935|parh|c|pent|1870|John G. Lake|Came through Dowie’s Zion and served in South Africa from 1908 to 1913.|dowi:t,seym:i
+bosw|F. F. Bosworth|1906|1958|parh|c|pent|1877|F. F. Bosworth|Wrote Christ the Healer.|dowi:i
+bodd|Alexander Boddy|1907|1930|barr|t|angl|1854|Alexander Boddy|Anglican vicar whose parish hosted early British Pentecostals.|
+pett|Lewi Pethrus|1907|1974|barr|i|pent|1884|Lewi Pethrus|Leader of Swedish Pentecostals.|
+frau|Luigi Francescon|1907|1964|durh|t|pent|1866|Luigi Francescon|Took Pentecostalism to Italians in the Americas.|
+mcph|Aimee Semple McPherson|1908|1944|durh|s|pent|1890|Aimee Semple McPherson|Founded the Foursquare Church. Durham ordained her.|
+wigg|Smith Wigglesworth|1907|1947|bodd|c|pent|1859|Smith Wigglesworth|Plumber turned healing evangelist. Mary Boddy laid hands on him.|
+jeff|George Jeffreys|1911|1962|evro|i|pent|1889|George Jeffreys (pastor)|Child of the Welsh Revival who founded Elim.|bodd:w
+lion|Edward Lion|1908|1938|lake|t|pent||Zion Apostolic Faith Mission Church|Led the Zion Apostolic Faith Mission from Lesotho.|
+leka|Engenas Lekganyane|1911|1948|lion|b|pent|1885|Engenas Lekganyane|Founded the Zion Christian Church.|lero:i
+mute|Samuel Mutendi|1922|1976|leka|w|pent|1880|Samuel Mutendi|Took Zionist Christianity to Zimbabwe.|
+shem|Isaiah Shembe|1906|1935|liel|x|bapt|1865|Isaiah Shembe|Founded the Nazareth Baptist Church.|
+harrw|William Wadé Harris|1910|1929|crow|x|other|1860|William Wadé Harris|Walked the West African coast preaching and baptising.|
+kimb|Simon Kimbangu|1915|1951|care|x|bapt|1887|Simon Kimbangu|Baptist catechist imprisoned for thirty years.|
+orim|Moses Orimolade|1915|1933|crow|x|pent|1879|Moses Orimolade Tunolase|Founded the Cherubim and Seraphim.|
+baba|Joseph Ayo Babalola|1928|1959|orim|x|pent|1904|Joseph Ayo Babalola|Led the 1930 revival at Oke-Ooye.|
+akin|Josiah Akindayomi|1931|1980|orim|i|pent|1909|Josiah Olufemi Akindayomi|Left the Cherubim and Seraphim and founded the Redeemed Christian Church of God.|
+adeb|Enoch Adeboye|1973|now|akin|s|pent|1942|Enoch Adeboye|Mathematician who leads the Redeemed Christian Church of God.|
+bart|Karl Barth|1911|1968|calv|i|ref|1886|Karl Barth|Swiss theologian who broke with liberalism.|kier:i
+bonh|Dietrich Bonhoeffer|1925|1945|bart|i|luth|1906|Dietrich Bonhoeffer|Pastor executed for resisting Hitler.|
+niem|Martin Niemöller|1933|1984|bart|w|luth|1892|Martin Niemöller|Confessing Church pastor held in concentration camps.|
+nee|Watchman Nee|1920|1972|darb|i|other|1903|Watchman Nee|Chinese church leader who died in a labour camp.|
+wang|Wang Mingdao|1920|1991|hudt|x|other|1900|Wang Mingdao|Father of China’s house churches.|
+song|John Sung|1927|1944|torr|x|other|1901|John Sung|Chinese scientist turned revival preacher.|
+tozr|A. W. Tozer|1919|1963|simp|i|other|1897|Aiden Wilson Tozer|Alliance pastor who wrote The Pursuit of God.|
+chst|G. K. Chesterton|1901|1936|newm|i|cath|1874|G. K. Chesterton|Journalist and joyful defender of the faith.|
+macd|George MacDonald|1850|1905|irvi|x|other|1824|George MacDonald|Scottish minister and storyteller.|
+cslw|C. S. Lewis|1931|1963|macd|i|angl|1898|C. S. Lewis|Author of Mere Christianity. He called MacDonald his master.|chst:i
+lloy|Martyn Lloyd-Jones|1927|1981|edwa|i|ref|1899|Martyn Lloyd-Jones|Doctor who became London’s great expository preacher.|
+stot|John Stott|1938|2011|sime|i|angl|1921|John Stott|Anglican evangelical and author of Basic Christianity.|
+pack|J. I. Packer|1945|2020|owen|i|angl|1926|J. I. Packer|Author of Knowing God.|lloy:w
+scha|Francis Schaeffer|1935|1984|kuyp|i|ref|1912|Francis Schaeffer|Founded L’Abri in Switzerland.|
+hamm|Mordecai Ham|1901|1961|sund|x|bapt|1877|Mordecai Ham|Southern evangelist.|
+grah|Billy Graham|1934|2018|hamm|c|bapt|1918|Billy Graham|Preached in person to more people than anyone before him.|
+thur|Howard Thurman|1926|1981|raus|x|bapt|1899|Howard Thurman|Mystic and teacher of nonviolence.|
+mlk|Martin Luther King Jr.|1948|1968|thur|i|bapt|1929|Martin Luther King Jr.|Baptist pastor who led the civil rights movement.|raus:i
+hudd|Trevor Huddleston|1943|1998|kebl|x|angl|1913|Trevor Huddleston|Priest in Sophiatown who fought apartheid.|
+tutu|Desmond Tutu|1950|2021|hudd|t|angl|1931|Desmond Tutu|Archbishop of Cape Town and chair of the Truth and Reconciliation Commission.|
+naud|Beyers Naudé|1940|2004|bonh|i|ref|1915|Beyers Naudé|Dutch Reformed minister who broke with apartheid.|
+chik|Frank Chikane|1975|now|naud|s|pent|1951|Frank Chikane|AFM pastor who led the South African Council of Churches.|
+day|Dorothy Day|1927|1980|lisi|i|cath|1897|Dorothy Day|Co-founded the Catholic Worker.|
+mott|Mother Teresa|1928|1997|lisi|i|cath|1910|Mother Teresa|Served the dying in Kolkata.|
+mert|Thomas Merton|1938|1968|bern|i|cath|1915|Thomas Merton|Trappist monk and writer.|
+jpii|John Paul II|1942|2005|jocr|i|cath|1920|Pope John Paul II|Polish pope who wrote his thesis on John of the Cross.|
+fpop|Pope Francis|1958|2025|loyo|i|cath|1936|Pope Francis|First Jesuit pope.|fraa:i
+dupl|David du Plessis|1936|1987|wigg|i|pent|1905|David du Plessis|South African who took Pentecostal experience to older churches.|
+bhen|Nicholas Bhengu|1929|1985|lake|x|pent|1909|Nicholas Bhengu|Led the Back to God Crusade.|
+bran|William Branham|1933|1965|bosw|w|pent|1909|William M. Branham|Set off the healing revival. His later teaching was widely rejected.|
+prce|Charles S. Price|1921|1947|mcph|c|pent|1887|Charles S. Price|Congregational pastor who became a healing evangelist.|
+kuhl|Kathryn Kuhlman|1923|1976|prce|i|pent|1907|Kathryn Kuhlman|Healing evangelist with a national television audience.|mcph:i
+orob|Oral Roberts|1947|2009|bran|w|pent|1918|Oral Roberts|Tent evangelist who took healing ministry to television.|
+aaal|A. A. Allen|1949|1970|orob|i|pent|1911|A. A. Allen|Healing evangelist who held racially mixed meetings.|
+osbo|T. L. Osborn|1947|2013|bran|i|pent|1923|T. L. Osborn|Took mass healing crusades to the developing world.|
+hagi|Kenneth E. Hagin|1950|2003|keny|i|pent|1917|Kenneth E. Hagin|Built the Word of Faith movement. His writing closely follows Kenyon’s in places.|
+cope|Kenneth Copeland|1967|now|hagi|t|pent|1936|Kenneth Copeland|Word of Faith preacher who once worked as Oral Roberts’ pilot.|orob:w
+mcca|Ray McCauley|1978|2024|hagi|t|pent|1949|Ray McCauley|Founded Rhema Bible Church in South Africa.|
+doll|Creflo Dollar|1986|now|cope|t|pent|1962|Creflo Dollar|Word of Faith preacher who founded World Changers Church in Georgia.|
+prin|Joseph Prince|1997|now|hagi|i|pent|1963|Joseph Prince|Singapore pastor known for his emphasis on grace.|
+hinn|Benny Hinn|1973|now|kuhl|i|pent|1952|Benny Hinn|Healing evangelist whose crusades and television programme reached many countries.|
+chom|David Yonggi Cho|1958|2021|orob|x|pent|1936|David Yonggi Cho|Built the world’s largest congregation on home groups.|
+bonn|Reinhard Bonnke|1961|2019|jeff|i|pent|1940|Reinhard Bonnke|German evangelist to Africa. An aged George Jeffreys prayed over him.|
+idah|Benson Idahosa|1968|1998|osbo|i|pent|1938|Benson Idahosa|Father of modern Nigerian Pentecostalism.|
+oyed|David Oyedepo|1981|now|idah|t|pent|1954|David Oyedepo|Founder of Living Faith Church.|hagi:i
+dunc|Nicholas Duncan-Williams|1977|now|idah|t|pent|1957|Nicholas Duncan-Williams|Founded Action Chapel in Ghana.|
+benn|Dennis Bennett|1959|1991|dupl|x|angl|1917|Dennis Bennett (priest)|His announcement in 1960 marks the start of the Charismatic renewal.|
+smit|Chuck Smith|1965|2013|mcph|b|pent|1927|Chuck Smith (pastor)|Left the Foursquare Church and led Calvary Chapel.|
+fris|Lonnie Frisbee|1968|1993|smit|w|pent|1949|Lonnie Frisbee|Hippie evangelist of the Jesus movement.|
+wimb|John Wimber|1977|1997|smit|b|pent|1934|John Wimber|Left Calvary Chapel for the Vineyard and taught “power evangelism”.|fris:i
+wagn|C. Peter Wagner|1982|2016|wimb|w|pent|1930|C. Peter Wagner|Fuller professor who coined “Third Wave”.|
+kell|Tim Keller|1972|2023|edwa|i|ref|1950|Tim Keller (pastor)|Founded Redeemer Presbyterian in New York.|cslw:i
+spro|R. C. Sproul|1961|2017|edwa|i|ref|1939|R. C. Sproul|Taught Reformed theology to a wide public.|
+pipe|John Piper|1968|now|edwa|i|bapt|1946|John Piper (theologian)|“God is most glorified in us when we are most satisfied in Him.”|
+warr|Rick Warren|1973|now|grah|t|bapt|1954|Rick Warren|Founded Saddleback Church.|
+romr|Óscar Romero|1942|1980|loyo|i|cath|1917|Óscar Romero|Archbishop of San Salvador, shot while saying Mass.|
+mrcn|Marcion|140|160|paul|i|other|85|Marcion of Sinope|Shipowner who joined the church in Rome and was put out of it. He said that only Paul had understood Jesus.|
+ariu|Arius|313|336|orig|x|other|256|Arius|Priest in Alexandria whose dispute with his bishop led to the Council of Nicaea. He had probably studied with Lucian of Antioch.|
+joss|Joseph Smith|1830|1844|asbu|x|other|1805|Joseph Smith|Founder of the Latter Day Saints. He said that an angel led him to golden plates, which he published as the Book of Mormon. For a short time he had been a Methodist lay preacher.|
+byou|Brigham Young|1832|1877|joss|w|other|1801|Brigham Young|Second president of the Latter-day Saints. He led them to Utah.|
+wmil|William Miller|1831|1849|edwa|x|bapt|1782|William Miller (preacher)|Baptist farmer who worked out from Daniel that Christ would return about 1843.|
+ctru|Charles Taze Russell|1870|1916|wmil|i|other|1852|Charles Taze Russell|Started the Bible Student movement, from which Jehovah’s Witnesses came.|
+jonj|Jim Jones|1952|1978|bran|w|other|1931|Jim Jones|Preacher who founded the Peoples Temple and led its members to their deaths at Jonestown.|
+guti|Ezekiel Guti|1960|2023|bhen|w|pent|1923|Ezekiel Guti|Founder of ZAOGA Forward in Faith in Zimbabwe, who preached for 75 years.|
+kumu|William Kumuyi|1973|now|wesl|i|pent|1941|William Kumuyi|Mathematics lecturer who founded Deeper Christian Life Ministry.|finn:i,spur:i
+buch|Angus Buchan|1980|now|bonn|x|other|1947|Angus Buchan|Farmer in Greytown, South Africa, who became an evangelist.|
+agyi|Charles Agyinasare|1983|now|idah|t|pent|1962|Charles Agyinasare|Healing evangelist who founded Perez Chapel in Ghana. He came to faith in the Church of Pentecost.|
+sono|Mosa Sono|1983|now|mcca|w|pent|||Bishop who leads Grace Bible Church in Soweto.|
+otab|Mensa Otabil|1984|now|dunc|i|pent|1959|Mensa Otabil|Founder of the International Central Gospel Church in Ghana.|hagi:i
+laiw|Wilfred Lai|1986|now|bonn|x|pent|1956|Wilfred Lai|Pastor who built up Jesus Celebration Centre in Mombasa, Kenya.|
+oyak|Chris Oyakhilome|1987|now|idah|t|pent|1963|Chris Oyakhilome|Founder of Christ Embassy (LoveWorld) and writer of the daily devotional Rhapsody of Realities.|
+orit|Ayo Oritsejafor|1987|now|idah|t|pent||Ayo Oritsejafor|Founder of Word of Life Bible Church in Warri. He led the Christian Association of Nigeria from 2010.|
+tbjo|T. B. Joshua|1987|2021|baba|x|pent|1963|T. B. Joshua|Founder of the Synagogue Church of All Nations in Lagos.|
+hewa|Dag Heward-Mills|1988|now|chom|t|pent|1963|Dag Heward-Mills|Medical doctor who founded Lighthouse Chapel in Ghana and has written many books for pastors.|
+jake|T. D. Jakes|1988|now|watk|t|pent|1957|T. D. Jakes|American preacher who founded The Potter’s House in Dallas.|
+oluk|Daniel Olukoya|1989|now|baba|i|pent|1957|Daniel Olukoya|Scientist who founded Mountain of Fire and Miracles Ministries.|
+bakr|Tunde Bakare|1989|now|adeb|w|pent|1954|Tunde Bakare|Lawyer and pastor who founded the Latter Rain Assembly in Lagos, now the Citadel Global Community Church.|kumu:w
+kaya|Robert Kayanja|1991|now|osbo|t|pent|1962|Robert Kayanja|Founder of the Miracle Centre Cathedral in Kampala.|
+ashi|Matthew Ashimolowo|1992|now|idah|x|pent|1952|Matthew Ashimolowo|Nigerian who founded Kingsway International Christian Centre in London. He came to faith from Islam in his early twenties.|
+adef|Paul Adefarasin|1994|now|jake|t|pent|1963|Paul Adefarasin|Founder of House on the Rock in Lagos, known for The Experience, a yearly gospel concert.|
+adel|Sunday Adelaja|1994|now|idah|i|pent||Sunday Adelaja|Nigerian who founded the Embassy of God in Kyiv, Ukraine.|osbo:i,adeb:i,oyed:i
+bosh|At Boshoff|1994|now|mcca|x|pent|||Founder, with his wife Nyretta, of CRC in Bloemfontein.|
+enen|Paul Enenche|1996|now|oyed|t|pent|||Doctor who founded Dunamis in Abuja with his wife Becky.|
+ibiy|David Ibiyeomie|1997|now|oyed|t|pent|1962|David Ibiyeomie|Founder of Salvation Ministries in Port Harcourt.|
+sule|Johnson Suleman|2004|now|adeb|t|pent|1971|Johnson Suleman|Founder of Omega Fire Ministries in Auchi, Nigeria.|idah:t,orit:t
+osay|Arome Osayi|2006|now|akpa|t|pent|1977||Apostle who founded the Remnant Christian Network in Makurdi, Nigeria. He worked in the public service for sixteen years.|
+boat|Victor Kusi Boateng|2007|now|dunc|t|pent|1971|Victor Kusi Boateng|Founder of Power Chapel Worldwide in Kumasi, Ghana. The year he began is not known, so the start of this line is a guess.|
+maka|Emmanuel Makandiwa|2008|now|boat|t|pent|1977|Emmanuel makandiwa|Founder of United Family International Church in Zimbabwe. He was a pastor in the Apostolic Faith Mission until 2008.|
+selm|Joshua Selman|2011|now|kumu|x|pent|1980|Joshua Selman|Founder of Koinonia (Eternity Network International), known for his teaching on prayer and the Holy Spirit.|
+emir|Emmanuel Iren|2012|now|oyak|t|pent|1989|Emmanuel Iren|Preacher and singer who founded Celebration Church International. He studied at Covenant University.|
+ezej|Jerry Eze|2013|now|oyed|t|pent|1982|Jerry Eze|Founder of Streams of Joy, who leads the daily online prayers known as NSPPD.|
+lube|Grace Lubega|2014|now|keny|i|pent|1987|Grace Lubega|Apostle and former banker who founded Phaneroo in Kampala.|
+orok|Michael Orokpo|2019|now|osay|t|pent|1981||Apostle and chemist who founded Encounter Jesus Ministries International in Abuja.|enen:i,oyak:i
+mola|Koketso Molaolwe|2020|now|bosh|x|pent|||Pastor who founded Mmuso Church in Pretoria with his wife Thato. He also leads Mmuso Worship.|
+akpa|John Akpami|1987|now|idah|x|pent|1956||Pastor and author who began the Christian Teaching Centre in Zaria, Nigeria, and trains younger ministers.|
+watk|Sherman Watkins|1970|now|seym|x|pent|||Bishop in Columbus, Ohio, who founded Higher Ground Always Abounding Assemblies in 1988.|
