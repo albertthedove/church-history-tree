@@ -1,0 +1,496 @@
+early|Peter;Paul;James the Just|
+gnos|Valentinus;Basilides|
+marci|Marcion|
+monta|Montanus;Priscilla;Maximilla|
+novat|Novatian|
+dona|Donatus Magnus|
+arian|Arius|
+east|Thomas (by tradition);Addai (by tradition)|Awa III, Catholicos-Patriarch
+cypr|Barnabas (by tradition)|
+copt|Mark (by tradition)|Pope Tawadros II
+geor|Andrew the Apostle and Saint Nino (by tradition)|Shio III, Catholicos-Patriarch
+arme|Gregory the Illuminator|Karekin II, Catholicos
+syri|Peter and Paul (by tradition)|Ignatius Aphrem II, Patriarch
+anti|Peter and Paul (by tradition)|John X, Patriarch
+bene|Benedict of Nursia|Jeremias Schröder, Abbot Primate
+maro|Maron;John Maron|Bechara Boutros al-Rahi, Patriarch
+bulg|Boris I of Bulgaria|Daniil, Patriarch
+orth|=The early churches of the East. It names no single founder but Christ|Bartholomew, Ecumenical Patriarch of Constantinople, first among equals
+cath|Peter (by tradition)|Pope Leo XIV, Bishop of Rome
+cist|Robert of Molesme;Alberic of Cîteaux;Stephen Harding;Bernard of Clairvaux|Mauro-Giuseppe Lepori, Abbot General
+wald|Peter Waldo|
+fran|Francis of Assisi|
+domi|Dominic|Gerard Francisco Timoner III, Master
+serb|Saint Sava|Porfirije, Patriarch
+russ|Vladimir of Kyiv|Kirill, Patriarch of Moscow
+breco|Geert Groote|
+loll|John Wycliffe|
+huss|Jan Hus|
+clun|William I of Aquitaine;Berno|
+luth|Martin Luther;Philip Melanchthon|
+refo|Huldrych Zwingli;John Calvin;Heinrich Bullinger|
+anab|Conrad Grebel;Felix Manz;George Blaurock|
+swed|Ansgar (by tradition)|Martin Modéus, Archbishop of Uppsala
+finl||Tapio Luoma, Archbishop
+hutt|Jakob Hutter|
+capu|Matteo da Bascio|Roberto Genuin, Minister General
+angl|Henry VIII;Thomas Cranmer|Sarah Mullally, Archbishop of Canterbury
+denm||Peter Skov-Jakobsen, Bishop of Copenhagen
+coir||John McDowell, Archbishop of Armagh
+norw||Olav Fykse Tveit, Preses
+menn|Menno Simons|
+jesu|Ignatius of Loyola;Francis Xavier;Peter Faber|Arturo Sosa, Superior General
+chal||Paul III Nona, Patriarch
+pres|John Knox;Andrew Melville|
+brest|Michael Rohoza|Sviatoslav Shevchuk, Major Archbishop
+syrm||Raphael Thattil, Major Archbishop
+puri|Thomas Cartwright;William Perkins|
+soci|Fausto Sozzini|
+sepa|Robert Browne|
+bapt|John Smyth;Thomas Helwys|
+remo|Jacobus Arminius|
+cong|Robert Browne|
+amb|Roger Williams|
+quak|George Fox;Margaret Fell|
+piet|Philipp Spener;August Hermann Francke|
+amis|Jakob Ammann|
+schw|Alexander Mack|
+slgc||Jonáš Maxim, Archbishop
+rogc||Claudiu-Lucian Pop, Major Archbishop
+melk|Cyril VI Tanas|Youssef Absi, Patriarch
+mora|Count Zinzendorf|
+anto|Kimpa Vita|
+gena|Georg Schmidt|
+meth|John Wesley;Charles Wesley|
+shak|Ann Lee|
+misc|Abraham Koorilose I|Cyril Baselios I, Metropolitan
+silv|David George|
+newc|=Readers of Emanuel Swedenborg’s books|
+jamb|George Liele|Dwight Fraser, President
+meus|Francis Asbury;Thomas Coke|
+acau||Mark Short, Primate
+epis|Samuel Seabury;William White|Sean W. Rowe, Presiding Bishop
+msa||Pumla Nzimande, Presiding Bishop
+ame|Richard Allen|
+haug|Hans Nielsen Hauge|
+prim|Hugh Bourne;William Clowes|
+burm|Adoniram Judson|
+ecbr||Silvia Beatrice Genz, Presiding Pastor
+ielb||Geraldo Walmir Schüler, President
+ipbr|Ashbel Green Simonton|
+fwct||Tevita Koloa‘ia Havea, President
+plym|John Nelson Darby;Anthony Norris Groves;George Müller|
+hick|Elias Hicks|
+lds|Joseph Smith|Dallin H. Oaks, President of the largest body, the LDS Church
+rest|Barton W. Stone;Thomas Campbell;Alexander Campbell|
+disc|Barton W. Stone;Alexander Campbell;Walter Scott|Teresa Hord Owens, General Minister and President
+oxfo|John Keble;John Henry Newman;Edward Pusey|
+mill|William Miller|
+capo|Edward Irving|
+gerb|Johann Gerhard Oncken|
+fiji||Semisi Turagavou, President
+pcir||Richard Kerr, Moderator
+pcin|Thomas Jones|John Raldosanga, Moderator
+laes|Lars Levi Laestadius|
+sbc||Willy Rice, President
+frsc|Thomas Chalmers|
+lcms|C. F. W. Walther|Matthew C. Harrison, President
+wesc|Orange Scott|
+nigb||David Olusola Idowu, President
+excl|John Nelson Darby|
+gree||Ieronymos II, Archbishop of Athens
+mela||Leonard Dawea, Archbishop
+nzan||Don Tamihere, Justin Duckworth and Sione Ulu‘ilakepa, who share the office of primate
+taip|Hong Xiuquan|
+cgse|Gilbert Cranmer|Loren Stacy, President
+free|B. T. Roberts|
+coch|Joseph Smith III|Stassi D. Cramm, Prophet-President
+bata|Ludwig Ingwer Nommensen|Victor Tinambunan, Ephorus
+adve|Ellen G. White;James White;Joseph Bates|Erton Köhler, President
+newa||Helge Mutschler, Chief Apostle
+salv|William Booth;Catherine Booth|Lyndon Buckingham, General
+ptai|James Laidlaw Maxwell;George Leslie Mackay|Ti Sik-khim, Moderator
+malg||Denis Rakotozafy, President
+holi|Phoebe Palmer|
+ring|Te Kooti|
+cpsa|Robert Gray|Thabo Makgoba, Archbishop of Cape Town
+elcn||Shekutaamba Nambala, Presiding Bishop
+jw|Charles Taze Russell;Joseph Franklin Rutherford|
+naga||Mar Pongener, General Secretary
+rece|George David Cummins|Ray R. Sutton, Presiding Bishop
+csci|Mary Baker Eddy|
+conv||John K. Jenkins, President
+coga|Daniel Sidney Warner|
+cpwi||Philip S. Wright, Archbishop
+kang||Jackson Ole Sapit, Archbishop
+tile|Nehemiah Tile|
+gksa|Dirk Postma|G. J. Meijer, Chairman
+gkn|Abraham Kuyper|
+cogc|Richard Spurling|Gary J. Lewis, General Overseer
+cma|A. B. Simpson|Jonathan Schaeffer, President
+mart|Abraham Malpan|Theodosius Mar Thoma, Metropolitan
+pcea|Thomas Watson|Thegu Mutahi, Moderator
+ethi|Mangena Mokone|
+nbc|Elias Camp Morris|Boise Kimber, President
+aic|Peter Cameron Scott|
+dowi|John Alexander Dowie|
+cogic|Charles H. Mason|John Drew Sheard, Presiding Bishop
+pncc|Franciszek Hodur|Anthony Mikovsky, Prime Bishop
+iphc|Abner Blackmon Crumpler;Benjamin H. Irwin|J. Talmadge Gardner, Bishop
+ssud||Justin Badi Arama, Archbishop
+muky|Uchimura Kanzō|
+zion|Pieter le Roux|
+agli|Gregorio Aglipay;Isabelo de los Reyes|Joel O. Porlares, Supreme Bishop
+coci|Karl Kumm|Amos Mozoh, President
+pent|William J. Seymour;Charles Parham|
+mari|Maria Franciszka Kozłowska|Jarosław Jan Opala, Prime Bishop
+apfp|Florence Crawford|Olusola Adesope, Superintendent General
+abcu||Gina C. Jacobs-Strain, General Secretary
+naza|Phineas F. Bresee|
+afm|John G. Lake;Thomas Hezmalhalch|
+apfb|William Oliver Hutchinson|
+chil|Willis Hoover|
+iem|Nicolás Zamora|
+shem|Isaiah Shembe|
+ccb|Luigi Francescon|
+adbr|Daniel Berg;Gunnar Vingren|José Wellington Costa Junior, President of its largest convention
+mala|Thomas the Apostle (by tradition)|Baselios Marthoma Mathews III, Catholicos
+harr|William Wadé Harris|
+swpe|Lewi Pethrus|
+ag||Dominic Yeo, Chairman of the World Assemblies of God Fellowship
+incr|Felix Manalo|Eduardo V. Manalo, Executive Minister
+pawo||Theodore L. Brooks, Presiding Bishop
+elim|George Jeffreys|
+nbca|R. H. Boyd|Samuel C. Tolbert Jr., President
+apcw|Daniel Powell Williams|
+agin||Abraham Thomas, Superintendent
+tjc|Paul Wei|
+esto||Urmas Viilma, Archbishop
+czbr||Pavel Pokorný, Synodal Senior
+zafm|Edward Lion|
+pcgd|John C. Sinclair|
+brud|Eberhard Arnold|
+roco|Anthony Khrapovitsky|Metropolitan Nicholas Olhovsky
+jesf|Jing Dianying|
+kimb|Simon Kimbangu|Simon Kimbangu Kiangani
+loca|Watchman Nee;Witness Lee|
+latv||Rinalds Grants, Archbishop of Riga
+albo|Fan Noli|John, Archbishop of Tirana
+rope||Filip Ioan, President
+tpm||Abraham Mathew, Chief Pastor
+cogp|A. J. Tomlinson|Tim Coalter, Presiding Bishop
+aogb||Glyn Barrett, National Leader
+polo||Metropolitan Sawa of Warsaw
+zcc|Engenas Lekganyane|Barnabas Lekganyane, Bishop
+cher|Moses Orimolade;Christianah Abiodun Akinsowon|
+rata|Tahupōtiki Wiremu Rātana|
+ucan||Kimberly Heath, Moderator
+zccz|Samuel Mutendi|
+aafc|Francisco F. Llorente;Antonio Castañeda Nava|
+lldm|Aarón Joaquín González|Naasón Joaquín García
+four|Aimee Semple McPherson|Randy Remington, President
+opus|Josemaría Escrivá|Fernando Ocáriz Braña, Prelate
+smal|Geevarghese Ivanios|Baselios Cleemis, Major Archbishop
+clal|Josiah Olunowo Ositelu|
+apng||L. O. Oladele, President
+mara|Johane Maranke|
+maso|Johane Masowe|
+eccg||André Bokundoa, President
+opc|J. Gresham Machen|Everett A. Henes, Moderator
+cesa||Siegfried Ngubane, Presiding Bishop
+taiz|Brother Roger Schütz|Brother Matthew, Prior
+cac|Joseph Ayo Babalola;Isaac B. Akinyele;David O. Odubanjo|S. O. Oladele, President
+foco|Chiara Lubich|Margaret Karram, President
+upci||David K. Bernard, General Superintendent
+csi||K. Reuben Mark, Moderator
+cele|Samuel Oshoffa|
+uccp||Joseph G. Agpaoa, General Secretary
+ekdg||Kirsten Fehrs, Chair of the Council
+heal|William Branham;Oral Roberts|
+steg|Edward Lekganyane|
+rccg|Josiah Akindayomi|Enoch Adeboye, General Overseer
+gyps|Clément Le Cossec|
+lump|Alice Lenshina|
+cope|James McKeown|Eric Nyamekye, Chairman
+unif|Sun Myung Moon|Hak Ja Han, acting leader
+ecwa||Job Ayuba Bagat Mallam, President
+ptem|Jim Jones|
+ucc||Karen Georgia Thompson, General Minister and President
+lago|José Rego do Nascimento|
+yoid|David Yonggi Cho;Choi Ja-shil|
+meka||Yonas Yigezu, President
+ethio|Frumentius (by tradition)|Mathias, Patriarch
+lake|John Osteen;Dolores Osteen|Joel Osteen, Senior Pastor
+char|Dennis Bennett|
+zaog|Ezekiel Guti|
+pnbc|L. Venchael Booth|David Peoples, President
+ugan||Stephen Kaziimba, Archbishop
+ihpc|Frederick Samuel Modise|
+wof|Kenneth E. Hagin;E. W. Kenyon|
+elct||Alex Gehaz Malasusa, Presiding Bishop
+legi|Simeo Ondetto;Gaudencia Aoko|
+wmsc|Ahn Sahng-hong|Kim Joo-cheol, General Pastor
+neoc|Kiko Argüello;Carmen Hernández|
+calv|Chuck Smith|
+jesm|Lonnie Frisbee|
+mkdo||Stefan, Archbishop of Ohrid
+sspx|Marcel Lefebvre|Davide Pagliarani, Superior General
+oca||Tikhon Mollard, Metropolitan
+cnic||Paritosh Canning, Moderator
+tanz||Maimbo Mndolwa, Archbishop
+gbic|H. L. Senduk|Rubin Adi Abraham, Chairman
+phcf|Wayman O. Mitchell|
+idmj|Luis Eduardo Moreno;María Luisa Piraquive|María Luisa Piraquive
+pca||Melton Duncan, Moderator
+deep|William Kumuyi|William Kumuyi, General Superintendent
+wcre|Bill Hybels|Shawn Williams, Senior Pastor
+iurd|Edir Macedo|Edir Macedo
+ucau||Charissa Suli, President
+mcgi||Daniel Razon, Overall Servant
+jilc|Eddie Villanueva|
+sara|Oak Han-heum|
+rhem|Ray McCauley|
+nige||Henry Ndukuba, Primate
+actc|Nicholas Duncan-Williams|Nicholas Duncan-Williams, General Overseer
+c3|Phil Pringle;Christine Pringle|
+sadl|Rick Warren;Kay Warren|
+newf|Terry Virgo|
+winn|David Oyedepo|David Oyedepo, Presiding Bishop
+vine|Kenn Gulliksen;John Wimber|
+hill|Brian Houston;Bobbie Houston|
+gbcs|Mosa Sono|Mosa Sono, Presiding Bishop
+ncsg|Joseph Prince and others|Joseph Prince, Senior Pastor
+mcib|César Castellanos;Emma Claudia Castellanos|
+wols|Ulf Ekman|David Ekerbring, Senior Pastor
+icgc|Mensa Otabil|Mensa Otabil, General Overseer
+wato|Gary Skinner;Marilyn Skinner|
+shin|Lee Man-hee|Lee Man-hee
+ccff||Peter Tan-Chi, Senior Pastor
+kojc|Apollo Quiboloy|
+rena|Estevam Hernandes;Sônia Hernandes|Estevam Hernandes
+jcck||Wilfred Lai
+chem|Chris Oyakhilome|Chris Oyakhilome, President
+ligh|Dag Heward-Mills|Dag Heward-Mills
+scoa|T. B. Joshua|Evelyn Joshua
+wlbc|Ayo Oritsejafor|Ayo Oritsejafor
+pere|Charles Agyinasare|Charles Agyinasare
+elca||Yehiel Curry, Presiding Bishop
+nmbc||Max A. Miller Jr., President
+mfm|Daniel Olukoya|Daniel Olukoya, General Overseer
+chcs|Kong Hee;Sun Ho|
+uocm||Metropolitan Onufriy
+cbf||Paul Baxley, Executive Coordinator
+mira|Robert Kayanja|Robert Kayanja, Senior Pastor
+fgbf|Paul S. Morton|Joseph W. Walker III, Presiding Bishop
+kicc|Matthew Ashimolowo|Matthew Ashimolowo
+beli|K. P. Yohannan|Samuel Mor Theophilus, Metropolitan
+emba|Sunday Adelaja|
+evna|Phil Bonasso;Steve Murrell;Rice Broocks|Steve Murrell, President
+crcb|At Boshoff|At Boshoff
+hotr|Paul Adefarasin|Paul Adefarasin
+nar|C. Peter Wagner|
+duna|Paul Enenche|Paul Enenche, Senior Pastor
+lifc|Craig Groeschel|
+potd|T. D. Jakes|Sarah Jakes Roberts, Senior Pastor
+doxa|Alan Platt|
+grac|Joseph Prince|
+salm|David Ibiyeomie|David Ibiyeomie
+impd|Valdemiro Santiago|
+fuli|Ntia Ime Ntia|Ukamaka Ntia
+hghl|Chris Hodges|
+rcnm|Arome Osayi|Arome Osayi, President
+ufic|Emmanuel Makandiwa|Emmanuel Makandiwa
+acna||The office of archbishop is vacant
+nalc||Dan Selbo, Bishop
+koin|Joshua Selman|Joshua Selman
+ccig|Emmanuel Iren|Emmanuel Iren
+epuf||Christian Baccuet, President
+phan|Grace Lubega|Grace Lubega
+ocuk||Epiphanius, Metropolitan of Kyiv
+strj|Jerry Eze|Jerry Eze
+lcho|Lazarus Muoka|Lazarus Muoka
+mmus|Koketso Molaolwe;Thato Molaolwe|Koketso Molaolwe
+ejmi|Michael Orokpo|Michael Orokpo
+eare|Simeoni Nsibambi;Joe Church|
+alph|Charles Marnham;Nicky Gumbel|
+manm|Jaerock Lee|
+bbfi||Jon Haley, President
+umc||Ruben Saenz Jr., President of the Council of Bishops
+tspm||Fu Xianwei, Chairperson
+ceyl||Dushantha Rodrigo, Bishop of Colombo
+cctt||Boonrat Buayen, Moderator
+orie|=No single founder. These churches trace themselves to the apostles, and Dioscorus of Alexandria spoke for them at Chalcedon in 451|
+jeru|James the Just (by tradition)|Theophilos III, Patriarch
+paul|Constantine-Silvanus|
+bogo|Bogomil|
+cathar|=No founder is known|
+begu|=No founder. Groups of women began it in several towns|
+icel|=The Icelandic Reformation, led by Bishop Gissur Einarsson|
+hugu|John Calvin|
+hung|=Hungarian preachers. No single founder is confirmed|
+drcn|=Dutch Calvinists. No single founder|
+gpin|=Dutch Protestants in the East Indies. No single founder|
+rca|Jonas Michaelius|
+ruth|=Priests of the Union of Uzhhorod in 1646|
+ngk|Jan van Riebeeck|
+syrc|Andrew Akijan|
+oldb|Avvakum|
+oldc|Ignaz von Döllinger|
+fwb|Paul Palmer;Benjamin Randall|
+sece|Ebenezer Erskine|
+armc|Abraham Petros I Ardzivian|
+molo|Semyon Uklein|
+unir|Theophilus Lindsey|
+bic|Jacob Engle|
+pcus|Francis Makemie;John Witherspoon|
+maoh|=Missionaries of the London Missionary Society|
+cump|Finis Ewing;Samuel King;Samuel McAdow|
+wels|Howell Harris;Daniel Rowland;Thomas Charles|
+prus|Frederick William III of Prussia|
+bsa|=British and German settlers. The first church was in Grahamstown|
+amez|James Varick|
+cook|John Williams|
+prib|=Baptists who met at Black Rock, Maryland, in 1832|
+basg|=Missionaries of the Basel Mission, such as Andreas Riis|
+oldl|Johann Gottfried Scheibel|
+samo|John Williams|
+leso|Eugène Casalis;Thomas Arbousset|
+metg|Joseph Dunwell|
+telu|Samuel Day|Ch. V. Bhaskarao, President
+cbne|Miles Bronson|
+vanu|John Geddie|
+aelc|John Christian Frederick Heyer|
+mesw|=Southern bishops and conferences, led by James Osgood Andrew and Joshua Soule|
+goss|Johannes Evangelista Gossner|
+pcng|Hope Waddell|
+epgh|=German missionaries|
+wisc|Johannes Muehlhaeuser|
+nghk|Dirk van der Hoff|
+egyp|=American Presbyterian missionaries|
+prpk|=American and Scottish Presbyterian missionaries|
+meci|William Butler|
+crc|Gijsbert Haan|
+kiri|Hiram Bingham II|
+mars|=American missionaries|
+mbre|=Mennonites in Molotschna, touched by the preaching of Eduard Wüst|
+japo|Nicholas of Japan|
+nias|Ernst Ludwig Denninger|
+tuva|Elekana|
+rusb|Nikita Voronin|
+cme|William Henry Miles|
+mexp|=American Presbyterian missionaries|
+kesw|T. D. Harford-Battersby|
+tson|Paul Berthoud;Ernest Creux|
+cbco|=British Baptist missionaries, such as George Grenfell|
+ieca|=American and Canadian Congregational missionaries|
+drmc|=Mission congregations of the Dutch Reformed Church. Allan Boesak was an early leader|
+efca|=Scandinavian free churches in America|
+roma|=Andrew the Apostle (by tradition)|Daniel, Patriarch
+ecov|=Swedish immigrants shaped by the Mission Friends|
+fcot|Shirley Baker;George Tupou I|
+pccm|=Missionaries of the Basel Mission|
+elpn|Johannes Flierl|
+qibo|Samuel Bill|
+shon|Andrew Louw|
+pcsa|=Scottish settlers and missionaries|
+rczm|=Missionaries of the Dutch Reformed Church|
+orde|James Mata Dwane|
+pcnz|=Scottish settlers|
+frik|Willis Hotchkiss;Arthur Chilson;Edgar Hole|
+psud|=American Presbyterian missionaries|
+ssec|Florence Young|
+chco|David Lipscomb|
+pckr|Horace Allen;Horace Underwood|
+cbbr|William Bagby|
+agsa|=Pentecostal missionaries. Nicholas Bhengu and James Mullan were later leaders|
+fgc|=George Bowie, sent by the Bethel Pentecostal Assembly in New Jersey|
+viet|=Missionaries of the Christian and Missionary Alliance|
+lccn|Niels Brønnum|
+nomi|Johana Owalo|
+onen|Frank Ewart;Glenn Cook|
+alad|Joseph Shadare|
+ukrb|=Ukrainian peasants who met German Baptists. No single founder|
+paoc|R. E. McAlister|
+telc|Bartholomäus Ziegenbalg|
+czhu|Karel Farský|
+waln|=Parliament separated it from the Church of England. Its first archbishop was A. G. Edwards|
+rere|=Hungarian-speaking Reformed churches in Transylvania|
+gpdi|Cornelius Groesbeek|
+rpcs|=African congregations begun by Scottish missionaries|
+eync|=Church of the Brethren missionaries|
+ccap|Robert Laws|
+ipc|K. E. Abraham|
+oldk|=Greek believers who kept the old church calendar after 1924|
+olda|Carl Georg Klibbe|
+akur|Joseph Ng’ang’a|
+kale|=Missionaries of the Sudan Interior Mission, led by Thomas Lambie|
+cchi|Cheng Jingyi|
+latr|Maria Fraser|
+sibm|Hudson Southwell;Frank Davidson|
+ctng|=Methodists in Tonga who joined, or stayed out of, the 1924 union|
+kome|Henry Appenzeller|
+ifb|=Pastors who left larger Baptist bodies. J. Frank Norris was an early voice|
+iepc|Willis Hoover|
+conf|Martin Niemöller;Karl Barth;Dietrich Bonhoeffer|
+aogn|=Nigerian prayer groups who joined with the Assemblies of God in 1934|
+gmim|Johann Friedrich Riedel;Johann Gottlieb Schwarz|
+aoga|=Pentecostal assemblies that joined together in 1937|
+stjo|Christina Nku|
+mita|Mita Tomokichi|
+uccj|=The government made 34 Protestant churches join. No single founder|
+sojc|Jun Murai|
+nine|Daudi Zakayo Kivuli|
+libe|Klaas Schilder|
+icab|Carlos Duarte Costa|
+gmit|=Churches in Timor that had been under the Dutch state church|
+lrai|George Hawtin;Percy Hunt|
+adit|=Italian emigrants who came home with the Pentecostal message|
+mese|=American Mennonite missionaries|
+kosi|=Pastors who had refused to worship at Japanese shrines, such as Han Sang-dong|
+beth|Robert Doherty|Bill Johnson, Senior Leader
+kiha|Kim Jae-jun|
+hous|=Believers who stayed outside the state church, such as Wang Mingdao and Allen Yuan|
+bpcr|Manoel de Mello|
+ccpa|=Catholics who accepted government control in 1957|
+ppc|=Members who left the AFM in 1958|
+hapd|=One side of a split in 1959|
+tong|Seo Sang-ryun|
+stec|=Clergy and members who left the Mar Thoma Church in 1961|
+ipda|David Miranda|
+zamb|=Congregational, Presbyterian and Methodist churches that joined|
+ccr|Ralph Keifer;William Storey|
+uccs|=Congregational churches that joined in 1967|
+efgb|=Students at Addis Ababa and Harar|Lako Bedasso, President
+anci|Thomas Darmo|
+fjkm|=Three Protestant churches that joined in 1968|
+born|Peter Xu|
+indc|=Churches of the Stone and Campbell movement that wanted to stay independent|
+ucpn|=Methodist and Papua Ekalesia churches that joined in 1968|
+hchm|Bryn Jones;Arthur Wallis|
+pkis|=Anglican, Methodist, Presbyterian and Lutheran churches that joined in 1970|
+fang|Li Tian’en|
+elcs|=Four regional Lutheran churches that joined in 1975|
+cont|=Clergy and members who met at St Louis in 1977|
+elms|Sergio Solórzano;Mario Vega|Mario Vega, Senior Pastor
+fahu|Sándor Németh|Sándor Németh
+myun|Kim Sam-whan|
+iigd|R. R. Soares|R. R. Soares
+elsh|Mike Velarde|Mike Velarde
+onnu|Ha Yong-jo|
+fcbc|Lawrence Khong|
+apk|=Members who left the Dutch Reformed Church (NGK)|
+grii|Stephen Tong|Stephen Tong
+eali|Zhao Weishan|
+icoc|Kip McKean|
+erit|=The Orthodox Church in Eritrea, after independence. Abune Philipos was its first patriarch|Basilos, Patriarch
+shou|Jin Tianming|
+toro|John Arnott;Randy Clark|
+casa|Cash Luna|
+ucsi|=Members in the Solomon Islands, when the joint church divided in 1996|
+lcmc|=ELCA congregations that objected to an agreement with the Episcopal Church|
+pknn|=Three Dutch churches that joined in 2004|
+plsh|Russell Evans|
+cthy|Satish Kumar|Satish Kumar
+earl|Wang Yi|
+ecgj|Shepherd Bushiri|Shepherd Bushiri
+gmc|=Congregations that left the United Methodist Church|

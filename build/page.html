@@ -91,6 +91,7 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #card p{margin:8px 0 0}
 #card h3{font:600 15px/1.4 Figtree,system-ui,sans-serif;margin:14px 0 0;color:var(--hi)}#card h3+p{margin-top:2px}
 #card .big{font-size:18px;line-height:1.4}
+.si{list-style:none;margin:4px 0 0;padding:0}.si li{display:grid;grid-template-columns:86px 1fr;gap:10px;margin:5px 0;line-height:1.4}.si b{font-weight:600}.si a{color:var(--hi)}
 .tl{list-style:none;margin:4px 0 0;padding:0}.tl li{display:flex;gap:10px;margin:3px 0}.tl b{flex:none;width:38px;font-weight:600;font-variant-numeric:tabular-nums}
 #card .m{color:var(--soft);font-size:14px}
 #card .v{font-family:Spectral,Georgia,serif;font-style:italic;font-size:17px}
@@ -98,7 +99,14 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #card .top>div:last-child{flex:1}
 .pic{flex:none;width:104px;height:104px;border-radius:10px;background:#fff;background-size:800% 100%}
 .pic.none{background:var(--bg);display:grid;place-items:center}
-.pic svg{width:60px;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linecap:round}
+.pic.none{font:600 38px/1 Spectral,Georgia,serif;color:var(--c);border:2px solid var(--c);letter-spacing:.02em}
+#card .pic.mini{width:40px;height:40px;border-radius:50%}.pic.none.mini{font-size:16px;border-width:1px}
+.xl{display:inline;border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:1.5px;text-underline-offset:3px}
+@media(hover:hover){.xl:hover,button.who:hover{color:var(--hi)}}
+.whos{display:grid;gap:4px;margin:4px 0 0}.who{display:flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left}button.who{cursor:pointer}button.who>span:last-child{text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:1.5px;text-underline-offset:3px}.who small{display:inline-block;width:100%;font-size:13.5px;line-height:1.35;color:var(--soft)}
+.did{margin:4px 0 0;padding-left:18px}.did li{margin:5px 0}
+#card .refs{display:flex;flex-wrap:wrap;gap:0 16px}.refs .xl,.next .xl,.ties .xl{min-height:32px}
+#back{position:sticky;top:-6px;z-index:2;display:block;min-height:44px;margin:-8px 0 8px -6px;padding:0 16px;border:1px solid var(--edge);border-radius:22px;background:var(--bg);color:inherit;font:600 15px/1 Figtree,system-ui,sans-serif;cursor:pointer}
 .ties{list-style:none;margin:12px 0 0;padding:0}
 .ties li{margin:2px 0}.ties b{font-weight:600;color:var(--hi)}
 #clear{align-self:center;max-height:44px}#evb{display:flex;gap:6px 8px;align-items:center;border:0;margin:0;padding:0;min-width:0}#evb legend{display:contents;font-size:14px;color:var(--soft)}
@@ -148,6 +156,11 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #list i{flex:none;width:44px;font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}
 .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 40px}
 .notes h3{font-size:21px}.notes p{margin:8px 0 0;color:#d0dbd9}
+#fb{display:none}#fb,#nof{min-height:44px;padding:0 14px;border:1px solid var(--edge);border-radius:22px;background:none;cursor:pointer;font-size:14px}#fb[aria-expanded=true]{background:var(--up)}
+@media(max-width:799px),(max-height:479px){#fb{display:block}#opts:not(.open) .mo{display:none}}
+@media(min-width:800px){#opts select{max-width:186px}#opts #find{width:150px}#opts label{gap:6px}}
+@media(min-width:800px) and (min-height:480px){#evb{position:absolute;top:6px;right:16px}}
+@media(max-width:799px){label[for=show] span,label[for=find] span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#fb{white-space:nowrap}#opts label[for=show]{flex:1.7 1 150px}#show{padding:0 4px 0 8px}}
 @media(max-width:599px){#opts>label{flex:1 1 130px;gap:6px;font-size:13px}#opts>label span{flex:none}select,#find{flex:1;width:100%;max-width:none}#evb{flex:1 1 100%}#evb legend{display:none}#opts #evb label{flex:1;justify-content:center}#hero>div{max-width:none}#now{font-size:14px}#card h2{font-size:20px;padding-right:24px}.pic{width:88px;height:88px}#clear{font-size:14px;padding:0 12px}}
 /* a phone, upright (.ph) or on its side (.ph.ls) */
 .ph #bmap,.ph #bworld{display:block}
@@ -159,7 +172,7 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 .ph #key{left:8px;right:8px;width:auto;bottom:calc(var(--jh) + 8px)}
 .ph #year{font-size:44px}.ph.ls #year{font-size:30px}.ph.ls #era{margin-top:0}.ph.ls #now{display:none}
 .ph #card{z-index:12}
-.ph.ls #bar{display:flex;gap:10px;padding:4px 10px}.ph.ls #tabs{flex:1}.ph.ls #opts{flex:none;flex-wrap:nowrap;padding:0}.ph.ls #opts>label span,.ph.ls #evb{display:none}.ph.ls select,.ph.ls #find{width:150px}
+.ph.ls #bar{display:flex;gap:10px;padding:4px 10px}.ph.ls #tabs{flex:1}.ph.ls #opts{flex:none;flex-wrap:nowrap;padding:0}.ph.ls #opts>label span,.ph.ls #evb{display:none}.ph.ls #opts.open{flex-wrap:wrap;flex:1 1 55%}.ph.ls #bar{align-items:flex-start}.ph.ls select,.ph.ls #find{width:150px}
 #tabs button:focus-visible,#jump button:focus-visible{outline-offset:-2px}
 @media(max-width:800px){#hero>div{max-width:560px}}
 .how{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-underline-offset:4px}
@@ -229,6 +242,19 @@ body.howon{overflow:hidden}
 <p><b>Exceptions.</b> Some churches were added before this rule, and a few of those are smaller. A few newer churches are here to show recent years, even where no size is known.</p>
 <p><b>People</b> are chosen by judgment: those who began, led or shaped a church or movement, and those who link one generation to the next.</p>
 <p><b>What is missing.</b> <span id="full"></span> Recent and English-speaking churches are better covered, because more is written about them in English.</p>
+<h3>The menus on the Churches tab</h3>
+<ul>
+<li><b>Major splits</b> shows only the churches that began the main branches. <b>All churches</b> shows every one.</li>
+<li><b>Family and region</b> can be used together, such as Pentecostal churches in South Africa. A faint line is an older church outside your choice, kept so that you can see where the others came from.</li>
+<li><b>Color by doctrine</b> shows one teaching at a time. Only the better-known churches have been placed so far, and the rest are marked “Not placed”.</li>
+</ul>
+<h3>Size and influence</h3>
+<ul>
+<li><b>Reach is not approval.</b> A large number does not show that a teaching is right, and a small one does not show that it is wrong.</li>
+<li><b>Figures</b> come from the page linked beside them, with the year where one was given. A missing figure means that none was found.</li>
+<li><b>Years</b> run from the start of a person’s Christian work or public life to its end, or to their death. They can include years of study, illness or retirement.</li>
+<li><b>“On this tree”</b> counts only the lines shown here. The real number is larger.</li>
+</ul>
 <h2 id="h-place">What goes where</h2>
 <ul>
 <li><b>One main line, other roots dotted.</b> Many churches have several roots. The strongest one is drawn, and the others appear as dotted curves when you open the card.</li>
@@ -239,7 +265,10 @@ body.howon{overflow:hidden}
 <li><b>Reasons for a split</b> are short summaries. They aim to give both sides where the two tell it differently. Most breaks took years and had more than one cause.</li>
 <li><b>Events on a line</b> were left out if their year could not be matched to a source.</li>
 <li><b>Places on the world map</b> show where a church began or where a person mostly worked. They were set from general knowledge and have not all been checked. Borders are today’s.</li>
-<li><b>The 13 moves of the Spirit</b> are one way to tell the story, not a settled list. Several ran side by side.</li>
+<li><b>The 13 revival moves</b> are one way to tell the story, not a settled list. Several ran side by side. Each card gives who led it, what triggered it, its focus, what took place, its impact and a verse from the King James Version. It says whether the movement itself used that verse or it was chosen for this page.</li>
+<li><b>Healings, visions and other wonders</b> are given as people at the time reported them. The page does not try to prove or disprove them.</li>
+<li><b>Leaders:</b> a church card names the key figures at its start and, where Wikipedia gave one in 2026, who leads it now. Leaders change, so check before you rely on a name. Where no single founder is known, the card says how the church began.</li>
+<li><b>Linked names:</b> an underlined name opens that church’s, person’s or move’s own card. It is the same card you get from its line on the tree. A name is only linked where it is clear who is meant, and a leader without a card is in plain words.</li>
 </ul>
 <h2 id="h-belief">The four belief questions</h2>
 <p>Each card answers these four questions under “What it holds”. They come from a Protestant point of view. Catholic and Orthodox Christians would choose others. They are here because the churches are not all teaching the same thing, and naming a teaching is fairer than calling a group a cult.</p>
@@ -271,7 +300,7 @@ body.howon{overflow:hidden}
 <li><b>Beliefs</b> come from churches’ own statements, academic studies and Wikipedia. For Phaneroo, they come from its founder’s sermons, read from automatic captions.</li>
 <li><b>Newer ministers</b> often have little written about them, so some cards rest on their own websites, news articles or profiles.</li>
 <li><b>Bible verses</b> are from the King James Version.</li>
-<li><b>Pictures</b> come from Wikipedia and are in the public domain or free to reuse. Credits are on each card. A drawn tree stands in where no free picture was found.</li>
+<li><b>Pictures</b> come from Wikipedia and are in the public domain or free to reuse. Credits are on each card. Initials stand in where no free picture was found. No picture was made with AI, and none was copied from a ministry’s own site.</li>
 <li><b>Map shapes</b> come from Natural Earth and are in the public domain.</li>
 </ul>
 <h2 id="h-fix">Corrections</h2>

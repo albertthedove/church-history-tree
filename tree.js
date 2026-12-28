@@ -2,12 +2,19 @@
 const $=i=>document.getElementById(i), NOW=new Date().getFullYear();
 // chosen so that every two stay apart in hue or in lightness, also for colour-blind readers, and each stands out on every tab's background
 const COL={root:'#f3f6ee',orth:'#89b501',cath:'#f85ba8',luth:'#7483fe',ref:'#96ffec',angl:'#db97fd',meth:'#b08759',bapt:'#01a4c1',pent:'#fd9681',other:'#b9c3c2'};
-const VIEWS={splits:'Major splits',all:'All churches',families:'Church families',waves:'Moves of the Spirit',people:'People',regions:'Regions',doctrines:'Doctrines'};
+const VIEWS={churches:'Churches',people:'People',revivals:'Revival moves'};
 // each tab: its own dark background, always cool or neutral, because the red, pink and orange lines sink into a warm one, and the bright colour of its button
-const TINT={splits:['#0d2227','#5cc3d6'],all:['#171b3a','#97a3ff'],families:['#1a0d30','#dba2f5'],waves:['#0d0d0f','#ffa274'],people:['#0f2b1c','#6fd596'],regions:['#0a2745','#6db8fb'],doctrines:['#1c212a','#ff9db4']};
-let bg=TINT.splits[0];
+const TINT={churches:['#0d2227','#5cc3d6'],people:['#0f2b1c','#6fd596'],revivals:['#0d0d0f','#ffa274']};
+let bg=TINT.churches[0];
 const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.slice(i,i+2),16)*(1-t)+parseInt(b.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
-const st={view:'splits',families:'pent',regions:'af',doctrines:'grace',follow:{}};
+// Churches has one tree and four menus. show: the major splits or every church. fam and reg: one family or region, or '' for all. by: what the colours stand for, a family or one of the doctrines.
+const st={view:'churches',show:'main',fam:'',reg:'',by:'family',more:false,follow:{}};
+const DOC={grace:0,baptism:1,gifts:2}, placed=n=>DOCTRINES[st.by][1][(n.doc||'').split(',')[DOC[st.by]]];
+const picks=(n,o={})=>{const q={...st,...o};return(q.show==='all'||n.main)&&(!q.fam||n.fam===q.fam)&&(!q.reg||n.reg.split(' ').includes(q.reg))};
+const howMany=o=>CHURCHES.filter(n=>picks(n,o)).length;
+// the seven tabs this page had before: links to them open the matching menus
+const OLD={splits:{},all:{show:'all'},families:{show:'all',fam:'pent'},regions:{show:'all',reg:'af'},doctrines:{by:'grace'}};
+const fromHash=v=>{if(OLD[v]){Object.assign(st,{show:'main',fam:'',reg:'',by:'family'},OLD[v]);return'churches'}return v==='waves'?'revivals':VIEWS[v]?v:''};
 // how one line is linked to another: [church to church, person to person, short form for "led to"]
 const KIND={b:['Broke away from','Broke with','broke away'],g:['Grew out of','','grew out of it'],r:['Began as a renewal within','','renewal within'],i:['Inspired by','Inspired by','inspired'],p:['Planted by','','planted'],
  u:['United with Rome, leaving','','united with Rome'],d:['One side of the split in','','split'],s:['Became self-governing from','Succeeded','became self-governing'],m:['Formed by a union that included','','union'],
@@ -18,7 +25,7 @@ const SC=[[-5,3],[500,1.3],[1000,2],[1500,5],[1800,9],[1900,24]];
 const S=t=>{let y=0;for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9;if(t<=a)break;y+=(Math.min(t,b)-a)*SC[i][1]}return y};
 const inv=y=>{for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9,h=(b-a)*SC[i][1];if(y<=h)return a+y/SC[i][1];y-=h}};
 const T0=()=>st.view==='people'?-4:30, isP=()=>st.view==='people';
-const key=()=>st.view+(st[st.view]||'');
+const key=()=>st.view+(st.view==='churches'?[st.show,st.fam,st.reg].join():'');
 const fy=t=>t<1?'c. '+(1-Math.round(t)-(t===-4?1:0))+' BC':t<1000?'AD '+Math.round(t):''+Math.round(t);
 const ease=u=>u<=0?0:u>=1?1:u*u*(3-2*u);
 const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -29,8 +36,8 @@ let L; // current layout
 // Every line gets one place in a single left-to-right order, with younger branches nearest their parent.
 // A line takes up width only while it exists, so the tree widens as history does and lines never cross.
 function layout(){
-  const v=st.view, src=v==='waves'?WAVES:v==='people'?PEOPLE:CHURCHES, by={};src.forEach(n=>by[n.id]=n);
-  const hit=v==='splits'||v==='doctrines'?n=>n.main:v==='families'?n=>n.fam===st.families:v==='regions'?n=>n.reg.split(' ').includes(st.regions):()=>true;
+  const v=st.view, src=v==='revivals'?WAVES:v==='people'?PEOPLE:CHURCHES, by={};src.forEach(n=>by[n.id]=n);
+  const hit=v==='churches'?n=>picks(n):()=>true;
   const keep=new Map();src.filter(hit).forEach(n=>{keep.set(n.id,1);let p=by[n.p];while(p){if(!keep.has(p.id))keep.set(p.id,hit(p)?1:0);p=by[p.p]}});
   const nodes=src.filter(n=>keep.has(n.id)).map(n=>({...n,on:keep.get(n.id),kids:[],out:[]})), id={};
   nodes.forEach(n=>id[n.id]=n);nodes.forEach(n=>{if(n.p)id[n.p].kids.push(n)});
@@ -44,7 +51,7 @@ function layout(){
   nodes.forEach(n=>{n.y=S(n.s)-y0;n.ye=n.e?S(n.e)-y0:1e9;n.last=Math.max(n.ye,...n.kids.map(k=>S(k.s)-y0+10));n.x=new Float32Array(R)});
   L={v,nodes,id,root,order,y0,H,R};tens(hit);scale()}
 // how many lines begin in each ten years, counted over the full set of names even when the tree shows fewer
-function tens(hit){const all=L.v==='waves'?WAVES.filter(n=>n.p):STARTS[L.v==='people'?1:0].map(([id,name,s,k,fam,reg,main,nd])=>({id,name,s,k,fam,reg,main,nd})).filter(hit), by=new Map();
+function tens(hit){const all=L.v==='revivals'?WAVES.filter(n=>n.p):STARTS[L.v==='people'?1:0].map(([id,name,s,k,fam,reg,main,nd])=>({id,name,s,k,fam,reg,main,nd})).filter(hit), by=new Map();
   all.sort((a,b)=>a.s-b.s).forEach(n=>{const d=Math.floor(n.s/10)*10;if(!by.has(d))by.set(d,{d,l:[],on:0});const q=by.get(d);q.l.push(n);if(L.id[n.id])q.on++});
   L.tens=by;L.most=Math.max(1,...[...by.values()].map(q=>q.l.length));L.part=[...by.values()].some(q=>q.on<q.l.length);
   L.busy=[...by.values()].filter(q=>q.l.length>2).sort((a,b)=>b.l.length-a.l.length||a.d-b.d).slice(0,6)}
@@ -68,7 +75,7 @@ const X=(n,y)=>{const r=Math.max(0,Math.min(L.R-1.001,y/ROW)),i=r|0,f=r-i;return
 const OUT='#9aa3a4';
 const GOLD='#ffd873'; // for Jesus alone: no church or view uses it
 const LIGHT=Object.fromEntries(Object.entries(COL).map(([k,c])=>[k,mix(c,'#ffffff',.25)]));
-const colour=n=>{if(n.id==='jesus')return GOLD;if(n.mk?.creed&&n.mk?.creed[0]==='o')return OUT;if(st.view==='doctrines'){const c=DOCTRINES[st.doctrines][1][(n.doc||'').split(',')[{grace:0,baptism:1,gifts:2}[st.doctrines]]];return c?c[1]:'#d3dbda'}return st.view==='families'?LIGHT[n.fam]:COL[n.fam]}; // one family fills that tab, so its lines are drawn lighter
+const colour=n=>{if(n.id==='jesus')return GOLD;if(n.mk?.creed&&n.mk?.creed[0]==='o')return OUT;if(st.view==='churches'&&st.by!=='family'){const c=placed(n);return c?c[1]:'#d3dbda'}return st.view==='churches'&&st.fam?LIGHT[n.fam]:COL[n.fam]}; // one family alone fills the tree, so its lines are drawn lighter
 // the four belief questions, answered on each card
 const BOX={creed:'Trinity and Christ',bible:'Scripture alone',faith:'Faith alone',christ:'Christ alone'}, ASK={creed:'Holds the Nicene Creed: one God, Father, Son and Holy Spirit, and Jesus fully God and fully man',bible:'The Bible is the final authority, above tradition, popes or new revelations',faith:'We are made right with God through faith, not faith plus works',christ:'No prayers to Mary or the saints'}, ANS={y:'Yes',n:'No',m:'Mixed',e:'Not yet debated','?':'Not checked'};
 const ans=(n,k)=>{const v=n.mk?.[k]?.[0];return{o:'n',d:'m',w:'y'}[v]||v||'?'};
@@ -170,7 +177,7 @@ function drawMap(){
   lines(c,{ox:M.cx,oy:M.top,kx:M.kx,ky:M.ky,fine:.25},0,L.H,{width:.8,alpha:.8,lit:follow()&&new Set(chain(follow())),wide:2,dim:.45})}
 
 const ERAS=[[-10,'The life of Jesus'],[30,'The first churches'],[313,'Councils and creeds'],[600,'The medieval church'],[1517,'The Reformation'],[1738,'Awakenings and missions'],[1901,'Pentecost and the global church']];
-const follow=()=>L.id[st.follow[key()]]||null;
+const follow=()=>L.id[st.follow[st.view]]||null;
 let cam={path:null,off:0}; // sideways position of the view: a line to keep in place, and how far from it we are
 const camX=y=>cam.path?X(tip(cam.path,y),y)+cam.off:cam.off;
 const posY=()=>Math.max(0,Math.min(L.H-22,-$('tree').getBoundingClientRect().top));
@@ -385,7 +392,8 @@ const goY=(y,smooth)=>{still=performance.now()+(smooth&&!calm()?2500:200);scroll
 const goYear=(t,s)=>goY(S(t)-L.y0+(t>=NOW?BEND:0),s);
 
 // ---------- controls ----------
-const opt=(id,label,o,val)=>`<label for="${id}"><span>${label}</span><select id="${id}">${o.map(([k,n])=>`<option value="${k}"${k===val?' selected':''}>${n}</option>`).join('')}</select></label>`;
+// a menu. Each choice shows how many churches it would leave, and one that would leave none can't be chosen.
+const opt=(id,label,o,val,more)=>`<label for="${id}"${more?' class="mo"':''}><span>${label}</span><select id="${id}">${o.map(([k,n,c])=>`<option value="${k}"${k===val?' selected':''}${c===0?' disabled':''}>${n}${c===undefined?'':` (${c})`}</option>`).join('')}</select></label>`;
 let zoomKey='';
 function render(){
   const v=st.view;hideCard();hot=hotAt=null;bg=TINT[v][0];
@@ -395,116 +403,186 @@ function render(){
   const f=follow();cam={path:f?chain(f):null,off:0};
   $('tabs').innerHTML=Object.entries(VIEWS).map(([k,n])=>`<button id="t-${k}" style="--tc:${TINT[k][1]}" data-v="${k}" aria-pressed="${k===v}">${n}</button>`).join('');
   let h='';
-  if(v==='families')h+=opt('sub','Family',Object.entries(FAMILIES),st.families);
-  if(v==='regions')h+=opt('sub','Region',Object.entries(REGIONS),st.regions);
-  if(v==='doctrines')h+=opt('sub','Doctrine',Object.entries(DOCTRINES).map(([k,d])=>[k,d[0]]),st.doctrines);
+  if(v==='churches'){const some=(o,k,all)=>[['',all],...Object.entries(o).map(([i,n])=>[i,n,howMany({[k]:i})])];
+    h+=opt('show','Show',[['main','Major splits',howMany({show:'main'})],['all','All churches',howMany({show:'all'})]],st.show)
+     +`<button id="fb" aria-expanded="${st.more}">Filters${st.fam||st.reg||st.by!=='family'?' on':''}</button>`
+     +opt('fam','Family',some(FAMILIES,'fam','All families'),st.fam,1)+opt('reg','Region',some(REGIONS,'reg','All regions'),st.reg,1)
+     +opt('by','Color by',[['family','Church family'],...Object.entries(DOCTRINES).map(([k,d])=>[k,'Doctrine: '+d[0]])],st.by,1)}
   const on=L.nodes.filter(n=>n.on).sort((a,b)=>a.s-b.s);
-  h+=`<label for="find"><span>Find</span><input id="find" list="names-l" autocomplete="off" placeholder="${v==='people'?'A person':v==='waves'?'A move':'A church'}" value="${f?esc(f.name):''}"></label><datalist id="names-l">${on.map(n=>`<option value="${esc(n.name)}">`).join('')}</datalist>`;
+  h+=`<label for="find"><span>Find</span><input id="find" list="names-l" autocomplete="off" placeholder="${v==='people'?'A person':v==='revivals'?'A move':'A church'}" value="${f?esc(f.name):''}"></label><datalist id="names-l">${(v==='churches'?CHURCHES:on).map(n=>`<option value="${esc(n.name)}">`).join('')}</datalist>`;
   if(f)h+='<button id="clear">Stop following</button>';
-  h+=`<fieldset id="evb"><legend>Events</legend>${[['c','Church events'],['w','World events']].map(([k,q])=>`<label><input type="checkbox" value="ev-${k}"${EV[k]?' checked':''}>${q}</label>`).join('')}</fieldset>`;
-  $('opts').innerHTML=h;
+  if(v==='churches'&&(st.fam||st.reg))h+='<button id="nof">Clear filters</button>';
+  h+=`<fieldset id="evb" class="${v==='churches'?'mo':''}"><legend>Events</legend>${[['c','Church events'],['w','World events']].map(([k,q])=>`<label><input type="checkbox" value="ev-${k}"${EV[k]?' checked':''}>${q}</label>`).join('')}</fieldset>`;
+  $('opts').innerHTML=h;$('opts').className=st.more?'open':'';
   const sw=(c,n)=>`<span class="s" style="--c:${c}">${n}</span>`, fams=[...new Set(on.map(n=>n.fam))].filter(k=>FAMILIES[k]);
-  $('key').innerHTML=(v==='doctrines'?`<div>${Object.values(DOCTRINES[st.doctrines][1]).map(d=>sw(d[1],d[0])).join('')}${sw('#d3dbda','Not placed')}</div>`:(v==='waves'||v==='families')?'':`<div class="wide">${Object.keys(FAMILIES).filter(k=>fams.includes(k)).map(k=>sw(COL[k],FAMILIES[k])).join('')}</div>`)
+  $('key').innerHTML=(v==='churches'&&st.by!=='family'?`<div>${Object.values(DOCTRINES[st.by][1]).map(d=>sw(d[1],d[0])).join('')}${sw('#d3dbda','Not placed')}</div>`:v==='revivals'?'':`<div class="wide">${Object.keys(FAMILIES).filter(k=>fams.includes(k)).map(k=>sw(v==='churches'&&st.fam?LIGHT[k]:COL[k],FAMILIES[k])).join('')}</div>`)
    +`<div><span class="s">${v==='people'?'Taught, led or worked with':'Came out of'}</span><span class="s dash">Inspired${v==='people'?', or no mentor confirmed':''}</span><span class="x">Broke away</span><span class="rg">Click for the reason</span><span class="tk">Event on a line</span><span class="ec">Church history</span><span class="ew">World history</span></div>`
-   +(v==='waves'?'':`<div><span class="ou">⊘ Outside the Nicene Creed</span><span>◇ Disputed</span><span>⚠ Serious harm on record</span></div>`);
+   +(v==='revivals'?'':`<div><span class="ou">⊘ Outside the Nicene Creed</span><span>◇ Disputed</span><span>⚠ Serious harm on record</span></div>`);
   $('key2').innerHTML=$('key').innerHTML;
-  $('lt').textContent={splits:'Every church in this view',all:'All '+on.length+' churches and movements',families:FAMILIES[st.families]+(st.families==='other'?'':' family'),waves:'The thirteen moves',people:'All '+on.length+' people',regions:REGIONS[st.regions],doctrines:DOCTRINES[st.doctrines][0]+' by church'}[v];
+  $('lt').textContent=v==='people'?'All '+on.length+' people':v==='revivals'?'The '+on.length+' revival moves':(st.show==='main'?'Major splits':'All churches and movements')+[st.fam&&FAMILIES[st.fam],st.reg&&REGIONS[st.reg]].filter(Boolean).map(q=>', '+q).join('')+` (${on.length})`;
   $('list').innerHTML=on.map(n=>`<li><button type="button" data-n="${n.id}"><i>${n.s<1?'4 BC':n.s}</i><span>${sign(n)}${esc(n.name)}</span></button></li>`).join('');
   size();overview();drawMap();draw()}
-function followLine(n,jump){st.follow[key()]=n?n.id:'';render();if(n&&jump)goY(Math.min(L.id[n.id].y+BEND,L.H))}
-function setView(v){if(!VIEWS[v])v='splits';const r=$('tree').getBoundingClientRect(),inTree=r.top<=0&&r.bottom>innerHeight*.6,t=inv(posY()+L.y0),end=posY()>L.H-60;st.view=v;render();if(inTree)goYear(end?NOW:Math.max(t,T0()));$('t-'+v).scrollIntoView({block:'nearest',inline:'center'})}
+let auto=false; // Show was switched to all churches by a menu, not by the visitor
+// widens the menus just enough for this church to be on the tree
+function reveal(n){if(st.view!=='churches'||picks(n))return;if(!n.main)st.show='all';if(st.fam&&n.fam!==st.fam)st.fam='';if(st.reg&&!n.reg.split(' ').includes(st.reg))st.reg='';auto=false}
+function followLine(n,jump){st.follow[st.view]=n?n.id:'';render();if(n&&jump)goY(Math.min(L.id[n.id].y+BEND,L.H))}
+function setView(v){if(!VIEWS[v])v='churches';const r=$('tree').getBoundingClientRect(),inTree=r.top<=0&&r.bottom>innerHeight*.6,t=inv(posY()+L.y0),end=posY()>L.H-60;st.view=v;render();if(inTree)goYear(end?NOW:Math.max(t,T0()));$('t-'+v).scrollIntoView({block:'nearest',inline:'center'})}
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;setView(v);try{history.replaceState(null,'','#'+v)}catch{}$('t-'+v).focus({preventScroll:true})}});
 $('opts').addEventListener('change',e=>{
   if(e.target.type==='checkbox'){EV[e.target.value[3]]=e.target.checked;hideCard();drawMap();draw();return}
-  if(e.target.id==='sub'){st[st.view]=e.target.value;render();$('sub').focus({preventScroll:true});return}
-  const q=e.target.value.trim().toLowerCase();if(!q)return followLine(null);
-  const on=L.nodes.filter(n=>n.on),n=on.find(n=>n.name.toLowerCase()===q)||on.find(n=>n.name.toLowerCase().includes(q));
-  if(n){followLine(n,1);$('find').blur()}else{e.target.setCustomValidity(CHURCHES.length<FULL[0]?'No name like that here. This test version holds only part of the full list.':'No name like that in this view. Try the All churches view.');e.target.reportValidity()}});
+  const id=e.target.id, val=e.target.value;
+  if(id!=='find'){still=performance.now()+500; // a taller or shorter menu moves the page, which is not the visitor scrolling
+    st[id]=val;if(id==='show')auto=false;
+    // a family or region is mostly made of smaller churches, so choosing one shows them all, and clearing it goes back
+    else if(id!=='by'){if(val&&st.show==='main'){st.show='all';auto=true}else if(!st.fam&&!st.reg&&auto){st.show='main';auto=false}}
+    render();$(id).focus({preventScroll:true});return}
+  const q=val.trim().toLowerCase();if(!q)return followLine(null);
+  const on=st.view==='churches'?CHURCHES:L.nodes.filter(n=>n.on),n=on.find(n=>n.name.toLowerCase()===q)||on.find(n=>n.name.toLowerCase().includes(q));
+  if(n){reveal(n);followLine(n,1);$('find').blur()}else{e.target.setCustomValidity('No name like that here.'+(st.view==='churches'?'':' Try another tab.'));e.target.reportValidity()}});
 $('opts').addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('')});
-$('opts').addEventListener('click',e=>{if(e.target.id==='clear'){followLine(null);$('find').focus({preventScroll:true})}});
+$('opts').addEventListener('click',e=>{const i=e.target.id;
+  if(i==='clear'){followLine(null);$('find').focus({preventScroll:true})}
+  if(i==='nof'){still=performance.now()+500;st.fam=st.reg='';if(auto){st.show='main';auto=false}render();$('show').focus({preventScroll:true})}
+  if(i==='fb'){still=performance.now()+500;st.more=!st.more;$('opts').className=st.more?'open':'';e.target.setAttribute('aria-expanded',st.more);tick()}});
 
 // ---------- card ----------
+// every entry by type: c a church, p a person, w a revival move. A card is always filled from here, so it is the same wherever it is opened.
+const ALL={c:CHURCHES,p:PEOPLE,w:WAVES}, TAB={c:'churches',p:'people',w:'revivals'}, BY={}, KIDS={};
+for(const [t,l] of Object.entries(ALL)){BY[t]=new Map(l.map(n=>(n.t=t,[n.id,n])));KIDS[t]=new Map(l.map(n=>[n.id,[]]));l.forEach(n=>{if(n.p)KIDS[t].get(n.p).push([n,n.k]);(n.more||[]).forEach(([m,k])=>KIDS[t].get(m)?.push([n,k]))})}
+// the line on the tree in view, or the entry itself when it is not there
+const entry=(t,id)=>TAB[t]===st.view&&L.id[id]||BY[t].get(id), onTree=n=>TAB[n.t]===st.view&&!!L.id[n.id];
+const tint=n=>n.id==='jesus'?GOLD:n.mk?.creed?.[0]==='o'?OUT:COL[n.fam];
+const ref=(t,id)=>`<button class="xl" data-t="${t}" data-n="${id}">${esc(BY[t].get(id).name)}</button>`;
+const initials=s=>{const w=s.replace(/\(.*?\)/g,'').split(/[\s-]+/).filter(x=>/^\p{Lu}/u.test(x)&&!/^(Jr\.|The|Saint)$/.test(x));return(w.length>1?w[0][0]+w[w.length-1][0]:s[0]).toUpperCase()};
+const picture=(n,name,mini)=>n?.pic?`<span class="pic${mini}" ${mini?'aria-hidden="true"':`role="img" aria-label="${esc(n.pic[1]||n.name)}"`} style="background-image:url(p/${n.pic[0]/8|0}.webp);background-position:${n.pic[0]%8*100/7}% 0"></span>`:`<span class="pic none${mini}" style="--c:${n?tint(n):'#d3dbda'}" aria-hidden="true">${esc(initials(name))}</span>`;
+// a leader: a button to that person's card, or plain words when the person has no card
+const chip=([name,id,role])=>{const n=id&&BY.p.get(id),q=picture(n,name,' mini')+`<span>${esc(name)}${role?`<small>${esc(role)}</small>`:''}</span>`;return n?`<button class="who" data-t="p" data-n="${id}">${q}</button>`:`<div class="who">${q}</div>`};
+const leaders=n=>{if(n.t!=='c')return'';const [a,b]=n.ld||[];
+  return`<h3>Leaders</h3><p class="m">Key figures at the start</p>${!a?'<p>Not confirmed yet.</p>':typeof a==='string'?`<p>${esc(a)}.</p>`:`<div class="whos">${a.map(([x,i,y])=>chip([x,i,y?'by tradition':''])).join('')}</div>`}${b?`<p class="m">Today</p><div class="whos">${chip([b[0],b[1],(b[2]?b[2]+'. ':'')+'Listed on Wikipedia in 2026'])}</div>`:''}`};
+const revival=n=>{const v=n.rv, why=n.why||n.why0;return`<h3>Who led it</h3><div class="whos">${v.lead.map(chip).join('')}</div>${why?`<h3>What triggered it</h3><p>${esc(why)}</p>${unsure(n)}`:''}<h3>Its focus</h3><p>${esc(v.focus)}</p><h3>What took place</h3><ul class="did">${v.took.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="m">Healings, visions and other wonders are given as people at the time reported them.</p><h3>Its impact</h3><p>${esc(v.impact)}</p><h3>Churches linked with it</h3><p class="refs">${v.ch.map(i=>ref('c',i)).join('')}</p>`};
+// names in running text become buttons too, but only where it is certain who or what is meant
+const ALIAS={luthm:'Luther',calv:'Calvin',zwin:'Zwingli',mela:'Melanchthon',whit:'Whitefield',wycl:'Wycliffe',seym:'Seymour',parh:'Parham',bran:'Branham',dowi:'Dowie',hagi:'Hagin',keny:'Kenyon',idah:'Idahosa',oyed:'Oyedepo',oyak:'Oyakhilome',adeb:'Adeboye',zinz:'Zinzendorf',spur:'Spurgeon',bonh:'Bonhoeffer',tynd:'Tyndale',cran:'Cranmer',wigg:'Wigglesworth',bhen:'Bhengu',osay:'Osayi',kumu:'Kumuyi',hus:'Hus',lero:'Le Roux'}, ALSO=[['c','afm','AFM'],['c','zcc','ZCC'],['c','ngk','NGK'],['c','mora','Moravians'],['w','w9','Azusa Street'],['w','w4','Reformation']];
+const SHARED=/^(Peter|Paul|Mark|Luke|Thomas|Titus|Timothy|Barnabas|Dominic|Patrick|Ambrose|Clement|Finnian|Aidan|Columba|Jesus|Bede)$/;
+const LEAD=/(?:^|[\s(“‘])(\p{Lu}[\p{L}’.]*) $/u, FREE=/^(When|In|After|And|But|The|By|For|Both|With|From|Then|Later|Like|While|As|Before|Since|At|On|To|Pastor|Bishop|Apostle|Archbishop|Prophet|Evangelist|Dr\.?|Rev\.?|Under|Where|Some|Many|Others|Pope|It|Its|His|Her|Their|Today|Although|Though|If|That|This|Until|Through|Even|Here|He|She|They)$/;
+let NAMES=null, FIND=null;
+function names(){const m=new Map(),twice=new Set(),add=(s,t,id)=>{if(m.has(s)&&(m.get(s)[0]!==t||m.get(s)[1]!==id))twice.add(s);else m.set(s,[t,id])};
+  PEOPLE.forEach(n=>{if(!SHARED.test(n.name)&&(n.name.includes(' ')||n.name.length>4))add(n.name,'p',n.id)});
+  // a church only by a name of two or more words with capitals, because words such as Baptist or Reformed mean many churches
+  CHURCHES.forEach(n=>{const s=n.name.replace(/ \([^)]*\)$/,'');if(s===n.name&&(s.match(/(^|[\s-])\p{Lu}/gu)||[]).length>1&&!/^(The|Old|New) /.test(s))add(s,'c',n.id)});
+  twice.forEach(s=>m.delete(s));
+  for(const [id,s] of Object.entries(ALIAS))if(!m.has(s))m.set(s,['p',id]);ALSO.forEach(([t,id,s])=>m.set(s,[t,id]));
+  NAMES=m;FIND=new RegExp('(?<![\\p{L}\\d-])('+[...m.keys()].sort((a,b)=>b.length-a.length).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\p{L}\\d-])','gu')}
+function crossLink(self){if(!FIND)names();
+  const c=$('card'),done=new Set(self?[self.t+self.id]:[]),w=document.createTreeWalker(c,NodeFilter.SHOW_TEXT,{acceptNode:q=>q.parentElement.closest('a,button,h2,h3,h4,.qs,.cr,.v,.m,.kind,.who,.pic,.ties,.off')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}),all=[];
+  while(w.nextNode())all.push(w.currentNode);
+  for(const q of all){const s=q.data,f=document.createDocumentFragment();let at=0;
+    for(const m of s.matchAll(FIND)){const [t,id]=NAMES.get(m[1]),end=m.index+m[1].length,a=LEAD.exec(s.slice(0,m.index));
+      if(done.has(t+id)||id==='zcc'&&/^ in Zimbabwe/.test(s.slice(end))||id==='ag'&&(/^ in (?!the United)/.test(s.slice(end))||/^aog/.test(self?.id||'')) // other countries have churches of the same name
+        ||a&&!FREE.test(a[1])||/^(?:’s)? \p{Lu}/u.test(s.slice(end))&&!/^’s/.test(s.slice(end)))continue;
+      done.add(t+id);f.append(s.slice(at,m.index));const b=document.createElement('button');b.className='xl';b.dataset.t=t;b.dataset.n=id;b.textContent=m[1];f.append(b);at=end}
+    if(at){f.append(s.slice(at));q.replaceWith(f)}}}
+// the cards opened one from another: Back goes through them in turn
+let trail=[], here=null, nav=false;
+function linkUp(self,redo){here=redo;if(!nav)trail=[];crossLink(self);if(trail.length)$('close').insertAdjacentHTML('beforebegin','<button id="back">‹ Back</button>')}
+function visit(open){trail.push({redo:here,top:$('card').scrollTop});nav=true;open();nav=false}
+function goBack(){const q=trail.pop();if(!q)return;nav=true;q.redo();nav=false;$('card').scrollTop=q.top}
+// jumps to the line in its own tab
+function showOnTree(t,id){const v=TAB[t],n=BY[t].get(id);if(st.view!==v){st.view=v;try{history.replaceState(null,'','#'+v)}catch{}}reveal(n);followLine(n,1);$('t-'+v).scrollIntoView({block:'nearest',inline:'center'});$('t-'+v).focus({preventScroll:true})}
 let cardOf=null, from=null;
 const where=i=>esc(PLACES[i][0]+(PLACES[i][0]===PLACES[i][1]?'':', '+PLACES[i][1]));
-const hideCard=()=>{const back=!$('card').hidden&&$('card').contains(document.activeElement)&&from;cardOf=shown=dec=evOn=null;W.event=null;$('card').hidden=true;if(back&&back.isConnected)back.focus({preventScroll:true})};
+const hideCard=()=>{const back=!$('card').hidden&&$('card').contains(document.activeElement)&&from;cardOf=shown=dec=evOn=null;W.event=null;trail=[];here=null;$('card').hidden=true;if(back&&back.isConnected)back.focus({preventScroll:true})};
 const close=()=>{hideCard();tick()};
-const link=n=>KIND[n.k][isP()?1:0]||KIND[n.k][0]||KIND[n.k][1];
+const link=n=>KIND[n.k][n.t==='p'?1:0]||KIND[n.k][0]||KIND[n.k][1];
 const unsure=n=>n.wu?'<p class="m">Some names or dates in this reason are not in the linked article, so treat them as less certain.</p>':'';
 // how the line stands against the creed, and any harm on record, each with its source
 const judged=n=>{const src=a=>` <a href="${esc(a[1])}" target="_blank" rel="noopener">${esc(a[0])}</a>`;
-  if(st.view==='waves'||n.id==='jesus')return'';const from=[...new Set(Object.values(n.mk||{}).map(a=>a[4]).filter(Boolean))][0];
+  if(n.t==='w'||n.id==='jesus')return'';const from=[...new Set(Object.values(n.mk||{}).map(a=>a[4]).filter(Boolean))][0];
   return`<h3>What it holds</h3>${from?`<p class="m">Answers come from this tradition as a whole: ${esc(from)}.</p>`:''}<div class="qs">${Object.keys(BOX).map(k=>{const a=n.mk?.[k],v=ans(n,k);return`<details class="q ${v==='?'?'u':v}"${k==='creed'&&a&&'od'.includes(a[0])?' open':''}><summary><span>${BOX[k]}</span><b>${k==='creed'&&a?.[0]==='o'?'⊘ No':k==='creed'&&a?.[0]==='d'?'◇ Disputed':ANS[v]}</b></summary><p class="m">${ASK[k]}.</p><p>${a?esc(a[1])+src(a.slice(2)):'I have not found a clear source for this yet.'}</p></details>`}).join('')}</div>`
    +(n.cd?`<div class="mk h"><b>⚠ Serious harm on record</b><p>${esc(n.cd[0])}${src(n.cd.slice(1))}</p></div>`:'')};
 const source=n=>n.url[1]?(/^https:\/\/en\.wikipedia/.test(n.url[0])?'Wikipedia'+(n.url[1].replace(/^Wikipedia: /,'').toLowerCase()===n.name.toLowerCase()?'':': '+n.url[1].replace(/^Wikipedia: /,'')):n.url[1]):'Search Wikipedia';
-// why a church is on the tree and how big it is, with where the figure comes from
+// how many lines in the full set come straight out of a line, and how many more through those. Links that are not confirmed do not count.
+const NEXT=new Map();for(const l of [CHURCHES,PEOPLE]){const m=new Map(l.map(n=>[n.id,new Set]));l.forEach(n=>{if(n.p&&n.k!=='x'&&!n.nl)m.get(n.p)?.add(n.id);(n.more||[]).forEach(([q,k])=>{if(!'xjw'.includes(k))m.get(q)?.add(n.id)})});NEXT.set(l===PEOPLE?'p':'c',m)}
+const reached=n=>{const m=NEXT.get(n.t),seen=new Set([n.id]),q=[n.id];while(q.length)for(const k of m.get(q.pop())||[])if(!seen.has(k)){seen.add(k);q.push(k)}const a=m.get(n.id)?.size||0;return[a,seen.size-1-a]};
+// how big a church is and how far a person or church reached, with where the figure comes from
 const WHY={B:'it began a new branch',L:'it is among the largest in its country or in the world',S:'it clearly shaped other churches',N:'it helps to show the newer churches of recent years'};
-const whyHere=n=>{if(!n.big)return'';const [w,s,y,o,t]=n.big,l=[...w].map(k=>WHY[k]);
-  return`<h3>Size and place on the tree</h3><p>${s?esc(s[0].toUpperCase()+s.slice(1))+(y?` (${y})`:'')+(o==='o'?', by its own count':'')+`, as given on <a href="${/^https:/.test(t)?esc(t.split(' ')[0]):'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'))}" target="_blank" rel="noopener">${/^https:/.test(t)?esc(t.slice(t.indexOf(' ')+1)):'Wikipedia'}</a>. `:w==='N'?'Size not known. ':''}${l.length?`It is here because ${l.join(' and ')}.`:''}</p>`};
+const whyHere=n=>{
+  const P=n.t==='p';if(n.t==='w'||n.id==='jesus')return'';const row=(h,t)=>t?`<li><b>${h}</b><span>${t}</span></li>`:'', up=s=>esc(s[0].toUpperCase()+s.slice(1));
+  const src=t=>`<a href="${/^https:/.test(t)?esc(t.split(' ')[0]):'https://en.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'))}" target="_blank" rel="noopener">${/^https:/.test(t)?esc(t.slice(t.indexOf(' ')+1)):'Wikipedia'}</a>`;
+  const fig=(s,y,o,t)=>s&&up(s)+(y?` (${y})`:'')+(o==='o'?', by its own count':'')+'. '+src(t);
+  const [w,s,y,o,t]=n.big||[''], [a,b]=reached(n), now=new Date().getFullYear(), yrs=(n.e||now)-n.s;
+  const list=row('Years',P&&!n.nd&&yrs>0?(n.e?`About ${yrs} years of Christian work or public life, ${fy(n.s)} to ${fy(n.e)}`:`About ${yrs} years so far, since ${fy(n.s)}`):'')
+    +row('Size',fig(s,y,o,t)||(P?'':'Not found yet'))+row('Reach',n.rch?fig(...n.rch):'')+row('Impact',n.imp?esc(n.imp):'')
+    +row('On this tree',a?`${a} ${P?(a>1?'people were':'person was')+' shaped directly by this one':(a>1?'churches or movements':'church or movement')+' came directly out of this one'}${b?`, and ${b} more through them`:''}`:'')
+    +row('Why it is here',w?up([...w].map(k=>WHY[k]).join(' and ')):'');
+  return list&&`<h3>Size and influence</h3><ul class="si">${list}</ul>`};
 // a short card for one point on a line: why it split off, or one event
 function fillPoint(n,q){
-  const p=L.id[n.p], e=q.why?null:n.ev[q.i];
-  $('card').innerHTML=`<button id="close" aria-label="Close">×</button>${e?`<h2>${e[0]}</h2><p class="big">${esc(e[1])}</p><p class="m">On the line of ${esc(n.name)}${e[2]===undefined?'':'. '+where(e[2])}</p>`
-    :`<h2>${esc(n.name)}</h2><p class="m">${fy(n.s)}. ${link(n)} ${esc(p.name)}.</p><h3>${n.k==='b'||n.k==='d'?'What the split was about':'Why it happened'}</h3><p>${esc(n.why)}</p>${unsure(n)}`}<div class="row"><button id="more">More about ${esc(n.name)}</button><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a></div>`;
-  $('close').onclick=close;$('more').onclick=()=>{const b=$('card').getBoundingClientRect();openCard(n,{left:b.left+b.width/2,right:b.left+b.width/2,width:0,top:b.top+b.height/2,bottom:b.top+b.height/2,height:0},null,1)}}
+  const p=BY[n.t].get(n.p), e=q.why?null:n.ev[q.i];
+  $('card').innerHTML=`<button id="close" aria-label="Close">×</button>${e?`<h2>${e[0]}</h2><p class="big">${esc(e[1])}</p><p class="m">On the line of ${ref(n.t,n.id)}${e[2]===undefined?'':'. '+where(e[2])}</p>`
+    :`<h2>${esc(n.name)}</h2><p class="m">${fy(n.s)}. ${link(n)} ${ref(n.t,p.id)}.</p><h3>${n.k==='b'||n.k==='d'?'What the split was about':'Why it happened'}</h3><p>${esc(n.why)}</p>${unsure(n)}`}<div class="row"><button id="more">More about ${esc(n.name)}</button><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a></div>`;
+  $('close').onclick=close;$('more').onclick=()=>visit(()=>openCard(n,null,null,1))}
 function fill(n){
-  const v=st.view, i=isP()?1:0, p=L.id[n.p], cr=n.pic&&CREDITS[n.pic[0]];
-  const name=(m,k)=>`<li><b>${KIND[k][i]||KIND[k][0]||KIND[k][1]}</b> ${esc(L.id[m].name)}</li>`;
-  const ties=[...(p?[name(n.p,v==='waves'?'g':n.k)]:[]),...(n.more||[]).filter(([m])=>L.id[m]).map(([m,k])=>name(m,k))].join('');
-  const led=[...n.kids.filter(k=>k.on).map(k=>[k,k.k]),...n.out].sort((a,b)=>a[0].s-b[0].s), few=led.slice(0,7);
-  const when=v==='people'?n.life:(n.s<200||v==='waves'?'From about ':'From ')+fy(n.s)+(n.e?' to '+fy(n.e):'');
-  let pos='';if(v==='doctrines'){const d=DOCTRINES[st.doctrines],c=d[1][(n.doc||'').split(',')[{grace:0,baptism:1,gifts:2}[st.doctrines]]];pos=`<p><b>${d[0]}:</b> ${c?c[0]:'not placed'}.</p>`}
-  const pic=n.pic?`<div class="pic" role="img" aria-label="${esc(n.pic[1]||n.name)}" style="background-image:url(p/${n.pic[0]/8|0}.webp);background-position:${n.pic[0]%8*100/7}% 0"></div>`:`<div class="pic none" style="--c:${colour(n)}" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4v32M20 14c0 9 10 8 10 22M20 8c0 12-10 12-10 28"/></svg></div>`;
+  const t=n.t, at=BY[t], i=t==='p'?1:0, p=at.get(n.p), cr=n.pic&&CREDITS[n.pic[0]];
+  const name=(m,k)=>`<li><b>${KIND[k][i]||KIND[k][0]||KIND[k][1]}</b> ${ref(t,m)}</li>`;
+  const ties=[...(p?[name(n.p,t==='w'?'g':n.k)]:[]),...(n.more||[]).map(([m,k])=>name(m,k))].join('');
+  const led=KIDS[t].get(n.id).slice().sort((a,b)=>(b[0].main||0)-(a[0].main||0)||a[0].s-b[0].s), few=led.slice(0,8).sort((a,b)=>a[0].s-b[0].s);
+  const when=t==='p'?n.life:(n.s<200||t==='w'?'From about ':'From ')+fy(n.s)+(n.e?' to '+fy(n.e):'');
+  let pos='';if(t==='c'&&st.by!=='family'){const d=DOCTRINES[st.by],c=placed(n);pos=`<p><b>${d[0]}:</b> ${c?c[0]:'not placed'}.</p>`}
   const flags=[n.nd&&'Start date still to be confirmed.',n.nl&&(p?`The link to ${esc(p.name)} is not confirmed on Wikipedia, so treat it as provisional.`:'')].filter(Boolean).join(' ');
-  $('card').innerHTML=`<button id="close" aria-label="Close">×</button><div class="top">${pic}<div><h2>${esc(n.name)}</h2><p class="m">${when}${n.pl===undefined?'':'<br>'+where(n.pl)}</p></div></div>${ties?`<ul class="ties">${ties}</ul>`:''}${pos}${n.verse?`<p class="v">${n.verse}</p>`:''}<p>${n.text}</p>${judged(n)}${n.why?`<h3>${n.k==='b'||n.k==='d'?'What the split was about':'How the link came about'}</h3><p>${esc(n.why)}</p>${unsure(n)}`:''}${n.ev?`<h3>Timeline</h3><ul class="tl">${n.ev.map(e=>`<li><b>${e[0]}</b><span>${esc(e[1])}</span></li>`).join('')}</ul>`:''}${whyHere(n)}${led.length?`<p class="m">Leads on to ${few.map(([k,q])=>`${esc(k.name)} (${KIND[q][2]})`).join(', ')}${led.length>7?` and ${led.length-7} more`:''}.</p>`:''}${flags?`<p class="m">${flags}</p>`:''}<div class="row"><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a>${follow()===n?'':'<button id="fl">Follow this line</button>'}</div>${n.pic&&(n.pic[1]||cr)?`<p class="cr">${n.pic[1]?'Picture: '+esc(n.pic[1])+'. ':''}${cr?`<a href="https://en.wikipedia.org/wiki/File:${encodeURIComponent(cr[2])}" target="_blank" rel="noopener">Photo by ${esc(cr[0])}, ${cr[1]}</a>, cropped.`:''}</p>`:''}`;
-  $('close').onclick=close;
+  const away=!onTree(n)||trail.length||nav;
+  $('card').innerHTML=`<button id="close" aria-label="Close">×</button><div class="top">${picture(n,n.name,'')}<div><h2>${esc(n.name)}</h2><p class="m">${when}${n.pl===undefined?'':'<br>'+where(n.pl)}</p></div></div>${n.rv?`<p class="big">${esc(n.rv.kind)}</p>`:''}${ties?`<ul class="ties">${ties}</ul>`:''}${pos}${n.verse?`<p class="v">${n.verse}</p>`:''}${n.rv?`<p class="m">${n.rv.used?esc(n.rv.used):'This verse was chosen for this page, because it fits the move.'}</p>`:''}<p>${n.text}</p>${leaders(n)}${n.rv?revival(n):''}${judged(n)}${n.why&&!n.rv?`<h3>${n.k==='b'||n.k==='d'?'What the split was about':'How the link came about'}</h3><p>${esc(n.why)}</p>${unsure(n)}`:''}${n.ev?`<h3>Timeline</h3><ul class="tl">${n.ev.map(e=>`<li><b>${e[0]}</b><span>${esc(e[1])}</span></li>`).join('')}</ul>`:''}${whyHere(n)}${led.length?`<h3>Leads on to</h3><ul class="ties next">${few.map(([k,q])=>`<li>${ref(t,k.id)} <span class="m">${KIND[q][2]}</span></li>`).join('')}</ul>${led.length>few.length?`<p class="m">and ${led.length-few.length} more</p>`:''}`:''}${flags?`<p class="m">${flags}</p>`:''}<div class="row"><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a>${away?'<button id="sh">Show on the tree</button>':follow()===n?'':'<button id="fl">Follow this line</button>'}</div>${n.pic&&(n.pic[1]||cr)?`<p class="cr">${n.pic[1]?'Picture: '+esc(n.pic[1])+'. ':''}${cr?`<a href="https://en.wikipedia.org/wiki/File:${encodeURIComponent(cr[2])}" target="_blank" rel="noopener">Photo by ${esc(cr[0])}, ${cr[1]}</a>, cropped.`:''}</p>`:''}`;
+  $('close').onclick=close;if($('sh'))$('sh').onclick=()=>showOnTree(t,n.id);
   if($('fl'))$('fl').onclick=()=>{const below=$('tree').getBoundingClientRect().bottom<innerHeight*.6;followLine(n,below||n.ye<posY())}}
 // on a phone every card is a sheet: from the bottom when upright, on the right when the phone lies on its side
 const inTree=()=>{const q=$('jump').getBoundingClientRect();return q.top<innerHeight&&q.bottom>0};
 const floor=()=>innerHeight-(inTree()?$('jump').offsetHeight+stripH():0);
 const sheet=f=>side2()?`right:${inTree()?worldW():0}px;left:auto;top:0;bottom:${innerHeight-floor()}px;width:min(360px,50vw);max-height:none;border-radius:16px 0 0 16px`
   :`left:0;right:0;bottom:${innerHeight-floor()}px;width:auto;max-height:${Math.min(innerHeight*f,floor()-64)}px;border-radius:16px 16px 0 0`;
-// at: the place on screen it belongs to. q: one point of the line, or nothing for the whole story.
+// at: the place on screen it belongs to, or nothing to stay where the card is now. q: one point of the line, or nothing for the whole story.
 function openCard(n,at,q,keys){
-  cardOf=n;dec=evOn=null;W.auto=true;W.event=q&&!q.why?n.ev[q.i]:null;q?fillPoint(n,q):fill(n);const c=$('card');c.hidden=false;c.scrollTop=0;c.style.cssText='';
+  const c=$('card'), old=c.getBoundingClientRect(), mine=onTree(n);
+  cardOf=n;dec=evOn=null;W.auto=true;W.event=mine&&q&&!q.why?n.ev[q.i]:null;q?fillPoint(n,q):fill(n);linkUp(n,()=>openCard(entry(n.t,n.id),null,q,1));c.hidden=false;c.scrollTop=0;c.style.cssText='';
   const base=innerHeight;
   if(phone())c.style.cssText=sheet(.6);
+  else if(!at)c.style.cssText=`left:${Math.max(8,Math.min(innerWidth-c.offsetWidth-8,old.left))}px;top:${Math.max(8,Math.min(base-c.offsetHeight-8,old.top))}px`;
   else{const w=c.offsetWidth,h=c.offsetHeight,lim=inTree()?innerWidth-worldW():innerWidth,x=Math.max(8,Math.min(lim-w-8,at.left+at.width/2-w/2)),up=at.top-h-10,dn=at.bottom+10;
     const y=up>=8?up:dn+h<base-8?dn:null;
     if(y!==null)c.style.cssText=`left:${x}px;top:${y}px`;
     else{const right=at.right+12+w<lim;c.style.cssText=`left:${right?at.right+12:Math.max(8,at.left-w-12)}px;top:${Math.max(8,Math.min(base-h-8,at.top-h/2))}px`}}
-  if(keys)$('close').focus({preventScroll:true});
-  shown=n;tick()}
+  if(keys)($('back')||$('close')).focus({preventScroll:true});
+  shown=mine?n:null;tick()}
 // the card for ten years: everything that began in them, and how that compares
 const HOW={b:'broke away',d:'came from a split',g:'grew out of another',r:'began as a renewal',i:'were inspired by another',p:'were planted',u:'united with Rome',s:'became self-governing or succeeded',m:'came from a union',t:'were taught or mentored',c:'came to faith through another',w:'worked with another',x:'have no confirmed mentor',j:'joined'};
 const span=d=>d+10>NOW?`${fy(d)} to ${NOW}`:d<1000?`AD ${d||1} to ${d+9}`:`${d} to ${d+9}`, short=d=>(d<1000?'AD ':'')+d+'s', count=d=>L.tens.get(d)?.l.length||0;
 function openTen(d,keys){
-  const q=L.tens.get(d)||{l:[],on:0}, v=st.view, one=q.l.length===1, what=v==='people'?one?'person':'people':v==='waves'?one?'move':'moves':one?'church or movement':'churches and movements', c=$('card'), first=Math.floor(T0()/10)*10, last=Math.floor(NOW/10)*10;
+  const q=L.tens.get(d)||{l:[],on:0}, v=st.view, one=q.l.length===1, what=v==='people'?one?'person':'people':v==='revivals'?one?'move':'moves':one?'church or movement':'churches and movements', c=$('card'), first=Math.floor(T0()/10)*10, last=Math.floor(NOW/10)*10;
   const how={};q.l.forEach(n=>{how[n.k]=(how[n.k]||0)+1});const nd=q.l.filter(n=>n.nd).length, near=[d-10,d+10].filter(e=>e>=first&&e<=last);
   cardOf=shown=evOn=null;W.event=null;dec=d;W.auto=true;
-  c.innerHTML=`<button id="close" aria-label="Close">×</button><h2>${span(d)}</h2><p class="big">${q.l.length||'No'} ${q.l.length?what:v==='people'?'people':v==='waves'?'moves':'churches or movements'} ${v==='people'?'joined the tree':'began'}</p>
+  c.innerHTML=`<button id="close" aria-label="Close">×</button><h2>${span(d)}</h2><p class="big">${q.l.length||'No'} ${q.l.length?what:v==='people'?'people':v==='revivals'?'moves':'churches or movements'} ${v==='people'?'joined the tree':'began'}</p>
    <p class="m">${near.map(e=>`${short(e)}: ${count(e)}`).join('. ')}.${q.on<q.l.length?` ${q.on||'None'} of the ${q.l.length} ${q.on===1?'is':'are'} on the tree in this test version.`:''}</p>
-   ${q.l.length>1&&v!=='waves'?`<p>${Object.entries(how).sort((a,b)=>b[1]-a[1]).map(([k,n])=>n+' '+(n===1?HOW[k].replace(/^were /,'was ').replace(/^have /,'has '):HOW[k])).join(', ')}.</p>`:''}
-   ${q.l.length?`<ul class="tl ten">${q.l.map(n=>`<li><b>${fy(n.s)}</b>${L.id[n.id]?`<button data-n="${n.id}" style="--c:${colour(L.id[n.id])}">${esc(n.name)}</button>`:`<span class="off">${esc(n.name)}</span>`}</li>`).join('')}</ul>`:''}
+   ${q.l.length>1&&v!=='revivals'?`<p>${Object.entries(how).sort((a,b)=>b[1]-a[1]).map(([k,n])=>n+' '+(n===1?HOW[k].replace(/^were /,'was ').replace(/^have /,'has '):HOW[k])).join(', ')}.</p>`:''}
+   ${q.l.length?`<ul class="tl ten">${q.l.map(n=>`<li><b>${fy(n.s)}</b>${L.id[n.id]?`<button data-t="${L.id[n.id].t}" data-n="${n.id}" style="--c:${colour(L.id[n.id])}">${esc(n.name)}</button>`:`<span class="off">${esc(n.name)}</span>`}</li>`).join('')}</ul>`:''}
    ${nd?`<p class="m">${nd} of these dates ${nd===1?'is':'are'} not confirmed.</p>`:''}
    <div class="row">${near.map(e=>`<button data-d="${e}">${e<d?'‹ ':''}${short(e)}${e>d?' ›':''}</button>`).join('')}</div>
    ${L.busy.length?`<h3>Busiest decades in this view</h3><div class="row">${L.busy.map(b=>`<button data-d="${b.d}"${b.d===d?' aria-current="true"':''}>${short(b.d)}: ${b.l.length}</button>`).join('')}</div>`:''}`;
-  c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=topH();
+  linkUp(null,()=>openTen(d,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=topH();
   c.style.cssText=phone()?sheet(.5):`left:${leftW()+10}px;top:${bar+10}px;width:310px;max-height:${base-bar-20}px`;
   $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
-$('card').addEventListener('click',e=>{const a=e.target.closest('.ten [data-n]'),b=e.target.closest('[data-d]');
-  if(a){const r=a.getBoundingClientRect();openCard(L.id[a.dataset.n],{left:r.left,right:r.right,width:r.width,top:r.top,bottom:r.bottom,height:r.height},null,1)}
+$('card').addEventListener('click',e=>{const a=e.target.closest('[data-n]'),b=e.target.closest('[data-d]');
+  if(e.target.closest('#back'))goBack();
+  else if(a){const {t,n}=a.dataset;visit(()=>openCard(entry(t,n),null,null,1))}
   else if(e.target.closest('[data-e]')){const i=+e.target.closest('[data-e]').dataset.e;goYear(Math.min(NOW,EVENTS[i].y+(EVENTS[i].y<1500?25:8)));openEvent(i,1)}
   else if(b){const d=+b.dataset.d;goYear(Math.min(NOW,d+10));openTen(d,1)}});
 // the card for a major event: what happened, what followed from it, and which lines began just before and after
 function openEvent(i,keys){
   const e=EVENTS[i], v=st.view, span=e.y<1000?100:e.y<1500?50:25, c=$('card'), near=L.nodes.filter(n=>n.on&&n.p), old=near.filter(n=>n.s<e.y&&n.s>=e.y-span), young=near.filter(n=>n.s>=e.y&&n.s<=e.y+span);
-  const list=(l,t)=>{const k=l.slice().sort((a,b)=>(b.main||0)-(a.main||0)||Math.abs(a.s-e.y)-Math.abs(b.s-e.y)).slice(0,5).sort((a,b)=>a.s-b.s);return`<h4>${t}: ${l.length||'none'}</h4>${k.length?`<ul class="tl ten">${k.map(n=>`<li><b>${fy(n.s)}</b><button data-n="${n.id}" style="--c:${colour(n)}">${esc(n.name)}</button></li>`).join('')}</ul>${l.length>k.length?`<p class="m">and ${l.length-k.length} more</p>`:''}`:''}`};
+  const list=(l,t)=>{const k=l.slice().sort((a,b)=>(b.main||0)-(a.main||0)||Math.abs(a.s-e.y)-Math.abs(b.s-e.y)).slice(0,5).sort((a,b)=>a.s-b.s);return`<h4>${t}: ${l.length||'none'}</h4>${k.length?`<ul class="tl ten">${k.map(n=>`<li><b>${fy(n.s)}</b><button data-t="${n.t}" data-n="${n.id}" style="--c:${colour(n)}">${esc(n.name)}</button></li>`).join('')}</ul>${l.length>k.length?`<p class="m">and ${l.length-k.length} more</p>`:''}`:''}`};
   const step=d=>{for(let j=i+d;EVENTS[j];j+=d)if(EV[EVENTS[j].k]&&EVENTS[j].y>=T0())return j;return-1}, a=step(-1), b=step(1);
   cardOf=shown=dec=null;W.event=null;evOn=i;W.auto=true;
   c.innerHTML=`<button id="close" aria-label="Close">×</button><p class="kind ${e.k}">${e.k==='c'?'Church history':'World history'}</p><h2>${esc(e.n)}</h2><p class="m">${fy(e.y)}. ${where(e.pl)}</p><p>${esc(e.t)}</p><h3>What it led to in the church</h3><p>${esc(e.c)}</p><h3>What it led to in the wider world</h3><p>${esc(e.w)}</p>${e.d?`<h3>What to be careful with</h3><p>${esc(e.d)}</p>`:''}
-   <h3>${v==='people'?'People':v==='waves'?'Moves':'Churches'} that ${v==='people'?'joined the tree':'began'} around it</h3>${list(old,`In the ${span} years before`)}${list(young,`In the ${span} years after`)}<p class="m">Being close in time does not prove that one caused the other.</p>
+   <h3>${v==='people'?'People':v==='revivals'?'Moves':'Churches'} that ${v==='people'?'joined the tree':'began'} around it</h3>${list(old,`In the ${span} years before`)}${list(young,`In the ${span} years after`)}<p class="m">Being close in time does not prove that one caused the other.</p>
    <div class="row">${a<0?'':`<button data-e="${a}">‹ ${EVENTS[a].y}</button>`}${b<0?'':`<button data-e="${b}">${EVENTS[b].y} ›</button>`}<a class="btn" href="${esc(e.u[0])}" target="_blank" rel="noopener">Wikipedia</a></div>`;
-  c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=topH(), lim=innerWidth-worldW();
+  linkUp(null,()=>openEvent(i,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=topH(), lim=innerWidth-worldW();
   c.style.cssText=phone()?sheet(.56):`left:${lim-Math.min(380,innerWidth-16)-10}px;top:${bar+10}px;max-height:${base-bar-20}px`;
   $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
 $('evs').addEventListener('click',e=>{const a=e.target.closest('[data-e]');if(!a||moved)return;const i=+a.dataset.e;if(evOn===i)return close();openEvent(i,!e.detail);from=a});
@@ -629,8 +707,8 @@ function how(on){const h=$('how');if(on===!h.hidden)return;h.hidden=!on;document
 document.querySelectorAll('a.how').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();howFrom=a;how(true);try{history.replaceState(null,'','#how')}catch{}}));
 $('howx').onclick=$('howy').onclick=()=>how(false);
 document.querySelector('.hn').addEventListener('click',e=>{const b=e.target.closest('button');if(b)$(b.dataset.h).scrollIntoView({behavior:calm()?'auto':'smooth'})});
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='how')how(true);else if(VIEWS[v]){how(false);setView(v)}});
-const h0=location.hash.slice(1);if(VIEWS[h0])st.view=h0;
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='how')how(true);else{const q=fromHash(v);if(q){how(false);setView(q)}}});
+const h0=location.hash.slice(1);st.view=fromHash(h0)||st.view;
 $('full').textContent=CHURCHES.length<FULL[0]?`This is a light test version with ${CHURCHES.length} of ${FULL[0]} churches and ${PEOPLE.length} of ${FULL[1]} people. The rest are saved and will come back.`:'No tree can hold every church. Most local, independent and national churches are not here.';
 document.querySelectorAll('.ic').forEach(e=>{e.innerHTML=`<path d="${ICON[e.dataset.i]}"/>`});render();nations();drift();$('boot').remove();if(h0==='how')how(true);
 // The fonts come from another site, so they are fetched after the page is drawn and never hold it up.

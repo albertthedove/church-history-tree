@@ -1,0 +1,159 @@
+c:cath|nearly 3,500 dioceses||r|Catholic Church
+c:swed|1,288 congregations in Sweden and 31 abroad|2023|r|Church of Sweden
+c:finl|367 congregations|2022|r|Evangelical Lutheran Church of Finland
+c:coir|450 parishes||r|Church of Ireland
+c:menn|found in 87 countries||r|Mennonites
+c:jesu|works in 112 countries||r|Jesuits
+c:hung|1,249 congregations||r|Reformed Church in Hungary
+c:gpin|4,373 congregations||r|Protestant Church in Indonesia
+c:rca|580 congregations|2024|r|Reformed Church in America
+c:ngk|1,158 congregations||r|Dutch Reformed Church in South Africa (NGK)
+c:mora|more than 1,000 congregations||r|Moravian Church
+c:jamb|340 churches||r|Jamaica Baptist Union
+c:cump|646 congregations|2023|r|Cumberland Presbyterian Church
+c:wels|471 congregations||r|Presbyterian Church of Wales
+c:burm|5,494 churches||r|Myanmar Baptist Convention
+c:ame|7,000 congregations||r|African Methodist Episcopal Church
+c:bsa|537 churches||r|Baptist Union of Southern Africa
+c:amez|3,226 congregations||r|African Methodist Episcopal Zion Church
+c:basg|4,889 congregations|2019|r|Presbyterian Church of Ghana
+c:disc|3,624 congregations||r|Christian Church (Disciples of Christ)
+c:gerb|786 churches|2023|r|Union of Evangelical Free Churches in Germany
+c:fiji|2,860 congregations||r|Methodist Church of Fiji and Rotuma
+c:telu|830 churches||r|Samavesam of Telugu Baptist Churches
+c:cbne|8,571 churches|2024|r|Council of Baptist Churches in Northeast India
+c:pcir|519 congregations||r|Presbyterian Church in Ireland
+c:pcin|4,054 congregations|2025|r|Presbyterian Church of India
+c:aelc|more than 1,000 congregations||r|Andhra Evangelical Lutheran Church
+c:wesc|1,607 churches in North America|2017|r|Wesleyan Church
+c:sbc|46,608 churches|2025|r|Southern Baptist Convention
+c:pcng|more than 5,000 parishes||r|Presbyterian Church of Nigeria
+c:lcms|5,767 congregations||r|Lutheran Church – Missouri Synod
+c:epgh|748 congregations||r|Evangelical Presbyterian Church, Ghana
+c:excl|found in 19 countries||r|Exclusive Brethren
+c:wisc|1,233 congregations||r|Wisconsin Evangelical Lutheran Synod
+c:nigb|14,678 churches||r|Nigerian Baptist Convention
+c:nghk|about 300 congregations||r|Dutch Reformed Church in South Africa (NHK)
+c:prpk|220 churches||r|Presbyterian Church of Pakistan
+c:meci|2,460 congregations||r|Methodist Church in India
+c:crc|about 1,000 congregations|2024|r|Christian Reformed Church in North America
+c:cgse|about 235 congregations in the USA and Canada||r|Church of God (Seventh Day)
+c:ipbr|5,420 churches|2021|r|Presbyterian Church of Brazil
+c:free|found in more than 100 countries||r|Free Methodist Church
+c:coch|1,100 congregations in 59 countries||r|Community of Christ
+c:adve|100,869 churches in more than 215 countries|2024|r|Seventh-day Adventist Church
+c:newa|59,816 congregations|2016|r|New Apostolic Church
+c:salv|15,409 congregations; works in 133 countries||o|Salvation Army
+c:ptai|1,219 churches||r|Presbyterian Church in Taiwan
+c:malg|7,000 congregations|2023|r|Malagasy Lutheran Church
+c:elcn|123 congregations||r|Evangelical Lutheran Church in Namibia
+c:naga|1,724 churches||r|Nagaland Baptist Church Council
+c:mexp|6,000 congregations||r|National Presbyterian Church in Mexico
+c:rece|119 congregations|2025|r|Reformed Episcopal Church
+c:tson|37 congregations|2004|r|Evangelical Presbyterian Church in South Africa
+c:cbco|966 congregations||r|Baptist Community of Congo
+c:conv|1,346 churches||r|Converge (United States)
+c:drmc|683 congregations||r|Uniting Reformed Church in Southern Africa
+c:coga|7,800 churches in 89 countries|2020|r|Church of God (Anderson, Indiana)
+c:efca|about 1,600 churches||r|Evangelical Free Church of America
+c:ecov|878 congregations||r|Evangelical Covenant Church
+c:pccm|1,540 congregations|2017|r|Presbyterian Church in Cameroon
+c:cma|24,000 churches in 88 countries||r|Alliance World Fellowship
+c:mart|1,246 parishes||r|Mar Thoma Syrian Church
+c:pcea|1,000 congregations in 310 parishes||r|Presbyterian Church of East Africa
+c:shon|more than 80 congregations|2019|r|Reformed Church in Zimbabwe
+c:nbc|21,145 churches|2023|o|National Baptist Convention, USA
+c:pcsa|472 congregations||r|Uniting Presbyterian Church in Southern Africa
+c:pncc|128 parishes||r|Polish National Catholic Church
+c:iphc|16,690 churches||r|International Pentecostal Holiness Church
+c:rczm|154 congregations||r|Reformed Church in Zambia
+c:psud|500 congregations||r|Presbyterian Church in Sudan
+c:coci|2,000 congregations|2022|r|Church of Christ in Nations
+c:ielb|1,496 congregations||r|Evangelical Lutheran Church of Brazil
+c:chco|41,498 congregations worldwide||r|Churches of Christ
+c:mari|44 parishes|2011|r|Mariavite Church
+c:apfp|more than 715 churches in 37 countries||r|Apostolic Faith Church
+c:cbbr|9,238 churches||r|Brazilian Baptist Convention
+c:abcu|4,892 congregations||r|American Baptist Churches USA
+c:naza|29,424 churches|2025|r|Church of the Nazarene
+c:ccb|24,272 places of worship in Brazil|2021|r|Christian Congregation in Brazil
+c:adbr|100,000 congregations|2013|r|Assembleias de Deus
+c:mala|32 dioceses||r|Malankara Orthodox Syrian Church
+c:swpe|439 congregations||r|Swedish Pentecostal Movement
+c:ag|451,512 congregations in 190 countries||r|Assemblies of God
+c:incr|5,772 congregations|2026|r|Iglesia ni Cristo
+c:pawo|about 4,000 churches||r|Pentecostal Assemblies of the World
+c:paoc|1,047 churches||r|Pentecostal Assemblies of Canada
+c:pcgd|4,825 churches|2010|r|Pentecostal Church of God
+c:brud|24 communities|2024|r|Bruderhof Communities
+c:roco|about 400 parishes||r|Russian Orthodox Church Outside of Russia
+c:rere|1,352 congregations||r|Reformed Church in Romania
+c:tpm|more than 3,000 congregations in over 75 countries||r|The Pentecostal Mission
+c:cogp|more than 11,000 churches in over 135 countries||r|Church of God of Prophecy
+c:aogb|654 churches|2025|r|Assemblies of God in Great Britain
+c:ccap|1,366 congregations|2024|r|Church of Central Africa Presbyterian
+c:ucan|2,451 congregations||r|United Church of Canada
+c:aafc|about 1,500 churches||r|Apostolic Assembly of the Faith in Christ Jesus
+c:lldm|found in 58 countries||r|La Luz del Mundo
+c:four|67,500 churches in 150 countries||r|Foursquare Church
+c:kale|11,000 congregations||r|Ethiopian Kale Heywet Church
+c:opus|found in more than 90 countries||r|Opus Dei
+c:smal|more than 1,096 parishes||r|Syro-Malankara Catholic Church
+c:aogn|16,300 churches||r|General Council of the Assemblies of God Nigeria
+c:opc|300 congregations|2024|r|Orthodox Presbyterian Church
+c:aoga|more than 1,100 churches||r|Australian Christian Churches
+c:cesa|about 150 churches||r|Reformed Evangelical Anglican Church of South Africa
+c:uccj|1,725 churches||r|United Church of Christ in Japan
+c:foco|found in more than 180 nations||r|Focolare Movement
+c:upci|45,562 churches|2025|r|United Pentecostal Church International
+c:csi|14,000 congregations||r|Church of South India
+c:uccp|2,564 churches|2008|r|United Church of Christ in the Philippines
+c:bbfi|4,000 churches||r|Baptist Bible Fellowship International
+c:rccg|51,580 parishes|2021|r|Redeemed Christian Church of God
+c:cope|more than 28,000 congregations in 213 countries||r|The Church of Pentecost
+c:kiha|998 churches||r|Presbyterian Church in the Republic of Korea
+c:unif|works in 100 countries||o|Unification Church
+c:ecwa|more than 6,000 congregations||r|Evangelical Church Winning All
+c:ucc|4,372 congregations|2025|r|United Church of Christ
+c:meka|8,500 congregations||r|Ethiopian Evangelical Church Mekane Yesus
+c:hapd|11,689 churches||r|Presbyterian Church in Korea (HapDong)
+c:tong|9,415 churches||r|Presbyterian Church of Korea (TongHap)
+c:pnbc|1,362 churches|2022|o|Progressive National Baptist Convention
+c:ugan|39 dioceses||r|Church of Uganda
+c:elct|1,104 parishes||r|Evangelical Lutheran Church in Tanzania
+c:calv|1,800 churches|2022|r|Calvary Chapel Association
+c:zamb|1,060 congregations|2006|r|United Church in Zambia
+c:uccs|400 congregations||r|United Congregational Church of Southern Africa
+c:efgb|3,892 congregations||r|Ethiopian Full Gospel Believers' Church
+c:umc|39,460 churches||r|United Methodist Church
+c:fjkm|7,200 congregations||r|Church of Jesus Christ in Madagascar
+c:indc|5,293 congregations|2010|r|Christian churches and churches of Christ
+c:oca|more than 680 parishes, missions and institutions||r|Orthodox Church in America
+c:cnic|3,500 congregations||r|Church of North India
+c:tanz|28 dioceses||r|Anglican Church of Tanzania
+c:gbic|5,000 churches||r|Indonesian Bethel Church
+c:pca|1,959 churches|2025|r|Presbyterian Church in America
+c:iurd|works in 128 countries|2019|r|Universal Church of the Kingdom of God
+c:ucau|2,000 congregations||r|Uniting Church in Australia
+c:mcgi|found in 46 countries||r|Members Church of God International
+c:jilc|found in 60 countries||r|Jesus Is Lord Church
+c:c3|more than 500 churches|2019|r|C3 Church Global
+c:winn|found in 147 countries||r|Living Faith Church Worldwide
+c:vine|more than 2,400 churches in 95 countries||o|Association of Vineyard Churches
+c:hill|30 countries||r|Hillsong Church
+c:rena|315 churches|2017|r|Reborn in Christ Church
+c:chem|145 branches on five continents|2019|r|Christ Embassy
+c:elca|8,208 congregations|2025|r|Evangelical Lutheran Church in America
+c:cbf|1,800 churches||o|Cooperative Baptist Fellowship
+c:fgbf|about 10,000 churches|2023|r|Full Gospel Baptist Church Fellowship
+c:icoc|found in 144 nations||r|International Churches of Christ
+c:beli|works in 14 nations||r|Believers Eastern Church
+c:lcmc|1,065 congregations||r|Lutheran Congregations in Mission for Christ
+c:pknn|1,458 congregations||r|Protestant Church in the Netherlands
+c:acna|1,005 congregations|2025|r|Anglican Church in North America
+c:nalc|557 congregations|2025|o|North American Lutheran Church
+c:epuf|1,000 congregations||r|United Protestant Church of France
+c:gmc|7,000 churches||o|Global Methodist Church
+c:mira|more than 1,000 churches in Uganda||r|Miracle Centre Cathedral
+c:pere|more than 400 branches in 26 countries||r|Perez Chapel International
+c:wmsc|found in 175 countries|2024|o|World Mission Society Church of God

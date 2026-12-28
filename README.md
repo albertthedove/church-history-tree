@@ -17,6 +17,9 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `marks.txt`, `traditions.txt`, `members.txt` | Answers for the four belief yardsticks, with sources |
 | `conduct.txt` | Harm found by a court or inquiry, or in a group's own record, with sources |
 | `sizes.txt` | Why a church is included, and its size |
+| `reach.txt`, `impact.txt` | How far a church reached, and what a person did or built |
+| `leaders.txt` | Key figures at each church's start, and who leads it now |
+| `revivals.txt` | Leaders, focus, events, impact and verse for each revival move |
 | `places.txt`, `gazetteer.txt` | Places on the world map |
 | `unsure.txt` | Links and dates that are not confirmed |
 | `lite.txt` | The names shown in the small test version |

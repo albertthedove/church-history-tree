@@ -56,7 +56,7 @@ c:kiha|BS|335,000 members|2006|r|Presbyterian Church in the Republic of Korea
 c:hapd|BL|over 2.2 million members||r|Presbyterian Church in Korea (HapDong)
 c:tong|BL|about 2.14 million members||r|Presbyterian Church of Korea (TongHap)
 c:stec|BL|over 100,000 members||r|St. Thomas Evangelical Church of India
-c:wmsc|B||||World Mission Society Church of God
+c:wmsc|B|3.7 million members|2024|o|World Mission Society Church of God
 c:efgb|BL|4.5 million members|2015|r|Ethiopian Full Gospel Believers' Church
 c:zamb|L|4 million members|2024|r|United Church in Zambia
 c:ecwa|L|over 8 million members||r|Evangelical Church Winning All
@@ -173,7 +173,7 @@ c:ipda|L|800,000 members|2001|r|God Is Love Pentecostal Church
 c:iigd|B|||r|International Grace of God Church
 c:impd|L|6,000 temples in 24 countries||r|World Church of God's Power
 c:rena|L|over 2 million members|2007|r|Reborn in Christ Church
-c:lago|S|||r|Lagoinha Church
+c:lago|S|50,000 people|2025|r|Lagoinha Church
 c:mexp|L|almost 2.8 million members|2010|r|National Presbyterian Church in Mexico
 c:lldm|BL|between 1 and 5 million members||o|La Luz del Mundo
 c:aafc|BL|about 220,000 members||r|Apostolic Assembly of the Faith in Christ Jesus
@@ -208,7 +208,7 @@ c:beth|S|more than 8,000 people each week||r|Bethel Church (Redding)
 c:potd|L|about 16,140 people each week|2018|r|The Potter's House (Dallas)
 c:phcf|B|||r|Potter's House Christian Fellowship
 c:finl|L|3.4 million members|2025|r|Evangelical Lutheran Church of Finland
-c:icel|L|||r|Church of Iceland
+c:icel|L|222,888 members|2025|r|Church of Iceland
 c:esto|L|180,000 members|2014|r|Estonian Evangelical Lutheran Church
 c:latv|L|250,000 members|2013|r|Evangelical Lutheran Church of Latvia
 c:ekdg|L|17.4 million members|2025|r|Evangelical Church in Germany
@@ -353,3 +353,22 @@ c:rcnm|N|||r|Remnant Christian Network
 c:koin|N|||r|Joshua Selman
 c:ejmi|N|||r|Encounter Jesus Ministries
 c:mmus|N|a congregation of thousands||r|https://iono.fm/e/1542933 iono.fm
+c:cath||between 1.28 and 1.41 billion baptised members|2026|r|Catholic Church
+c:luth||about 78 million members in the Lutheran World Federation||r|Lutheranism
+c:quak||about 377,557 adult Friends|2017|r|Quakers
+c:schw||about 600,000 members in the churches that came from them||r|Schwarzenau Brethren
+c:prib||about 64,000 people|1995|r|Primitive Baptists
+c:lds||nearly 18 million members, almost all in the LDS Church||r|Latter Day Saint movement
+c:pcus||1,009,466 active members|2025|r|Presbyterian Church (USA)
+c:pent||about 279 million people in Pentecostal churches|2011|r|Pentecostalism
+c:mala||2.5 million members by its own count, about 1.2 million by an outside estimate||r|Malankara Orthodox Syrian Church
+c:rata||43,821 people in New Zealand|2018|r|Rātana
+c:domi||5,369 friars|2024|r|Dominican Order
+c:jesu||14,439 members|2022|r|Jesuits
+c:hutt||38,350 people in Canada|2021|r|Hutterites
+c:opus||95,318 members|2018|r|Opus Dei
+c:wato||about 37,000 people||r|Watoto Church
+c:muky||about 35,000 people in Japan, Taiwan and Korea|1979|r|Non-church movement
+c:norw||3,427,657 members|2025|r|Church of Norway
+c:russ||more than 112 million members||r|Russian Orthodox Church
+c:salv||about 1.65 million members||r|Salvation Army

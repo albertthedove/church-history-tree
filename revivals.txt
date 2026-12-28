@@ -1,0 +1,107 @@
+[w1]
+lead: peter, preached at Pentecost | paul, took the message to the Gentiles | jame, led the church in Jerusalem | johna, an apostle in Jerusalem
+kind: The birth of the church
+focus: Jesus crucified and risen, repentance, and salvation by grace for Jew and Gentile alike.
+took: Acts 2 says that a sound like a rushing mighty wind came, that tongues like fire sat on the believers, and that they spoke in other languages. | Peter explained it from the prophet Joel, and Acts says that about 3,000 were baptised that day. | Acts also reports healings, and the dead raised through Peter and Paul.
+impact: Within a generation there were churches across the Roman Empire, and letters written to them became part of the New Testament.
+verse: used | These are Paul’s own words, from a letter linked with his mission to the Gentiles.
+churches: early jeru anti copt
+why: The followers of Jesus were waiting in Jerusalem, as he had told them to, when the Spirit came at Pentecost. Acts 2 says that Peter then preached that God had raised Jesus from the dead.
+[w2]
+lead: atha, defended the full deity of Christ | basi, taught on the Holy Spirit | grna, preached on the Trinity | ambr, bishop of Milan | augu, wrote on grace and the Trinity
+kind: Standing firm and settling the faith, more than a revival of crowds
+focus: Who Jesus is: fully God and fully man.
+took: Believers were killed in persecutions under emperors from Nero to Diocletian, and the church kept growing. | Bishops met at Nicaea in 325 and wrote the creed that many churches still say. | Athanasius was sent into exile five times, and spent about 17 of his 45 years as bishop away from his city.
+impact: Catholic, Orthodox and most Protestant churches still hold the faith confessed at Nicaea.
+verse: chosen
+churches: orth cath orie arme east
+[w3]
+lead: bend, wrote a rule for monks | bern, led the Cistercians’ growth | fraa, lived and preached in poverty | wald, had Scripture put into everyday speech | wycl, called the church back to Scripture | hus, preached reform in Prague
+kind: Renewal through monks, preaching friars and calls for reform
+focus: Prayer, poverty, preaching and, later, Scripture above church power.
+took: Francis said that Christ spoke to him from the crucifix at San Damiano: “go and repair My church”. | Brother Leo, who was with him in 1224, left an account of wounds like those of Christ on Francis’ body. Some doctors have suggested an illness. | Waldo paid for the New Testament to be translated into the speech of ordinary people. | Hus was burned at the stake in 1415.
+impact: Monks and friars carried faith and learning across Europe. Wycliffe’s writings shaped Hus, and both prepared the way for the Reformation.
+verse: chosen
+churches: cist fran domi wald loll huss
+[w4]
+lead: luthm, began the protest at Wittenberg | mela, set out Lutheran teaching | zwin, led reform in Zurich | calv, led reform in Geneva | cran, led reform in England
+kind: A return to Scripture and to the gospel of grace
+focus: Being made right with God through faith, with Scripture as the final authority.
+took: Luther said that when he understood Romans 1:17, he felt born again. | At the Diet of Worms in 1521 he refused to take back what he had written. | Printers spread his writings far faster than any earlier protest.
+impact: New Protestant churches took shape across northern Europe, and more people could hear and read the Bible in their own language.
+verse: used | Luther said that this verse opened the gospel to him.
+churches: luth refo anab angl
+[w5]
+lead: edwa, saw revival in Northampton | whit, preached outdoors in Britain and America | wesl, organised the Methodists | chwe, wrote the hymns | asbu, carried Methodism across America
+kind: A preaching revival, with conversions in great numbers
+focus: The new birth, and knowing that your sins are forgiven.
+took: Wesley wrote that on 24 May 1738 he felt his heart “strangely warmed”. | Reports spoke of crowds of tens of thousands for Whitefield. Benjamin Franklin worked out that 30,000 people could hear him. | Edwards described people crying out and fainting under conviction. He warned that such things do not prove a work of God, or disprove it. | About 10,000 to 20,000 people came to the Cane Ridge camp meeting in 1801.
+impact: Methodism grew into a world family of churches, and many more enslaved and free Black people became Christians.
+verse: used | The new birth was the central message of the preachers.
+churches: meth meus wels cump rest
+[w6]
+lead: liel, an early Black Baptist preacher and missionary | alle, founded the AME Church | ajon, led a Black Episcopal church | jlee, preached in the AME Church | mlk, led the civil rights movement
+kind: A movement for worship and freedom
+focus: The dignity of every person before God, and freedom as in the Exodus.
+took: Enslaved believers met in secret, in places known as hush harbors. | Allen, Jones and their people nursed the sick of Philadelphia in the yellow fever of 1793. | The song “Go Down, Moses” was written down among people who had escaped slavery to Fort Monroe in 1861. Harriet Tubman said she used it as a signal.
+impact: Black churches became centres of worship, schooling and public life, and later of the civil rights movement.
+verse: used | “Go Down, Moses” is built on this verse.
+churches: silv ame amez nbc cme
+[w7]
+lead: palm, led the Tuesday Meetings | John Inskip, led the national camp meetings | simp, preached a deeper life and healing | booc, co-founded the Salvation Army and took Palmer as a model
+kind: A movement for a holy life
+focus: Giving yourself wholly to God, and being made holy by faith.
+took: Palmer dated her own experience of full surrender to 26 July 1837. | Her Tuesday Meetings in a New York home drew Christians from many churches. | Up to 10,000 people came to the camp meeting at Vineland, New Jersey, in 1867.
+impact: It gave rise to many new churches, and to the search for a baptism of the Spirit that came before Azusa Street.
+verse: chosen
+churches: holi wesc free salv coga naza cma
+[w8]
+lead: lero, led the first Zionist congregation | dowi, sent the healing message from America | Daniel Bryant, sent by Dowie in 1903 | lake, began the AFM | leka, founded the ZCC
+kind: A healing and Pentecostal revival
+focus: Prayer for healing, baptism by immersion and the power of the Spirit.
+took: Healing was at the centre of Dowie’s message, and his magazine Leaves of Healing printed people’s own accounts of it. | The AFM’s first services in Doornfontein in 1908 were racially mixed, and many who came were Zionists. That mixing did not last. | The AFM’s churches became one again in 1996.
+impact: Wikipedia puts African Zionism at 15 to 18 million people in southern Africa. The ZCC and the AFM are among South Africa’s largest churches.
+verse: chosen
+churches: zion afm zafm zcc
+[w9]
+lead: seym, led the mission | parh, taught Seymour that tongues are the sign of the baptism of the Spirit | farr, prayed with seekers | craw, took the message to Portland | cash, took it to the American South | maso, took it into the Church of God in Christ
+kind: A Pentecostal revival
+focus: The baptism of the Holy Spirit, with tongues as its sign.
+took: Seymour had preached on Acts 2:4, and in April 1906 people in the house on Bonnie Brae Street began to speak in tongues. | People who were there reported healings, tongues, and people falling under the power of God. | From 300 to 1,500 people tried to fit into the building at once. | Black, white and Latino people worshipped together, and women led, at a time of strict segregation. | The Los Angeles Times mocked it, writing of “the wildest theories”.
+impact: Missionaries and visitors carried it to many countries, and Pentecostalism grew into one of the largest parts of world Christianity.
+verse: used | Seymour preached on this verse just before the revival began.
+churches: pent apfp cogic ag afm
+[w10]
+lead: bran, began the large healing campaigns | orob, preached in a great tent, then on television | aaal, held tent meetings | osbo, took the campaigns to other countries | Gordon Lindsay, edited The Voice of Healing
+kind: A healing revival
+focus: Prayer for the sick, and miracles as a sign of the gospel.
+took: Branham said that an angel visited him on 7 May 1946 and gave him a gift of healing. | About 25,000 people were reported at his meetings in Jonesboro, Arkansas. | Time magazine reported in 1947 on about 4,000 sick people who came to Vandalia, Illinois. | Many said they were healed. Few of the healings were checked by doctors.
+impact: It took Pentecostal preaching to people outside its churches, and prepared the way for the Charismatic renewal and Word of Faith.
+verse: chosen
+churches: heal lrai wof
+[w11]
+lead: benn, told his Episcopal parish in 1960 | dupl, carried the message to the older churches | Ralph Keifer, a teacher at Duquesne | William Storey, a teacher at Duquesne
+kind: A renewal inside the older churches
+focus: The baptism and gifts of the Spirit, without leaving your church.
+took: Bennett told his parish on 3 April 1960 and had to resign. Newsweek and Time reported it. | He then led St Luke’s in Seattle, which became a centre of the renewal. | In February 1967, students from Duquesne University met for a weekend retreat, and many said they were baptised in the Holy Spirit.
+impact: The Catholic renewal alone was put at more than 160 million people in 2013, and its style of worship spread far beyond it.
+verse: chosen
+churches: char ccr jesm
+[w12]
+lead: hagi, founded the movement’s best-known school | keny, wrote earlier books it drew on | cope, spread it by television | mcca, brought Rhema to South Africa
+kind: A teaching movement
+focus: Faith in God’s promises, spoken aloud, for healing and provision.
+took: Hagin said that on 8 August 1934 he was raised from his deathbed after reading Mark 11:23–24. | His ministry has reported about 80,000 Rhema graduates in 52 countries and 65 million books in print.
+impact: Its teaching spread through Bible schools, books and television, and shaped many newer churches in Africa.
+verse: used | Hagin said that Mark 11:23–24 raised him up, and he quoted it more than any other text.
+text: “What things soever ye desire, when ye pray, believe that ye receive them, and ye shall have them.” Mark 11:24
+churches: wof rhem winn chem
+[w13]
+lead: prin, its best-known teacher
+kind: A teaching movement
+focus: The finished work of Christ, and righteousness as a gift.
+took: Prince’s church in Singapore began with about 25 people at its services. It had about 150 members when he became senior pastor in 1990. | It now meets at The Star Performing Arts Centre.
+impact: It has shaped preaching in many independent churches. It has also renewed an old debate on law, grace and confession.
+verse: used | Prince’s teaching centres on this verse.
+text: “They which receive abundance of grace and of the gift of righteousness shall reign in life by one, Jesus Christ.” Romans 5:17
+churches: grac ncsg

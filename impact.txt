@@ -1,0 +1,189 @@
+p:igna|His seven letters are among the earliest Christian writings outside the New Testament.
+p:tert|The first Christian author to leave a large body of work in Latin, and the first Latin writer known to use the word “trinity”.
+p:orig|A very productive writer: about 2,000 treatises are credited to him, most of them lost.
+p:anth|Athanasius’ account of his life spread the idea of monastic living, especially in Western Europe.
+p:ariu|The debate over his teaching led to the Council of Nicaea in 325.
+p:basi|His monastic guidelines still shape Eastern monasteries.
+p:jero|Translated most of the Bible into Latin, a version that became known as the Vulgate.
+p:augu|One of the most productive Latin writers: more than 100 separate works of his survive.
+p:cass|Brought the ideas of Egyptian monks to the West, where they influenced Benedict.
+p:patr|Known as the apostle of Ireland. Two short Latin writings of his survive.
+p:bend|His Rule became one of the most influential guides for monks in the West.
+p:colm|Founded the abbey on Iona, which led Christian mission in the region for centuries.
+p:boni|Led the Anglo-Saxon mission to the German lands and shaped the church there.
+p:cyme|Credited with the Glagolitic alphabet, the first used for Old Church Slavonic.
+p:vlad|Made Christianity the religion of Kievan Rus’ in 988.
+p:anse|Called the originator of the ontological argument for God, which philosophers still discuss.
+p:hibi|More of her chants survive than of any other composer of the Middle Ages.
+p:kemp|The Imitation of Christ is one of the best known Christian devotional books.
+p:hus|After his execution, his followers defeated five papal crusades between 1420 and 1431.
+p:luthm|His Bible translation shaped the German language and influenced Tyndale’s English Bible.
+p:zwin|His influence reaches the Reformed churches of today.
+p:mela|Wrote the Augsburg Confession, the central Lutheran statement of faith.
+p:loyo|His Spiritual Exercises are still used in retreats.
+p:bull|Left about 12,000 letters to and from people across Europe.
+p:cran|Led the making of the Book of Common Prayer, still used in the Anglican churches.
+p:calv|Preached over 2,000 sermons in Geneva and wrote commentaries on most books of the Bible.
+p:menno|The Mennonites are named after him.
+p:beza|Led the church in Geneva after Calvin and gave Codex Bezae, an early New Testament manuscript, to Cambridge.
+p:armi|His ideas became the base of Arminianism, later taken up by John Wesley.
+p:arnd|True Christianity was translated into most European languages and influenced Pietism.
+p:fox|Founder of the Quakers. Preached in Britain, the Netherlands and North America.
+p:penn|Founded Pennsylvania, known for its religious freedom.
+p:spen|Known as the “Father of Pietism”.
+p:fran|By his death, about 2,300 children were taught in his schools at Halle.
+p:edwa|Widely seen as one of America’s most important theologians.
+p:wesl|Rode about 250,000 miles and preached more than 40,000 sermons.
+p:chwe|Wrote about 6,500 hymns.
+p:whit|Preached at least 18,000 times, to perhaps 10 million listeners in Britain and America.
+p:brai|His diary, edited by Jonathan Edwards, has inspired missionaries such as William Carey.
+p:hunt|Paid for the building of 64 chapels.
+p:newt|Wrote “Amazing Grace”, and his witness against the slave trade supported Wilberforce.
+p:alle|Founded the AME Church, the first independent Black denomination in the United States.
+p:wilb|Led the campaign that ended Britain’s slave trade in 1807.
+p:juds|Translated the Bible into Burmese. When he died, Burma had about 100 churches and 8,000 believers.
+p:moff|Translated the whole Bible into Setswana, the first in that language.
+p:finc|Called the “Father of Old Revivalism”, and a campaigner against slavery.
+p:crow|First African Anglican bishop. He led the Yoruba Bible translation.
+p:darb|A main source of modern dispensational teaching, which spread widely through the Scofield Bible.
+p:mull|Cared for 10,024 orphans and opened 117 schools that taught more than 120,000 children.
+p:joss|By his death in 1844, he had tens of thousands of followers. Several churches trace their start to him.
+p:wmil|His teaching drew a large following. The Adventist churches grew from it after 1844.
+p:byou|Led tens of thousands of settlers west and founded Salt Lake City.
+p:palm|The Way of Holiness was a base text of the Holiness movement.
+p:livi|One of the most popular British heroes of his time. His travels drew many missionaries to Africa.
+p:moll|Founded what became the Moody Bible Institute and Moody Publishers.
+p:booc|Known as the “Mother of The Salvation Army”.
+p:dowi|Founded the city of Zion, Illinois. Missionaries from there began the Zionist churches of southern Africa.
+p:simp|Founded the Christian and Missionary Alliance, now in many countries.
+p:rama|By 1900 her Mukti Mission housed 1,500 people. It is still active.
+p:sund|Preached nearly 20,000 sermons, to perhaps 100 million people.
+p:torr|Preached in many countries between 1902 and 1905 and wrote more than 40 books.
+p:parh|The first to tie Spirit baptism to speaking in tongues, a mark of Pentecostal teaching.
+p:chst|Wrote around 80 books, several hundred poems, some 200 short stories and 4,000 essays.
+p:evro|A leading figure in the Welsh revival of 1904 and 1905.
+p:seym|Led the Azusa Street revival, from which Pentecostal faith spread around the world.
+p:barr|Brought the Pentecostal movement to Norway and helped it spread in Europe.
+p:lake|Helped found the Apostolic Faith Mission of South Africa.
+p:pett|Began a newspaper, a radio station and a political party in Sweden.
+p:wigg|Preached in many countries, including Sweden, Australia and South Africa.
+p:mcph|One of the first preachers to use radio widely. She founded the Foursquare Church.
+p:bart|His Church Dogmatics fills 13 volumes and over six million words.
+p:tozr|Wrote more than a dozen books. The Pursuit of God is among the best known.
+p:kuhl|Her television programme, I Believe In Miracles, ran nationally in the 1960s and 1970s.
+p:bonh|The Cost of Discipleship is called a modern classic.
+p:lloy|Minister of Westminster Chapel in London for almost 30 years.
+p:day|Co-founded the Catholic Worker Movement and its newspaper.
+p:cslw|Wrote more than 30 books, translated into more than 30 languages. The Narnia books have sold over 100 million copies.
+p:bran|Credited as a main founder of the healing revival after the Second World War.
+p:grah|Preached live to about 210 million people in more than 185 countries.
+p:stot|Wrote over 50 books. Time named him among the 100 most influential people in 2005.
+p:mert|Wrote more than 50 books in 27 years. The Seven Storey Mountain has sold over a million copies.
+p:jpii|Visited 129 countries and named 483 saints.
+p:mlk|Received the Nobel Peace Prize in 1964. His work helped bring the Civil Rights Act and the Voting Rights Act.
+p:tutu|First Black African Archbishop of Cape Town, winner of the 1984 Nobel Peace Prize, and chair of the Truth and Reconciliation Commission.
+p:fpop|First pope from the Americas and from the Jesuit order.
+p:benn|His story in 1960 made the charismatic renewal known across the USA. He and his wife wrote Nine O’Clock in the Morning.
+p:bonn|His organisation says that over 79 million people came to faith through his work.
+p:idah|Founded the Church of God Mission International and trained many West African leaders.
+p:hinn|This Is Your Day has been broadcast around the world.
+p:warr|The Purpose Driven Life has sold more than 30 million copies.
+p:wimb|A main founder of the Vineyard movement.
+p:oyed|His Faith Tabernacle at Ota seats 50,000. He also founded Covenant University.
+p:otab|Founded Central University in Ghana.
+p:ezej|His online prayers, called NSPPD, draw a very large audience.
+p:schl|Often called the “Father of Modern Liberal Theology”.
+p:kebl|The Christian Year went through 95 editions in his lifetime.
+p:newm|Named a saint in 2019. His writings still shape Catholic teaching and education.
+p:kier|Widely seen as the first existentialist philosopher.
+p:niem|Remembered for his lines beginning “First they came”.
+p:romr|Named a saint in 2018.
+p:camp|A leader of the Restoration Movement, from which several American church bodies grew.
+p:macd|Influenced C. S. Lewis, G. K. Chesterton and J. R. R. Tolkien.
+p:paul|Many New Testament letters carry his name. Scholars do not dispute seven of them.
+p:johna|Church tradition links him with five New Testament books. Scholars debate who wrote them.
+p:luke|Church tradition credits him with both the Gospel of Luke and Acts.
+p:mark|Church tradition says that he founded the church in Alexandria.
+p:iren|His work Against Heresies shaped how the church answered the Gnostics.
+p:atha|Bishop for 45 years, over 17 of them in exile. His letter of 367 lists the 27 New Testament books used today.
+p:pach|Founder of Christian community monasticism. The monks under his rule may have reached 7,000 by the time he died.
+p:chry|One of the most productive writers of the early church, best valued for his sermons on books of the Bible.
+p:greg|Sent the mission that brought Christianity to the Anglo-Saxons.
+p:bede|Best known for his Ecclesiastical History of the English People, completed about 731.
+p:bern|By his death, 163 monasteries had been founded from Clairvaux.
+p:fraa|Founded the Franciscans and, with Clare, the Poor Clares.
+p:aqui|His best-known work is the Summa Theologica. It became a foundation of Catholic teaching.
+p:wycl|Traditionally credited with an English Bible translation, though scholars doubt how much of it was his own work.
+p:eras|His Greek New Testament became the base for Luther’s and Tyndale’s translations.
+p:tynd|By different studies, between 55% and 83% of the King James New Testament follows his words.
+p:xavi|Considered one of the greatest missionaries since Paul.
+p:tere|Started a reform that led to the Discalced Carmelites. In 1970 she became the first woman named a Doctor of the Church.
+p:knox|Regarded as the founder of the Presbyterian churches.
+p:buny|Wrote The Pilgrim’s Progress and nearly sixty other titles.
+p:owen|Still widely read by Reformed Christians.
+p:zinz|Played a role in starting the Protestant mission movement of the 1700s.
+p:asbu|Spent 45 years in America and travelled thousands of miles a year to preach.
+p:liel|One of the first American missionaries abroad. He went to Jamaica.
+p:sime|A founder of the Church Missionary Society in 1799.
+p:care|Known as the “father of modern missions”. He translated the Bible into Bengali, Hindi, Sanskrit and other languages.
+p:boow|Founder and first General of The Salvation Army, which reports work in 133 countries.
+p:murr|Wrote over 240 books and tracts.
+p:hudt|By 1910, his mission had brought over 800 missionaries to China and begun 125 schools.
+p:spur|Nearly 3,600 sermons and 49 volumes of his work had been published by 1892.
+p:kuyp|Founded the Vrije Universiteit Amsterdam and the Anti-Revolutionary Party, and was prime minister of the Netherlands from 1901 to 1905.
+p:ctru|From 1903, newspapers printed his sermons.
+p:scof|His Scofield Reference Bible spread dispensational teaching widely.
+p:lisi|Her autobiography, Story of a Soul, made her known around the world.
+p:carm|Served in India for 55 years and wrote 35 books.
+p:hamm|Billy Graham came to faith at one of his meetings.
+p:shem|Founded one of the largest African-initiated churches in Africa in his lifetime.
+p:maso|Founded what is now the largest Holiness Pentecostal denomination.
+p:harrw|Baptised over 100,000 people in 18 months in 1913 and 1914.
+p:leka|His church had at least 50,000 members when he died.
+p:kimb|Preached for only a few months in 1921, and then spent 30 years in prison.
+p:nee|By 1949, his work had led to more than 100 churches and tens of thousands of believers.
+p:thur|Wrote twenty books and influenced Martin Luther King Jr.
+p:song|Is thought to have led over 100,000 Chinese people to faith by 1936.
+p:mott|When she died, her order had over 4,000 sisters and 610 missions in 123 countries.
+p:bhen|Founder of the Back to God Crusade.
+p:scha|Co-founded L’Abri, a study community.
+p:dupl|Served as a Pentecostal observer at the World Council of Churches.
+p:pack|Knowing God has sold about 1.5 million copies.
+p:orob|Held more than 300 healing campaigns on six continents and founded Oral Roberts University.
+p:osbo|Preached in more than 70 countries.
+p:hagi|His ministry says that about 65 million copies of his books are in circulation.
+p:chom|His church in Seoul reported 830,000 members in 2007, the largest congregation in the world.
+p:spro|Founded Ligonier Ministries.
+p:smit|His work began with 25 people in 1965. It grew to over 1,000 churches in the USA and hundreds overseas.
+p:pipe|Founded Desiring God in 1994 and wrote dozens of books.
+p:kell|Co-founded City to City, which trains pastors around the world.
+p:adeb|His church reports work in 197 countries. Newsweek named him among the 50 most powerful people in the world in 2008.
+p:hewa|Wrote the ten-title Loyalty and Disloyalty series on church leadership.
+p:jake|Began with ten members in Smithers, West Virginia, before he founded The Potter’s House in Dallas.
+p:adel|His church in Kyiv claimed 25,000 members in 2013.
+p:agyi|His Perez Chapel has more than 400 branches in 26 countries.
+p:tbjo|His Facebook page had more than 6 million fans, and his YouTube channel over 1 million subscribers.
+p:raus|A leading voice of the Social Gospel.
+p:doll|His church was reported to have about 30,000 members in 2007.
+p:buch|His Mighty Men conferences began with 40 people. He also led a mass prayer meeting in Bloemfontein in April 2017.
+p:laiw|His church grew from 60 to over 10,000 members.
+p:oyak|His ministers’ conference in 2016 drew 5,000 people from 145 countries.
+p:orit|President of the Pentecostal Fellowship of Nigeria from 2007 and of the Christian Association of Nigeria from 2010.
+p:oluk|Has written over 250 books. His church has branches in more than 120 countries.
+p:bakr|Ran for vice-president of Nigeria in 2011.
+p:kaya|Has founded more than 1,000 Miracle Centre churches.
+p:ibiy|His church began with about twenty members in 1997. Its cathedral is reported to seat 120,000.
+p:emir|His church reports over 100,000 members and 30 branches.
+p:lube|His congregation is reported to be in the tens of thousands.
+p:guti|Wrote more than 113 books.
+p:mcca|President of the International Federation of Christian Churches and co-chair of South Africa’s National Interfaith Council.
+p:wagn|Wrote about 80 books and taught at Fuller Seminary for 30 years.
+p:dunc|Spiritual father to other preachers, among them Paula White.
+p:fris|His preaching was a spark for both Calvary Chapel and the Vineyard.
+p:baba|Leader of the revival that became the Christ Apostolic Church.
+p:mute|His church grew to over 250,000 members under his leadership.
+p:aaal|One of the first ministers with a national TV ministry. His tent seated over 22,000.
+p:bosw|Christ the Healer has sold over 500,000 copies. He was also an early radio preacher.
+p:jeff|Founded the Elim Pentecostal Church.
+p:chik|General secretary of the South African Council of Churches from 1987 to 1994.
+p:kumu|His church began in 1973 with 15 students. His crusades report 5 million people attending since 2021.
