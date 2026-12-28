@@ -73,7 +73,7 @@ fs.writeFileSync(d+'data.js',`// Made by build/build.js. Edit churches.txt and p
 // s start, e end, p came from, k kind of link, more other links, nd date not confirmed, nl link not confirmed, ev [year, event, place if not pl], pl place, mk {yardstick: [answer, teaching, source, address, tradition it is taken from]}, cd [documented harm, source, address], why reason for the split or link, wu reason partly outside the linked article, pic [picture number, caption]
 ${J('CHURCHES',C)}${J('WAVES',V)}${J('PEOPLE',P)}const FAMILIES = ${JSON.stringify({...FAMILIES,other:'Other movements'})};
 const REGIONS = ${JSON.stringify({...REGIONS,oc:'Australia and the Pacific'})};
-const DOCTRINES = ${JSON.stringify(DOCTRINES).replace(/#f2c14e/g,'#c0d86c')}; // gold is kept for the line of Jesus alone
+const DOCTRINES = ${JSON.stringify(DOCTRINES).replace(/#\w{6}/g,c=>({'#f2c14e':'#89b501','#c0d86c':'#89b501','#e9a7b4':'#f85ba8','#7fd0e8':'#96ffec','#c3a6f0':'#db97fd','#7fe0a8':'#7483fe'})[c]||c)}; // gold is kept for the line of Jesus alone
 // lines across the tree for major events: y year, k church or world, n name, pl place, t what happened, c and w what it led to, d what is debated, u page
 const EVENTS = ${JSON.stringify(HIST)};
 const CREDITS = ${JSON.stringify(cr)};

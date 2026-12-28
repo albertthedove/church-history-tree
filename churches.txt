@@ -318,7 +318,7 @@ earl|Early Rain Covenant Church (Chengdu)|2005|hous|g|ref|as|||Early Rain Covena
 ufic|United Family International (Zimbabwe)|2008|afm|b|pent|af|||United Family International Church|A Zimbabwean church led by Emmanuel Makandiwa, known for its prophetic ministry.|
 ecgj|Jesus Nation Church (Bushiri)|2008|char|i|pent|af,sa|||Jesus Nation Church|The church of Shepherd Bushiri, once called Enlightened Christian Gathering. It began in Malawi and grew large in South Africa.|
 mcgi|Members Church of God International|1977|incr|i|other|as|||Members Church of God International|A Philippine church known for the programme Ang Dating Daan and its preacher Eli Soriano.|
-ipbr|Presbyterian Church of Brazil|1859|pcus|p|refo|am|||Presbyterian Church of Brazil|The largest Presbyterian church in Brazil.|
+ipbr|Presbyterian Church of Brazil|1859|pcus|p|ref|am|||Presbyterian Church of Brazil|The largest Presbyterian church in Brazil.|
 ecbr|Lutherans in Brazil (IECLB)|1824|luth|g|luth|am|||Evangelical Church of the Lutheran Confession in Brazil|The larger of Brazil’s two main Lutheran churches.|
 ielb|Evangelical Lutheran Church of Brazil|1904|lcms|p|luth|am|||Evangelical Lutheran Church of Brazil|A confessional Lutheran church that holds to the Book of Concord.|
 cbbr|Brazilian Baptist Convention|1907|sbc|p|bapt|am|||Brazilian Baptist Convention|The main Baptist body in Brazil.|
@@ -329,7 +329,7 @@ iigd|International Grace of God Church|1980|iurd|b|pent|am|||International Grace
 impd|World Church of God’s Power|1998|iurd|b|pent|am|||World Church of God's Power|A Brazilian church known for its healing meetings.|
 rena|Reborn in Christ (Renascer)|1986|char|i|pent|am|||Reborn in Christ Church|A Brazilian church founded by Estevam and Sônia Hernandes.|
 lago|Lagoinha Church|1957|cbbr|g|bapt|am|||Lagoinha Church|A charismatic Baptist church whose worship group Diante do Trono is known across Brazil. It belongs to the National Baptist Convention.|
-mexp|National Presbyterian Church in Mexico|1872|pcus|p|refo|am|||National Presbyterian Church in Mexico|The largest Reformed church in Mexico, strongest in the south.|
+mexp|National Presbyterian Church in Mexico|1872|pcus|p|ref|am|||National Presbyterian Church in Mexico|The largest Reformed church in Mexico, strongest in the south.|
 lldm|La Luz del Mundo|1926|pent|i|other|am|||La Luz del Mundo|A Mexican church led by men it regards as living apostles of Jesus.|
 aafc|Apostolic Assembly|1925|pent|g|pent|am|||Apostolic Assembly of the Faith in Christ Jesus|A Oneness Pentecostal church begun by Mexican Americans in California.|
 elms|Elim Mission (El Salvador)|1977|pent|i|pent|am|||Misión Cristiana Elim Internacional|One of the largest congregations in Latin America.|
@@ -367,9 +367,9 @@ icel|Church of Iceland|1540|luth|g|luth|eu|||Church of Iceland|The national Luth
 esto|Estonian Lutheran Church|1917|luth|s|luth|eu|||Estonian Evangelical Lutheran Church|The Lutheran church of Estonia.|
 latv|Latvian Lutheran Church|1922|luth|s|luth|eu|||Evangelical Lutheran Church of Latvia|The Lutheran church of Latvia.|
 ekdg|Protestant Church in Germany (EKD)|1948|prus|m|luth|eu|||Evangelical Church in Germany|A union of twenty Lutheran, Reformed and United regional churches.|
-pknn|Protestant Church in the Netherlands|2004|drcn|m|refo|eu|||Protestant Church in the Netherlands|The largest Protestant church in the Netherlands.|
-epuf|United Protestant Church of France|2013|hugu|m|refo|eu|||United Protestant Church of France|The largest historic Protestant church in France.|
-pcir|Presbyterian Church in Ireland|1840|pres|m|refo|eu|||Presbyterian Church in Ireland|The largest Protestant church in Northern Ireland.|
+pknn|Protestant Church in the Netherlands|2004|drcn|m|ref|eu|||Protestant Church in the Netherlands|The largest Protestant church in the Netherlands.|
+epuf|United Protestant Church of France|2013|hugu|m|ref|eu|||United Protestant Church of France|The largest historic Protestant church in France.|
+pcir|Presbyterian Church in Ireland|1840|pres|m|ref|eu|||Presbyterian Church in Ireland|The largest Protestant church in Northern Ireland.|
 coir|Church of Ireland|1536|angl|g|angl|eu|||Church of Ireland|The Anglican church of Ireland, north and south.|
 waln|Church in Wales|1920|angl|s|angl|eu|||Church in Wales|The Anglican church of Wales.|
 polo|Polish Orthodox Church|1924|russ|s|orth|eu|||Polish Orthodox Church|The Orthodox church of Poland.|
@@ -378,8 +378,8 @@ mkdo|Macedonian Orthodox Church|1967|serb|b|orth|eu|||Macedonian Orthodox Church
 uocm|Ukrainian Orthodox Church (UOC)|1990|russ|s|orth|eu|||Ukrainian Orthodox Church (Moscow Patriarchate)|The Ukrainian church long tied to the Moscow Patriarchate.|
 rogc|Romanian Greek Catholic|1698|orth|u|cath|eu|||Romanian Greek Catholic Church|Romanians who joined Rome and kept Eastern worship.|
 slgc|Slovak Greek Catholic|1818|ruth|g|cath|eu|||Slovak Greek Catholic Church|Slovaks in union with Rome who keep Eastern worship.|
-czbr|Czech Brethren (united church)|1918|refo|m|refo|eu|||Evangelical Church of Czech Brethren|The largest Protestant church in the Czech Republic.|
-rere|Reformed Church in Romania|1920|hung|s|refo|eu|||Reformed Church in Romania|The largest Protestant church in Romania, mostly Hungarian-speaking.|
+czbr|Czech Brethren (united church)|1918|refo|m|ref|eu|||Evangelical Church of Czech Brethren|The largest Protestant church in the Czech Republic.|
+rere|Reformed Church in Romania|1920|hung|s|ref|eu|||Reformed Church in Romania|The largest Protestant church in Romania, mostly Hungarian-speaking.|
 rope|Pentecostals in Romania|1922|pent|g|pent|eu|||Pentecostal Union of Romania|Romania’s fourth-largest religious body.|
 ukrb|Baptists in Ukraine|1918|rusb|g|bapt|eu|||All-Ukrainian Union of Churches of Evangelical Christian Baptists|The main Baptist church in Ukraine.|
 adit|Assemblies of God in Italy|1948|pent|g|pent|eu|||Assemblies of God in Italy|The main Pentecostal church in Italy.|
@@ -393,26 +393,26 @@ newf|Newfrontiers|1980|hchm|g|pent|eu|||Newfrontiers|A network of churches that 
 taiz|Taizé Community|1940|refo|g|other|eu|||Taizé Community|A community of Protestant and Catholic brothers whose simple songs are sung around the world.|
 foco|Focolare Movement|1943|cath|r|cath|eu|||Focolare Movement|A Catholic movement for unity that also welcomes people of other churches.|
 neoc|Neocatechumenal Way|1964|cath|r|cath|eu|||Neocatechumenal Way|A Catholic path that takes baptised adults through the basics of the faith again.|
-libe|Reformed Churches (Liberated)|1944|gkn|b|refo|eu|||Reformed Churches in the Netherlands (Liberated)|A strict Dutch Reformed church. It merged into a new church in 2023.|2023
+libe|Reformed Churches (Liberated)|1944|gkn|b|ref|eu|||Reformed Churches in the Netherlands (Liberated)|A strict Dutch Reformed church. It merged into a new church in 2023.|2023
 fiji|Methodist Church in Fiji|1835|meth|p|meth|oc|||Methodist Church of Fiji and Rotuma|The largest church in Fiji.|
 fwct|Free Wesleyan Church of Tonga|1826|meth|p|meth|oc|||Free Wesleyan Church of Tonga|The largest church in Tonga, closely tied to its royal family.|
 fcot|Free Church of Tonga|1885|fwct|b|meth|oc|||Free Church of Tonga|A Tongan church first set up by the king.|
 ctng|Church of Tonga|1929|fcot|b|meth|oc|||Church of Tonga|A smaller Tongan church that stayed out of the 1924 union.|
-samo|Congregational Church of Samoa|1830|cong|p|refo|oc|||Congregational Christian Church of Samoa|The largest church in Samoa.|
-cook|Cook Islands Christian Church|1821|cong|p|refo|oc|||Cook Islands Christian Church|The largest church in the Cook Islands.|
-tuva|Church of Tuvalu|1865|cong|p|refo|oc|||Church of Tuvalu|The church of most people in Tuvalu.|
-kiri|Kiribati Uniting Church|1857|cong|p|refo|oc|||Kiribati Uniting Church|The largest Protestant church in Kiribati.|
-maoh|Maohi Protestant Church (Tahiti)|1797|cong|p|refo|oc|||Maohi Protestant Church|The largest Protestant church in French Polynesia.|
+samo|Congregational Church of Samoa|1830|cong|p|ref|oc|||Congregational Christian Church of Samoa|The largest church in Samoa.|
+cook|Cook Islands Christian Church|1821|cong|p|ref|oc|||Cook Islands Christian Church|The largest church in the Cook Islands.|
+tuva|Church of Tuvalu|1865|cong|p|ref|oc|||Church of Tuvalu|The church of most people in Tuvalu.|
+kiri|Kiribati Uniting Church|1857|cong|p|ref|oc|||Kiribati Uniting Church|The largest Protestant church in Kiribati.|
+maoh|Maohi Protestant Church (Tahiti)|1797|cong|p|ref|oc|||Maohi Protestant Church|The largest Protestant church in French Polynesia.|
 elpn|Lutherans in Papua New Guinea|1886|luth|p|luth|oc|||Evangelical Lutheran Church of Papua New Guinea|One of the largest churches in Papua New Guinea.|
 ucpn|United Church (Papua New Guinea)|1968|cong|m|other|oc|||United Church in Papua New Guinea and Solomon Islands|A union of Congregational, Methodist and Presbyterian churches.|
 ucsi|United Church (Solomon Islands)|1996|ucpn|s|other|oc|||United Church in Solomon Islands|The Solomon Islands branch of the United Church.|
 ssec|South Seas Evangelical Church|1904|kesw|i|other|oc|||South Seas Evangelical Church|A church begun by islanders who met Christ while working on Australian sugar farms.|
 mela|Anglican Church of Melanesia|1849|angl|p|angl|oc|||Anglican Church of Melanesia|The largest church in Solomon Islands, also present in Vanuatu and New Caledonia.|
-vanu|Presbyterian Church of Vanuatu|1841|pres|p|refo|oc|||Presbyterian Church of Vanuatu|The largest church in Vanuatu.|
-pcnz|Presbyterian Church (New Zealand)|1901|pres|m|refo|oc|||Presbyterian Church of Aotearoa New Zealand|The largest Presbyterian church in New Zealand.|
+vanu|Presbyterian Church of Vanuatu|1841|pres|p|ref|oc|||Presbyterian Church of Vanuatu|The largest church in Vanuatu.|
+pcnz|Presbyterian Church (New Zealand)|1901|pres|m|ref|oc|||Presbyterian Church of Aotearoa New Zealand|The largest Presbyterian church in New Zealand.|
 acau|Anglican Church of Australia|1788|angl|p|angl|oc|||Anglican Church of Australia|The second-largest church in Australia.|
 plsh|Planetshakers (Melbourne)|2004|aoga|g|pent|oc|||Planetshakers Church|A church known for its worship bands.|
-mars|Marshall Islands Congregational|1857|cong|p|refo|oc|||United Church of Christ – Congregational in the Marshall Islands|The largest church in the Marshall Islands.|
+mars|Marshall Islands Congregational|1857|cong|p|ref|oc|||United Church of Christ – Congregational in the Marshall Islands|The largest church in the Marshall Islands.|
 ccig|Celebration Church International|2012|winn|i|pent|af|||Celebration Church International|A young Nigerian church led by Emmanuel Iren, with campuses in Britain and North America.|
 fuli|Full Life Christian Centre|2000|char|i|pent|af|||Full Life Christian Centre|One of the largest congregations in the south of Nigeria.|
 wlbc|Word of Life Bible Church (Warri)|1987|pent|i|pent|af|||Word of Life Bible Church|The church founded by Ayo Oritsejafor.|

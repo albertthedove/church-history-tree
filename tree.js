@@ -1,6 +1,7 @@
 {
 const $=i=>document.getElementById(i), NOW=new Date().getFullYear();
-const COL={root:'#f3f6ee',orth:'#bcd46b',cath:'#ee9aa8',luth:'#8db4ff',ref:'#6fd3b8',angl:'#c9a2f2',meth:'#ff9d6e',bapt:'#79cdee',pent:'#ff7f8f',other:'#b9c3c2'};
+// chosen so that every two stay apart in hue or in lightness, also for colour-blind readers, and each stands out on every tab's background
+const COL={root:'#f3f6ee',orth:'#89b501',cath:'#f85ba8',luth:'#7483fe',ref:'#96ffec',angl:'#db97fd',meth:'#b08759',bapt:'#01a4c1',pent:'#fd9681',other:'#b9c3c2'};
 const VIEWS={splits:'Major splits',all:'All churches',families:'Church families',waves:'Moves of the Spirit',people:'People',regions:'Regions',doctrines:'Doctrines'};
 // each tab: its own dark background, always cool or neutral, because the red, pink and orange lines sink into a warm one, and the bright colour of its button
 const TINT={splits:['#0d2227','#5cc3d6'],all:['#171b3a','#97a3ff'],families:['#1a0d30','#dba2f5'],waves:['#0d0d0f','#ffa274'],people:['#0f2b1c','#6fd596'],regions:['#0a2745','#6db8fb'],doctrines:['#1c212a','#ff9db4']};
@@ -67,7 +68,7 @@ const X=(n,y)=>{const r=Math.max(0,Math.min(L.R-1.001,y/ROW)),i=r|0,f=r-i;return
 const OUT='#9aa3a4';
 const GOLD='#ffd873'; // for Jesus alone: no church or view uses it
 const LIGHT=Object.fromEntries(Object.entries(COL).map(([k,c])=>[k,mix(c,'#ffffff',.25)]));
-const colour=n=>{if(n.id==='jesus')return GOLD;if(n.mk?.creed&&n.mk?.creed[0]==='o')return OUT;if(st.view==='doctrines'){const c=DOCTRINES[st.doctrines][1][(n.doc||'').split(',')[{grace:0,baptism:1,gifts:2}[st.doctrines]]];return c?c[1]:'#9aabb0'}return st.view==='families'?LIGHT[n.fam]:COL[n.fam]}; // one family fills that tab, so its lines are drawn lighter
+const colour=n=>{if(n.id==='jesus')return GOLD;if(n.mk?.creed&&n.mk?.creed[0]==='o')return OUT;if(st.view==='doctrines'){const c=DOCTRINES[st.doctrines][1][(n.doc||'').split(',')[{grace:0,baptism:1,gifts:2}[st.doctrines]]];return c?c[1]:'#d3dbda'}return st.view==='families'?LIGHT[n.fam]:COL[n.fam]}; // one family fills that tab, so its lines are drawn lighter
 // the four belief questions, answered on each card
 const BOX={creed:'Trinity and Christ',bible:'Scripture alone',faith:'Faith alone',christ:'Christ alone'}, ASK={creed:'Holds the Nicene Creed: one God, Father, Son and Holy Spirit, and Jesus fully God and fully man',bible:'The Bible is the final authority, above tradition, popes or new revelations',faith:'We are made right with God through faith, not faith plus works',christ:'No prayers to Mary or the saints'}, ANS={y:'Yes',n:'No',m:'Mixed',e:'Not yet debated','?':'Not checked'};
 const ans=(n,k)=>{const v=n.mk?.[k]?.[0];return{o:'n',d:'m',w:'y'}[v]||v||'?'};
@@ -403,7 +404,7 @@ function render(){
   h+=`<fieldset id="evb"><legend>Events</legend>${[['c','Church events'],['w','World events']].map(([k,q])=>`<label><input type="checkbox" value="ev-${k}"${EV[k]?' checked':''}>${q}</label>`).join('')}</fieldset>`;
   $('opts').innerHTML=h;
   const sw=(c,n)=>`<span class="s" style="--c:${c}">${n}</span>`, fams=[...new Set(on.map(n=>n.fam))].filter(k=>FAMILIES[k]);
-  $('key').innerHTML=(v==='doctrines'?`<div>${Object.values(DOCTRINES[st.doctrines][1]).map(d=>sw(d[1],d[0])).join('')}${sw('#9aabb0','Not placed')}</div>`:(v==='waves'||v==='families')?'':`<div class="wide">${Object.keys(FAMILIES).filter(k=>fams.includes(k)).map(k=>sw(COL[k],FAMILIES[k])).join('')}</div>`)
+  $('key').innerHTML=(v==='doctrines'?`<div>${Object.values(DOCTRINES[st.doctrines][1]).map(d=>sw(d[1],d[0])).join('')}${sw('#d3dbda','Not placed')}</div>`:(v==='waves'||v==='families')?'':`<div class="wide">${Object.keys(FAMILIES).filter(k=>fams.includes(k)).map(k=>sw(COL[k],FAMILIES[k])).join('')}</div>`)
    +`<div><span class="s">${v==='people'?'Taught, led or worked with':'Came out of'}</span><span class="s dash">Inspired${v==='people'?', or no mentor confirmed':''}</span><span class="x">Broke away</span><span class="rg">Click for the reason</span><span class="tk">Event on a line</span><span class="ec">Church history</span><span class="ew">World history</span></div>`
    +(v==='waves'?'':`<div><span class="ou">⊘ Outside the Nicene Creed</span><span>◇ Disputed</span><span>⚠ Serious harm on record</span></div>`);
   $('key2').innerHTML=$('key').innerHTML;
