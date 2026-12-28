@@ -3,7 +3,7 @@
 <meta name="claude:search" content="An interactive tree of church history from Pentecost to today, with {{C}} churches and movements and {{P}} people. It begins and ends with Jesus, shown as an unbroken gold line, with King James Bible verses. Scroll through time and click a line for its story, sources and beliefs. Seven views, a world map, a year ruler and event lines on a dark ground. A page inside explains the rules, sources and disclaimers. Also a denominations timeline or church family tree.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{color-scheme:dark;--bg:#0d2227;--up:#1f3338;--ink:#f1f4f3;--soft:#b9c3c3;--line:#3c4e52;--edge:#5a6a6d;--deep:#081619;--hi:#5cc3d6;--wm:0px;--strip:0px}
+:root{color-scheme:dark;--bg:#0d2227;--up:#1f3338;--ink:#f1f4f3;--soft:#b9c3c3;--line:#3c4e52;--edge:#5a6a6d;--deep:#081619;--hi:#5cc3d6;--wm:0px;--mw:0px;--rw:44px;--jh:56px}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -38,18 +38,17 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #names .float{pointer-events:none}
 #names .n:focus-visible{z-index:5}
 @media(hover:none){#names .n::after{content:"";position:absolute;inset:-7px 0}}
+#bar{transition:transform .2s ease-out}#bar.up{transform:translateY(-102%)}@media(prefers-reduced-motion:reduce){#bar{transition:none}}
 #hint{position:absolute;right:var(--wm);text-align:center;font-size:13px;color:var(--soft);pointer-events:none;transform:translateY(-50%)}
-#map{position:absolute;left:0;width:168px;background:var(--deep);border-right:1px solid var(--line);cursor:crosshair;touch-action:none}
+#map{position:absolute;left:0;width:var(--mw);background:var(--deep);border-right:1px solid var(--line);cursor:crosshair;touch-action:none}
 #mapc{display:block;width:100%;height:calc(100% - 52px)}
 #zb{position:absolute;left:0;right:0;bottom:0;height:52px;display:flex;gap:4px;padding:4px;border-top:1px solid var(--line);cursor:default}
 #zb button{flex:1;min-height:44px;padding:0;border:1px solid var(--edge);border-radius:10px;background:var(--up);cursor:pointer;font-size:20px;line-height:1}#zb #zre{flex:1.5;font-size:14px}#zb button:disabled{opacity:.45;cursor:default}
 #box i{position:absolute;top:50%;width:18px;height:max(100%,44px);transform:translateY(-50%);pointer-events:auto;cursor:ew-resize;touch-action:none}#box i::after{content:"";position:absolute;top:50%;height:16px;width:5px;border-radius:3px;background:var(--hi);transform:translateY(-50%)}
 #bl{right:calc(100% - 5px)}#bl::after{right:2px}#br{left:calc(100% - 5px)}#br::after{left:2px}
 #box{position:absolute;border:2px solid var(--hi);border-radius:4px;background:color-mix(in srgb,var(--hi) 17%,transparent);pointer-events:none}
-@media(max-width:999px){#map{width:110px}}
-#ruler{position:absolute;left:168px;width:80px;border-right:1px solid #d5dfdd;cursor:pointer;background:color-mix(in srgb,var(--deep) 55%,transparent)}#rulc{display:block;width:100%;height:100%}#ruler:focus-visible{outline-offset:-3px}
-@media(max-width:999px){#mapc{height:calc(100% - 100px)}#zb{height:100px;flex-wrap:wrap}#zb button{flex:1 1 40%}#zb #zre{flex:1 1 100%}}@media(max-width:599px){#zin{display:none}#box i{width:14px}}
-@media(max-width:999px){#ruler{left:110px;width:60px}}@media(max-width:599px){#ruler{left:52px;width:44px}}
+#ruler{position:absolute;left:var(--mw);width:var(--rw);border-right:1px solid #d5dfdd;cursor:pointer;background:color-mix(in srgb,var(--deep) 55%,transparent)}#rulc{display:block;width:100%;height:100%}#ruler:focus-visible{outline-offset:-3px}
+@media(max-width:999px){#mapc{height:calc(100% - 100px)}#zb{height:100px;flex-wrap:wrap}#zb button{flex:1 1 40%}#zb #zre{flex:1 1 100%}}
 #card .ten{max-height:none}#card .ten button{border:0;border-left:3px solid var(--c);background:none;padding:0 0 0 9px;min-height:32px;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}#card .ten .off{border-left:3px solid var(--line);padding-left:9px;color:var(--soft)}
 #card .row [aria-current]{border-color:var(--hi)}
 #world{position:absolute;right:0;width:var(--wm);background:var(--deep);border-left:1px solid var(--line);display:flex;flex-direction:column}
@@ -65,15 +64,17 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #wl span{border-left:3px solid var(--c);padding-left:9px}#wl small{display:block;font-size:13px;color:var(--soft)}
 #wl .none{padding:4px 14px;color:var(--soft);font-size:14px}
 @media(hover:hover){#wl button:hover{background:var(--up)}}
-@media(min-width:800px){:root{--wm:250px}}
-@media(min-width:1200px){:root{--wm:min(430px,29vw)}}
-@media(max-width:799px){#world{left:0;width:auto;border-left:0;border-top:1px solid var(--line)}#wv{flex:1;min-height:0}#wb{display:none}#wz{flex-direction:column}#key{display:none!important}}
+#wg{position:absolute;left:-9px;top:0;bottom:0;width:18px;z-index:2;cursor:ew-resize;touch-action:none}
+#wg::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:transparent}
+#wg::after{content:"";position:absolute;left:5px;top:50%;width:8px;height:48px;margin-top:-24px;border-radius:4px;background:var(--edge);border:1px solid var(--deep)}
+#wg:hover::before,#wg.on::before,#wg:focus-visible::before{background:var(--hi)}#wg:hover::after,#wg.on::after,#wg:focus-visible::after{background:var(--hi)}
+@media(pointer:coarse){#wg{left:-22px;width:44px}#wg::before{left:21px}#wg::after{left:18px}}
 #clock{position:absolute;left:0;right:var(--wm);text-align:center;pointer-events:none}
 #year{font-size:clamp(44px,8vw,76px);font-weight:400;line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 0 24px var(--bg),0 0 12px var(--bg)}
 #era{margin-top:6px;color:var(--soft);font-size:15px;text-shadow:0 0 8px var(--bg),0 0 8px var(--bg)}
 #now{margin:6px auto 0;padding:0 12px;max-width:60ch;font-size:15px;text-shadow:0 0 8px var(--bg),0 0 8px var(--bg)}
 #era,#now{width:fit-content;margin-left:auto!important;margin-right:auto!important;padding:0 8px!important;border-radius:8px;background:color-mix(in srgb,var(--bg) 78%,transparent)}
-#key{position:absolute;left:260px;right:calc(var(--wm) + 12px);bottom:60px;display:grid;gap:2px;font-size:13px;color:#d5dfdd;pointer-events:none}
+#key{position:absolute;z-index:4;right:calc(var(--wm) + 10px);bottom:calc(var(--jh) + 10px);width:min(430px,calc(100% - var(--wm) - 20px));max-height:min(60%,420px);overflow:auto;display:grid;gap:10px;padding:14px 16px;font-size:14px;color:#e2eae8;background:var(--up);border:1px solid var(--edge);border-radius:14px;box-shadow:0 12px 40px #0009}#key[hidden]{display:none}
 #key div,#key2 div{display:flex;flex-wrap:wrap;gap:2px 16px}
 #key .s::before,#key2 .s::before{content:"";display:inline-block;width:18px;border-top:3px solid var(--c,#d5dfdd);margin-right:7px;vertical-align:middle}
 #key .dash::before,#key2 .dash::before{border-top:2px dashed #d5dfdd}
@@ -81,7 +82,7 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #key .tk::before,#key2 .tk::before{content:"";display:inline-block;width:12px;height:12px;margin-right:7px;vertical-align:-2px;background:linear-gradient(#d5dfdd,#d5dfdd) 50% 0/2px 100% no-repeat,linear-gradient(#d5dfdd,#d5dfdd) 0 50%/100% 2px no-repeat}
 #key .ou::before,#key2 .ou::before{content:"";display:inline-block;width:18px;height:3px;border:solid #9aa3a4;border-width:1.5px 0;margin-right:7px;vertical-align:middle}
 #key .x::before,#key2 .x::before{content:"×";font-size:18px;line-height:1;margin-right:6px;vertical-align:-1px}
-#jump{position:absolute;left:0;right:0;bottom:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:6px max(2vw,12px);background:var(--bg);border-top:1px solid var(--line)}
+#jump{position:absolute;z-index:3;left:0;right:0;bottom:0;display:flex;gap:8px;padding:6px 12px;background:var(--bg);border-top:1px solid var(--line)}#yrs{flex:1;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}#tools{flex:none;display:flex;gap:6px}#jump #tools button{flex:none;border:1px solid var(--edge);border-radius:22px;color:var(--ink);padding:0 14px}#jump #tools [aria-pressed=true],#jump #tools [aria-expanded=true]{background:var(--hi);border-color:var(--hi);color:#0b1214}#bmap,#bworld{display:none}
 #jump button{flex:1 0 auto;min-height:44px;padding:0 12px;border:0;border-radius:10px;background:none;color:var(--soft);cursor:pointer;font-size:14px;font-variant-numeric:tabular-nums}
 @media(hover:hover){#list button:hover span{text-decoration:underline}#jump button:hover,#tabs button:hover{color:var(--ink)}}
 #card{position:fixed;z-index:10;width:min(380px,calc(100vw - 16px));max-height:min(74vh,560px);overflow:auto;background:var(--up);border:1px solid var(--edge);border-radius:14px;padding:16px;font-size:15px;line-height:1.5;box-shadow:0 12px 40px #0009}
@@ -100,11 +101,6 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 .pic svg{width:60px;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linecap:round}
 .ties{list-style:none;margin:12px 0 0;padding:0}
 .ties li{margin:2px 0}.ties b{font-weight:600;color:var(--hi)}
-#boxes{flex:1 1 640px;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;border:0;margin:0;padding:0;min-width:0}
-#boxes legend{float:left;font-size:14px;color:var(--soft);padding:0;margin-right:4px}
-#opts #boxes label{flex:none;gap:8px;min-height:44px;padding:0 14px 0 11px;border:1px solid var(--edge);border-radius:22px;color:var(--ink);font-size:14px;cursor:pointer}
-#boxes input{width:18px;height:18px;margin:0;accent-color:var(--hi)}#opts #boxes label:has(:checked){border-color:var(--hi);background:color-mix(in srgb,var(--hi) 20%,transparent)}
-#boxes label:has(:focus-visible){outline:2px solid var(--hi);outline-offset:2px}
 #clear{align-self:center;max-height:44px}#evb{display:flex;gap:6px 8px;align-items:center;border:0;margin:0;padding:0;min-width:0}#evb legend{display:contents;font-size:14px;color:var(--soft)}
 #opts #evb label{flex:none;gap:8px;min-height:44px;padding:0 14px 0 11px;border:1px solid var(--edge);border-radius:22px;color:var(--ink);font-size:14px;cursor:pointer}#evb input{width:18px;height:18px;margin:0;accent-color:var(--hi)}#evb label:has(:focus-visible){outline:2px solid var(--hi);outline-offset:2px}
 #evs .ev{position:absolute;left:0;top:0;min-height:24px;padding:1px 10px;border-radius:12px;font-size:13px;line-height:1.3;white-space:nowrap;cursor:pointer;border:1px solid #cfd8d8}#evs .ev b{font-weight:600;margin-right:3px}
@@ -112,9 +108,6 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 @media(hover:none){#evs .ev::after{content:"";position:absolute;inset:-5px 0}}
 #key .ec::before,#key .ew::before{content:"";display:inline-block;width:20px;height:10px;border-radius:5px;border:1px solid #cfd8d8;margin-right:6px;vertical-align:-1px}#key .ew::before{background:#cbd5d6}#key2 .ec::before,#key2 .ew::before{content:"";display:inline-block;width:20px;height:10px;border-radius:5px;border:1px solid #cfd8d8;margin-right:6px}#key2 .ew::before{background:#cbd5d6}
 #card .kind{display:inline-block;margin:0;padding:1px 10px;border-radius:11px;border:1px solid #cfd8d8;font-size:13px}#card .kind.w{background:#cbd5d6;color:#0f1a1d}#card .kind+h2{margin-top:8px}#card h4{margin:8px 0 2px;font-size:14px;font-weight:600}
-#tally{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px;color:var(--soft)}#tally b{color:var(--ink);font-weight:600}
-@media(min-width:800px){#tally{display:none}}#key .tl{font-size:14px;margin-bottom:4px}#key .tl *{white-space:nowrap}#key .tl b{width:auto!important;flex:none;margin:0;font-weight:600;color:var(--ink)}
-#names .no{opacity:.5}#names .no.hot,#names .no.lit,#names .no:focus-visible{opacity:1}
 #card .qs{margin-top:6px;border-top:1px solid var(--line)}
 #card .q{border-bottom:1px solid var(--line)}#card .q summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;cursor:pointer;list-style:none}
 #card .q summary::-webkit-details-marker{display:none}#card .q summary::before{content:"+";width:12px;color:var(--soft)}#card .q[open] summary::before{content:"−"}#card .q summary span{flex:1}
@@ -155,9 +148,18 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #list i{flex:none;width:44px;font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}
 .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 40px}
 .notes h3{font-size:21px}.notes p{margin:8px 0 0;color:#d0dbd9}
-@media(max-width:799px){#opts #boxes{flex-wrap:nowrap;overflow-x:auto;width:100%;flex:1 0 100%;scrollbar-width:none;padding:2px}#boxes>*{flex:none!important;white-space:nowrap}#tally{order:-1;flex-wrap:nowrap}#boxes legend{float:none;display:contents}}
-@media(max-width:599px){#card{left:8px;right:8px;bottom:8px;width:auto;max-height:64vh}#map{width:52px}#key{left:60px;gap:0}#key .wide{display:none}#opts label{flex:1 1 130px;gap:6px;font-size:13px}#opts span{flex:none}select,#find{flex:1;width:100%;max-width:none}#hero>div{max-width:none}#now{font-size:14px}#card h2{font-size:20px;padding-right:24px}.pic{width:88px;height:88px}#clear{font-size:14px;padding:0 12px}}
-@media(max-width:999px) and (min-width:600px){#key{left:182px}}
+@media(max-width:599px){#opts>label{flex:1 1 130px;gap:6px;font-size:13px}#opts>label span{flex:none}select,#find{flex:1;width:100%;max-width:none}#evb{flex:1 1 100%}#evb legend{display:none}#opts #evb label{flex:1;justify-content:center}#hero>div{max-width:none}#now{font-size:14px}#card h2{font-size:20px;padding-right:24px}.pic{width:88px;height:88px}#clear{font-size:14px;padding:0 12px}}
+/* a phone, upright (.ph) or on its side (.ph.ls) */
+.ph #bmap,.ph #bworld{display:block}
+.ph #jump{padding:5px 8px;padding-bottom:max(5px,env(safe-area-inset-bottom))}.ph #jump #tools button{padding:0 11px}.ph #yrs button{padding:0 9px}
+.ph #map{display:none;width:164px;z-index:4;border-radius:0 0 12px 0;box-shadow:0 0 40px #000a}.ph.om #map{display:block}
+.ph #mapc{height:calc(100% - 100px)}.ph #zb{height:100px;flex-wrap:wrap}.ph #zb button{flex:1 1 40%}.ph #zb #zre{flex:1 1 100%}.ph #box i{width:26px}
+.ph #world{display:none;z-index:2}.ph.ow #world{display:flex}.ph #wg,.ph #wb{display:none}.ph #wv{flex:1;min-height:0}
+.ph:not(.ls) #world{left:0;width:auto;border-left:0;border-top:1px solid var(--line)}
+.ph #key{left:8px;right:8px;width:auto;bottom:calc(var(--jh) + 8px)}
+.ph #year{font-size:44px}.ph.ls #year{font-size:30px}.ph.ls #era{margin-top:0}.ph.ls #now{display:none}
+.ph #card{z-index:12}
+.ph.ls #bar{display:flex;gap:10px;padding:4px 10px}.ph.ls #tabs{flex:1}.ph.ls #opts{flex:none;flex-wrap:nowrap;padding:0}.ph.ls #opts>label span,.ph.ls #evb{display:none}.ph.ls select,.ph.ls #find{width:150px}
 #tabs button:focus-visible,#jump button:focus-visible{outline-offset:-2px}
 @media(max-width:800px){#hero>div{max-width:560px}}
 .how{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-underline-offset:4px}
@@ -184,11 +186,11 @@ body.howon{overflow:hidden}
 </section>
 <nav id="bar" aria-label="Views"><div id="tabs"></div><div id="opts"></div></nav>
 <main id="tree"><div id="stage"><canvas id="cv" role="img" aria-label="Tree of churches through time. The same names are listed as links below the tree."></canvas>
-<div id="clock"><div id="year"></div><div id="era"></div><p id="now"></p></div><div id="evs"></div><div id="names"></div><div id="hint"></div><div id="key"></div>
+<div id="clock"><div id="year"></div><div id="era"></div><p id="now"></p></div><div id="evs"></div><div id="names"></div><div id="hint"></div><div id="key" hidden></div>
 <div id="map" title="Map of the whole tree. Drag to move."><canvas id="mapc" role="img" aria-label="Small map of the whole tree. The box marks the part on screen."></canvas><div id="box"><i id="bl" title="Drag to show more or less of the tree"></i><i id="br" title="Drag to show more or less of the tree"></i></div><div id="zb" role="group" aria-label="Zoom the tree"><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="zre">Reset</button></div></div>
 <div id="ruler" tabindex="0" role="button" aria-label="Year ruler with the number of new lines in each ten years. Press Enter for the ten years on screen."><canvas id="rulc"></canvas></div>
-<div id="world"><div id="wv"><canvas id="wc" role="img" aria-label="World map with a dot where each church or person on screen was. The newest are listed below it."></canvas><div id="wz"><button id="wfit" hidden>Fit</button><button id="win" class="g" aria-label="Zoom in">+</button><button id="wout" class="g" aria-label="Zoom out">−</button></div></div><div id="wb"><h3>Newest on the map</h3><ul id="wl"></ul></div></div>
-<div id="jump" role="group" aria-label="Jump to a year"></div></div></main>
+<div id="world"><div id="wg" role="separator" aria-orientation="vertical" aria-label="Width of the world map" tabindex="0" title="Drag to make the map wider or narrower. Double-click for the usual width."></div><div id="wv"><canvas id="wc" role="img" aria-label="World map with a dot where each church or person on screen was. The newest are listed below it."></canvas><div id="wz"><button id="wfit" hidden>Fit</button><button id="win" class="g" aria-label="Zoom in">+</button><button id="wout" class="g" aria-label="Zoom out">−</button></div></div><div id="wb"><h3>Newest on the map</h3><ul id="wl"></ul></div></div>
+<div id="jump"><div id="yrs" role="group" aria-label="Jump to a year"></div><div id="tools"><button id="bmap" aria-pressed="false">Overview</button><button id="bworld" aria-pressed="false">World</button><button id="bkey" aria-expanded="false" aria-controls="key">Key</button></div></div></div></main>
 <aside id="card" hidden></aside>
 <section id="dawn"><canvas id="nat" aria-hidden="true"></canvas><div class="beam"></div><div class="w"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" data-i="crown" data-f="0.25" style="--x:-36%;--y:20%;--z:140px"></svg><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" data-i="wheat" data-f="0.35" style="--x:108%;--y:40%;--z:130px"></svg><h2>Every nation before the Lamb</h2><p>“After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands”</p><cite>Revelation 7:9</cite></div>
 <details id="end"><summary>All names, marks and sources</summary><div><h2 id="lt"></h2><ul id="list"></ul>
@@ -196,7 +198,7 @@ body.howon{overflow:hidden}
 <div class="notes">
 <div><h3>What the marks mean</h3><div id="key2"></div></div>
 <div><h3>The gold line</h3><p>The gold line stands for Jesus, who said, “lo, I am with you alway, even unto the end of the world” (Matthew 28:20). It is not a verdict on any church, so a line that runs near it is not closer to Him. Bible verses on this page are from the King James Version.</p></div>
-<div><h3>Seeing more of the tree</h3><p>On the small map, drag either side of the box to show more or less of the tree. As more lines come into view, names and event words fade so that it stays clear. Reset brings back the normal view.</p></div>
+<div><h3>Seeing more of the tree</h3><p>On the small map (the Overview button on a phone), drag either side of the box to show more or less of the tree. As more lines come into view, names and event words fade so that it stays clear. Reset brings back the normal view. On a wide screen, drag the edge of the world map to give the tree more room.</p></div>
 <div><h3>The year ruler</h3><p>The ruler beside the tree marks the years, and its bars count how many lines begin in each ten years. Click a decade to see which ones. Later centuries are drawn taller because more happened in them, so compare the bars and not the distance between lines.</p><p>The counts cover the names collected for this tree, not every church ever begun. Recent and English-speaking churches are better covered, and some early dates are rounded.</p></div>
 <div><h3>The event lines</h3><p>Lines across the tree mark major events, so that you can see what came first. A solid line is church history and a long-dashed line is world history. Click one to read what it led to. You can turn either kind off above the tree. Some, such as the Renaissance, had no single starting year, and their cards say so. These are short summaries, and one event coming before another does not prove that it caused it.</p></div>
 </div></div></details>
@@ -239,22 +241,22 @@ body.howon{overflow:hidden}
 <li><b>Places on the world map</b> show where a church began or where a person mostly worked. They were set from general knowledge and have not all been checked. Borders are today’s.</li>
 <li><b>The 13 moves of the Spirit</b> are one way to tell the story, not a settled list. Several ran side by side.</li>
 </ul>
-<h2 id="h-belief">The four belief boxes</h2>
-<p>These questions come from a Protestant point of view. Catholic and Orthodox Christians would choose others. They are here because the churches are not all teaching the same thing, and naming a teaching is fairer than calling a group a cult.</p>
+<h2 id="h-belief">The four belief questions</h2>
+<p>Each card answers these four questions under “What it holds”. They come from a Protestant point of view. Catholic and Orthodox Christians would choose others. They are here because the churches are not all teaching the same thing, and naming a teaching is fairer than calling a group a cult.</p>
 <dl>
 <dt>Trinity and Christ</dt><dd>Does it hold the Nicene Creed (325, completed in 381): one God in three persons, and Jesus as truly God and truly man?</dd>
 <dt>Scripture alone</dt><dd>Is the Bible the final authority, above tradition, popes or new revelations?</dd>
-<dt>Faith alone</dt><dd>Are we made right with God through faith, and not faith plus works? The box does not say “grace alone”, because Catholics also teach that salvation is by grace.</dd>
+<dt>Faith alone</dt><dd>Are we made right with God through faith, and not faith plus works? The question is not “grace alone”, because Catholics also teach that salvation is by grace.</dd>
 <dt>Christ alone</dt><dd>Does it have no prayers to Mary or the saints? The Catholic and Orthodox cards give the Protestant objection and their own answer.</dd>
 </dl>
 <h3>What the answers mean</h3>
 <ul>
 <li><b>Yes</b> or <b>no:</b> a source supports it.</li>
-<li><b>Mixed ±:</b> the church is divided on it, or holds part of it.</li>
-<li><b>Not yet debated …:</b> the question had not come up in that time, so it would be unfair to judge by it.</li>
-<li><b>Not checked ?:</b> no clear source was found. It does not mean no.</li>
+<li><b>Mixed:</b> the church is divided on it, or holds part of it.</li>
+<li><b>Not yet debated:</b> the question had not come up in that time, so it would be unfair to judge by it.</li>
+<li><b>Not checked:</b> no clear source was found. It does not mean no.</li>
 </ul>
-<p>Lines that do not hold a ticked box fade but stay in place, so that the tree still connects. With or without boxes, a hollow grey line ⊘ is outside the Nicene Creed, and a line with diamonds ◇ is disputed.</p>
+<p>On the tree, a hollow grey line ⊘ is outside the Nicene Creed, and a line with diamonds ◇ is disputed.</p>
 <p><b>What decides an answer</b> is what a group or person has steadily taught, taken from its own statement where one was found. Critics alone do not decide it.</p>
 <h2 id="h-critic">Critics and the ⚠ sign</h2>
 <p><b>Critics get little space here.</b> Bad news weighs more in people’s minds than good news, and every minister makes mistakes. So criticism on a card is kept short, and ordinary mistakes, controversies and accusations do not mark a church or a person.</p>
