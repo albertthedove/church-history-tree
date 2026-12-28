@@ -475,7 +475,7 @@ c:calv|1965 Chuck Smith in Costa Mesa;2012 Association formed
 c:ccr|1967 Duquesne weekend;1975 Paul VI greets the renewal;2019 CHARIS begins
 c:jesm|1971 Time magazine cover;1972 Explo '72 in Dallas
 c:uccs|1967 Three groups unite
-c:anci|1964 Dispute over the calendar;1968 Own patriarch;2022 Yacob Danil elected
+c:anci|1964 Dispute over the calendar;1968 Own patriarch;2022 Gewargis Younan elected
 c:umc|1968 Two churches unite;1972 Homosexuality ruling;1980 First woman bishop;2019 Special conference;2024 Lifts its ban on gay clergy
 c:oca|1794 Missionaries reach Alaska;1970 Independence from Moscow;2012 Tikhon elected
 c:sspx|1970 Lefebvre founds it;1975 Loses approval;1988 Bishops consecrated, then excommunications;2009 Excommunications lifted
@@ -734,7 +734,7 @@ c:doxa|1996 Alan Platt founds the church;2023 Jean Symons takes over the leaders
 c:crcb|1994 At and Nyretta Boshoff found the church;2006 Starts in Pretoria;2014 Opens its Pretoria building;2019 Opens a 6,000-seat hall in Johannesburg
 c:gbcs|1982 Rhema starts a church in Soweto;1983 Mosa Sono takes over;1984 Takes its present name;2001 Moves into its own building in Pimville
 c:strj|2013 The church is founded;2020 The daily online prayers begin
-c:lcho|1994 Muoka says a vision told him to leave his church;2002 The church is founded
+c:lcho|1994 Muoka says dreams told him to leave his church;2002 The church is founded
 p:guti|1960 ZAOGA begins under a gum tree in Bindura;2023 Dies at 100
 p:kumu|1964 Is born again;1973 Starts a Bible study with 15 students;1975 Is put out of the Apostolic Faith Church;1982 Deeper Life Bible Church begins
 p:buch|1980 Starts Shalom Ministries;1998 Writes Faith Like Potatoes;2006 The book becomes a film

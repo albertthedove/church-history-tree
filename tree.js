@@ -10,7 +10,7 @@ const st={view:'splits',families:'pent',regions:'af',doctrines:'grace',follow:{}
 // how one line is linked to another: [church to church, person to person, short form for "led to"]
 const KIND={b:['Broke away from','Broke with','broke away'],g:['Grew out of','','grew out of it'],r:['Began as a renewal within','','renewal within'],i:['Inspired by','Inspired by','inspired'],p:['Planted by','','planted'],
  u:['United with Rome, leaving','','united with Rome'],d:['One side of the split in','','split'],s:['Became self-governing from','Succeeded','became self-governing'],m:['Formed by a union that included','','union'],
- j:['Later joined with','','joined'],t:['','Taught or mentored by','taught'],c:['','Came to faith through','came to faith'],w:['','Worked with','worked with'],x:['','No personal mentor is recorded. Placed in the stream of','later in the same stream']};
+ j:['Later joined with','','joined'],t:['','Taught or mentored by','taught'],c:['','Came to faith through','came to faith'],w:['','Worked with','worked with'],x:['','No mentor is confirmed. Placed in the stream of','later in the same stream']};
 const SOFT='ix'; // links of influence only, drawn as dashes
 // years to pixels: later centuries get more room
 const SC=[[-5,3],[500,1.3],[1000,2],[1500,5],[1800,9],[1900,24]];
@@ -377,7 +377,7 @@ function render(){
   $('opts').innerHTML=h;
   const sw=(c,n)=>`<span class="s" style="--c:${c}">${n}</span>`, fams=[...new Set(on.map(n=>n.fam))].filter(k=>FAMILIES[k]);
   $('key').innerHTML=(v==='doctrines'?`<div>${Object.values(DOCTRINES[st.doctrines][1]).map(d=>sw(d[1],d[0])).join('')}${sw('#9aabb0','Not placed')}</div>`:(v==='waves'||v==='families')?'':`<div class="wide">${Object.keys(FAMILIES).filter(k=>fams.includes(k)).map(k=>sw(COL[k],FAMILIES[k])).join('')}</div>`)
-   +`<div><span class="s">${v==='people'?'Taught, led or worked with':'Came out of'}</span><span class="s dash">Inspired${v==='people'?', or no mentor recorded':''}</span><span class="x">Broke away</span><span class="rg">Click for the reason</span><span class="tk">Event on a line</span><span class="ec">Church history</span><span class="ew">World history</span></div>`
+   +`<div><span class="s">${v==='people'?'Taught, led or worked with':'Came out of'}</span><span class="s dash">Inspired${v==='people'?', or no mentor confirmed':''}</span><span class="x">Broke away</span><span class="rg">Click for the reason</span><span class="tk">Event on a line</span><span class="ec">Church history</span><span class="ew">World history</span></div>`
    +(v==='waves'?'':`<div><span class="ou">⊘ Outside the Nicene Creed</span><span>◇ Disputed</span><span>⚠ Serious harm on record</span></div>`);
   $('key2').innerHTML=$('key').innerHTML;
   if(v!=='waves'){$('key').insertAdjacentHTML('afterbegin','<div class="tl"></div>');tally()}
@@ -448,7 +448,7 @@ function openCard(n,at,q,keys){
   if(keys)$('close').focus({preventScroll:true});
   shown=n;tick()}
 // the card for ten years: everything that began in them, and how that compares
-const HOW={b:'broke away',d:'came from a split',g:'grew out of another',r:'began as a renewal',i:'were inspired by another',p:'were planted',u:'united with Rome',s:'became self-governing or succeeded',m:'came from a union',t:'were taught or mentored',c:'came to faith through another',w:'worked with another',x:'have no recorded mentor',j:'joined'};
+const HOW={b:'broke away',d:'came from a split',g:'grew out of another',r:'began as a renewal',i:'were inspired by another',p:'were planted',u:'united with Rome',s:'became self-governing or succeeded',m:'came from a union',t:'were taught or mentored',c:'came to faith through another',w:'worked with another',x:'have no confirmed mentor',j:'joined'};
 const span=d=>d+10>NOW?`${fy(d)} to ${NOW}`:d<1000?`AD ${d||1} to ${d+9}`:`${d} to ${d+9}`, short=d=>(d<1000?'AD ':'')+d+'s', count=d=>L.tens.get(d)?.l.length||0;
 function openTen(d,keys){
   const q=L.tens.get(d)||{l:[],on:0}, v=st.view, one=q.l.length===1, what=v==='people'?one?'person':'people':v==='waves'?one?'move':'moves':one?'church or movement':'churches and movements', c=$('card'), first=Math.floor(T0()/10)*10, last=Math.floor(NOW/10)*10;

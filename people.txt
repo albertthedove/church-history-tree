@@ -241,7 +241,7 @@ osbo|T. L. Osborn|1947|2013|bran|i|pent|1923|T. L. Osborn|Took mass healing crus
 hagi|Kenneth E. Hagin|1950|2003|keny|i|pent|1917|Kenneth E. Hagin|Built the Word of Faith movement. His writing closely follows Kenyon’s in places.|
 cope|Kenneth Copeland|1967|now|hagi|t|pent|1936|Kenneth Copeland|Word of Faith preacher who once worked as Oral Roberts’ pilot.|orob:w
 mcca|Ray McCauley|1978|2024|hagi|t|pent|1949|Ray McCauley|Founded Rhema Bible Church in South Africa.|
-doll|Creflo Dollar|1986|now|cope|t|pent|1962|Creflo Dollar|Word of Faith preacher who founded World Changers Church in Georgia.|
+doll|Creflo Dollar|1986|now|cope|x|pent|1962|Creflo Dollar|Word of Faith preacher who founded World Changers Church in Georgia.|
 prin|Joseph Prince|1997|now|hagi|i|pent|1963|Joseph Prince|Singapore pastor known for his emphasis on grace.|
 hinn|Benny Hinn|1973|now|kuhl|i|pent|1952|Benny Hinn|Healing evangelist whose crusades and television programme reached many countries.|
 chom|David Yonggi Cho|1958|2021|orob|x|pent|1936|David Yonggi Cho|Built the world’s largest congregation on home groups.|
@@ -267,7 +267,7 @@ wmil|William Miller|1831|1849|edwa|x|bapt|1782|William Miller (preacher)|Baptist
 ctru|Charles Taze Russell|1870|1916|wmil|i|other|1852|Charles Taze Russell|Started the Bible Student movement, from which Jehovah’s Witnesses came.|
 jonj|Jim Jones|1952|1978|bran|w|other|1931|Jim Jones|Preacher who founded the Peoples Temple and led its members to their deaths at Jonestown.|
 guti|Ezekiel Guti|1960|2023|bhen|w|pent|1923|Ezekiel Guti|Founder of ZAOGA Forward in Faith in Zimbabwe, who preached for 75 years.|
-kumu|William Kumuyi|1973|now|wesl|i|pent|1941|William Kumuyi|Mathematics lecturer who founded Deeper Christian Life Ministry.|finn:i,spur:i
+kumu|William Kumuyi|1973|now|wesl|x|pent|1941|William Kumuyi|Mathematics lecturer who founded Deeper Christian Life Ministry.|
 buch|Angus Buchan|1980|now|bonn|x|other|1947|Angus Buchan|Farmer in Greytown, South Africa, who became an evangelist.|
 agyi|Charles Agyinasare|1983|now|idah|t|pent|1962|Charles Agyinasare|Healing evangelist who founded Perez Chapel in Ghana. He came to faith in the Church of Pentecost.|
 sono|Mosa Sono|1983|now|mcca|w|pent|||Bishop who leads Grace Bible Church in Soweto.|
@@ -292,10 +292,10 @@ osay|Arome Osayi|2006|now|akpa|t|pent|1977||Apostle who founded the Remnant Chri
 boat|Victor Kusi Boateng|2007|now|dunc|t|pent|1971|Victor Kusi Boateng|Founder of Power Chapel Worldwide in Kumasi, Ghana. The year he began is not known, so the start of this line is a guess.|
 maka|Emmanuel Makandiwa|2008|now|boat|t|pent|1977|Emmanuel makandiwa|Founder of United Family International Church in Zimbabwe. He was a pastor in the Apostolic Faith Mission until 2008.|
 selm|Joshua Selman|2011|now|kumu|x|pent|1980|Joshua Selman|Founder of Koinonia (Eternity Network International), known for his teaching on prayer and the Holy Spirit.|
-emir|Emmanuel Iren|2012|now|oyak|t|pent|1989|Emmanuel Iren|Preacher and singer who founded Celebration Church International. He studied at Covenant University.|
-ezej|Jerry Eze|2013|now|oyed|t|pent|1982|Jerry Eze|Founder of Streams of Joy, who leads the daily online prayers known as NSPPD.|
+emir|Emmanuel Iren|2012|now|oyed|x|pent|1989|Emmanuel Iren|Preacher and singer who founded Celebration Church International. He studied at Covenant University.|
+ezej|Jerry Eze|2013|now|adeb|x|pent|1982|Jerry Eze|Founder of Streams of Joy, who leads the daily online prayers known as NSPPD. Sources name different mentors: Vanguard names David Oyedepo, and Legit.ng names Joshua Selman. Neither quotes his own words.|
 lube|Grace Lubega|2014|now|keny|i|pent|1987|Grace Lubega|Apostle and former banker who founded Phaneroo in Kampala.|
-orok|Michael Orokpo|2019|now|osay|t|pent|1981||Apostle and chemist who founded Encounter Jesus Ministries International in Abuja.|enen:i,oyak:i
+orok|Michael Orokpo|2019|now|osay|t|pent|1981||Apostle and chemist who leads Encounter Jesus Ministries International in Abuja.|
 mola|Koketso Molaolwe|2020|now|bosh|x|pent|||Pastor who founded Mmuso Church in Pretoria with his wife Thato. He also leads Mmuso Worship.|
 akpa|John Akpami|1987|now|idah|x|pent|1956||Pastor and author who began the Christian Teaching Centre in Zaria, Nigeria, and trains younger ministers.|
 watk|Sherman Watkins|1970|now|seym|x|pent|||Bishop in Columbus, Ohio, who founded Higher Ground Always Abounding Assemblies in 1988.|

@@ -259,25 +259,25 @@ c:hchm*|Leaders such as Arthur Wallis and Bryan Jones thought that renewal could
 c:oca|The Russian mission in America could not be run from the Soviet Union. Moscow granted self-government in 1970. Constantinople does not recognise its right to do so.
 c:sspx|Lefebvre believed that Vatican II went wrong on the Mass, religious freedom and other faiths. He consecrated four bishops in 1988 without the pope’s consent. Rome called it a schismatic act.
 c:pca|They objected to liberal theology and women’s ordination in the Southern church, and to plans for union with the Northern church. Some critics add resistance to civil rights, which the PCA has since repented of.
-c:deep|Kumuyi held a Bible study for students. His church, the Apostolic Faith, expelled him in 1975 for preaching without credentials.
+c:deep|Kumuyi held a Bible study for students. His church, the Apostolic Faith, expelled him in 1975. Sources give different reasons: preaching without credentials, or preaching on the baptism of the Holy Spirit.
 c:elcs|Apartheid had kept missions apart by area and language. Four Black regional churches united. The white Lutheran churches stayed outside.
 c:iurd|Macedo and his brother-in-law R. R. Soares left another Pentecostal church and began in a former funeral home. Soares later left after a dispute over how to lead.
 c:cont|The Episcopal Church approved women priests in 1976 and was revising the prayer book. These Anglicans said that it had left the historic faith.
 c:ucau|The three churches wanted a church that was truly Australian and showed the unity of Christ. About a third of the Presbyterians stayed out.
 c:rhem*|McCauley and his wife Lyndie trained under Hagin in Tulsa in 1978 and 1979 and brought his teaching home.
 c:nige|The Church in West Africa had grown too large for one province, and Nigeria had more than enough dioceses for its own.
-c:c3|Pringle was converted in New Zealand’s charismatic renewal. He moved to Sydney to start a church with modern music and media.
+c:c3|Phil and Chris Pringle came from Christchurch in New Zealand in 1980 to start a church in Sydney. The church belongs to the charismatic movement.
 c:winn*|Oyedepo said that in an 18-hour vision in 1981 God told him to free people from the devil’s oppression through the word of faith. He was influenced by Hagin and Copeland.
 c:vine|Wimber wanted healing and prophecy practised openly in services. Calvary Chapel leaders thought this went too far and suggested he use another name, so he joined Gulliksen’s Vineyard.
-c:hill|Brian Houston wanted a church for young people in Sydney’s north-west. He had come from his father’s Assemblies of God church. In 2018 Hillsong left to ordain its own ministers.
+c:hill|Brian and Bobbie Houston began services in a school hall in Sydney’s north-west in 1983. In 2018 Hillsong left the Australian Christian Churches and became a denomination of its own, which lets it ordain its own pastors.
 c:icgc*|Otabil wanted practical teaching and African self-respect in a charismatic church. It began with a small prayer group.
 c:wato*|The Skinners came from Canada to a country hurt by war and AIDS. They wanted a church that would also care for orphans.
 c:apk|In 1986 the NGK’s document Church and Society said that apartheid could not be defended from the Bible. This group disagreed and formed a church for white Afrikaners.
-c:chem*|Oyakhilome led a student fellowship that grew into a church. He taught faith, healing and miracles and was influenced by Hagin and Idahosa.
+c:chem*|Oyakhilome led a student fellowship that grew into a church. He calls Benson Idahosa a model who changed his idea of ministry.
 c:elca|The three churches wanted one Lutheran voice in the United States. One of them had itself broken from the Missouri Synod over how to read the Bible.
-c:mfm|Olukoya, a scientist, held a prayer meeting at home that stressed deliverance from evil powers. He had grown up in the Christ Apostolic Church.
+c:mfm|Olukoya, a scientist, held a prayer meeting at home that stressed deliverance from evil powers. His father was a pastor in the Christ Apostolic Church.
 c:cbf|Conservatives had won control of the Southern Baptist Convention. Moderates objected over women in ministry, freedom of conscience and the running of seminaries.
-c:shof*|Fred May began a student outreach in Stellenbosch, which grew into a church. No quarrel with a parent church is on record.
+c:shof*|It grew from work among students in Stellenbosch. No quarrel with a parent church is on record.
 c:icoc|Kip McKean’s churches required one-to-one discipling and taught that only their members were truly baptised disciples. The older Churches of Christ objected to this control.
 c:erit|Eritrea became independent from Ethiopia in 1993 and asked for a church of its own. The Coptic pope, Shenouda III, agreed.
 c:toro|Randy Clark preached in January 1994 and people laughed, wept and fell. Vineyard leaders later objected to unusual behaviour, such as animal noises, being promoted. Supporters pointed to changed lives.
@@ -723,7 +723,7 @@ c:doxa|Alan Platt founded it in 1996 within the Apostolic Faith Mission of South
 c:crcb|At and Nyretta Boshoff began it in the Red Cross Hall in Bloemfontein in 1994. No mother church is on record, so the line shown is the nearest stream.
 c:gbcs|Rhema, under Ray McCauley, sent Andra’e and Edana Knoetze to start a church in Soweto in 1982. It was handed to Mosa Sono in September 1983.
 c:strj|Jerry Eze founded the church in 2013. No mother church is on record, so the line shown is the nearest stream.
-c:lcho|Lazarus Muoka served as a pastor in another church. He says that a vision in 1994 told him to leave, and he founded this church in December 2002. The sources read do not name the church he left.
+c:lcho|Lazarus Muoka served as a pastor in another church. He says that dreams from God in 1994 told him to leave and start his own. This church was founded in December 2002.
 p:sono|Rhema, under Ray McCauley, sent a couple to start a church in Soweto in 1982. Sono served under them and took over in September 1983.
 p:orit*|He trained at All Nations for Christ Bible Institute in Benin City, the school that Benson Idahosa founded.
 p:oluk|His ministry was shaped by the work of Joseph Ayo Babalola, the prophet of the Christ Apostolic Church. Olukoya’s father was a pastor in that church.
@@ -739,7 +739,7 @@ c:hotr|Paul Adefarasin began it in his mother’s living room in 1994. No mother
 c:salm|David Ibiyeomie trained at the Bible school of David Oyedepo, who leads Winners’ Chapel. He started his own church in 1997.
 c:rcnm|Arome Osayi founded it in Makurdi in December 2006. Another account dates it to 2002, when he says he was called. No mother church is on record, so the line shown is the nearest stream.
 c:koin|Joshua Selman founded Eternity Network International in 2011, after he had studied in Zaria and led student meetings there. Koinonia is its gathering for worship and teaching. No mother church is on record, so the line shown is the nearest stream.
-c:ejmi|Michael Orokpo served in the Remnant Christian Network and was ordained there in 2019. He then started his own ministry. The exact year is not known.
+c:ejmi|Michael Orokpo was ordained in the Remnant Christian Network in 2019. The year this ministry began is not known, so the start of the line is a guess.
 c:mmus|Koketso and Thato Molaolwe started it in 2020, during the COVID-19 lockdown. No mother church is on record, so the line shown is the nearest stream.
 p:osay*|Akpami’s own website says that Osayi has several times called him his spiritual father.
 p:jake*|In 2016 Jakes wrote on X, “We honor my spiritual father Bishop Sherman S. Watkins!” He had joined Watkins’s fellowship of churches in 1988.
@@ -750,14 +750,10 @@ p:agyi*|A history of Pentecostalism in Ghana says that he studied crusade planni
 p:otab*|A history of Pentecostalism in Ghana says that he has spoken of Duncan-Williams’s good effect on his life. He has also said that he changed his way of preaching after he heard Kenneth Hagin. This is influence and not mentoring.
 p:adel*|Asked in 2016 about his mentors, he said that he had been influenced by Myles Munroe, T. L. Osborn, Benson Idahosa, Enoch Adeboye and David Oyedepo.
 p:guti*|After Guti’s group was put out of the Apostolic Faith Mission in 1959, it joined Bhengu’s Assemblies of God. In 1971 Guti studied in Dallas at the Bible school that Gordon Lindsay founded.
-p:ezej*|An article in Vanguard in 2026 says that David Oyedepo mentored him. Legit.ng names Joshua Selman as his spiritual father instead. Neither quotes his own words.
-p:emir*|Two biography websites call him a spiritual son of Chris Oyakhilome. Neither quotes his own words.
 p:oyed|Idahosa ordained him as a bishop and is described as his life mentor. Oyedepo also names Kenneth Hagin and Kenneth Copeland among his mentors.
 p:warr*|He counts Billy Graham among his mentors. He says that he learned from Graham to build a ministry on a team.
 p:pipe*|He calls Jonathan Edwards his “most influential dead theologian”. Of the teachers he knew in person, he says that Daniel Fuller influenced him most.
-p:doll*|Copeland is described as his mentor.
 p:cope|He began his ministry in 1967, after he attended Hagin’s seminars for pastors.
 p:prin*|He credits Kenneth Hagin with helping believers to see further into God’s Word. He says that God later told him that he was not preaching grace.
-p:kumu*|A founding member of his church told The Sun, a Nigerian newspaper, that he was shaped by the writings of John Wesley, Charles Finney and Charles Spurgeon. He never met them, so this is influence and not mentoring.
 p:lube*|A biography says that he loves to read E. W. Kenyon and C. S. Lewis. This is influence through books. No personal mentor was found in the sources read.
-p:orok*|A profile names Arome Osayi as his spiritual father. He was ordained in Osayi’s network in 2019. It also says that he received from Paul Enenche and Chris Oyakhilome.
+p:orok*|A profile names Arome Osayi as his spiritual father. He was ordained in Osayi’s network in 2019.
