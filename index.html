@@ -1237,6 +1237,16 @@ function lines(c,g,a,b,o={}){
   }c.globalAlpha=1}
 // the point where a line leaves its parent: a circle to click for the reason, with a cross in it when the two broke apart
 const FORK=20;
+// the circle that opens the reason for a link glows under the pointer. Touch screens have no pointer, so there each circle gives one soft pulse when it first comes into view.
+let forkHot=null;const met=new Map(), touch=()=>matchMedia('(hover: none)').matches;
+function glowForks(c,g){const now=performance.now();let more=false;
+  for(const q of hits){if(!q.why)continue;const k=colour(q.n),R=Math.max(4,Math.min(7,7*Math.sqrt(g.kx)));
+    if(q.n===forkHot){c.globalAlpha=1;const a=c.createRadialGradient(q.x,q.Y,R,q.x,q.Y,R+18);a.addColorStop(0,k+'cc');a.addColorStop(.45,k+'55');a.addColorStop(1,k+'00');c.fillStyle=a;c.beginPath();c.arc(q.x,q.Y,R+18,0,7);c.fill();
+      c.fillStyle=mix(bg,k,.35);c.strokeStyle='#ffffff';c.lineWidth=2.4;c.beginPath();c.arc(q.x,q.Y,R+3,0,7);c.fill();c.stroke();
+      if(q.n.k==='b'){c.lineWidth=2;c.beginPath();c.moveTo(q.x-4,q.Y-4);c.lineTo(q.x+4,q.Y+4);c.moveTo(q.x+4,q.Y-4);c.lineTo(q.x-4,q.Y+4);c.stroke()}}
+    else if(touch()&&!calm()&&g.kx>.5){if(!met.has(q.n))met.set(q.n,now);const t=(now-met.get(q.n))/1100;if(t<1){more=true;c.globalAlpha=.8*(1-t);c.strokeStyle=k;c.lineWidth=2.5;c.beginPath();c.arc(q.x,q.Y,R+16*t,0,7);c.stroke()}}}
+  if(more)tick()}
+const setFork=n=>{if(n!==forkHot){forkHot=n;tick()}};
 function fork(c,n,g,dim){const y=n.y+FORK,x=g.ox+g.kx*X(n,y),Y=g.oy+y;c.globalAlpha=dim;c.lineWidth=1.8;const R=Math.max(3,Math.min(7,7*Math.sqrt(g.kx)));if(R<4.5)c.lineWidth=1.2;
   if(n.why){c.beginPath();c.arc(x,Y,R,0,7);c.fillStyle=bg;c.fill();c.stroke()}
   if(n.k==='b'&&R>=5){c.beginPath();c.moveTo(x-3.2,Y-3.2);c.lineTo(x+3.2,Y+3.2);c.moveTo(x+3.2,Y-3.2);c.lineTo(x-3.2,Y+3.2);c.stroke()}
@@ -1405,7 +1415,7 @@ function draw(){
   // the year and the words under it keep their own space
   c.font='15px Figtree,sans-serif';const mid=mw+vw/2, nw=Math.min(vw,c.measureText($('now').textContent).width+24)/2, rows2=[['year',120],['era',110],['now',nw]].flatMap(([id,q])=>{const el=$(id),a=[],Y=bar+12+el.offsetTop;for(let v=Y+8;v<Y+el.offsetHeight;v+=14)a.push([mid-q,mid+q,v]);return a});
   const under=(x,Y)=>rows2.some(q=>x>q[0]&&x<q[1]&&Math.abs(Y-q[2])<12);
-  ticks(c,g,y,lit,top,bar+12,busy.concat(used,rows2),under);hits=hits.filter(q=>q.Y>bar+8&&q.x>mw&&!under(q.x,q.Y));
+  ticks(c,g,y,lit,top,bar+12,busy.concat(used,rows2),under);hits=hits.filter(q=>q.Y>bar+8&&q.x>mw&&!under(q.x,q.Y));glowForks(c,g);
   c.restore();
   // a glowing line whose name is not on screen shows it beside the pointer
   if(hot&&hotAt&&!show.has(hot)){const q=wid(hot)/2+12;show.set(hot,[Math.max(mw+q,Math.min(w-q,hotAt[0])),Math.max(bar+20,hotAt[1]-26),'f'])}
@@ -1651,13 +1661,13 @@ sg.addEventListener('click',e=>{if(e.target.closest('a,button,#map,#ruler,#world
 const lineAt=e=>{const r=sg.getBoundingClientRect(),x=e.clientX-r.left,Y=e.clientY-r.top;if(!G0||x<G0.mw||x>G0.w||Y>G0.py+8)return null;
   const v=Math.max(0,Math.min(G0.y,G0.y-(G0.py-Y)));let b=null,d=11;for(const n of L.nodes){if(n.y>v||n.ye<v-6)continue;const q=Math.abs(G0.ox+Z*X(n,v)-x);if(q<d||q===d&&n.s>b.s){d=q;b=n}}return b};
 const setHot=(n,at)=>{if(n===hot&&!at===!hotAt&&(!at||!pool.get(n)?.classList.contains('float')))return;hot=n;hotAt=at;tick()};
-sg.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;if(drag&&moved)return setHot(null,null);
+sg.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;setFork(null);if(drag&&moved)return setHot(null,null);
   const E=e.target.closest('.ev');if(E){setHot(null,null);return setEv(+E.dataset.e)}
   const a=e.target.closest('.n');if(a){setEv(null);return setHot(L.id[a.dataset.n],null)}
   if(e.target.closest('#world'))return; // the map looks after itself
   if(e.target.closest('button,#map,#ruler,#jump')){setEv(null);return setHot(null,null)}
-  const q=hitAt(e),n=q?q.n:lineAt(e),r=sg.getBoundingClientRect(),i=n?null:evAt(e);setEv(i);sg.style.cursor=n||i!==null?'pointer':'';setHot(n,n?[e.clientX-r.left,e.clientY-r.top]:null)});
-sg.addEventListener('pointerleave',()=>{setHot(null,null);setEv(null)});
+  const q=hitAt(e),n=q?q.n:lineAt(e);setFork(q&&q.why?n:null);const r=sg.getBoundingClientRect(),i=n?null:evAt(e);setEv(i);sg.style.cursor=n||i!==null?'pointer':'';setHot(n,n?[e.clientX-r.left,e.clientY-r.top]:null)});
+sg.addEventListener('pointerleave',()=>{setFork(null);setHot(null,null);setEv(null)});
 $('names').addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))setHot(L.id[e.target.dataset.n],null)});
 $('names').addEventListener('focusout',()=>setHot(null,null));
 // ---------- world map controls ----------
