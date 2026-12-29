@@ -308,7 +308,7 @@ c:cogic|L|5.5 million members|2016|r|Church of God in Christ
 c:agli|L|1,458,992 people|2020|r|Philippine Independent Church
 c:frik|L|about 180,000 Friends in Africa||r|Quakers in Africa
 c:chco|L|between 1.7 and 2 million members|2022|r|Churches of Christ
-c:naza|L|2,640,216 members|2020|r|Church of the Nazarene
+c:naza|L|2,764,205 members|2025|r|Church of the Nazarene
 c:afm|L|1.2 million members||r|Apostolic Faith Mission of South Africa
 c:adbr|L|12 million members|2013|r|Assembleias de Deus
 c:swpe||87,392 members|2017|r|Swedish Pentecostal Movement
