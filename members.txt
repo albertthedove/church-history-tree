@@ -53,6 +53,6 @@ meth|p:insk p:song
 pent|p:farr p:wood p:durh p:wigg p:prce p:lind p:aaal p:bosw p:kuhl
 pentl|p:osbo p:idah p:hinn p:doll p:akpa p:bakr p:sule p:boat p:cope
 prot|p:osbo p:idah p:hinn p:doll p:akpa p:bakr p:sule p:boat p:cope p:hudt p:moll p:torr p:carm p:rama p:scof p:finc p:buch p:macd p:tynd p:munt p:armi p:wang p:ntsi p:watk
-pentl|c:chil c:iepc c:apfb c:heal c:lrai c:lago c:lake c:char c:zaog c:wof c:jesm c:hchm c:iurd c:elms c:actc c:mfra c:fahu c:iigd c:mcib c:wols c:fcbc c:rena c:jcck c:ligh c:wlbc c:mira c:shof c:toro c:casa c:emba c:crcb c:hotr c:nar c:duna c:impd c:fuli c:lcho c:cthy c:rcnm c:ufic c:ecgj c:koin c:ccig c:strj c:ejmi c:mmus c:apfp c:tpm c:ncsg c:chem c:scoa c:calv
+pentl|c:chil c:iepc c:apfb c:heal c:lrai c:lago c:lake c:char c:zaog c:wof c:jesm c:hchm c:iurd c:elms c:actc c:mfra c:fahu c:iigd c:mcib c:wols c:fcbc c:rena c:jcck c:ligh c:wlbc c:mira c:shof c:toro c:casa c:emba c:crcb c:hotr c:nar c:duna c:impd c:fuli c:lcho c:cthy c:rcnm c:ufic c:ecgj c:koin c:ccig c:strj c:ejmi c:mmus c:apfp c:tpm c:ncsg c:chem c:scoa c:calv c:cgmi
 onet|c:pawo c:aafc c:sojc
 protl|c:prus c:qibo c:muky c:coci c:ssec c:viet c:kale c:sibm c:conf c:cctt c:eccg c:cesa c:taiz c:uccj c:csi c:ekdg c:zamb c:ucpn c:cnic c:pkis c:ucau c:ucsi c:ucan c:hous c:fang c:tang c:shou c:earl c:ecwa c:ucc c:jesf c:kesw c:dowi c:eare c:brud c:born c:mill c:plym c:excl c:molo c:icoc c:coga c:bic
