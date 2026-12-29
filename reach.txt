@@ -158,3 +158,6 @@ c:mira|more than 1,000 churches in Uganda||r|Miracle Centre Cathedral
 c:pere|more than 400 branches in 26 countries||r|Perez Chapel International
 c:wmsc|found in 175 countries|2024|o|World Mission Society Church of God
 c:carh|23 charterhouses|2026|r|Carthusians
+c:ocuk|6,185 parishes|2022|r|Orthodox Church of Ukraine
+c:uocm|8,097 parishes|2024|r|Ukrainian Orthodox Church (Moscow Patriarchate)
+c:sspx|733 priests and about 1,480 workers in all||r|Society of Saint Pius X

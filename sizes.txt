@@ -9,7 +9,7 @@ c:metg|L||||Methodist Church Ghana
 c:telu|L|844,150 members|2023|o|Samavesam of Telugu Baptist Churches
 c:cbne|L|1.5 million members|2023|o|Council of Baptist Churches in Northeast India
 c:pcin|L|1,467,529 members|2018|r|Presbyterian Church of India
-c:aelc|S||||Andhra Evangelical Lutheran Church
+c:aelc|S|more than 3.5 million members||r|Andhra Evangelical Lutheran Church
 c:goss|L|about 500,000 members||r|Gossner Evangelical Lutheran Church in Chotanagpur and Assam
 c:ceyl|L|54,200 members|2017|r|Church of Ceylon
 c:pcng|L|about 7 million members||r|Presbyterian Church of Nigeria
@@ -18,7 +18,7 @@ c:nigb|L|9,015,000 members|2025|o|Nigerian Baptist Convention
 c:prpk|L|about 500,000 members|2025|r|Presbyterian Church of Pakistan
 c:meci|L|648,000 members||r|Methodist Church in India
 c:egyp|L|about 250,000 members||r|Evangelical Church of Egypt (Synod of the Nile)
-c:nias|S||||Protestant Christian Church of Nias
+c:nias|S|about 357,000 members||r|Protestant Christian Church of Nias
 c:ptai|L|238,372 members||r|Presbyterian Church in Taiwan
 c:malg|L|5,356,456 members|2023|r|Malagasy Lutheran Church
 c:elcn|L|853,522 members|2023|r|Evangelical Lutheran Church in Namibia
@@ -49,7 +49,7 @@ c:cctt|L|about 160,000 members|2011|r|Church of Christ in Thailand
 c:uccj|L|152,074 members|2024|r|United Church of Christ in Japan
 c:sojc|BL|433,108 members claimed, but far fewer were active|1989|o|Spirit of Jesus Church
 c:brea|B|33,132 members in Taiwan|2005|r|Bread of Life Church
-c:kosi|BS||||Kosin Presbyterian Church in Korea
+c:kosi|BS|473,497 members|2017|r|Kosin Presbyterian Church in Korea
 c:gmit|L|2 million members||r|Christian Evangelical Church in Timor
 c:uccp|L|1.5 million by its own count, 470,792 in the 2020 census|2020|o|United Church of Christ in the Philippines
 c:kiha|BS|335,000 members|2006|r|Presbyterian Church in the Republic of Korea
@@ -93,7 +93,7 @@ c:beli|BL|3.5 million members||o|Believers Eastern Church
 c:shou|S|about 1,000 members|2011|r|Shouwang Church
 c:duna|L|seats 100,000 people|2018|r|Dunamis International Gospel Centre
 c:cthy|L|225,000 members|2019|r|Satish Kumar (pastor)
-c:earl|S||||Early Rain Covenant Church
+c:earl|S|more than 500 members|2018|r|Early Rain Covenant Church
 c:ufic|S||||United Family International Church
 c:ecgj|L|over 95,000 at its largest services|2017|r|Jesus Nation Church
 c:mcgi|B||||Members Church of God International
@@ -218,8 +218,8 @@ c:pcir|L|about 185,000 members||o|Presbyterian Church in Ireland
 c:coir|L|126,414 members in the Republic, and about 260,000 in Northern Ireland|2016|r|Church of Ireland
 c:waln|L|42,441 on its electoral roll|2018|r|Church in Wales
 c:polo|L|about 500,000 members|2021|r|Polish Orthodox Church
-c:albo|L|||r|Albanian Orthodox Church
-c:mkdo|L|||r|Macedonian Orthodox Church
+c:albo|L|about 500,000 to 700,000 members||r|Albanian Orthodox Church
+c:mkdo|L|about 1.35 million members||r|Macedonian Orthodox Church
 c:uocm|L|||r|Ukrainian Orthodox Church (Moscow Patriarchate)
 c:rogc|L|504,280 members|2016|r|Romanian Greek Catholic Church
 c:slgc|L|about 350,000 members|2008|r|Slovak Greek Catholic Church
@@ -381,15 +381,15 @@ c:tond|B|||r|Tondrakians
 c:atho|S|||r|Mount Athos
 c:rusk|BS|||r|Metropolis of Kyiv
 c:mong|BS|||r|Christianity among the Mongols
-c:cama|B|||r|Camaldolese
+c:cama|B|67 members, 35 of them priests|2018|r|Camaldolese
 c:pata|S|||r|Pataria
 c:carh|B|||r|Carthusians
 c:petb|B|||r|Petrobrusians
-c:prem|B|||r|Premonstratensians
-c:carm|B|||r|Carmelites
+c:prem|B|more than 1,600 members|2024|r|Premonstratensians
+c:carm|B|2,041 members, besides 3,978 Discalced Carmelites|2022|r|Carmelites
 c:clas|B|over 20,000 nuns|2011|r|Poor Clares
 c:bosc|B|||r|Bosnian Church
-c:ausf|BS|||r|Order of Saint Augustine
+c:ausf|BS|2,457 friars|2022|r|Order of Saint Augustine
 c:spif|B|||r|Fraticelli
 c:hesy|S|||r|Hesychasm
 c:ewos|B|||r|Ewostatewos
@@ -397,3 +397,13 @@ c:stri|B|||r|Strigolniki
 c:tabo|B|||r|Taborites
 c:este|B|||r|Stephanites
 c:kong|BS|||r|Catholic Church in Kongo
+c:arme||about 6 million members||r|Armenian Apostolic Church
+c:bene||6,802 members, 3,419 of them priests|2020|r|Benedictines
+c:fran||12,726 friars in its largest branch|2020|r|Order of Friars Minor
+c:capu||10,349 friars|2020|r|Order of Friars Minor Capuchin
+c:shak||2 members|2026|r|Shakers
+c:remo||about 5,000 members and friends|2016|r|Remonstrants
+c:gree||8 to 10 million members||r|Church of Greece
+c:csci||about 400,000 members worldwide|2008|o|Christian Science
+c:brud||about 3,000 members|2024|r|Bruderhof Communities
+c:roco||more than 400,000 members||r|Russian Orthodox Church Outside Russia
