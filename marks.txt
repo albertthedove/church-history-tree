@@ -228,3 +228,107 @@ p:ahns|creed|o|One group of his followers teaches that he was the second coming 
 p:mhle|creed|o|His followers hold that he is the Promised Pastor of the New Testament and the successor to Jesus Christ.|Wikipedia: Shincheonji Church of Jesus|https://en.wikipedia.org/wiki/Shincheonji_Church_of_Jesus
 p:quib|creed|o|He calls himself the “Appointed Son of God”.|Wikipedia: Kingdom of Jesus Christ (church)|https://en.wikipedia.org/wiki/Kingdom_of_Jesus_Christ_(church)
 p:zhao|creed|o|His church rejects the Trinity and teaches that Christ has returned as a Chinese woman.|Wikipedia: Eastern Lightning|https://en.wikipedia.org/wiki/Eastern_Lightning
+c:cac|creed|y|God exists as three persons, each equally and fully God.|The tenets of CAC (a branch’s page)|https://cachastings.org/?p=697
+c:cac|bible|y|It holds to the authority of Scripture and accepts the Bible’s teaching in its entirety.|The tenets of CAC (a branch’s page)|https://cachastings.org/?p=697
+c:cac|faith|y|Those who trust in Christ as Saviour are forgiven and declared right with God. The statement does not use the word “alone”.|The tenets of CAC (a branch’s page)|https://cachastings.org/?p=697
+c:kicc|creed|y|One God is made known in three persons: Father, Son and Holy Spirit. Jesus is God.|KICC, Statement of faith|https://www.kicc.org.uk/church/statement-of-faith/
+c:kicc|bible|y|The Bible is the only infallible and authoritative Word of God.|KICC, Statement of faith|https://www.kicc.org.uk/church/statement-of-faith/
+c:kicc|faith|y|People are born again by confessing and believing in the Lord Jesus. The statement does not use the word “alone”.|KICC, Statement of faith|https://www.kicc.org.uk/church/statement-of-faith/
+c:pere|creed|y|It confesses that Jesus is God and that the Holy Spirit is the third person of the Trinity.|Africa Churches: Perez Chapel|https://africachurches.com/?p=13863
+c:pere|bible|y|It calls Scripture the inspired Word of God and says that it believes the whole Bible.|Africa Churches: Perez Chapel|https://africachurches.com/?p=13863
+c:pere|faith|y|Salvation is open to all who receive Jesus Christ as Lord and Saviour. The statement does not use the word “alone”.|Africa Churches: Perez Chapel|https://africachurches.com/?p=13863
+c:lifc|creed|y|God has always been Father, Son and Holy Spirit, coequal and one God.|Life.Church, Beliefs|https://www.life.church/beliefs/
+c:lifc|bible|y|The Bible is inspired by God and is truth without error.|Life.Church, Beliefs|https://www.life.church/beliefs/
+c:lifc|faith|y|Only by trusting in Jesus Christ can anyone be saved.|Life.Church, Beliefs|https://www.life.church/beliefs/
+c:efca|creed|y|One God in three equally divine persons. Jesus is fully God and fully man.|EFCA, Statement of faith|https://www.efca.org/sof
+c:efca|bible|y|The Bible is the ultimate authority by which everything else is judged.|EFCA, Statement of faith|https://www.efca.org/sof
+c:efca|faith|y|People are justified by God’s grace through faith alone in Christ alone.|EFCA, Statement of faith|https://www.efca.org/sof
+c:newf|creed|y|It names the Nicene and Athanasian creeds among its statements of belief.|Newfrontiers Together, Beliefs|https://newfrontierstogether.org/about-us/beliefs/
+c:newf|bible|y|It aims to plant churches on biblical principles and to restore existing churches to them.|Newfrontiers Together, Beliefs|https://newfrontierstogether.org/about-us/beliefs/
+c:newf|faith|y|It says that justification is by faith alone.|Newfrontiers Together, Beliefs|https://newfrontierstogether.org/about-us/beliefs/
+c:naza|bible|y|Nothing that is not in Scripture may be made an article of faith.|Church of the Nazarene, Articles of faith|https://nazarene.org/who-we-are/articles-faith
+c:tpm|creed|y|Its doctrines broadly follow Pentecostal churches that teach the Trinity.|Wikipedia: The Pentecostal Mission|https://en.wikipedia.org/wiki/The_Pentecostal_Mission
+c:mfm|creed|y|One true God lives forever in three persons: Father, Son and Holy Spirit.|MFM, Beliefs|https://www.mountainoffire.org/About/Beliefs
+c:mfm|bible|y|The Scriptures are the only basis for its faith and fellowship.|MFM, Beliefs|https://www.mountainoffire.org/About/Beliefs
+c:mfm|faith|y|Salvation comes through the redeeming work of Christ and the renewing work of the Holy Spirit. The statement does not mention works, or use the word “alone”.|MFM, Beliefs|https://www.mountainoffire.org/About/Beliefs
+c:potd|creed|w|T. D. Jakes came from Oneness Pentecostalism, which does not accept the Trinity. In 2012 he said that he affirms the Trinity, but he did not say that the three persons are eternal.|Wikipedia: T. D. Jakes|https://en.wikipedia.org/wiki/T._D._Jakes
+c:ihpc|creed|d|Members pray to God the Father, the Son and the Holy Spirit. But a 2022 study says that Modise was honoured as the Comforter, the Holy Spirit in person.|Nthoi, Journal for the Study of Religion, 2022|https://journals.uj.ac.za/index.php/ReligionStudy/article/download/1359/832/3948
+c:ihpc|faith|m|The same study says that healing is treated as salvation in this church.|Nthoi, Journal for the Study of Religion, 2022|https://journals.uj.ac.za/index.php/ReligionStudy/article/download/1359/832/3948
+c:ihpc|christ|m|Modise rejected the worship of ancestors. But the study says that healing was believed to come only through him.|Nthoi, Journal for the Study of Religion, 2022|https://journals.uj.ac.za/index.php/ReligionStudy/article/download/1359/832/3948
+c:csi|bible|y|Scripture is the rule and ultimate standard of faith, and holds all that is needed for salvation.|Wikipedia: Church of South India|https://en.wikipedia.org/wiki/Church_of_South_India
+c:cnic|creed|y|Its basic creeds are the Apostles’ Creed and the Nicene Creed.|Wikipedia: Church of North India|https://en.wikipedia.org/wiki/Church_of_North_India
+c:pkis|creed|y|Its Sialkot diocese names the Apostles’ and Nicene creeds among its standards.|Wikipedia: Church of Pakistan|https://en.wikipedia.org/wiki/Church_of_Pakistan
+c:pkis|bible|y|The Westminster Shorter Catechism, a standard of its Sialkot diocese, calls Scripture the only rule for how to glorify and enjoy God.|Wikipedia: Church of Pakistan|https://en.wikipedia.org/wiki/Church_of_Pakistan
+c:uccp|creed|y|It teaches the Trinity, and that Jesus is both God and man.|Wikipedia: United Church of Christ in the Philippines|https://en.wikipedia.org/wiki/United_Church_of_Christ_in_the_Philippines
+c:uccp|bible|y|Scripture alone is its only infallible authority for belief.|Wikipedia: United Church of Christ in the Philippines|https://en.wikipedia.org/wiki/United_Church_of_Christ_in_the_Philippines
+c:uccp|faith|y|Salvation is by grace through faith, with repentance and following the teachings of Jesus.|Wikipedia: United Church of Christ in the Philippines|https://en.wikipedia.org/wiki/United_Church_of_Christ_in_the_Philippines
+c:ucan|bible|m|Its founding statement calls the Bible central and inspired. A 1966 report said that it was recorded by people who could make mistakes.|Wikipedia: United Church of Canada|https://en.wikipedia.org/wiki/United_Church_of_Canada
+c:ekdg|bible|y|The German word in its name stands for the Reformation’s stress on Scripture alone.|Wikipedia: Protestant Church in Germany|https://en.wikipedia.org/wiki/Protestant_Church_in_Germany
+c:conf|bible|y|Its Barmen Declaration of 1934 says that the Word of God, Jesus Christ, is the only source of revelation, and asks people not to listen if it speaks against Scripture.|Wikipedia: Barmen Declaration|https://en.wikipedia.org/wiki/Barmen_Declaration
+c:agli|bible|n|It does not hold to Scripture alone. It affirms both Scripture and Tradition.|Wikipedia: Philippine Independent Church|https://en.wikipedia.org/wiki/Philippine_Independent_Church
+c:agli|christ|n|It venerates saints and honours Mary first among them. It condemns making gods of saints.|Wikipedia: Philippine Independent Church|https://en.wikipedia.org/wiki/Philippine_Independent_Church
+p:agli|creed|o|From about 1907 Aglipay came to reject the Trinity and the divinity of Jesus, although the church did not adopt this officially. It returned to teaching the Trinity in 1947.|Wikipedia: Philippine Independent Church|https://en.wikipedia.org/wiki/Philippine_Independent_Church
+p:isab|creed|o|From about 1907 De los Reyes, with Aglipay, came to reject the Trinity and the divinity of Jesus, although the church did not adopt this officially.|Wikipedia: Philippine Independent Church|https://en.wikipedia.org/wiki/Philippine_Independent_Church
+c:schw|creed|y|It baptises in the name of the Father, Son and Holy Spirit and confesses that Christ is God. It calls the New Testament its only creed.|Wikipedia: Schwarzenau Brethren|https://en.wikipedia.org/wiki/Schwarzenau_Brethren
+c:schw|faith|m|Its statement of 1923 teaches both faith and the works that follow it.|Wikipedia: Schwarzenau Brethren|https://en.wikipedia.org/wiki/Schwarzenau_Brethren
+c:plym|christ|y|Christ is the only Mediator between God and people, so believers come to God without any human mediator.|Wikipedia: Plymouth Brethren|https://en.wikipedia.org/wiki/Plymouth_Brethren
+c:disc|creed|m|It rejects creeds as tests of faith. Members are free to question teachings such as the Trinity, and views vary widely.|Wikipedia: Christian Church (Disciples of Christ)|https://en.wikipedia.org/wiki/Christian_Church_(Disciples_of_Christ)
+c:disc|bible|m|Its founders took the Bible as the source for knowing God’s will. Today there is no official way to interpret it.|Wikipedia: Christian Church (Disciples of Christ)|https://en.wikipedia.org/wiki/Christian_Church_(Disciples_of_Christ)
+c:disc|faith|m|The one essential is accepting Jesus Christ as Lord and Saviour and obeying him in baptism.|Wikipedia: Christian Church (Disciples of Christ)|https://en.wikipedia.org/wiki/Christian_Church_(Disciples_of_Christ)
+c:rest|creed|m|Its leaders set creeds aside because they divide Christians. Its two groups differed over the Trinity when they united in 1832.|Wikipedia: Restoration Movement|https://en.wikipedia.org/wiki/Restoration_Movement
+c:rest|faith|m|All who believed in Jesus were counted as Christians. Alexander Campbell also taught baptism for the forgiveness of sins.|Wikipedia: Restoration Movement|https://en.wikipedia.org/wiki/Restoration_Movement
+c:chco|creed|w|It rejects written creeds. Alexander Campbell avoided the word “Trinity” but not the idea, and many members believe it.|Wikipedia: Churches of Christ|https://en.wikipedia.org/wiki/Churches_of_Christ
+c:indc|creed|y|It has no set creed. Its members hold that Jesus is Lord and the divine Son of God.|Wikipedia: Christian churches and churches of Christ|https://en.wikipedia.org/wiki/Christian_churches_and_churches_of_Christ
+c:indc|bible|y|The Bible, above all the New Testament, is its all-sufficient rule of faith and practice.|Wikipedia: Christian churches and churches of Christ|https://en.wikipedia.org/wiki/Christian_churches_and_churches_of_Christ
+c:indc|faith|m|Most of these churches teach that a person’s sins are forgiven at baptism.|Wikipedia: Christian churches and churches of Christ|https://en.wikipedia.org/wiki/Christian_churches_and_churches_of_Christ
+c:icoc|bible|y|The Bible is its only source of authority, above creeds and traditions.|Wikipedia: International Churches of Christ|https://en.wikipedia.org/wiki/International_Churches_of_Christ
+c:quak|faith|m|Evangelical Friends stress the death of Christ for sin. Others stress following the inner light.|Wikipedia: Quakers|https://en.wikipedia.org/wiki/Quakers
+c:hick|bible|n|Hicksites saw the Bible as second to God’s light within each person.|Wikipedia: Quakers|https://en.wikipedia.org/wiki/Quakers
+c:shak|bible|m|Shakers read the Bible, but also believed that Christ’s second coming was revealed in their founder, Ann Lee.|Wikipedia: Shakers|https://en.wikipedia.org/wiki/Shakers
+c:shak|faith|n|No one could become a believer without confessing sins, and members gave up marriage to follow the life of Christ.|Wikipedia: Shakers|https://en.wikipedia.org/wiki/Shakers
+c:unir|bible|m|Unitarians see the Bible as inspired but written by people who could make mistakes. They read it with reason.|Wikipedia: Unitarianism|https://en.wikipedia.org/wiki/Unitarianism
+c:unir|faith|n|An 1800s statement says that saving faith is obeying God’s commandments and following the example of Jesus.|Wikipedia: Unitarianism|https://en.wikipedia.org/wiki/Unitarianism
+c:newc|bible|n|It keeps its own shorter list of Bible books and reads them through the writings of Emanuel Swedenborg.|Wikipedia: The New Church (Swedenborgian)|https://en.wikipedia.org/wiki/The_New_Church_(Swedenborgian)
+c:newa|bible|m|Scripture is the basis of its teaching, but its living apostles are seen as the successors of the first ones.|Wikipedia: New Apostolic Church|https://en.wikipedia.org/wiki/New_Apostolic_Church
+c:newa|faith|n|It teaches that living apostles are needed for salvation.|Wikipedia: New Apostolic Church|https://en.wikipedia.org/wiki/New_Apostolic_Church
+c:newa|christ|m|It holds services of prayer and baptism for the dead, given by its apostles. The source does not mention praying to saints.|Wikipedia: New Apostolic Church|https://en.wikipedia.org/wiki/New_Apostolic_Church
+c:olda|creed|w|It confesses one God, the Father, Jesus as fully God and fully man, and the Holy Spirit. The source does not say whether it uses the word “Trinity”.|Wikipedia: Old Apostolic Church|https://en.wikipedia.org/wiki/Old_Apostolic_Church
+c:olda|bible|m|It believes in the Old and New Testaments, but its living apostles also have authority over teaching.|Wikipedia: Old Apostolic Church|https://en.wikipedia.org/wiki/Old_Apostolic_Church
+c:olda|christ|m|It seals the souls of the dead after sealing its living members. The source does not mention praying to saints.|Wikipedia: Old Apostolic Church|https://en.wikipedia.org/wiki/Old_Apostolic_Church
+c:ring|bible|m|Te Kooti built its worship on the Bible, above all the Old Testament, together with Māori beliefs and his own visions.|Wikipedia: Ringatū|https://en.wikipedia.org/wiki/Ringat%C5%AB
+c:ring|creed|w|Its seal honours “the Law of God and the Faith of Jesus”. The source does not say what it teaches about the Trinity.|Wikipedia: Ringatū|https://en.wikipedia.org/wiki/Ringat%C5%AB
+c:anto|christ|n|Kimpa Vita said that Saint Anthony of Padua had possessed her, and her followers carried small figures of him for protection.|Wikipedia: Antonianism|https://en.wikipedia.org/wiki/Antonianism
+c:anto|bible|n|It taught that Jesus was born in the Kongo and baptised there, which rests on Kimpa Vita’s visions and not on the Bible.|Wikipedia: Antonianism|https://en.wikipedia.org/wiki/Antonianism
+c:tond|christ|y|It rejected the priesthood and the rites of the church. Nearly all we know comes from its opponents.|Wikipedia: Tondrakians|https://en.wikipedia.org/wiki/Tondrakians
+c:tabo|bible|y|Taborites insisted that the Bible is the standard for faith and life.|Wikipedia: Taborites|https://en.wikipedia.org/wiki/Taborites
+c:este|creed|y|Stephanites taught the Trinity and stressed that each person is distinct. Their opponents accused them of teaching three gods.|Wikipedia: Stephanites|https://en.wikipedia.org/wiki/Stephanites
+c:este|bible|y|They held that spiritual authority rests in Scripture, long before the Reformation.|Wikipedia: Stephanites|https://en.wikipedia.org/wiki/Stephanites
+c:este|christ|y|They said that worship belongs to God alone, and refused honours to Mary and the cross beyond what they found in the Bible.|Wikipedia: Stephanites|https://en.wikipedia.org/wiki/Stephanites
+c:mill|bible|y|William Miller urged people to read the Bible and work out its teaching for themselves.|Wikipedia: Millerism|https://en.wikipedia.org/wiki/Millerism
+c:rece|creed|y|It accepts the Nicene, Apostles’ and Athanasian creeds.|Wikipedia: Reformed Episcopal Church|https://en.wikipedia.org/wiki/Reformed_Episcopal_Church
+c:rece|bible|y|Scripture is the only rule of faith and practice.|Wikipedia: Reformed Episcopal Church|https://en.wikipedia.org/wiki/Reformed_Episcopal_Church
+c:rece|faith|y|It holds to the Thirty-Nine Articles, which teach that we are justified by faith only.|Thirty-Nine Articles|https://www.anglican.ca/resources/articles-of-religion/
+c:rece|christ|y|It holds to the Thirty-Nine Articles, which reject calling on saints. It also took saints’ days out of its calendar.|Wikipedia: Reformed Episcopal Church|https://en.wikipedia.org/wiki/Reformed_Episcopal_Church
+c:cher|bible|m|Its worship draws on the New Testament, above all Revelation. Dreams and visions also connect people with God.|Wikipedia: Cherubim and Seraphim|https://en.wikipedia.org/wiki/Cherubim_and_Seraphim_(Nigerian_church)
+c:cher|christ|m|Members pray to God directly, but they also honour the archangel Michael and keep a yearly feast for him.|Wikipedia: Cherubim and Seraphim|https://en.wikipedia.org/wiki/Cherubim_and_Seraphim_(Nigerian_church)
+c:clal|bible|m|One of its aims is to be “Biblical in pattern”. Its founder also received visions and holy names that he taught to the church.|Wikipedia: Church of the Lord (Aladura)|https://en.wikipedia.org/wiki/Church_of_the_Lord_(Aladura)
+c:alad|bible|m|These churches base their worship on the Bible. They also look for guidance in dreams, visions and prophecy.|Wikipedia: Aladura|https://en.wikipedia.org/wiki/Aladura
+c:czhu|creed|y|Its creed of 1958 is founded on the Nicene Creed.|Wikipedia: Czechoslovak Hussite Church|https://en.wikipedia.org/wiki/Czechoslovak_Hussite_Church
+c:czhu|bible|m|It stresses that each believer is free to follow conscience.|Wikipedia: Czechoslovak Hussite Church|https://en.wikipedia.org/wiki/Czechoslovak_Hussite_Church
+c:harr|creed|w|Harris baptised in the name of the Father, Son and Holy Spirit. The church confesses one God, and calls the prophet Harris its founder.|DACB: The legacy of William Wadé Harris|https://dacb.org/stories/liberia/legacy-harris/
+c:harr|bible|m|It keeps “one book (the Bible)”. Harris also said that the angel Gabriel guided him in visions.|DACB: The legacy of William Wadé Harris|https://dacb.org/stories/liberia/legacy-harris/
+c:ccb|creed|y|Its history names belief in the divine Trinity and in Jesus as true man and true God.|Círculo de Cultura Bíblica, Pontos de doutrina|https://circulodeculturabiblica.org/wp-content/uploads/2025/10/introducao-aos-pontos-de-doutrina.pdf
+c:ccb|bible|y|The Scriptures are the only guide of faith and conduct.|Círculo de Cultura Bíblica, Pontos de doutrina|https://circulodeculturabiblica.org/wp-content/uploads/2025/10/introducao-aos-pontos-de-doutrina.pdf
+c:ccb|faith|y|A person is saved by faith in Christ, and the new birth comes only by faith.|Círculo de Cultura Bíblica, Pontos de doutrina|https://circulodeculturabiblica.org/wp-content/uploads/2025/10/introducao-aos-pontos-de-doutrina.pdf
+c:mara|bible|m|It accepts the whole Bible as the foundation of its belief, and adds the prophetic book that Johane Maranke wrote from his visions.|Encyclopedia.com: John Maranke|https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/maranke-john
+c:mara|christ|y|It rejects the veneration of ancestors, and does not treat its founder as divine or as a messiah.|Encyclopedia.com: John Maranke|https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/maranke-john
+c:born|faith|m|New believers were expected to weep over their sins, for as long as three days. Other house church leaders called this teaching unorthodox.|Wikipedia: Born Again Movement|https://en.wikipedia.org/wiki/Born_Again_Movement
+c:jilc|creed|y|One God in three persons: Father, Son and Holy Spirit.|EBSCO: Jesus Is Lord Church Worldwide|https://www.ebsco.com/research-starters/religion-and-philosophy/jesus-lord-church-worldwide-jilcw
+c:jilc|bible|y|It accepts the Bible as God’s teaching for all people.|EBSCO: Jesus Is Lord Church Worldwide|https://www.ebsco.com/research-starters/religion-and-philosophy/jesus-lord-church-worldwide-jilcw
+c:jilc|faith|y|People are saved by God’s grace, which they receive by believing in Jesus.|EBSCO: Jesus Is Lord Church Worldwide|https://www.ebsco.com/research-starters/religion-and-philosophy/jesus-lord-church-worldwide-jilcw
+c:ccff|creed|y|One God lives forever in three persons: Father, Son and Holy Spirit.|CCF, Statement of faith (a branch’s page)|https://sites.google.com/view/gmenlgu/about-us/about-ccf
+c:ccff|bible|y|The Bible is the inspired Word of God, without error in its original form.|CCF, Statement of faith (a branch’s page)|https://sites.google.com/view/gmenlgu/about-us/about-ccf
+c:ccff|faith|y|Salvation is a free gift, received when a person trusts Jesus Christ as only Saviour and Lord.|CCF, Statement of faith (a branch’s page)|https://sites.google.com/view/gmenlgu/about-us/about-ccf
+c:hghl|creed|y|It believes in the Trinity. It does not require people to agree with its teaching before they take part.|Encyclopedia of Alabama: Church of the Highlands|https://encyclopediaofalabama.org/article/church-of-the-highlands/
+c:hghl|bible|y|It believes that the Bible is infallible.|Encyclopedia of Alabama: Church of the Highlands|https://encyclopediaofalabama.org/article/church-of-the-highlands/
+c:hghl|faith|y|It believes in salvation in Christ alone.|Encyclopedia of Alabama: Church of the Highlands|https://encyclopediaofalabama.org/article/church-of-the-highlands/

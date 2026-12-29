@@ -16,6 +16,7 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `mentors.txt` | Who shaped a person, with the source, including mentors who have no line on the tree |
 | `history.txt` | Church and world events drawn across the tree |
 | `marks.txt`, `traditions.txt`, `members.txt` | Answers for the four belief yardsticks, with sources |
+| `follows.txt`, `own.txt` | Churches that take another church's answers, and founders or leaders who do not take their church's |
 | `conduct.txt` | Harm found by a court or inquiry, or in a group's own record, with sources |
 | `sizes.txt` | Why a church is included, and its size |
 | `reach.txt`, `impact.txt` | How far a church reached, and what a person did or built |

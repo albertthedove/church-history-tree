@@ -42,11 +42,11 @@ const fin=(l,pre)=>{const id={};l.forEach(n=>{if(id[n.id])throw Error('dup '+n.i
   l.forEach(n=>{if(pre!=='w:'&&pics[pre+n.id])n.pic=pics[pre+n.id];{if(evs[pre+n.id])n.ev=evs[pre+n.id];const w=n.k!=='x'&&why[pre+n.id];if(w){n.why=w[0];if(w[1])n.wu=1}if(n.mo&&n.k!=='x'){n.why=n.mo[0];delete n.wu}}if(n.p){const p=id[n.p];if(!p)throw Error('parent '+n.id);if(p.s>n.s)throw Error(`time ${n.id} ${n.s} < ${p.id} ${p.s}`)}
     n.more=n.more.filter(([m])=>{if(!id[m])throw Error('more '+n.id+' '+m);return 1});if(!n.more.length)delete n.more;if(!'btcgridpsumwxj'.includes(n.k||'i'))throw Error('kind '+n.id+n.k)});
   const seen=new Set(),o=[],add=n=>{if(seen.has(n.id))return;if(n.p)add(id[n.p]);seen.add(n.id);o.push(n)};l.slice().sort((a,b)=>a.s-b.s).forEach(add);return o};
-// The four yardsticks: creed (Trinity and Christ), bible (Scripture alone), faith (faith alone), christ (Christ alone). Answers: y yes, n no, m mixed, e not yet debated. No answer means not checked.
+// The four yardsticks: creed (Trinity and Christ), bible (Scripture alone), faith (faith alone), christ (Christ alone). Answers: y yes, n no, m mixed, e not yet debated. l likely, because no statement of its own was found and its tradition teaches it. No answer means not checked.
 // creed also has o (outside, drawn hollow), d (disputed, drawn with diamonds) and w (within but worth a note).
 // marks.txt: id|yardstick|answer|teaching|source|address. traditions.txt: tradition|its name|yardstick|answer|teaching|source|address. members.txt: tradition|ids that take its answers unless marks.txt has their own.
 // conduct.txt: id|harm found by a court or inquiry, or in the group's own record|source|address
-const YARDSTICKS={creed:'odwynme',bible:'ynme',faith:'ynme',christ:'ynme'};
+const YARDSTICKS={creed:'odwynmel',bible:'ynmel',faith:'ynmel',christ:'ynmel'};
 const all={};for(const [l,pre] of [[out,'c:'],[ppl,'p:']])l.forEach(n=>all[pre+n.id]=n);
 rd('marks.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all[a[0]];if(a.length!==6||!n||!YARDSTICKS[a[1]]||!YARDSTICKS[a[1]].includes(a[2])||!/^https:/.test(a[5])||n.mk&&n.mk[a[1]])throw Error('marks.txt '+l);(n.mk=n.mk||{})[a[1]]=a.slice(2)});
 const trad={};rd('traditions.txt').split('\n').forEach(l=>{const a=l.split('|');if(a.length!==7||!YARDSTICKS[a[2]]||!YARDSTICKS[a[2]].includes(a[3])||!/^https:/.test(a[6]))throw Error('traditions.txt '+l);(trad[a[0]]=trad[a[0]]||[]).push(a)});
@@ -62,6 +62,12 @@ rd('impact.txt').split('\n').forEach(l=>{const a=l.split('|');if(a.length!==2||!
 const who=Object.fromEntries(ppl.map(n=>[n.name,n.id]));
 const person=x=>{const m=x.match(/^(.+?)( \(by tradition\))?$/);return[m[1],who[m[1]]||0,m[2]?1:0]};
 rd('leaders.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]];if(a.length!==3||!n||n.ld)throw Error('leaders.txt '+l);n.ld=[a[1][0]==='='?a[1].slice(1):a[1]?a[1].split(';').map(person):0,a[2]?a[2].split(';').map(q=>[...person(q.split(', ')[0]).slice(0,2),q.split(', ').slice(1).join(', ')]):0]});
+// follows.txt: church|the church whose answers it takes where it has none of its own, such as a branch or a break-away that kept its teaching.
+// A person who began or leads a church takes that church's answers where nothing is known of their own. own.txt lists people who do not, and why. The church's id goes in a[5], so that the card can say so.
+const lend=(n,c)=>{if(!c.mk)return;for(const k in YARDSTICKS){const a=c.mk[k];if(a&&!(n.mk&&n.mk[k]))(n.mk=n.mk||{})[k]=[...a.slice(0,4),a[4]||0,a[5]||c.id]}};
+rd('follows.txt').split('\n').forEach(l=>{const [x,y]=l.split('|');if(!all['c:'+x]||!all['c:'+y])throw Error('follows.txt '+l);lend(all['c:'+x],all['c:'+y])});
+const own=new Set(rd('own.txt').split('\n').map(l=>{const [x,why]=l.split('|');if(!all['p:'+x]||!why)throw Error('own.txt '+l);return x}));
+for(const i of [1,0])out.forEach(c=>{if(c.ld&&Array.isArray(c.ld[i]))c.ld[i].forEach(q=>{if(q[1]&&!(i===0&&q[2])&&!own.has(q[1]))lend(all['p:'+q[1]],c)})});
 // today.txt: church id|year of birth|year this office began|where the years come from: p the leader's own Wikipedia page, l Wikipedia's list of religious leaders, c the church's page. A leader without a row gets a card that says the year is not confirmed.
 rd('today.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]],q=n&&n.ld&&n.ld[1];if(a.length!==4||!q||q.length!==1||q[0][1]||q[0].length!==3||!/^(\d{4})?$/.test(a[1])||!/^(\d{4})?$/.test(a[2])||!'plc'.includes(a[3]))throw Error('today.txt '+l);q[0].push(+a[1]||0,+a[2]||0,a[3])});
 Object.values(all).forEach(n=>n.ld&&n.ld[1]&&n.ld[1].forEach((q,k)=>{const x=pics['l:'+n.id+'-'+k];if(x&&!q[1]){while(q.length<6)q.push(q.length===5?'c':0);q.push(x)}}));
@@ -94,7 +100,7 @@ for(const [l,pre] of [[C,'c:'],[P,'p:'],[V,'w:']])l.forEach(n=>{const a=plc[pre+
 // history.txt: year|c church history or w world history|name|place|what happened|what it led to in the church|what it led to in the world|what is debated|Wikipedia page
 const HIST=rd('history.txt').split('\n').map(l=>{const a=l.split('|');if(a.length!==9||!'cw'.includes(a[1])||!+a[0])throw Error('history.txt '+l);return{y:+a[0],k:a[1],n:a[2],pl:spot(a[3]),t:a[4],c:a[5],w:a[6],d:a[7]||undefined,u:link(a[8])}}).sort((a,b)=>a.y-b.y);
 fs.writeFileSync(d+'data.js',`// Made by build/build.js. Edit churches.txt and people.txt, then run it again.
-// s start, e end, p came from, k kind of link, more other links, nd date not confirmed, nl link not confirmed, ev [year, event, place if not pl], pl place, mk {yardstick: [answer, teaching, source, address, tradition it is taken from]}, cd [documented harm, source, address], why reason for the split or link, wu reason partly outside the linked article, pic [picture number, caption]
+// s start, e end, p came from, k kind of link, more other links, nd date not confirmed, nl link not confirmed, ev [year, event, place if not pl], pl place, mk {yardstick: [answer, teaching, source, address, tradition it is taken from, church it is taken from]}, cd [documented harm, source, address], why reason for the split or link, wu reason partly outside the linked article, pic [picture number, caption]
 ${J('CHURCHES',C)}${J('WAVES',V)}${J('PEOPLE',P)}const FAMILIES = ${JSON.stringify({...FAMILIES,other:'Other movements'})};
 const REGIONS = ${JSON.stringify({...REGIONS,oc:'Australia and the Pacific'})};
 const DOCTRINES = ${JSON.stringify(DOCTRINES).replace(/#\w{6}/g,c=>({'#f2c14e':'#89b501','#c0d86c':'#89b501','#e9a7b4':'#f85ba8','#7fd0e8':'#96ffec','#c3a6f0':'#db97fd','#7fe0a8':'#7483fe'})[c]||c)}; // gold is kept for the line of Jesus alone

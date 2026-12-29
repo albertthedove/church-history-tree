@@ -32,3 +32,10 @@ cmat|c:cma p:simp p:tozr
 aimt|c:aic
 zaot|c:zaog
 rcct|p:adeb p:akin
+prot|c:cac c:kicc c:pere c:lifc c:efca c:newf c:naza c:tpm c:mfm c:potd c:csi c:cnic c:pkis c:uccp c:ucan c:ekdg c:conf c:schw c:disc c:rest c:chco c:indc c:icoc c:ccb c:jilc c:ccff c:hghl c:excl c:bic c:cong c:maoh c:cook c:samo c:kiri c:mars c:tuva c:uccs c:uccj c:ucau c:ucc c:ucpn c:ucsi c:prus c:cesa c:ecov c:kesw c:coga c:muky c:viet c:kale c:sibm c:cctt c:eccg c:ecwa c:tspm c:hous c:coci c:qibo c:ssec c:wcre c:lago c:chil c:iepc c:brea c:beth c:heal c:lrai c:char c:hchm c:jesm c:elms c:actc c:mfra c:fahu c:iigd c:mcib c:wols c:fcbc c:rena c:jcck c:ligh c:wlbc c:mira c:toro c:casa c:emba c:crcb c:hotr c:nar c:duna c:impd c:salm c:fuli c:lcho c:cthy c:rcnm c:ufic c:ecgj c:koin c:ccig c:strj c:ejmi c:mmus c:lake c:shof c:gbcs c:ncsg c:chcs c:wof c:iurd c:remo c:brud c:stec c:shou c:earl c:fang c:tang c:born c:jesf c:nine c:apfp c:apfb c:zamb c:mill c:eare c:hick c:dowi c:upci c:pawo c:aafc c:onen c:tjc c:sojc
+copt|c:orie c:copt c:arme c:ethio c:syri c:mala c:erit c:misc
+predeb|c:aksu c:nubi c:maph c:ewos c:este c:jing c:stho c:mong c:tond
+orie|c:ewos c:este
+savo|c:cong
+savl|c:maoh c:cook c:samo c:kiri c:mars c:tuva c:uccs
+medieval|c:pata c:spif

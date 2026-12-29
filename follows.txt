@@ -1,0 +1,9 @@
+steg|zcc
+latr|afm
+ppc|afm
+gena|mora
+jing|east
+stho|east
+mong|east
+iepc|chil
+salm|winn
