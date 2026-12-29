@@ -100,7 +100,7 @@ nigb||David Olusola Idowu, President
 excl|John Nelson Darby|
 gree||Ieronymos II, Archbishop of Athens
 mela||Leonard Dawea, Archbishop
-nzan||Don Tamihere, Justin Duckworth and Sione Ulu‘ilakepa, who share the office of primate
+nzan||Don Tamihere, Primate;Justin Duckworth, Primate;Sione Ulu‘ilakepa, Primate
 taip|Hong Xiuquan|
 cgse|Gilbert Cranmer|Loren Stacy, President
 free|B. T. Roberts|
@@ -300,7 +300,7 @@ fuli|Ntia Ime Ntia|Ukamaka Ntia
 hghl|Chris Hodges|
 rcnm|Arome Osayi|Arome Osayi, President
 ufic|Emmanuel Makandiwa|Emmanuel Makandiwa
-acna||The office of archbishop is vacant
+acna||Julian Dobbs, Provincial Dean, acting while the office of archbishop is vacant
 nalc||Dan Selbo, Bishop
 koin|Joshua Selman|Joshua Selman
 ccig|Emmanuel Iren|Emmanuel Iren

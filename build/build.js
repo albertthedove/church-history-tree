@@ -59,14 +59,17 @@ rd('impact.txt').split('\n').forEach(l=>{const a=l.split('|');if(a.length!==2||!
 // leaders.txt: id|key figures at the start, separated by ; (or = and a sentence where there is no single founder)|who leads it now, and the office, as Wikipedia gave it in 2026
 const who=Object.fromEntries(ppl.map(n=>[n.name,n.id]));
 const person=x=>{const m=x.match(/^(.+?)( \(by tradition\))?$/);return[m[1],who[m[1]]||0,m[2]?1:0]};
-rd('leaders.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]];if(a.length!==3||!n||n.ld)throw Error('leaders.txt '+l);n.ld=[a[1][0]==='='?a[1].slice(1):a[1]?a[1].split(';').map(person):0,a[2]?[...person(a[2].split(', ')[0]).slice(0,2),a[2].split(', ').slice(1).join(', ')]:0]});
+rd('leaders.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]];if(a.length!==3||!n||n.ld)throw Error('leaders.txt '+l);n.ld=[a[1][0]==='='?a[1].slice(1):a[1]?a[1].split(';').map(person):0,a[2]?a[2].split(';').map(q=>[...person(q.split(', ')[0]).slice(0,2),q.split(', ').slice(1).join(', ')]):0]});
+// today.txt: church id|year of birth|year this office began|where the years come from: p the leader's own Wikipedia page, l Wikipedia's list of religious leaders, c the church's page. A leader without a row gets a card that says the year is not confirmed.
+rd('today.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]],q=n&&n.ld&&n.ld[1];if(a.length!==4||!q||q.length!==1||q[0][1]||q[0].length!==3||!/^(\d{4})?$/.test(a[1])||!/^(\d{4})?$/.test(a[2])||!'plc'.includes(a[3]))throw Error('today.txt '+l);q[0].push(+a[1]||0,+a[2]||0,a[3])});
+Object.values(all).forEach(n=>n.ld&&n.ld[1]&&n.ld[1].forEach((q,k)=>{const x=pics['l:'+n.id+'-'+k];if(x&&!q[1]){while(q.length<6)q.push(q.length===5?'c':0);q.push(x)}}));
 // revivals.txt: for each move of the Spirit, who led it, what kind of move it was, its focus, what took place, its impact, where its verse comes from and the churches linked with it
 rd('revivals.txt').split(/^\[(w\d+)\]$/m).slice(1).forEach((x,i,l)=>{if(i%2)return;const n=wav.find(w=>w.id===x),o=Object.fromEntries(l[i+1].trim().split('\n').map(q=>{const j=q.indexOf(': ');return[q.slice(0,j),q.slice(j+2)]}));
   n.rv={lead:o.lead.split(' | ').map(q=>{const j=q.indexOf(', '),k=q.slice(0,j),p=ppl.find(z=>z.id===k);if(!p&&/^[a-z]/.test(k))throw Error('revivals.txt '+q);return[p?p.name:k,p?k:0,q.slice(j+2)]}),kind:o.kind,focus:o.focus,took:o.took.split(' | '),impact:o.impact,used:o.verse==='chosen'?0:o.verse.split(' | ')[1],ch:o.churches.split(' ').map(k=>{if(!all['c:'+k])throw Error('revivals.txt '+k);return k})};
   if(o.text)n.verse=o.text;if(o.why)n.why0=o.why});
 const J=(name,l)=>`const ${name} = [\n${l.map(n=>JSON.stringify(n)).join(',\n')}\n];\n`;
-const cr=Object.fromEntries(rd('build/cred.txt').split('|').map(s=>{const [i,l,a]=s.split('~');return[i,[a,l==='GFDL'?l:'CC '+l]]}));
-rd('build/files.txt').split('|').forEach(s=>{const [i,f]=s.split('~');cr[i].push(f)});
+const cr=Object.fromEntries(rd('build/cred.txt').split('|').map(s=>{const [i,l,a]=s.split('~');return[i,[a,l==='GFDL'?l:l==='FREE'?'free to use with credit':'CC '+l]]}));
+rd('build/files.txt').split('|').forEach(s=>{const k=s.indexOf('~');cr[s.slice(0,k)].push(s.slice(k+1))});
 let C=fin(out,'c:'),P=fin(ppl,'p:'),V=fin(wav,'w:');
 // The test version shows only the names in lite.txt. Run "node build/build.js full" for everything.
 const full=process.argv[2]==='full', FULL=[C.length,P.length];

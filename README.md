@@ -19,6 +19,7 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `sizes.txt` | Why a church is included, and its size |
 | `reach.txt`, `impact.txt` | How far a church reached, and what a person did or built |
 | `leaders.txt` | Key figures at each church's start, and who leads it now |
+| `today.txt` | Birth year and start year for today's leaders, shown on their short cards |
 | `revivals.txt` | Leaders, focus, events, impact and verse for each revival move |
 | `places.txt`, `gazetteer.txt` | Places on the world map |
 | `unsure.txt` | Links and dates that are not confirmed |
