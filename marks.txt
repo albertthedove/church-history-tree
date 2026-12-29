@@ -332,3 +332,16 @@ c:ccff|faith|y|Salvation is a free gift, received when a person trusts Jesus Chr
 c:hghl|creed|y|It believes in the Trinity. It does not require people to agree with its teaching before they take part.|Encyclopedia of Alabama: Church of the Highlands|https://encyclopediaofalabama.org/article/church-of-the-highlands/
 c:hghl|bible|y|It believes that the Bible is infallible.|Encyclopedia of Alabama: Church of the Highlands|https://encyclopediaofalabama.org/article/church-of-the-highlands/
 c:hghl|faith|y|It believes in salvation in Christ alone.|Encyclopedia of Alabama: Church of the Highlands|https://encyclopediaofalabama.org/article/church-of-the-highlands/
+c:monta|creed|m|They lived before the creed. Some Montanists taught the Trinity and others did not, and the two views stood side by side.|Wikipedia: Montanism|https://en.wikipedia.org/wiki/Montanism
+c:monta|christ|m|Opponents said they believed that apostles, prophets and martyrs could forgive sins. The report comes from their critics.|Wikipedia: Montanism|https://en.wikipedia.org/wiki/Montanism
+c:novat|creed|e|Began before the creed was written. Novatian defended the Trinity in writing, though not in the creed’s later words.|Wikipedia: Novatianism|https://en.wikipedia.org/wiki/Novatianism
+c:novat|christ|l|They did not venerate martyrs. I found nothing further on prayers to saints.|Wikipedia: Novatianism|https://en.wikipedia.org/wiki/Novatianism
+c:loll|christ|y|Lollards called praying to saints and honouring their images a form of idolatry, and taught confession to God.|Wikipedia: Lollardy|https://en.wikipedia.org/wiki/Lollardy
+c:bosc|creed|y|Taught one almighty God as Father, Son and Holy Spirit. Most scholars now reject the old claim that it was a dualist church.|Wikipedia: Bosnian Church|https://en.wikipedia.org/wiki/Bosnian_Church
+c:gnos|christ|n|Salvation came through secret knowledge of one’s own divine origin. Jesus was mostly seen as the one who brought that knowledge.|Wikipedia: Gnosticism|https://en.wikipedia.org/wiki/Gnosticism
+c:beth|creed|y|Teaches one being in three persons, and Jesus as true God and true man.|Bethel: What we believe|https://www.bethel.com/beliefs
+c:beth|bible|y|Calls the Bible the only infallible and authoritative Word of God.|Bethel: What we believe|https://www.bethel.com/beliefs
+c:beth|faith|y|Teaches that we are saved by God’s grace, through faith in the person and work of Jesus Christ.|Bethel: What we believe|https://www.bethel.com/beliefs
+c:wcre|creed|y|Teaches one God in three persons, and Jesus as fully God and fully human.|Willow Creek: Core beliefs|https://www.willowcreek.org/wp-content/uploads/2022/11/Master-Core-Beliefs-2024.pdf
+c:wcre|bible|y|The Bible is the sole basis of its central beliefs.|Willow Creek: Core beliefs|https://www.willowcreek.org/wp-content/uploads/2022/11/Master-Core-Beliefs-2024.pdf
+c:wcre|faith|y|Teaches that each person can receive salvation through faith in the life, death and resurrection of Jesus.|Willow Creek: Core beliefs|https://www.willowcreek.org/wp-content/uploads/2022/11/Master-Core-Beliefs-2024.pdf
