@@ -1067,3 +1067,4 @@ c:este|1450 Estifanos dies about this time
 c:kong|1491 King Nzinga a Nkuwu baptised;1518 Henrique, a prince of Kongo, made bishop;1596 Kongo receives its own bishop
 c:steg|1949 Joseph Lekganyane installed as leader;1965 Takes the name St Engenas ZCC;1972 Joseph dies;1975 His son Engenas becomes bishop
 c:stjo|1970 The church divides;1988 Christina Nku dies
+c:tson|2024 Reunited after more than 30 years of division;2025 Marks 150 years

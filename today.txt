@@ -145,3 +145,45 @@ aic|||s|Citizen Digital (Kenya)|https://citizen.digital/news/president-kenyatta-
 zccz||1977|s|Pindula|https://pindula.co.zw/Zion_Christian_Church
 mara||2022|s|Pindula News|https://news.pindula.co.zw/2022/05/15/nimrod-taguta-ordained-new-johane-marange-apostolic-church-high-priest/
 fgc|||s|Faith News|https://www.faithnews.cc/?p=33196
+drmc||2026|s|IOL|https://iol.co.za/news/south-africa/2026-10-02-urcsa-elects-senokoane-to-lead-church-for-next-four-years/
+uccs|||s|the church’s own site|https://uccsadenomination.org.za/index.php/about-us
+tson|||s|the South African government|https://www.gov.za/news/speeches/deputy-president-paul-mashatile-evangelical-presbyterian-churchs-150th-anniversary-30
+elcs|||s|the South African government|https://www.gov.za/news/speeches/deputy-president-paul-mashatile-evangelical-lutheran-church-southern-africa-gala
+bsa|||s|the Baptist World Alliance|https://baptistworld.org/member/baptist-union-of-southern-africa/
+shon||2026|s|TellZim News|https://tellzim.com/rcz-elects-new-moderamen-at-34th-synod-assembly/
+harr|||s|the Ivorian press agency|https://www.aip.ci/cote-divoire-aip-le-president-mondial-de-leglise-harriste-annonce-la-renovation-du-supremat-et-du-temple-kotokro-de-bingerville/
+cbco|||s|the Baptist World Alliance|https://baptistworld.org/member/baptist-community-of-western-congo-cbco/
+ieca|||s|Terra Angolana|https://unita-angola.co.ao/terrangolana/presidente-da-unita-mantem-encontro-com-lideranca-da-ieca/
+nghk||2025|s|the church’s own site|https://nhka.org/amptelik/algemene-kerkvergadering-akv/
+wesc||2026|s|the church’s own site|https://www.wesleyan.org/new-wesleyan-church-leaders-installed-at-15th-general-conference
+ame||2026|s|the church’s own site|https://www.ame-church.com/leadership/president-council-of-bishops/
+amez|||s|the church’s own site|https://amezion.org/press-news/
+paoc|||s|the church’s own site|https://paoc.org/family/general-superintendent
+efca||2024|s|the church’s own site|https://www.efca.org/2027-presidential-nominee-recommendation-letter
+ecov|||s|the church’s 2026 meeting papers|https://covchurch.org/wp-content/uploads/2026/06/Digital-2_2026-DelegateNotebk.pdf
+pcnz||2025|s|the church’s own site|https://www.presbyterian.org.nz/about-us/general-assembly/moderator-of-the-general-assembly
+cbbr||2026|s|ES Hoje|https://eshoje.com.br/fe-publica/2026/01/pastor-capixaba-de-31-anos-e-eleito-para-liderar-os-batistas-do-brasil/
+gerb||2026|s|the Council of Christian Churches in Germany|https://www.oekumene-ack.de/fileadmin/user_files/Aktuelles-UEber_uns/Personen/Vorstand/Easthill/2026-04-01_Grusswort_Staffelstabuebergabe_BEFG.pdf
+burm|||s|the Baptist World Alliance|https://baptistworld.org/?p=244083
+ukrb|||s|the Baptist World Alliance|https://baptistworld.org/member/all-ukrainian-union-of-associations-of-evangelical-christian-baptists/
+rusb|||s|the Baptist World Alliance|https://baptistworld.org/member/russian-union-of-evangelical-christians-baptists/
+cbnb|||s|the Baptist World Alliance|https://baptistworld.org/?p=243974
+aoga||2025|s|the church’s own site|https://www.acc.org.au/about
+sara||2003|s|Christian Daily International|https://christiandaily.com/news/sarang-church-in-seoul-host-of-wea-general-assembly-in-october-begins-search-for-next-senior-pastor
+vine|||s|Vineyard USA|https://vineyardusa.org/national-leadership-team/
+wald|||s|the church’s own site|https://chiesavaldese.org/chi-siamo/organizzazione/tavola-valdese/
+crc|||s|The Banner|https://www.thebanner.org/news/2026/06/zach-king-the-crcnas-antioch-moment
+pknn|||s|the church’s own site|https://protestantsekerk.nl/pers/
+viet|||s|VietNamNet|https://vietnamnet.vn/en/ethnic-and-religious-affairs-ministry-extends-christmas-greetings-to-protestants-2587569.html
+ipbr||2026|s|Tribuna do Paraná|https://www.tribunapr.com.br/noticias/parana/pastor-de-curitiba-assume-supremo-concilio-igreja-nao-e-mercado
+kosi||2026|s|CBS NoCut News|https://www.nocutnews.co.kr/news/6580159
+tong||2026|s|CBS NoCut News|https://www.nocutnews.co.kr/news/6578657
+hapd||2026|s|CBS NoCut News|https://nocutnews.co.kr/news/6578015
+kiha||2026|s|CBS NoCut News|https://nocutnews.co.kr/news/6578599
+cme|||s|the church’s own site|https://thecmechurch.org/?p=12945
+vanu|||s|the Council for World Mission|https://www.cwmission.org/?p=39973
+jilc|||s|Manila Bulletin|https://mb.com.ph/2026/10/10/over-a-million-gather-for-jils-48th-anniversary
+prem|||c
+telc||2023|c
+pcus-0||2026|s|the church’s own site|https://pcusa.org/news-storytelling/news/2026/7/2/pumroy-cordero-and-schondelmeyer-are-elected-moderators-first-ballot
+pcus-1||2026|s|the church’s own site|https://pcusa.org/news-storytelling/news/2026/7/2/pumroy-cordero-and-schondelmeyer-are-elected-moderators-first-ballot
