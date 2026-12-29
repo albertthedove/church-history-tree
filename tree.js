@@ -101,7 +101,8 @@ const stripH=()=>phone()&&open.world&&!side2()?Math.round(viewH()*.36):0;
 const rulW=()=>phone()?44:innerWidth<1000?60:80, leftW=()=>mapW()+rulW(); // the year ruler stands between the small map and the tree
 // the menu slides away as the reader scrolls down. inset: whether it still takes up room at the top
 let gone=false, inset=true;
-const topH=()=>inset?$('bar').offsetHeight:0;
+// topH: how much of the tree the menu covers, which is nothing at the very start, where the tree begins right below it. barB: where the menu ends on the screen
+const topH=()=>{if(!inset)return 0;const b=$('bar').offsetHeight;return Math.max(0,Math.min(b,b-$('tree').getBoundingClientRect().top))}, barB=()=>inset?Math.max(0,$('bar').getBoundingClientRect().bottom):0;
 let Z=1; // how wide the main tree is drawn: under 1 shows more of it
 const zMin=()=>Math.min(1,viewW()/2/(L.max+30)), ZMAX=3;
 const viewW=()=>document.documentElement.clientWidth-leftW()-worldW();
@@ -573,7 +574,7 @@ function openTen(d,keys){
    ${nd?`<p class="m">${nd} of these dates ${nd===1?'is':'are'} not confirmed.</p>`:''}
    <div class="row">${near.map(e=>`<button data-d="${e}">${e<d?'‹ ':''}${short(e)}${e>d?' ›':''}</button>`).join('')}</div>
    ${L.busy.length?`<h3>Busiest decades in this view</h3><div class="row">${L.busy.map(b=>`<button data-d="${b.d}"${b.d===d?' aria-current="true"':''}>${short(b.d)}: ${b.l.length}</button>`).join('')}</div>`:''}`;
-  linkUp(null,()=>openTen(d,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=topH();
+  linkUp(null,()=>openTen(d,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=barB();
   c.style.cssText=phone()?sheet(.5):`left:${leftW()+10}px;top:${bar+10}px;width:310px;max-height:${base-bar-20}px`;
   $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
 $('card').addEventListener('click',e=>{const a=e.target.closest('[data-n]'),b=e.target.closest('[data-d]');
@@ -590,7 +591,7 @@ function openEvent(i,keys){
   c.innerHTML=`<button id="close" aria-label="Close">×</button><p class="kind ${e.k}">${e.k==='c'?'Church history':'World history'}</p><h2>${esc(e.n)}</h2><p class="m">${fy(e.y)}. ${where(e.pl)}</p><p>${esc(e.t)}</p><h3>What it led to in the church</h3><p>${esc(e.c)}</p><h3>What it led to in the wider world</h3><p>${esc(e.w)}</p>${e.d?`<h3>What to be careful with</h3><p>${esc(e.d)}</p>`:''}
    <h3>${v==='people'?'People':v==='revivals'?'Moves':'Churches'} that ${v==='people'?'joined the tree':'began'} around it</h3>${list(old,`In the ${span} years before`)}${list(young,`In the ${span} years after`)}<p class="m">Being close in time does not prove that one caused the other.</p>
    <div class="row">${a<0?'':`<button data-e="${a}">‹ ${EVENTS[a].y}</button>`}${b<0?'':`<button data-e="${b}">${EVENTS[b].y} ›</button>`}<a class="btn" href="${esc(e.u[0])}" target="_blank" rel="noopener">Wikipedia</a></div>`;
-  linkUp(null,()=>openEvent(i,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=topH(), lim=innerWidth-worldW();
+  linkUp(null,()=>openEvent(i,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=barB(), lim=innerWidth-worldW();
   c.style.cssText=phone()?sheet(.56):`left:${lim-Math.min(380,innerWidth-16)-10}px;top:${bar+10}px;max-height:${base-bar-20}px`;
   $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
 $('evs').addEventListener('click',e=>{const a=e.target.closest('[data-e]');if(!a||moved)return;const i=+a.dataset.e;if(evOn===i)return close();openEvent(i,!e.detail);from=a});
@@ -685,7 +686,7 @@ let lastS=scrollY, run=0, slide=0;
 function menu(on){if(on!==gone)return;gone=!on;$('bar').classList.toggle('up',gone);clearTimeout(slide);
   if(gone){inset=false;tick()}else slide=setTimeout(()=>{inset=true;tick()},calm()?0:200)} // the tree fills the room at once, or gives it up once the menu is in place
 function menuTurn(){const s=scrollY,d=s-lastS;lastS=s;
-  if($('tree').getBoundingClientRect().top>$('bar').offsetHeight-4){run=0;return menu(true)}
+  if($('tree').getBoundingClientRect().top>0){run=0;return menu(true)}
   if(onMap||side||performance.now()<still){run=0;return}
   if(d*run<0)run=0;run+=d;if(run>24&&document.activeElement!==$('find'))menu(false);else if(run<-30)menu(true)}
 $('bar').addEventListener('focusin',()=>menu(true));
