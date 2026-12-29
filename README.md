@@ -13,6 +13,7 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `churches.txt`, `people.txt` | One row for each church, movement or person |
 | `events.txt` | Dated events on each line |
 | `reasons.txt` | Why each line branched off |
+| `mentors.txt` | Who shaped a person, with the source, including mentors who have no line on the tree |
 | `history.txt` | Church and world events drawn across the tree |
 | `marks.txt`, `traditions.txt`, `members.txt` | Answers for the four belief yardsticks, with sources |
 | `conduct.txt` | Harm found by a court or inquiry, or in a group's own record, with sources |

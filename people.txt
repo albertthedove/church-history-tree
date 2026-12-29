@@ -175,7 +175,7 @@ torr|R. A. Torrey|1889|1928|moll|w|ref|1856|R. A. Torrey|Evangelist who taught a
 carm|Amy Carmichael|1893|1951|hudt|i|other|1867|Amy Carmichael|Rescued children from temple service in India.|
 sund|Billy Sunday|1886|1935|moll|x|ref|1862|Billy Sunday|Baseball player turned evangelist.|
 moko|Mangena Mokone|1874|1931|soga|x|meth|1851|Mangena Maake Mokone|Founded the Ethiopian Church.|
-lero|Pieter le Roux|1893|1943|murr|i|pent|1865|Pieter Louis Le Roux|Left the Dutch Reformed mission for Zion, and later led the AFM.|dowi:i
+lero|Pieter le Roux|1893|1943|dowi|i|pent|1865|Pieter Louis Le Roux|Left the Dutch Reformed mission for Zion, and later led the AFM.|
 parh|Charles Parham|1895|1929|palm|x|pent|1873|Charles Fox Parham|Linked tongues with Spirit baptism in 1901. His racial views and later conduct damaged his standing.|dowi:i
 evro|Evan Roberts|1904|1951|wesl|x|other|1878|Evan Roberts (minister)|Young miner at the heart of the 1904 Welsh Revival.|
 seym|William J. Seymour|1905|1922|parh|t|pent|1870|William J. Seymour|Had to listen to Parham from outside the classroom because of segregation laws, then led the Azusa Street revival.|
@@ -267,7 +267,7 @@ wmil|William Miller|1831|1849|edwa|x|bapt|1782|William Miller (preacher)|Baptist
 ctru|Charles Taze Russell|1870|1916|wmil|i|other|1852|Charles Taze Russell|Started the Bible Student movement, from which Jehovah’s Witnesses came.|
 jonj|Jim Jones|1952|1978|bran|w|other|1931|Jim Jones|Preacher who founded the Peoples Temple and led its members to their deaths at Jonestown.|
 guti|Ezekiel Guti|1960|2023|bhen|w|pent|1923|Ezekiel Guti|Founder of ZAOGA Forward in Faith in Zimbabwe, who preached for 75 years.|
-kumu|William Kumuyi|1973|now|wesl|x|pent|1941|William Kumuyi|Mathematics lecturer who founded Deeper Christian Life Ministry.|
+kumu|William Kumuyi|1973|now|wesl|i|pent|1941|William Kumuyi|Mathematics lecturer who founded Deeper Christian Life Ministry.|finc:i,spur:i
 buch|Angus Buchan|1980|now|bonn|x|other|1947|Angus Buchan|Farmer in Greytown, South Africa, who became an evangelist.|
 agyi|Charles Agyinasare|1983|now|idah|t|pent|1962|Charles Agyinasare|Healing evangelist who founded Perez Chapel in Ghana. He came to faith in the Church of Pentecost.|
 sono|Mosa Sono|1983|now|mcca|w|pent|||Bishop who leads Grace Bible Church in Soweto.|
@@ -369,7 +369,7 @@ frwi|Frederick William III of Prussia|1797|1840|schl|x|luth|1770|Frederick Willi
 vari|James Varick|1796|1827|asbu|x|meth|1750||First bishop of the African Methodist Episcopal Zion Church.|
 jwil|John Williams|1816|1839|care|x|ref|1796|John Williams (missionary)|English missionary who took the gospel to many islands of the South Pacific.|
 grov|Anthony Norris Groves|1825|1853|care|x|other|1795||Dentist who became a missionary in Baghdad and India. He trusted God for his needs and shaped the first Brethren.|
-elhi|Elias Hicks|1778|1830|fox|x|other|1748||Travelling Quaker minister from Long Island. The dispute over his teaching split the American Quakers.|
+elhi|Elias Hicks|1778|1830|fox|i|other|1748||Travelling Quaker minister from Long Island. The dispute over his teaching split the American Quakers.|
 sche|Johann Gottfried Scheibel|1804|1843|luthm|x|luth|1783||Professor in Breslau who led the Old Lutherans when they refused the Prussian union.|
 ston|Barton W. Stone|1801|1844|wesl|x|other|1772||Preacher at the Cane Ridge revival, who gave up denominational names and asked to be called only a Christian.|
 tcam|Thomas Campbell|1809|1854|ersk|x|other|1763|Thomas Campbell (minister)|Minister from Ireland who began a movement for Christian unity on the American frontier. Alexander Campbell was his son.|
@@ -461,7 +461,7 @@ bron2|Niels Brønnum|1913|1956|kumm|t|luth||Lutheran Church of Christ in Nigeria
 mana|Felix Manalo|1904|1963|zamo|x|other|1886||Founder of Iglesia ni Cristo in the Philippines. Its members believe that he was God’s last messenger.|
 owal|Johana Owalo|1907|1920|livi|x|other|||Kenyan preacher who founded the Nomiya Luo Church, one of the first independent churches in Kenya.|
 rboy|R. H. Boyd|1871|1922|liel|x|bapt|1843|Richard Henry Boyd|Born into slavery. He built a publishing house for black Baptists and helped to found the National Baptist Convention of America.|
-ewar|Frank Ewart|1908|1947|durh|x|pent|1876||Preacher from Australia and a founder of Oneness Pentecostalism.|
+ewar|Frank Ewart|1908|1947|durh|w|pent|1876||Preacher from Australia and a founder of Oneness Pentecostalism.|
 gcoo|Glenn Cook|1914|1948|ewar|w|pent||Oneness Pentecostalism|Evangelist who carried the Oneness message to the Midwest of the United States.|
 dpwi|Daniel Powell Williams|1916|1947|hutc|b|pent||Apostolic Church (1916 denomination)|Welsh preacher and first leader of the Apostolic Church.|
 pwei|Paul Wei|1917|1919|cjin|i|other|1879||Cloth merchant in Beijing who founded the True Jesus Church.|
@@ -525,7 +525,7 @@ rego|José Rego do Nascimento|1957|1980|mell|x|bapt||Lagoinha Church|Pastor who 
 cjas|Choi Ja-shil|1958|1989|chom|x|pent|1915||Korean pastor who founded the Yoido Full Gospel Church with David Yonggi Cho, later her son-in-law.|
 frum|Frumentius|328|383|atha|t|orth|||First bishop of Axum. He was taken there as a boy and brought the gospel to its king.|
 seos|Seo Sang-ryun|1884|1926|hall|x|ref|1848||Ginseng trader who founded the first Protestant church in Korea with his brother.|
-jost|John Osteen|1959|1999|hagi|x|pent|1921||Founded Lakewood Church in Houston. His television program reached almost 50 countries.|
+jost|John Osteen|1959|1999|hagi|i|pent|1921||Founded Lakewood Church in Houston. His television program reached almost 50 countries.|orob:w
 dost|Dolores Osteen|1959|2025|jost|w|pent||John Osteen|Known as Dodie. She founded Lakewood Church with her husband John.|
 boot|L. Venchael Booth|1943|2002|thur|x|bapt|1919||Founder and first president of the Progressive National Baptist Convention.|
 modi|Frederick Samuel Modise|1962|1998|leka|x|pent|1914||Founder of the International Pentecost Holiness Church in South Africa.|
@@ -550,7 +550,7 @@ pira|María Luisa Piraquive|1972|now|lmor|w|pent|1949||Leader of the Church of G
 hybe|Bill Hybels|1975|now|grah|x|other|1951||Founded Willow Creek, one of the best-known churches for people who do not go to church. He led it until 2018.|
 mace|Edir Macedo|1975|now|orob|x|pent|1945||Bishop who founded the Universal Church of the Kingdom of God. He also owns one of the largest television networks in Brazil.|
 solo|Sergio Solórzano|1977|1995|chom|x|pent||Misión Cristiana Elim Internacional|Founded the Elim church in El Salvador.|
-vega|Mario Vega|1980|now|chom|x|pent|1958|Mario Vega (pastor)|Leader of the Elim church in San Salvador, one of the largest churches in Latin America.|
+vega|Mario Vega|1980|now|solo|w|pent|1958|Mario Vega (pastor)|Leader of the Elim church in San Salvador, one of the largest churches in Latin America.|
 marh|Charles Marnham|1977|now|stot|x|angl||Alpha course|Priest at Holy Trinity Brompton in London who began the Alpha course.|
 gumb|Nicky Gumbel|1986|now|marh|w|angl|1955||Priest who opened the Alpha course to people outside the church and took it around the world.|
 vill|Eddie Villanueva|1978|now|grah|x|pent|1946||Former activist who founded the Jesus Is Lord Church in the Philippines, with 15 people from his Bible study.|
@@ -578,7 +578,7 @@ hayo|Ha Yong-jo|1984|2011|oakh|x|ref|1946||Founded Onnuri Church in Seoul with t
 khon|Lawrence Khong|1981|now|chom|x|bapt|1952||Founder of Faith Community Baptist Church in Singapore. He is also a stage magician.|
 heru|Estevam Hernandes|1986|now|mell|x|pent||Reborn in Christ Church|Founded the Reborn in Christ Church in São Paulo with his wife Sônia.|
 sher|Sônia Hernandes|1986|now|heru|w|pent||Reborn in Christ Church|Bishop who founded the Reborn in Christ Church in São Paulo with her husband Estevam.|
-kong|Kong Hee|1989|now|chom|x|pent|1964||Founder and senior pastor of City Harvest Church in Singapore.|
+kong|Kong Hee|1989|now|ppri|t|pent|1964||Founder and senior pastor of City Harvest Church in Singapore.|
 suho|Sun Ho|1989|now|kong|w|pent||Ho Yeow Sun|Pastor and former pop singer, who co-founded City Harvest Church with her husband Kong Hee.|
 tong|Stephen Tong|1957|now|song|x|ref|1940||Evangelist and musician who founded the Reformed Evangelical Church of Indonesia and built its great cathedral in Jakarta.|
 zhao|Zhao Weishan|1991|now|wlee|x|other|1951|Eastern Lightning|Former physics teacher who founded Eastern Lightning. It teaches that Jesus has come back as a Chinese woman.|
@@ -586,16 +586,16 @@ mort|Paul S. Morton|1972|now|maso|x|bapt|1950||Pastor and gospel singer who foun
 mkea|Kip McKean|1979|now|camp|x|other|1954||Founder of the International Churches of Christ, which stress one-to-one discipleship.|
 yoha|K. P. Yohannan|1974|2024|grah|x|other|1950||Founder of Gospel for Asia and first metropolitan of the Believers Eastern Church.|
 jint|Jin Tianming|1993|now|wang|x|other||Shouwang Church|Engineering graduate who founded Shouwang Church, a well-known house church in Beijing.|
-arnt|John Arnott|1994|now|hinn|x|pent||Toronto Blessing|Pastor of the Toronto church where the Toronto Blessing began.|
+arnt|John Arnott|1994|now|hinn|i|pent||Toronto Blessing|Pastor of the Toronto church where the Toronto Blessing began.|kuhl:i,wimb:i
 rcla|Randy Clark|1984|now|wimb|c|pent||Toronto Blessing|Former Baptist pastor who preached at the first meetings of the Toronto Blessing.|
 pbon|Phil Bonasso|1994|now|smit|x|pent||Every Nation Churches & Ministries|American evangelist who co-founded Every Nation.|
 murl|Steve Murrell|1994|now|pbon|w|pent||Every Nation Churches & Ministries|Led Victory church in Manila and co-founded Every Nation. He is its president.|
 broo|Rice Broocks|1994|now|pbon|w|pent||Every Nation Churches & Ministries|Evangelist who co-founded Every Nation. The film God’s Not Dead was inspired by his book.|
 luna|Cash Luna|1994|now|hinn|x|pent|1962||Television preacher who founded Casa de Dios in Guatemala City, one of the largest churches in Latin America.|
-groc|Craig Groeschel|1996|now|hybe|x|other|1967||Founder and senior pastor of Life.Church, which meets in 12 American states.|
+groc|Craig Groeschel|1996|now|hybe|i|other|1967||Founder and senior pastor of Life.Church, which meets in 12 American states.|warr:i
 plat|Alan Platt|1996|now|lake|x|pent||Doxa Deo Church|Founder of Doxa Deo in Pretoria.|
 vals|Valdemiro Santiago|1998|now|mace|b|pent|1963||Founder of the World Church of God’s Power in Brazil.|
-ntia|Ntia Ime Ntia|2000|now|idah|x|pent||Full Life Christian Centre|Founder of Full Life Christian Centre in Uyo, Nigeria. About 10,000 people attend each week.|
+ntia|Ntia Ime Ntia|2000|now|oyed|t|pent||Full Life Christian Centre|Founder of Full Life Christian Centre in Uyo, Nigeria. About 10,000 people attend each week.|
 hodg|Chris Hodges|2001|now|hybe|x|pent||Church of the Highlands|Founded Church of the Highlands in Alabama with 34 people.|
 muok|Lazarus Muoka|1994|now|kumu|x|pent|||Founder of The Lord’s Chosen in Lagos, Nigeria.|
 evan|Russell Evans|2004|now|bhou|x|pent|1967|Russell Evans (pastor)|Founded Planetshakers in Melbourne with his wife Samantha.|

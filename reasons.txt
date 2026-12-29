@@ -441,7 +441,6 @@ p:lisi|She said that for a time she read only John of the Cross.
 p:torr|Moody chose him to lead his Bible institute in Chicago.
 p:keny*|He quoted Simpson and shared his teaching on healing.
 p:carm|She heard Taylor speak at Keswick and went to Asia as a missionary.
-p:lero*|He came from Andrew Murray’s circle in the Dutch Reformed Church. Murray had written on divine healing, and Le Roux went on to teach it.
 p:chst|Newman’s conversion opened a way for English writers to become Catholics.
 p:seym|He attended Parham’s Bible school in Houston in 1905. In 1906 Parham came to Los Angeles, condemned the mixed worship, and they broke.
 p:farr|She worked as governess for Parham’s family.
@@ -582,7 +581,6 @@ c:stec|Some members felt that the Mar Thoma Church was moving away from the Bibl
 c:wmsc*|Ahn Sahng-hong had been an Adventist before he founded his own church in 1964. After he died in 1985, his followers divided over whether Zahng Gil-jah should be honoured as God the Mother.
 c:efgb|Students at the university in Addis Ababa met for prayer in 1966, and the church was founded the next year.
 c:zamb|Missions of the Church of Scotland, the London Missionary Society and the Methodists had worked side by side, along with the Church of Barotseland. They united in 1965, soon after independence.
-c:ecwa|The churches of the Sudan Interior Mission united as an independent Nigerian church in 1954. The mission was not tied to one church, so the line shown is the nearest stream.
 c:eync*|American Brethren began the mission at Garkida in 1923. They come from the Schwarzenau Brethren and teach peace.
 c:fjkm|Churches begun by the London Missionary Society, the French Protestants and the Quakers united in 1968.
 c:eccg|Protestant missions began to work together in 1902. In 1970 the government allowed only one Protestant body, so nearly all had to join. Baptists were among the founders, along with many others.
@@ -855,3 +853,4 @@ p:wyi|His church follows the Reformed teaching that goes back to Calvin.
 p:thmo2|They founded the church together.
 p:brya|Dowie sent him to South Africa.
 p:lind|He was influenced by John G. Lake when he was a boy in Portland.
+c:ecwa|The Sudan Interior Mission sent Walter Gowans, Roland Bingham and Thomas Kent to Nigeria in 1893. Its churches became an independent Nigerian church in 1954. The mission was not tied to one church, so the line shown is the nearest stream.
