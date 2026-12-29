@@ -7,3 +7,5 @@ stho|east
 mong|east
 iepc|chil
 salm|winn
+p:brya|dowi
+p:watk|onen

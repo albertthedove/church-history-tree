@@ -62,10 +62,10 @@ rd('impact.txt').split('\n').forEach(l=>{const a=l.split('|');if(a.length!==2||!
 const who=Object.fromEntries(ppl.map(n=>[n.name,n.id]));
 const person=x=>{const m=x.match(/^(.+?)( \(by tradition\))?$/);return[m[1],who[m[1]]||0,m[2]?1:0]};
 rd('leaders.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]];if(a.length!==3||!n||n.ld)throw Error('leaders.txt '+l);n.ld=[a[1][0]==='='?a[1].slice(1):a[1]?a[1].split(';').map(person):0,a[2]?a[2].split(';').map(q=>[...person(q.split(', ')[0]).slice(0,2),q.split(', ').slice(1).join(', ')]):0]});
-// follows.txt: church|the church whose answers it takes where it has none of its own, such as a branch or a break-away that kept its teaching.
+// follows.txt: church (or p:person)|the church whose answers it takes where it has none of its own, such as a branch or a break-away that kept its teaching.
 // A person who began or leads a church takes that church's answers where nothing is known of their own. own.txt lists people who do not, and why. The church's id goes in a[5], so that the card can say so.
 const lend=(n,c)=>{if(!c.mk)return;for(const k in YARDSTICKS){const a=c.mk[k];if(a&&!(n.mk&&n.mk[k]))(n.mk=n.mk||{})[k]=[...a.slice(0,4),a[4]||0,a[5]||c.id]}};
-rd('follows.txt').split('\n').forEach(l=>{const [x,y]=l.split('|');if(!all['c:'+x]||!all['c:'+y])throw Error('follows.txt '+l);lend(all['c:'+x],all['c:'+y])});
+rd('follows.txt').split('\n').forEach(l=>{const [x,y]=l.split('|'),n=all[x.startsWith('p:')?x:'c:'+x];if(!n||!all['c:'+y])throw Error('follows.txt '+l);lend(n,all['c:'+y])});
 const own=new Set(rd('own.txt').split('\n').map(l=>{const [x,why]=l.split('|');if(!all['p:'+x]||!why)throw Error('own.txt '+l);return x}));
 for(const i of [1,0])out.forEach(c=>{if(c.ld&&Array.isArray(c.ld[i]))c.ld[i].forEach(q=>{if(q[1]&&!(i===0&&q[2])&&!own.has(q[1]))lend(all['p:'+q[1]],c)})});
 // today.txt: church id|year of birth|year this office began|where the years come from|name of the source|its address. The source is p the leader's own Wikipedia page, l Wikipedia's list of religious leaders, c the church's page or s another source, which also names the leader and needs the last two columns.

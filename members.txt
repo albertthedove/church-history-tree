@@ -39,3 +39,17 @@ orie|c:ewos c:este
 savo|c:cong
 savl|c:maoh c:cook c:samo c:kiri c:mars c:tuva c:uccs
 medieval|c:pata c:spif
+evan|p:cran p:newt p:whit p:sime p:wilb p:crow p:stot p:pack p:hunt p:bodd p:benn p:nsib p:jchu p:hbat p:marh p:gumb
+angl|p:cull p:law p:kebl p:hudd p:tutu p:cslw p:ajon p:puse p:gray p:seab p:whib p:dwan
+medieval|p:bern2 p:wilq p:robm p:albc p:hard p:ansg p:jmar
+council|p:marn p:grei p:nino p:frum
+byz|p:bori p:ssav
+first|p:andr p:adda
+pres|p:bunt p:baxt p:brai p:sund p:evro p:lloy
+savo|p:livi p:moff p:vand
+refo|p:buce
+luth|p:kier
+meth|p:insk p:song
+pent|p:farr p:wood p:durh p:wigg p:prce p:lind p:aaal p:bosw p:kuhl
+pentl|p:osbo p:idah p:hinn p:doll p:akpa p:bakr p:sule p:boat p:cope
+prot|p:osbo p:idah p:hinn p:doll p:akpa p:bakr p:sule p:boat p:cope p:hudt p:moll p:torr p:carm p:rama p:scof p:finc p:buch p:macd p:tynd p:munt p:armi p:wang p:ntsi p:watk

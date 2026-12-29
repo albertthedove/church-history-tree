@@ -22,8 +22,10 @@ const KIND={b:['Broke away from','Broke with','broke away'],g:['Grew out of','',
 const SOFT='ix'; // links of influence only, drawn as dashes
 // years to pixels: later centuries get more room
 const SC=[[-5,3],[500,1.3],[1000,2],[1500,5],[1800,9],[1900,24]];
-const S=t=>{let y=0;for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9;if(t<=a)break;y+=(Math.min(t,b)-a)*SC[i][1]}return y};
-const inv=y=>{for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9,h=(b-a)*SC[i][1];if(y<=h)return a+y/SC[i][1];y-=h}};
+let V=1; // how tall each year is drawn: over 1 gives the years more room
+const VMIN=.4, VMAX=4;
+const S=t=>{let y=0;for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9;if(t<=a)break;y+=(Math.min(t,b)-a)*SC[i][1]}return y*V};
+const inv=y=>{y/=V;for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9,h=(b-a)*SC[i][1];if(y<=h)return a+y/SC[i][1];y-=h}};
 const T0=()=>st.view==='people'?-4:30, isP=()=>st.view==='people';
 const key=()=>st.view+(st.view==='churches'?[st.show,st.fam,st.reg].join():'');
 const fy=t=>t<1?'c. '+(1-Math.round(t)-(t===-4?1:0))+' BC':t<1000?'AD '+Math.round(t):''+Math.round(t);
@@ -31,7 +33,8 @@ const ease=u=>u<=0?0:u>=1?1:u*u*(3-2*u);
 const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-const ROW=8, BEND=92, TAIL=120;
+let ROW=8; // how far apart the lines are measured; coarser while two fingers stretch the years
+const BEND=92, TAIL=120;
 let L; // current layout
 // Every line gets one place in a single left-to-right order, with younger branches nearest their parent.
 // A line takes up width only while it exists, so the tree widens as history does and lines never cross.
@@ -193,7 +196,7 @@ function evTags(tags,mw){const cl=$('clock'),low=cl.offsetTop+cl.offsetHeight+8,
     a.style.transform=`translate(${mw+6}px,${Y}px) translateY(-50%)`;a.classList.toggle('hot',i===evOn||i===evHot);
     a.w??=a.offsetWidth;a.style.visibility=Y<low&&mw+6+a.w>edge||words.some(q=>Y>q[0]-13&&Y<q[1]+13&&mw+6+a.w>q[2])?'hidden':''})} // a label never covers the year or the words under it
 let dec=null, decHot=null; // the ten years whose card is open, and those under the pointer
-const perYear=t=>{let k=SC[0][1];SC.forEach(([a,b])=>{if(t>=a)k=b});return k};
+const perYear=t=>{let k=SC[0][1];SC.forEach(([a,b])=>{if(t>=a)k=b});return k*V};
 // The ruler. Ticks stand one, five or ten years apart, whichever has room. Bar length is a count, so it can be compared where the scale differs.
 function ruler(y,py,bar){
   const [c,w,h]=fit($('rulc')), top=py-y-bar, at=t=>top+S(t)-L.y0, wide=w>=70, hi=TINT[st.view][1], t0=Math.max(T0(),inv(Math.max(0,-top)+L.y0)-1), t1=Math.min(NOW+1,inv(Math.max(1,h-top)+L.y0)+1);
@@ -204,7 +207,7 @@ function ruler(y,py,bar){
   c.globalAlpha=1;c.strokeStyle='#d5dfdd';c.lineWidth=1;c.lineJoin='round';
   const word=(s,x,Y,al,f,k)=>{c.font=f;c.textAlign=al;c.strokeStyle=bg;c.lineWidth=3.5;c.strokeText(s,x,Y);c.fillStyle=k;c.fillText(s,x,Y)};
   const marks=[];
-  for(let t=Math.floor(t0);t<=t1;t++){if(t<T0()||t>NOW)continue;const k=perYear(t), one=k>=8?1:k>=2?5:10, lab=[10,20,50,100].find(s=>s*k>=44);if(t%one)continue;
+  for(let t=Math.floor(t0);t<=t1;t++){if(t<T0()||t>NOW)continue;const k=perYear(t), one=k>=8?1:k>=2?5:10, lab=[1,2,5,10,20,50,100].find(s=>s*k>=(s<10?125:44));if(t%one)continue;
     const Y=Math.round(at(t))+.5, big=t%lab===0;c.strokeStyle='#d5dfdd';c.lineWidth=big?1.6:1;c.globalAlpha=big?1:t%10===0?.8:.5;const n=big?12:t%10===0?9:t%5===0?7:4;c.beginPath();c.moveTo(w-n,Y);c.lineTo(w,Y);c.stroke();if(big&&t>0)marks.push([t,Y])}
   c.globalAlpha=1;marks.forEach(([t,Y])=>word(String(t),w-15,Y,'right','500 13px Figtree,sans-serif','#f1f4f3'));
   L.tens.forEach(q=>{const Y=at(Math.max(q.d,T0())),H=at(Math.min(q.d+10,NOW+1))-Y;if(H<(wide?26:40)||Y>h||Y+H<0)return;
@@ -236,7 +239,7 @@ function band(c,x,a,b,shift,al=1){const w=beamW(), g=c.createLinearGradient(x-w/
   for(let k=Math.floor((a+shift)/520)-1;k*520-shift<b;k++){const Y=k*520+260-shift, m=c.createRadialGradient(0,0,0,0,0,1);m.addColorStop(0,`rgba(255,232,170,${.2*al})`);m.addColorStop(1,'rgba(255,232,170,0)');c.save();c.beginPath();c.rect(x-w,a,w*2,b-a);c.clip();c.translate(x,Y);c.scale(w*.3,190);c.fillStyle=m;c.fillRect(-1,-1,2,2);c.restore()}}
 function icon(c,k,x,y,z,al){c.save();c.translate(x-z/2,y-z/2);c.scale(z/48,z/48);c.globalAlpha=al;c.strokeStyle=GOLD;c.lineWidth=1.5;c.lineCap=c.lineJoin='round';c.stroke(ART[k]||(ART[k]=new Path2D(ICON[k])));c.restore()}
 function backdrop(c,y,py,bar,mw,w,h,foot,gx,side){
-  const f=DEPTH(), vw=w-mw, small=vw<560, end=h-foot+6, home=Math.max(bar+(h-bar)*.25,py-90)*(small?0:1)+(small?end-78:0); // home: where a verse stands when its year is reached
+  y+=slid;const f=DEPTH(), vw=w-mw, small=vw<560, end=h-foot+6, home=Math.max(bar+(h-bar)*.25,py-90)*(small?0:1)+(small?end-78:0); // home: where a verse stands when its year is reached
   const clear=v=>Math.max(0,Math.min(1,(end+(small?14:0)-v)/50)); // icons and words fade out before the key
   band(c,gx,bar,end,y*f);band(c,gx,end,h,y*f,.45);
   // icons, one in each step of the layer, on either side of the line in turn
@@ -244,6 +247,7 @@ function backdrop(c,y,py,bar,mw,w,h,foot,gx,side){
   for(let k=Math.floor((off+bar)/step)-1;k*step-off<h+90;k++){const z=(small?52:76)+chance(k+9)*(small?26:54), near=vw>=640?Math.min(225,vw/2-z*1.15):beamW()/2, half=vw/2-near-z*.6, u=.12+.82*chance(k*3+1), x0=vw/2+(k%2?1:-1)*(near+z*.5+u*Math.max(20,half));
     const x=mw+((x0-side*f*.5+120)%wide+wide)%wide-120, Y=k*step+chance(k+50)*40-off;icon(c,SPRINKLE[((k*5)%14+14)%14],x,Y,z,.17*clear(Y+z/2-20))}
   // His words, large and faint, each at home when the tree reaches its year
+  y-=slid;
   if(st.view==='people'&&y+L.y0<S(20))return;
   const size=small?23:36;c.textAlign='center';c.textBaseline='middle';c.fillStyle=GOLD;
   WORDS.forEach(([t,words,ref])=>{const Y=home+(S(t)-L.y0-y)*f, far=Math.abs(Y-home)/((h-bar)*.62);if(far>=1)return;
@@ -321,7 +325,7 @@ function draw(){
   // window on the map
   if(M){const b=$('box'),X0=Math.max(1,M.cx+(mw-ox)/Z*M.kx),X1=Math.min(M.w-1,M.cx+(w-ox)/Z*M.kx),Y0=M.top+Math.max(0,y-(py-bar))*M.ky,Y1=M.top+y*M.ky;
     const bh=Math.max(14,Y1-Y0+4);b.style.cssText=`left:${X0}px;width:${Math.max(12,X1-X0)}px;top:${Math.max(0,Math.min(M.h-bh,Y1+4-bh))}px;height:${bh}px`;M.x0=X0;M.x1=X1}
-  $('zre').disabled=Math.abs(Z-1)<.01&&!cam.off;$('zout').disabled=Z<=zMin()+.001;$('zin').disabled=Z>=ZMAX}
+  $('zre').disabled=Math.abs(Z-1)<.01&&!cam.off&&V===1;$('vout').disabled=V<=VMIN+.001;$('vin').disabled=V>=VMAX-.001;$('zout').disabled=Z<=zMin()+.001;$('zin').disabled=Z>=ZMAX}
 // extra links of one line: dashed curves to the others it was tied to
 function extra(c,n,g,y){const go=(a,b,k)=>{const Y=Math.min(b.y+2,a.last),y2=b.y+BEND*.6;if(Y>y||b.y>y)return;const x0=g.ox+X(a,Y),x1=g.ox+X(b,Math.min(y,y2));c.save();c.setLineDash([2,5]);c.strokeStyle='#eef3f1';c.globalAlpha=.75;c.lineWidth=1.6;c.beginPath();c.moveTo(x0,g.oy+Y);c.quadraticCurveTo((x0+x1)/2,g.oy+Y-34,x1,g.oy+Math.min(y,y2));c.stroke();c.restore()};
   (n.more||[]).forEach(([m,k])=>L.id[m]&&go(L.id[m],n,k));n.out.forEach(([m,k])=>go(n,m,k))}
@@ -390,9 +394,18 @@ function sides(){const e=document.documentElement,c=e.style;c.setProperty('--gx'
   const g=$('wg');g.setAttribute('aria-valuemin',WMIN);g.setAttribute('aria-valuemax',Math.round(wMax()));g.setAttribute('aria-valuenow',worldW())}
 // after any change in the room for the tree
 function refit(){sides();scale();Z=Math.max(Z,zMin());size();drawMap();W.auto=true;tick()}
+let slid=0; // keeps the icons behind the tree where they are when the years are stretched
 let still=0; // until when scrolling is the page's own and leaves the menu as it is
 // zoom the main tree sideways. x: the place on the tree, in its own units, to hold in the middle.
 function zoomTree(z,x){const y=posY(), was=camX(y);z=Math.max(zMin(),Math.min(ZMAX,z));if(Math.abs(z-1)<.03)z=1;Z=z;hideCard();const h=Math.max(0,L.half[Math.min(L.R-1,y/ROW|0)]+30-viewW()/2/Z);x=Math.max(-h,Math.min(h,x??was));if(h||cam.path)aim(x);else cam={path:null,off:0};tick()}
+// make every year taller or shorter. t: the year to keep in its place on the screen, Y: that place, counted from the top of the tree's own window.
+const yearAt=Y=>inv(Math.max(0,posY()+Y-G0.py)+L.y0);
+function stretch(v,t,Y=G0.py,rough){
+  v=Math.max(VMIN,Math.min(VMAX,v));if(!rough&&Math.abs(v-1)<.03)v=1;
+  const y=posY(), end=t===undefined&&y>=L.H-40, inside=$('tree').getBoundingClientRect().top<=0, path=cam.path&&cam.path.map(n=>n.id), row=rough?Math.max(16,Math.round(L.H/V*v/450)):8;t??=yearAt(Y);
+  if(v!==V||row!==ROW){V=v;ROW=row;hideCard();hot=hotAt=forkHot=null;layout();if(path)cam.path=path.map(i=>L.id[i]);Z=Math.max(Z,zMin());W.path=null;size();drawMap()}
+  if(inside){const q=Math.max(1,end?L.H:S(t)-L.y0-Y+G0.py);still=performance.now()+300;scrollTo({top:$('tree').getBoundingClientRect().top+scrollY+q,behavior:'instant'});slid+=y-posY()}
+  tick()}
 const goY=(y,smooth)=>{still=performance.now()+(smooth&&!calm()?2500:200);scrollTo({top:$('tree').getBoundingClientRect().top+scrollY+Math.max(1,y),behavior:smooth&&!calm()?'smooth':'auto'})};
 const goYear=(t,s)=>goY(S(t)-L.y0+(t>=NOW?BEND:0),s);
 
@@ -657,7 +670,7 @@ addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const 
 const drop=()=>{drag=null;sg.classList.remove('drag');setTimeout(()=>{moved=false},0)};
 addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
 sg.addEventListener('dragstart',e=>e.preventDefault());
-sg.addEventListener('wheel',e=>{if(e.ctrlKey&&!e.target.closest('#world')){e.preventDefault();zoomTree(Z*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.01));return}if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();pan(e.deltaX)}},{passive:false});
+sg.addEventListener('wheel',e=>{if(e.altKey&&!e.target.closest('#world,#trip')){e.preventDefault();const Y=e.clientY-$('cv').getBoundingClientRect().top;stretch(V*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.01),yearAt(Y),Y);return}if(e.ctrlKey&&!e.target.closest('#world')){e.preventDefault();zoomTree(Z*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.01));return}if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();pan(e.deltaX)}},{passive:false});
 sg.addEventListener('click',e=>{if(e.target.closest('a,button,#map,#ruler,#world,#jump,#key,#trip')||moved)return;const q=hitAt(e)||(l=>l&&{n:l})(lineAt(e));if(!q){const i=evAt(e);if(i===null||i===evOn)return close();from=null;return openEvent(i)}from=null;openCard(q.n,{left:e.clientX-8,right:e.clientX+8,width:16,top:e.clientY-8,bottom:e.clientY+8,height:16},q.x===undefined?null:q)});
 // the line under the pointer
 const lineAt=e=>{const r=sg.getBoundingClientRect(),x=e.clientX-r.left,Y=e.clientY-r.top;if(!G0||x<G0.mw||x>G0.w||Y>G0.py+8)return null;
@@ -698,12 +711,18 @@ for(const [id,right] of [['bl',0],['br',1]]){const e=$(id);
     const a=side.right?side.x0:Math.min(x,side.x1-6), b=side.right?Math.max(x,side.x0+6):side.x1;zoomTree(viewW()*M.kx/(b-a),((a+b)/2-M.cx)/M.kx)});
   for(const t of ['pointerup','pointercancel'])e.addEventListener(t,v=>{v.stopPropagation();side=null})}
 $('zout').onclick=()=>zoomTree(Z/1.4);$('zin').onclick=()=>zoomTree(Z*1.4);
-$('zre').onclick=()=>{Z=1;hideCard();const f=follow();cam={path:f?chain(f):null,off:0};tick()};
-// two fingers on the tree
-const two=new Map();
-sg.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!e.target.closest('#map,#ruler,#world,#jump,#key,#trip'))two.set(e.pointerId,[e.clientX,e.clientY])},true);
-addEventListener('pointermove',e=>{if(!two.has(e.pointerId))return;if(two.size===2){const o=[...two].find(([i])=>i!==e.pointerId)[1],p=two.get(e.pointerId),a=Math.hypot(p[0]-o[0],p[1]-o[1]),b=Math.hypot(e.clientX-o[0],e.clientY-o[1]);drag=null;moved=true;if(a>9)zoomTree(Z*b/a)}two.set(e.pointerId,[e.clientX,e.clientY])});
-for(const t of ['pointerup','pointercancel'])addEventListener(t,e=>two.delete(e.pointerId));
+$('vout').onclick=()=>stretch(V/1.4);$('vin').onclick=()=>stretch(V*1.4);
+$('zre').onclick=()=>{Z=1;stretch(1);hideCard();const f=follow();cam={path:f?chain(f):null,off:0};tick()};
+// two fingers on the tree: spread them sideways to widen it, up and down to make the years taller, or both at once
+const two=new Map();let pinch=null;
+const midY=()=>{const [p,q]=[...two.values()];return(p[1]+q[1])/2-$('cv').getBoundingClientRect().top};
+sg.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch'||e.target.closest('#map,#ruler,#world,#jump,#key,#trip,#vz'))return;two.set(e.pointerId,[e.clientX,e.clientY]);if(two.size===2){const Y=midY();pinch={t:yearAt(Y),v:V,z:Z,raf:0}}else pinch=null},true);
+addEventListener('pointermove',e=>{const p=two.get(e.pointerId);if(!p)return;
+  if(pinch){const o=[...two].find(([i])=>i!==e.pointerId)[1],a=Math.hypot(p[0]-o[0],p[1]-o[1]),dx=e.clientX-o[0],dy=e.clientY-o[1],b=Math.hypot(dx,dy);drag=null;moved=true;
+    if(a>9&&b>9){const across=dx*dx/(b*b), f=b/a;pinch.z=Math.max(zMin(),Math.min(ZMAX,pinch.z*f**Math.min(1,2*across)));pinch.v=Math.max(VMIN,Math.min(VMAX,pinch.v*f**Math.min(1,2-2*across)))}
+    pinch.raf||=requestAnimationFrame(()=>{if(!pinch)return;pinch.raf=0;if(two.size!==2)return;stretch(pinch.v,pinch.t,midY(),1);if(Math.abs(pinch.z-Z)>.002)zoomTree(pinch.z)})}
+  two.set(e.pointerId,[e.clientX,e.clientY])});
+for(const t of ['pointerup','pointercancel'])addEventListener(t,e=>{if(!two.has(e.pointerId))return;if(pinch&&two.size===2){const {t,v}=pinch;pinch=null;stretch(v,t,midY())}two.delete(e.pointerId)});
 const mapTo=e=>{const r=$('mapc').getBoundingClientRect();goY(Math.max(0,Math.min(L.H,(e.clientY-r.top-M.top)/M.ky+12)));const x=(e.clientX-r.left-M.cx)/M.kx,h=L.half[Math.min(L.R-1,posY()/ROW|0)];if(h*2*Z>viewW()-60)aim(Math.max(-h,Math.min(h,x)));else if(!follow())cam={path:null,off:0};tick()};
 map.addEventListener('pointerdown',e=>{if(e.target.closest('#zb'))return;onMap=true;map.setPointerCapture(e.pointerId);hideCard();mapTo(e)});
 map.addEventListener('pointermove',e=>{if(onMap)mapTo(e)});
