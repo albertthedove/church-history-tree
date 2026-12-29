@@ -490,3 +490,85 @@ p:saku|His church in Hyderabad had 225,000 members in 2019.
 p:wyi|A law teacher before he was a pastor, he was named among China’s fifty most influential public thinkers in 2004.
 p:selm|He trained as a chemical engineer at Ahmadu Bello University in Zaria, where his ministry began among students.
 p:murl|He and Rice Broocks were among the founders of Every Nation, which works in many countries.
+p:prsc|The movement took much of its message from her prophecies and those of Maximilla.
+p:mxim|The movement took much of its message from her prophecies and those of Priscilla.
+p:mueh|The synod that he first led has about 322,000 baptised members today.
+p:denn|The church on Nias that grew from his work has about 357,000 members.
+p:mile|The church that he first led as bishop has about 1.2 million members today.
+p:bert|The church that he and Creux began reached its 150th year in 2025.
+p:creu|The church that he and Berthoud began reached its 150th year in 2025.
+p:tile|He founded his church in 1884, eight years before the Ethiopian Church, with a Thembu chief at its head.
+p:bagb|Brazil’s Baptist convention now counts about 1.8 million members.
+p:kozl|The Mariavites still had over 23,000 members in Poland in 2011.
+p:klib|The Old Apostolic Church has about 2 million members today.
+p:wats|The church that grew from the Kikuyu mission has about 4 million members today.
+p:louw|The church in Zimbabwe had about 100,000 members in 2019.
+p:irwi|His church later became part of the Pentecostal Holiness Church, which now has about 2 million members.
+p:crum|His church became part of the Pentecostal Holiness Church, which now has about 2 million members.
+p:hotc|About 180,000 Quakers now live in Africa, more than on any other continent.
+p:chil|The Kenyan mission that he helped to begin led to about 180,000 Quakers in Africa.
+p:hole|The Kenyan mission that he helped to begin led to about 180,000 Quakers in Africa.
+p:kumm|The Nigerian church that grew from his mission counted over 8 million members in 2022.
+p:brya|Many of the Zionist churches of southern Africa trace their start to the work that he joined in 1904.
+p:craw|Her church now works in 37 countries.
+p:hezm|He and Lake began the Apostolic Faith Mission, which has about 1.2 million members today.
+p:mcal|The Pentecostal Assemblies of Canada had about 272,000 people in 2022.
+p:owal|A Kenyan cabinet minister put his church at more than 500,000 members in 2023.
+p:lion|Engenas Lekganyane, who founded the Zion Christian Church, led a branch under him from 1920 to 1925.
+p:llor|The church that he first led has about 220,000 members today.
+p:bron2|The Lutheran church that grew from his mission has about 2.2 million members today.
+p:gcoo|Oneness Pentecostals now number about 30 million.
+p:dpwi|The Apostolic Church now has about 15 million members, many of them in Nigeria.
+p:shad|His prayer group of 1918 grew into The Apostolic Church Nigeria, which had 4.5 million members in 2018.
+p:sinc|The church that he first led had about 620,000 members in 2010.
+p:groe|The Pentecostal Church in Indonesia now has over a million members.
+p:nava|The church that he helped to lead has about 220,000 members today.
+p:ngan|The Akurinu now number about 3 million.
+p:sout|The church in Borneo now claims more than 500,000 members.
+p:davi|The church in Borneo now claims more than 500,000 members.
+p:akin|The church that he founded now has more than 9 million members.
+p:mita|Her church counts about 100,000 members worldwide.
+p:send|The Bethel Church in Indonesia had about 3 million members in 2012.
+p:hawt|The revival that he led in 1948 spread its teaching on prophecy and laying on of hands far beyond Canada.
+p:phun|The school that he helped to start became the birthplace of the Latter Rain movement.
+p:jonj|More than 900 people died at Jonestown in 1978.
+p:dohe|Bethel Church now draws more than 8,000 people each week.
+p:kjae|The church that he founded had about 335,000 members in 2006.
+p:mell|Brazil for Christ now has more than 1,000 churches.
+p:rego|Lagoinha counted about 50,000 people in 2025.
+p:jost|Lakewood now draws about 45,000 people each week, under his son Joel.
+p:dost|Lakewood now draws about 45,000 people each week, under her son Joel.
+p:bjon|British house churches had roughly 400,000 people by 2000.
+p:mira|His church had about 800,000 members in 2001.
+p:keif|The Catholic renewal had touched more than 160 million people by 2013.
+p:stor|The Catholic renewal had touched more than 160 million people by 2013.
+p:darm|The Ancient Church of the East still has about 75,000 members.
+p:pxu|His network was thought to have about 3 million followers in 1998.
+p:lmor|The church that he co-founded meets in more than 50 countries.
+p:mort|The fellowship that he founded claimed about 2 million members in 2020.
+p:gull|The Vineyard now has more than 2,400 churches in 95 countries.
+p:marh|More than 24 million people had taken the Alpha course by 2018.
+p:mkea|The churches that he founded had about 112,000 members in 2024. He no longer leads them.
+p:vega|His church drew more than 80,000 people each week in San Salvador in 2015.
+p:cpri|C3 had more than 500 churches in 2019.
+p:kwar|Saddleback drew about 30,000 people each week in 2024.
+p:jaer|His church claims about 120,000 members worldwide.
+p:mski|Watoto Church has an average congregation of about 37,000.
+p:mhle|His church had about 300,000 members in 2026.
+p:quib|His church claims 8 million followers. Others say that there are far fewer.
+p:sher|The church claimed over 2 million members in 2007.
+p:kong|His church drew 33,000 people at its peak in 2010.
+p:suho|The church drew 33,000 people at its peak in 2010.
+p:zhao|The Chinese government has put his movement at 3 to 4 million people.
+p:ashi|His church in London has drawn up to 12,000 people each week.
+p:adef|House on the Rock has more than 50 branches.
+p:bosh|His church draws about 32,000 people each week.
+p:pbon|Every Nation has churches in 86 countries.
+p:broo|Every Nation has churches in 86 countries.
+p:muok|His church draws about 30,000 people each week.
+p:enen|The Dunamis church building of 2018 was made to seat 100,000 people.
+p:plat|Doxa Deo had about 30,000 people in 2023.
+p:vals|His church has reported 6,000 temples in 24 countries.
+p:hodg|His church draws about 60,000 people each week.
+p:evan|Planetshakers counted more than 21,000 members in 2022.
+p:bush|His church drew over 95,000 people to its largest services in 2017.

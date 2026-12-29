@@ -864,7 +864,6 @@ p:bert|1875 Begins the mission at Valdezia
 p:creu|1875 Begins the mission at Valdezia
 p:eddy|1879 Founds the Church of Christ, Scientist;1908 Founds The Christian Science Monitor
 p:warn|1881 Leaves the denominations
-p:tile|1884 Begins the Thembu Church
 p:sbak|1881 Becomes prime minister;1885 The Free Church of Tonga begins
 p:tupo|1885 The Free Church of Tonga begins
 p:spur2|1886 The church is founded
@@ -1079,3 +1078,31 @@ c:phan|2014 Founded on 7 August;2023 “Clap for Jesus” sets a record for the 
 c:grac|2013 Joseph Prince’s The Power of Right Believing;2014 Paul Ellis’s The Hyper-Grace Gospel, and Michael Brown’s critical reply
 c:fgbf|1992 Begins as a movement among National Baptists;1994 First conference, in New Orleans;2015 Joseph W. Walker III becomes presiding bishop
 c:cgmi|1968 Formally opened in October;1981 Idahosa becomes a bishop;1989 Idahosa ordains David Oyedepo a bishop;1998 Idahosa dies and his widow Margaret leads the church
+p:jesus|30 Crucified and risen in Jerusalem
+p:peter|50 Speaks at the Council of Jerusalem;64 Dies in Rome, by early tradition
+p:johna|50 With James and Peter, receives Paul in Jerusalem
+p:barn|47 First journey with Paul;50 Attends the Council of Jerusalem and parts from Paul
+p:mark|47 Sets out with Paul and Barnabas, then turns back;50 Goes to Cyprus with Barnabas
+p:titu|50 Goes to Jerusalem with Paul and Barnabas
+p:timo|50 Joins Paul at Lystra;51 With Paul in Corinth
+p:luke|50 Joins Paul’s journey at Troas;60 Sails to Rome with Paul
+p:pris|51 Paul lives and works with them in Corinth;57 Paul greets the church in their house in Rome
+p:tile|1882 Leaves the Methodists;1884 Founds his church at Qokolweni;1891 Dies
+p:owal|1907 Tells of visions;1912 Expelled from Maseno;1921 Dies at Oboch
+p:lion|1912 Begins the AFM branch in Lesotho;1919 Founds his own mission at Kolonyama, which he calls Zion City;1920 Engenas Lekganyane joins him;1923 Expelled from the AFM;1938 Dies
+p:oluk|1976 Wins a scholarship to study microbiology in Lagos;2012 Receives an honorary doctorate from Joseph Ayo Babalola University;2019 The University of Lagos makes him a Doctor of Science
+p:osbo|1937 Comes to faith at 13;1939 Leaves school at 15 to travel with the evangelist E. M. Dillard;1942 Marries Daisy Washburn;1951 Publishes Healing the Sick
+p:virg|1968 Leads a new church in Seaford, Sussex;1979 Moves to Brighton and Hove;1980 His network begins as Coastlands;1986 It is renamed New Frontiers
+p:lero|1913 Becomes president of the Apostolic Faith Mission;1942 Ends his years as president;1943 Dies in Durban
+p:vdho|1852 Reaches Cape Town;1853 Becomes the first minister in the Transvaal, at Potchefstroom;1857 His flag, the Vierkleur, is adopted;1881 Dies in Potchefstroom
+p:dgeo|1775 Joins in forming the Silver Bluff church, though some date it earlier;1782 Taken to Shelburne, Nova Scotia;1784 A racist mob destroys his house;1810 Dies in Freetown
+p:uchi|1878 Baptized by a Methodist missionary;1885 Enters Amherst College in America;1888 Returns to Japan;1930 Dies in Tokyo
+p:harr2|1735 Converted after a Palm Sunday sermon;1739 Meets George Whitefield;1752 Founds a religious community at Trefeca;1773 Dies
+p:rowl|1735 Converted under Griffith Jones;1737 Meets Howell Harris;1750 He and Harris stop working together;1763 Loses his curacy;1770 Crowds of over 1,000 come to hear him at Llangeitho
+p:puse|1823 Elected a fellow of Oriel College;1828 Becomes Regius Professor of Hebrew;1843 Barred from preaching for two years over a sermon on the Eucharist;1882 Dies
+p:jbat|1839 Accepts William Miller’s teaching;1845 Begins to keep the seventh-day Sabbath;1846 Publishes The Seventh Day Sabbath, a Perpetual Sign;1872 Dies in Battle Creek
+p:grov|1829 Sets out for Baghdad;1831 His wife Mary dies there;1833 Visits missionaries across India;1853 Dies in Bristol
+p:tjon|1840 Sets out for India with his wife Anne;1842 Writes a Khasi reader;1849 Dies of malaria and is buried in Calcutta
+p:vlnt|140 Teaching in Rome by about now;165 Dies at about this time
+p:basc|1525 The Pope lets him wear the hooded habit and live in strict poverty;1528 The Pope approves the Capuchins;1529 Elected as their first leader;1537 Returns to his old order at about this time
+p:cons|653 A traveller gives him copies of the Gospels and Paul’s letters;684 Put to death, by the usual dating

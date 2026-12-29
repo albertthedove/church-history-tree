@@ -459,7 +459,7 @@ berg|Daniel Berg|1910|1963|durh|x|pent|1884|Daniel Berg (evangelist)|Swedish eva
 ving|Gunnar Vingren|1909|1933|durh|x|pent|1879||Swedish pastor who began the Assemblies of God in Brazil with Daniel Berg.|
 bron2|Niels Brønnum|1913|1956|kumm|t|luth||Lutheran Church of Christ in Nigeria|Danish doctor and missionary who founded the Lutheran mission at Numan, Nigeria.|
 mana|Felix Manalo|1904|1963|zamo|x|other|1886||Founder of Iglesia ni Cristo in the Philippines. Its members believe that he was God’s last messenger.|
-owal|Johana Owalo|1907|1920|livi|x|other|||Kenyan preacher who founded the Nomiya Luo Church, one of the first independent churches in Kenya.|
+owal|Johana Owalo|1907|1921|livi|x|other|||Kenyan preacher who founded the Nomiya Luo Church, one of the first independent churches in Kenya.|
 rboy|R. H. Boyd|1871|1922|liel|x|bapt|1843|Richard Henry Boyd|Born into slavery. He built a publishing house for black Baptists and helped to found the National Baptist Convention of America.|
 ewar|Frank Ewart|1908|1947|durh|w|pent|1876||Preacher from Australia and a founder of Oneness Pentecostalism.|
 gcoo|Glenn Cook|1914|1948|ewar|w|pent||Oneness Pentecostalism|Evangelist who carried the Oneness message to the Midwest of the United States.|
