@@ -516,3 +516,19 @@ Axum|Ethiopia|14.13|38.72
 Tranquebar|India|11.03|79.85
 New Durham|United States|43.44|-71.17
 New London|United States|41.36|-72.1
+Faras|Sudan|22.2|31.46
+Tikrit|Iraq|34.6|43.68
+Kodungallur|India|10.23|76.2
+Tondrak|Turkey|39.4|43.5
+Karakorum|Mongolia|47.2|102.83
+Camaldoli|Italy|43.8|11.82
+Grenoble|France|45.19|5.72
+Prémontré|France|49.55|3.41
+Mount Carmel|Israel|32.73|35.05
+Visoko|Bosnia and Herzegovina|43.99|18.18
+Ancona|Italy|43.62|13.52
+Debre Bizen|Eritrea|15.33|39.08
+Pskov|Russia|57.82|28.33
+Tábor|Czechia|49.41|14.66
+Gunda Gunde|Ethiopia|14.35|39.75
+Saint-Gilles|France|43.68|4.43

@@ -372,3 +372,28 @@ c:muky||about 35,000 people in Japan, Taiwan and Korea|1979|r|Non-church movemen
 c:norw||3,427,657 members|2025|r|Church of Norway
 c:russ||more than 112 million members||r|Russian Orthodox Church
 c:salv||about 1.65 million members||r|Salvation Army
+c:aksu|BS|||r|Ethiopian Orthodox Tewahedo Church
+c:nubi|BL|||r|Makuria
+c:maph|B|||r|Maphrian
+c:jing|B|||r|Church of the East in China
+c:stho|BS|||r|Saint Thomas Christians
+c:tond|B|||r|Tondrakians
+c:atho|S|||r|Mount Athos
+c:rusk|BS|||r|Metropolis of Kyiv
+c:mong|BS|||r|Christianity among the Mongols
+c:cama|B|||r|Camaldolese
+c:pata|S|||r|Pataria
+c:carh|B|||r|Carthusians
+c:petb|B|||r|Petrobrusians
+c:prem|B|||r|Premonstratensians
+c:carm|B|||r|Carmelites
+c:clas|B|over 20,000 nuns|2011|r|Poor Clares
+c:bosc|B|||r|Bosnian Church
+c:ausf|BS|||r|Order of Saint Augustine
+c:spif|B|||r|Fraticelli
+c:hesy|S|||r|Hesychasm
+c:ewos|B|||r|Ewostatewos
+c:stri|B|||r|Strigolniki
+c:tabo|B|||r|Taborites
+c:este|B|||r|Stephanites
+c:kong|BS|||r|Catholic Church in Kongo

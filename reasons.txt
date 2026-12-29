@@ -854,3 +854,28 @@ p:thmo2|They founded the church together.
 p:brya|Dowie sent him to South Africa.
 p:lind|He was influenced by John G. Lake when he was a boy in Portland.
 c:ecwa|The Sudan Interior Mission sent Walter Gowans, Roland Bingham and Thomas Kent to Nigeria in 1893. Its churches became an independent Nigerian church in 1954. The mission was not tied to one church, so the line shown is the nearest stream.
+c:aksu*|Frumentius served at the court of Aksum and won King Ezana. Athanasius of Alexandria made him bishop, so the church grew up tied to Egypt.
+c:nubi*|A missionary priest named Julian reached the kingdom of Nobatia first, and its king was baptised. Makuria and Alodia followed, and the Nubian church came to look to the Coptic patriarch in Egypt.
+c:maph*|Syriac Orthodox Christians in the Persian Empire lived beyond Rome’s border and beside the rival Church of the East. They needed a leader of their own.
+c:jing*|The monk Alopen, described as a Persian, reached the Tang capital with Christian books. The emperor allowed him to teach and to open a monastery.
+c:stho*|Trade joined the Malabar coast to Persia, and bishops came to Kerala from the Church of the East. Patriarch Timothy I (780 to 823) made India a province.
+c:tond*|Smbat Zarehavantsi led it from the district of Tondrak. How far it grew out of the Paulicians is debated, though many scholars see their influence in it.
+c:atho*|Hermits had lived on Athos for centuries. Athanasius the Athonite gathered monks into one great monastery with a shared life, and others followed.
+c:rusk*|Prince Vladimir was baptised and brought his people with him. Constantinople sent the clergy and made Kyiv the seat of a metropolitan bishop.
+c:mong*|The Keraites turned to Christianity early in the 11th century. A later chronicler says their king lost his way on a hunt and was led to safety by a saint.
+c:cama*|Romuald wanted a stricter life of silence and prayer than most monasteries of his day offered, but still under Benedict’s Rule.
+c:pata*|Many clergy in Milan had paid for their posts. The preacher Arialdo urged the people to refuse the ministry of such priests, and reforming popes backed them.
+c:carh*|Bruno left a post at the cathedral of Reims to seek God in solitude. The bishop of Grenoble gave him a remote valley in the Alps.
+c:petb*|Peter, a priest, held that people must believe for themselves before baptism. Nearly all we know of his teaching comes from an opponent, Peter the Venerable.
+c:prem*|Norbert of Xanten wanted priests to share a strict common life without withdrawing from the people they served.
+c:carm*|Hermits from the West settled on Mount Carmel around the Crusades and asked the patriarch Albert for a rule. As the Crusader lands failed, they moved to Europe.
+c:clas*|Clare of Assisi heard Francis preach and left her noble home to live as he did. She held to complete poverty.
+c:bosc*|When the bishop chosen by Hungary moved away, Bosnians went on under a bishop of their own. Rome called them heretics.
+c:ausf*|The pope brought hermits of Tuscany together under the Rule of Augustine in 1244. A second union in 1256 added other groups.
+c:spif*|In 1279 the pope let the friars use property that the church owned for them. The Spirituals saw this as giving up Francis’s poverty, and some broke with Rome.
+c:hesy*|Barlaam, a scholar from Italy, mocked the monks of Athos for their way of prayer. Gregory Palamas defended them, and church councils took his side.
+c:ewos*|Ewostatewos taught that Christians should keep both days. The bishop sent from Egypt opposed him, and he left for exile with his disciples.
+c:stri*|Deacon Karp objected to the fees that clergy paid to be ordained. He said such priests could not give true sacraments.
+c:tabo*|After Jan Hus was burned, some of his followers wanted to go much further than the moderate Hussites in Prague. They expected Christ’s return and took up arms.
+c:este*|Estifanos taught that monks owe worship to God alone and should run their own affairs. Emperor Zara Yaqob punished them harshly for refusing his orders.
+c:kong*|King Nzinga a Nkuwu asked Portugal for missionaries and was baptised. His son Afonso made the church part of the kingdom’s life.

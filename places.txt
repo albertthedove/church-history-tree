@@ -1122,3 +1122,28 @@ p:thmo2|Pretoria|
 p:insk|Vineland|
 p:brya|Wakkerstroom|
 p:lind|Dallas|
+c:aksu|Axum|
+c:nubi|Faras|
+c:maph|Tikrit|
+c:jing|Xi’an|
+c:stho|Kodungallur|
+c:tond|Tondrak|
+c:atho|Mount Athos|
+c:rusk|Kyiv|
+c:mong|Karakorum|
+c:cama|Camaldoli|
+c:pata|Milan|
+c:carh|Grenoble|
+c:petb|Saint-Gilles|
+c:prem|Prémontré|
+c:carm|Mount Carmel|
+c:clas|Assisi|
+c:bosc|Visoko|
+c:ausf|Rome|
+c:spif|Ancona|
+c:hesy|Mount Athos|
+c:ewos|Debre Bizen|
+c:stri|Pskov|
+c:tabo|Tábor|
+c:este|Gunda Gunde|
+c:kong|M’banza-Kongo|

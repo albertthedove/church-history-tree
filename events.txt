@@ -1040,3 +1040,28 @@ p:thmo2|2020 Founds the church
 p:insk|1867 The first national holiness camp meeting, at Vineland
 p:brya|1904 Baptizes believers at Wakkerstroom
 p:lind|1948 Begins the Voice of Healing magazine
+c:aksu|330 King Ezana turns to Christianity;1959 Alexandria grants self-government
+c:nubi|543 Nobatia turns to Christianity;580 King of Alodia baptised;652 Treaty with Muslim Egypt;1365 Civil war weakens Makuria;1504 Alodia falls
+c:maph|628 Tagrit becomes the seat;1860 Office abolished
+c:jing|635 Alopen arrives in Chang’an;781 Xi’an Stele set up;845 Emperor orders foreign religions out;1368 Ming dynasty begins
+c:stho|1599 Synod of Diamper imposes Rome’s rule;1653 Coonan Cross Oath
+c:tond|1054 Main centres destroyed by the Byzantines
+c:atho|963 Great Lavra founded;1988 World Heritage Site
+c:rusk|988 Vladimir and Kyiv baptised;1448 Moscow chooses its own metropolitan;1458 Kyiv and Moscow have separate heads
+c:mong|1281 A monk from China becomes patriarch;1287 Rabban Bar Sauma visits Rome;1295 Mongol ruler of Persia adopts Islam
+c:cama|1012 Hermitage of Camaldoli founded
+c:pata|1057 Arialdo begins to preach in Milan;1075 Movement ends
+c:carh|1084 Bruno settles at Chartreuse
+c:petb|1131 Peter of Bruys killed by a mob
+c:prem|1120 Norbert begins at Prémontré;1126 Pope approves the order
+c:carm|1209 Rule given by Albert of Jerusalem;1226 Pope approves the rule;1254 First Carmelites taken to France
+c:clas|1212 Clare joins Francis;1253 Clare’s own rule approved
+c:bosc|1459 King Thomas persecutes the church;1463 Ottomans take Bosnia
+c:ausf|1244 Tuscan hermits united;1256 Grand Union
+c:spif|1294 Celestine V lets them live as hermits;1317 John XXII condemns them;1466 Last known action against the Fraticelli
+c:hesy|1341 Council supports Palamas;1351 Council confirms his teaching
+c:ewos|1352 Ewostatewos dies in Armenia;1450 Council accepts both Sabbaths
+c:stri|1375 Three leaders drowned at Novgorod
+c:tabo|1420 Tábor founded;1434 Defeat at Lipany;1452 Tábor taken
+c:este|1450 Estifanos dies about this time
+c:kong|1491 King Nzinga a Nkuwu baptised;1518 Henrique, a prince of Kongo, made bishop;1596 Kongo receives its own bishop

@@ -36,7 +36,7 @@ soci|Polish Brethren|1565|refo|b|other|eu|||Polish Brethren|Anti-Trinitarian chu
 hung|Reformed Church in Hungary|1567|refo|g|ref|eu|||Reformed Church in Hungary|Adopted the Second Helvetic Confession at Debrecen.|
 drcn|Dutch Reformed (Netherlands)|1571|refo|g|ref|eu|||Dutch Reformed Church|The national Reformed church of the Netherlands, organised at the Synod of Emden.|2004
 sepa|English Separatists|1581|puri|b|angl|eu|b,a,c|1|English Dissenters|Robert Browne and others gave up on reforming the national church and formed their own congregations. The Pilgrims came from them.|1660
-syrm|Syro-Malabar Catholic|1599|east|u|cath|as|||Syro-Malabar Church|Many of India’s Saint Thomas Christians were brought under Rome at the Synod of Diamper.|
+syrm|Syro-Malabar Catholic|1599|stho|u|cath|as|||Syro-Malabar Church|Many of India’s Saint Thomas Christians were brought under Rome at the Synod of Diamper.|
 remo|Remonstrants|1619|drcn|b|ref|eu|||Remonstrants|Followers of Jacob Arminius, expelled after the Synod of Dort.|
 cong|Congregationalists|1620|sepa|g|ref|eu,am,sa|b,a,c|1|Congregationalism|Each local church governs itself under Christ. The Pilgrims took this to New England in 1620.|
 rca|Reformed Church in America|1628|drcn|p|ref|am|||Reformed Church in America|Began with Dutch settlers in New Amsterdam.|
@@ -429,3 +429,28 @@ rcnm|Remnant Christian Network|2006|char|i|pent|af||||A Nigerian network led by 
 koin|Koinonia (Eternity Network)|2011|char|i|pent|af|||Joshua Selman|The ministry led by Joshua Selman, whose teaching is followed far beyond Nigeria.|
 ejmi|Encounter Jesus Ministries|2020|rcnm|g|pent|af||||The ministry led by Michael Orokpo in Abuja.|
 mmus|Mmuso Church (Pretoria)|2020|char|i|pent|sa||||A church in Pretoria with campuses in Silverton and Moreleta. Mmuso is the Setswana word for kingdom.|
+aksu|Church of Aksum|330|early|p|orth|af|||Ethiopian Orthodox Tewahedo Church|The church of the old kingdom of Aksum, in today’s Ethiopia and Eritrea. Frumentius became its first bishop, and it looked to Alexandria for bishops until 1959.|1959
+nubi|Nubian Church|543|copt|g|orth|af|||Makuria|The church of the Christian kingdoms along the Nile in today’s Sudan. It stood for about nine hundred years, with its own painted cathedrals and writing in Old Nubian.|1504
+maph|Church of the Maphrians|628|syri|g|orth|as|||Maphrian|The eastern half of the Syriac Orthodox Church, in Persia and Mesopotamia. Its head, the maphrian, ranked second after the patriarch.|1860
+jing|Church of the East in China|635|east|p|orth|as|||Church of the East in China|The first known church in China, called the Luminous Religion. It faded after the persecution of 845, returned under the Mongols and was gone soon after 1368.|1368
+stho|Saint Thomas Christians|780|east|g|orth|as|||Saint Thomas Christians|Kerala’s ancient Christians, who trace their faith to the apostle Thomas in AD 52. The year shown is about when the Church of the East organised India as a province of its own.|1653
+tond|Tondrakians|830|paul|i|root|as|||Tondrakians|An Armenian movement that rejected the authority and rites of the church and was linked with revolts of peasants.|1054
+atho|Mount Athos|963|early|r|orth|eu|||Mount Athos|The monastic peninsula in Greece that became the spiritual heart of Eastern Orthodoxy.|
+rusk|Church of Kyivan Rus|988|early|p|orth|eu|||Metropolis of Kyiv|The church of the medieval state of Rus, led from Kyiv under Constantinople. The Ukrainian, Russian and Belarusian churches all look back to it.|1458
+mong|Christians among the Mongols|1000|east|c|orth|as|||Christianity among the Mongols|Whole peoples of the steppe, such as the Keraites, Naimans and Ongud, joined the Church of the East. Kublai Khan’s mother, Sorghaghtani Beki, was one of these Christians.|1368
+cama|Camaldolese|1012|bene|r|cath|eu|||Camaldolese|Monks who join the life of a hermit with the life of a community. They began at Camaldoli in Tuscany.|
+pata|Pataria|1057|cath|r|cath|eu|||Pataria|A movement of ordinary people in Milan against priests who bought their office or lived with wives.|1075
+carh|Carthusians|1084|cath|r|cath|eu|||Carthusians|Monks and nuns who live mostly alone, in silence, and meet for worship.|
+petb|Petrobrusians|1117|cath|b|root|eu|||Petrobrusians|Followers of Peter of Bruys in southern France. They rejected infant baptism, the mass, the veneration of crosses and prayers for the dead.|1150
+prem|Premonstratensians|1120|cath|r|cath|eu|||Premonstratensians|Priests who live together under a rule and serve parishes. They are also called Norbertines or White Canons.|
+carm|Carmelites|1209|cath|g|cath|as,eu|||Carmelites|An order that grew from hermits on Mount Carmel. Teresa of Ávila and John of the Cross later renewed it.|
+clas|Poor Clares|1212|fran|g|cath|eu,am|||Poor Clares|The Franciscan order for women, living in enclosed communities without property.|
+bosc|Bosnian Church|1230|cath|b|root|eu|||Bosnian Church|A church of medieval Bosnia that stood apart from both Rome and Constantinople. Most scholars now doubt the old claim that it was Bogomil.|1463
+ausf|Augustinian Friars|1244|cath|g|cath|eu,as|||Order of Saint Augustine|An order of preaching and teaching friars. Martin Luther belonged to it when he wrote the Ninety-five Theses.|
+spif|Spiritual Franciscans|1279|fran|b|cath|eu|||Fraticelli|Franciscans who held that the order must own nothing at all, as Francis wished. Later groups were called Fraticelli.|1466
+hesy|Hesychasts|1337|orth|r|orth|eu|||Hesychasm|Monks who seek God in stillness through the Jesus Prayer. The practice is much older. The year shown is when the great dispute over it began.|
+ewos|House of Ewostatewos|1337|aksu|r|orth|af|||Ewostatewos|Ethiopian monks who kept Saturday as well as Sunday as the Sabbath, and were shut out for it until 1450.|1450
+stri|Strigolniki|1350|orth|b|root|eu|||Strigolniki|A movement in Pskov and Novgorod that refused priests who had paid for their office.|1420
+tabo|Taborites|1420|huss|b|luth|eu|||Taborites|The radical wing of the Hussites. They built the town of Tábor, shared their goods and rejected whatever they did not find in the Bible.|1452
+este|Stephanites|1430|aksu|r|orth|af|||Stephanites|Ethiopian monks who held closely to Scripture and refused to bow to the emperor.|1550
+kong|Catholic Church in Kongo|1491|cath|p|cath|af|||Catholic Church in Kongo|One of the first Catholic churches in sub-Saharan Africa, led largely by the Kongo’s own kings and teachers.|

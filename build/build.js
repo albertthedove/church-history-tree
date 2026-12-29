@@ -14,7 +14,7 @@ const noLinkP=new Set(words('vlad pala satt menno smyt bunt rogw buny law sime l
 const checkedP=new Set(words('akin adeb letw')); // confirmed on the RCCG page or in the article cited
 const K1='east b orie b orth d cath d wald b russ s unit g luth b refo b anab b angl b menn g chal u pres g brest u bapt b quak b ngk p oldb b piet r amis b oldc b mora g gena p meth r epis s msa p ame b bsa p rest b sbc b adve g salv g holi r cpsa s drmc p tile b ethi b nbc g dowi i cogic i zion p pent g naza g afm p agsa p fgc p shem b ag g onen b alad g zafm b kimb g zcc b four g mara g heal g steg b rccg b ppc b ethio s char i wof g ccr r anci b rhem i vine g grac i acna b phan i'.split(' ');
 const kind1={};for(let i=0;i<K1.length;i+=2)kind1[K1[i]]=K1[i+1];
-const par1={unit:'huss',bapt:'sepa',ngk:'drcn',ame:'meus',rest:'pcus',sbc:'amb',adve:'mill',holi:'meus',nbc:'amb',rccg:'cher',vine:'calv'};
+const par1={ethio:'aksu',russ:'rusk',unit:'huss',bapt:'sepa',ngk:'drcn',ame:'meus',rest:'pcus',sbc:'amb',adve:'mill',holi:'meus',nbc:'amb',rccg:'cher',vine:'calv'};
 const more1={ccr:'char:i',afm:'zion:j',wald:'refo:j',refo:'luth:i',meth:'mora:i',mora:'piet:i',bapt:'anab:i',ethi:'ame:j',schw:'anab:i',chil:'pent:i',swpe:'pent:i',luth:'huss:i',salv:'holi:i',zion:'holi:i'};
 const pics={};rd('build/pics.txt').split('|').forEach((s,i)=>s.split('&').filter(Boolean).forEach(x=>{const [k,a]=x.split('=');pics[k]=[i,a||'']}));
 const lines=(f,n)=>rd(f).split('\n').map(l=>{const a=l.split('|');if(a.length!==n)throw Error(f+': '+l);return a});

@@ -498,3 +498,27 @@ mfra|Jorge H. López|
 brea|Timothy Dzao|
 shof|Fred May;Lucille May|
 unit|=Followers of Jan Hus. No single founder|
+aksu|Frumentius|
+nubi|Julian;Longinus|
+maph|Marutha of Tikrit|
+jing|Alopen|
+stho|Thomas (by tradition)|
+tond|Smbat Zarehavantsi|
+atho|Athanasius the Athonite|
+rusk|Vladimir of Kyiv|
+cama|Romuald|
+pata|Arialdo|
+carh|Bruno of Cologne|
+petb|Peter of Bruys|
+prem|Norbert of Xanten|
+carm|=No single founder is known. Hermits on Mount Carmel received a rule from Albert, patriarch of Jerusalem.|
+clas|Clare of Assisi;Francis of Assisi|
+bosc|=No single founder is known.|
+ausf|=The pope formed it by joining groups of hermits, so it has no single founder.|
+spif|Angelo Clareno|
+hesy|Gregory of Sinai;Gregory Palamas|
+ewos|Ewostatewos|
+stri|=A deacon named Karp is named as its founder, though little is certain.|
+tabo|Jan Žižka;Prokop the Great|
+este|Estifanos|
+kong|Nzinga a Nkuwu;Afonso I|
