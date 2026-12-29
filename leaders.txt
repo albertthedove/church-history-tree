@@ -27,7 +27,7 @@ breco|Geert Groote|
 loll|John Wycliffe|
 huss|Jan Hus|
 clun|William I of Aquitaine;Berno|
-luth|Martin Luther;Philip Melanchthon|
+luth|Martin Luther;Philip Melanchthon|=No single leader. Each national church has its own bishop or president.
 refo|Huldrych Zwingli;John Calvin;Heinrich Bullinger|
 anab|Conrad Grebel;Felix Manz;George Blaurock|
 swed|Ansgar (by tradition)|Martin Modéus, Archbishop of Uppsala

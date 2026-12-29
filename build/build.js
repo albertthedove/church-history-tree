@@ -58,10 +58,10 @@ rd('sizes.txt').split('\n').forEach(l=>{const a=l.split('|');if(a.length!==6||!a
 rd('reach.txt').split('\n').forEach(l=>{const a=l.split('|');if(a.length!==5||!all[a[0]]||!a[1]||!'or'.includes(a[3]))throw Error('reach.txt '+l);all[a[0]].rch=[a[1],a[2]&&+a[2],a[3],a[4]]});
 // impact.txt: id|what the person did or built that reached many, from the page linked on the card
 rd('impact.txt').split('\n').forEach(l=>{const a=l.split('|');if(a.length!==2||!/^p:/.test(a[0])||!all[a[0]]||all[a[0]].imp)throw Error('impact.txt '+l);all[a[0]].imp=a[1]});
-// leaders.txt: id|key figures at the start, separated by ; (or = and a sentence where there is no single founder)|who leads it now, and the office, as Wikipedia gave it in 2026
+// leaders.txt: id|key figures at the start, separated by ; (or = and a sentence where there is no single founder)|who leads it now, and the office, as Wikipedia gave it in 2026 (or = and a sentence where no one person leads it)
 const who=Object.fromEntries(ppl.map(n=>[n.name,n.id]));
 const person=x=>{const m=x.match(/^(.+?)( \(by tradition\))?$/);return[m[1],who[m[1]]||0,m[2]?1:0]};
-rd('leaders.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]];if(a.length!==3||!n||n.ld)throw Error('leaders.txt '+l);n.ld=[a[1][0]==='='?a[1].slice(1):a[1]?a[1].split(';').map(person):0,a[2]?a[2].split(';').map(q=>[...person(q.split(', ')[0]).slice(0,2),q.split(', ').slice(1).join(', ')]):0]});
+rd('leaders.txt').split('\n').forEach(l=>{const a=l.split('|'),n=all['c:'+a[0]];if(a.length!==3||!n||n.ld)throw Error('leaders.txt '+l);n.ld=[a[1][0]==='='?a[1].slice(1):a[1]?a[1].split(';').map(person):0,a[2][0]==='='?a[2].slice(1).replace(/\.$/,''):a[2]?a[2].split(';').map(q=>[...person(q.split(', ')[0]).slice(0,2),q.split(', ').slice(1).join(', ')]):0]});
 // follows.txt: church (or p:person)|the church whose answers it takes where it has none of its own, such as a branch or a break-away that kept its teaching.
 // A person who began or leads a church takes that church's answers where nothing is known of their own. own.txt lists people who do not, and why. The church's id goes in a[5], so that the card can say so.
 const lend=(n,c)=>{if(!c.mk)return;for(const k in YARDSTICKS){const a=c.mk[k];if(a&&!(n.mk&&n.mk[k]))(n.mk=n.mk||{})[k]=[...a.slice(0,4),a[4]||0,a[5]||c.id]}};
@@ -70,10 +70,10 @@ const own=new Set(rd('own.txt').split('\n').map(l=>{const [x,why]=l.split('|');i
 for(const i of [1,0])out.forEach(c=>{if(c.ld&&Array.isArray(c.ld[i]))c.ld[i].forEach(q=>{if(q[1]&&!(i===0&&q[2])&&!own.has(q[1]))lend(all['p:'+q[1]],c)})});
 // today.txt: church id|year of birth|year this office began|where the years come from|name of the source|its address. The source is p the leader's own Wikipedia page, l Wikipedia's list of religious leaders, c the church's page or s another source, which also names the leader and needs the last two columns.
 // A church with more than one leader today has -0, -1 and so on after its id. Someone who has a line on the People tree keeps that card, and the row gives only the source. A leader without a row gets a card that says the year is not confirmed.
-rd('today.txt').split('\n').forEach(l=>{const a=l.split('|'),m=a[0].match(/^(.+?)(?:-(\d+))?$/),n=m&&all['c:'+m[1]],t=n&&n.ld&&n.ld[1],q=t&&(m[2]?t[+m[2]]:t.length===1&&t[0]),s=a[3]==='s';
+rd('today.txt').split('\n').forEach(l=>{const a=l.split('|'),m=a[0].match(/^(.+?)(?:-(\d+))?$/),n=m&&all['c:'+m[1]],t=n&&n.ld&&Array.isArray(n.ld[1])&&n.ld[1],q=t&&(m[2]?t[+m[2]]:t.length===1&&t[0]),s=a[3]==='s';
   if(!q||q.length!==3||a.length!==(s?6:4)||s&&(!a[4]||!/^https?:/.test(a[5]))||!/^(\d{4})?$/.test(a[1])||!/^(\d{4})?$/.test(a[2])||!['p','l','c','s'].includes(a[3]))throw Error('today.txt '+l);
   q.push(+a[1]||0,+a[2]||0,a[3]);if(s)q.push(0,[a[4],a[5]])});
-Object.values(all).forEach(n=>n.ld&&n.ld[1]&&n.ld[1].forEach((q,k)=>{const x=pics['l:'+n.id+'-'+k];if(x&&!q[1]){while(q.length<6)q.push(q.length===5?'c':0);q[6]=x}}));
+Object.values(all).forEach(n=>n.ld&&Array.isArray(n.ld[1])&&n.ld[1].forEach((q,k)=>{const x=pics['l:'+n.id+'-'+k];if(x&&!q[1]){while(q.length<6)q.push(q.length===5?'c':0);q[6]=x}}));
 // revivals.txt: for each move of the Spirit, who led it, what kind of move it was, its focus, what took place, its impact, where its verse comes from and the churches linked with it
 rd('revivals.txt').split(/^\[(w\d+)\]$/m).slice(1).forEach((x,i,l)=>{if(i%2)return;const n=wav.find(w=>w.id===x),o=Object.fromEntries(l[i+1].trim().split('\n').map(q=>{const j=q.indexOf(': ');return[q.slice(0,j),q.slice(j+2)]}));
   n.rv={lead:o.lead.split(' | ').map(q=>{const j=q.indexOf(', '),k=q.slice(0,j),p=ppl.find(z=>z.id===k);if(!p&&/^[a-z]/.test(k))throw Error('revivals.txt '+q);return[p?p.name:k,p?k:0,q.slice(j+2)]}),kind:o.kind,focus:o.focus,took:o.took.split(' | '),impact:o.impact,used:o.verse==='chosen'?0:o.verse.split(' | ')[1],ch:o.churches.split(' ').map(k=>{if(!all['c:'+k])throw Error('revivals.txt '+k);return k})};

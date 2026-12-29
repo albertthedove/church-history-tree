@@ -335,7 +335,7 @@ c:hghl|faith|y|It believes in salvation in Christ alone.|Encyclopedia of Alabama
 c:monta|creed|m|They lived before the creed. Some Montanists taught the Trinity and others did not, and the two views stood side by side.|Wikipedia: Montanism|https://en.wikipedia.org/wiki/Montanism
 c:monta|christ|m|Opponents said they believed that apostles, prophets and martyrs could forgive sins. The report comes from their critics.|Wikipedia: Montanism|https://en.wikipedia.org/wiki/Montanism
 c:novat|creed|e|Began before the creed was written. Novatian defended the Trinity in writing, though not in the creed’s later words.|Wikipedia: Novatianism|https://en.wikipedia.org/wiki/Novatianism
-c:novat|christ|l|They did not venerate martyrs. I found nothing further on prayers to saints.|Wikipedia: Novatianism|https://en.wikipedia.org/wiki/Novatianism
+c:novat|christ|l|They did not venerate martyrs. Nothing further was found on prayers to saints.|Wikipedia: Novatianism|https://en.wikipedia.org/wiki/Novatianism
 c:loll|christ|y|Lollards called praying to saints and honouring their images a form of idolatry, and taught confession to God.|Wikipedia: Lollardy|https://en.wikipedia.org/wiki/Lollardy
 c:bosc|creed|y|Taught one almighty God as Father, Son and Holy Spirit. Most scholars now reject the old claim that it was a dualist church.|Wikipedia: Bosnian Church|https://en.wikipedia.org/wiki/Bosnian_Church
 c:gnos|christ|n|Salvation came through secret knowledge of one’s own divine origin. Jesus was mostly seen as the one who brought that knowledge.|Wikipedia: Gnosticism|https://en.wikipedia.org/wiki/Gnosticism
