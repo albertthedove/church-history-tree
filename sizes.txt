@@ -407,3 +407,15 @@ c:gree||8 to 10 million members||r|Church of Greece
 c:csci||about 400,000 members worldwide|2008|o|Christian Science
 c:brud||about 3,000 members|2024|r|Bruderhof Communities
 c:roco||more than 400,000 members||r|Russian Orthodox Church Outside Russia
+c:east||413,000 to 500,000 members in the Assyrian Church of the East||r|Assyrian Church of the East
+c:refo||about 75 million believers worldwide||r|Reformed Christianity
+c:bapt||about 170 million believers worldwide, by one estimate|2020|r|Baptists
+c:meth||about 80 million people in churches of the World Methodist Council||r|Methodism
+c:fwb||156,895 members|2020|r|National Association of Free Will Baptists
+c:unir||152,958 members and children in religious education|2024|r|Unitarian Universalist Association
+c:laes||between 144,000 and 219,000 people, by estimate||r|Laestadianism
+c:tpm||100,000 members in one listing; the same page also speaks of millions||r|The Pentecostal Mission
+c:oldk||500,000 to 800,000 people in Greece, by estimate|2005|r|Old Calendarists
+c:shem||about 6.7 million followers, by one report||r|Nazareth Baptist Church
+c:hchm||roughly 400,000 people in Britain|2000|r|British New Church Movement
+c:cont||about 400,000 members in the largest group, the Traditional Anglican Communion|2014|r|Continuing Anglican movement

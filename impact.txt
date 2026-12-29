@@ -187,3 +187,306 @@ p:bosw|Christ the Healer has sold over 500,000 copies. He was also an early radi
 p:jeff|Founded the Elim Pentecostal Church.
 p:chik|General secretary of the South African Council of Churches from 1987 to 1994.
 p:kumu|His church began in 1973 with 15 students. His crusades report 5 million people attending since 2021.
+p:peter|Catholic and Orthodox tradition honours him as the first bishop of both Antioch and Rome. Mark’s Gospel is traditionally thought to carry his preaching.
+p:thom|Saint Thomas Christians in India trace their faith to him and regard him as the patron saint of India.
+p:andr|Orthodox tradition counts him as the founder of the church in Byzantium, later Constantinople.
+p:jame|The first leader of the church in Jerusalem, called “the Just” for his way of life.
+p:adda|The Church of the East looks back to him as the one who planted the faith in Edessa, from which it spread east.
+p:barn|He opened the door for Paul among the apostles, and went with him on the first mission to Cyprus and Asia Minor.
+p:titu|He carried a hard letter from Paul to Corinth and helped to mend the quarrel there. A letter in the New Testament is addressed to him.
+p:timo|Two letters in the New Testament are addressed to him.
+p:pris|Named six times in the New Testament. They explained the way of God more fully to Apollos, who became a leading preacher.
+p:clem|His letter to Corinth is one of the oldest Christian writings outside the New Testament.
+p:papi|His book survives only in short quotations. It is an early witness to how the Gospels came to be written.
+p:poly|The account of his death is one of the earliest genuine stories of a Christian martyr.
+p:basl|One of the earliest writers to comment on a Gospel. His books are lost, and his ideas are known mainly from his opponents.
+p:just|His First Apology asked the emperor to stop persecuting Christians, and explained how they lived and worshipped.
+p:mrcn|He published the earliest known list of New Testament books, which left out much of what other Christians read.
+p:vlnt|Irenaeus wrote his great work against heresies soon after, with a strongly negative picture of his teaching.
+p:tati|His Gospel harmony, the Diatessaron, was the standard Gospel text of Syriac-speaking churches until the fifth century.
+p:mont|His movement spread quickly to other parts of the Roman Empire and won over Tertullian.
+p:pant|None of his writings survive, but the school that he led shaped early debate on the Bible and the Trinity.
+p:clea|Three major works of his survive. They set the Christian faith beside Greek philosophy.
+p:hipp|Scholars still debate who he was and which of the works under his name are really his.
+p:grth|His name means “Wonderworker”, for the many miracles told of him.
+p:cypr|Seen as the leading Latin Christian writer until Jerome and Augustine. His writing on the unity of the church is still read.
+p:nova|The separate church that he set up lasted for several centuries.
+p:grei|He founded schools for Christian teaching, and Armenia still honours him as the father of its church.
+p:dona|The movement named after him was a major force among North African Christians for generations.
+p:nino|Tradition says that she healed the Georgian queen, and that the king then believed. A cross of grapevine is her sign.
+p:frum|The church that he planted in Aksum grew into today’s Ethiopian and Eritrean Orthodox churches.
+p:hila|He was exiled for opposing Arianism. The Catholic Church honours him as a Doctor of the Church.
+p:grna|He is remembered as the “Trinitarian Theologian”, and his work still shapes teaching on Father, Son and Holy Spirit.
+p:macr|Her brother Gregory of Nyssa wrote her life story, and a dialogue on the soul in which she is the teacher.
+p:mart|He is best known for cutting his cloak in two to share it with a beggar in winter. He is a patron saint of France.
+p:grny|One of the three Cappadocian Fathers, whose writing helped to settle the church’s teaching on the Trinity.
+p:thmo|The best-known voice of the Antioch school, which read the Bible by its plain and historical sense.
+p:ambr|He helped to bring Augustine to faith, and at least four of his hymns survive.
+p:marn|John Chrysostom wrote to him with love and asked for his prayers. His followers carried the faith to Mount Lebanon.
+p:cyri|His defence of the title “Mother of God” for Mary became the teaching of most churches.
+p:nest|The Church of the East honours him. Most other churches rejected the teaching linked with his name.
+p:finn|Many of his students went on to found monasteries of their own across Ireland.
+p:cobn|He founded monasteries at Luxeuil and Bobbio, and spread the Irish practice of private confession.
+p:auca|The first Archbishop of Canterbury. A school was founded to train English priests and missionaries.
+p:maxi|The teaching for which he suffered was upheld by a church council in 680 and 681, after his death.
+p:aida|Known as the Apostle of Northumbria. He founded the monastery of Lindisfarne and travelled the country preaching.
+p:hild|She founded the abbey that hosted the Synod of Whitby in 664, and encouraged Cædmon, the first English poet known by name.
+p:cons|The Byzantine emperor heard of his mission and had him put to death. The movement went on without him.
+p:jmar|The Maronites keep his feast on 2 March. A shrine in Kfarhy, Lebanon, bears his name.
+p:joda|His defence of icons is still the classic one, and his Easter hymns are sung in East and West.
+p:alcu|He raised the standard of schooling at Charlemagne’s court, and so in much of western Europe.
+p:ansg|He founded a monastery and a school in Hamburg, the base for missions to Scandinavia.
+p:phot|He was a central figure in bringing the Slavs to Christianity, and is seen as one of the strongest church leaders that Constantinople had.
+p:bori|In his reign Slavic-speaking clergy took over from Greek ones, and Bulgaria became a centre of Slavic Christian writing.
+p:bern2|The reform that he began at Cluny spread through hundreds of monasteries.
+p:wilq|Cluny Abbey, which he founded, became one of the most powerful religious centres in Europe.
+p:bogm|The movement linked with his name spread, and both the Catholic and the Orthodox churches condemned him by name.
+p:robm|Bruno of Cologne lived for a time near his community, before he founded the first Carthusian monastery.
+p:albc|He led Cîteaux after Robert left, when the new order was still small and poor.
+p:hard|Bernard of Clairvaux joined in his time, and the order began to spread across Europe.
+p:wald|He is credited with one of the first translations of Scripture into a modern European language. The Waldensian Church still exists.
+p:ssav|He wrote the oldest known constitution of Serbia and founded the monastery of Hilandar with his father.
+p:domg|His friars settled in the university towns of Europe. Tradition credits them with spreading the rosary.
+p:clar|Her Rule is the first set of guidelines for monastic life known to have been written by a woman.
+p:albe|He opened up Aristotle to Christian scholars. Thomas Aquinas was his pupil.
+p:bona|He led the Franciscans as Minister General and wrote the official life of Francis.
+p:eckh|He was tried for heresy near the end of his life. Johannes Tauler and Henry Suso carried his teaching on.
+p:taul|Known as one of the most important mystics of the Rhineland. His works were printed in Latin at Cologne in 1548.
+p:pala|The Orthodox Church adopted his teaching on prayer and the light of God, and remembers him on the second Sunday of Lent.
+p:ruys|He wrote twelve books in Dutch, the language of ordinary people, rather than in Latin.
+p:sien|She is seen as the first woman writer in Italian literature, and her letters and Dialogue were read across Europe.
+p:juli|She wrote down her visions twice. The longer version, Revelations of Divine Love, is still widely read.
+p:groo|His call to a simple inner life began the Modern Devotion, from which The Imitation of Christ came.
+p:sava|For a few years his preaching changed the government and daily life of Florence.
+p:stau|Luther said that without Staupitz he would have “sunk in hell”.
+p:henr|His break with Rome began the English Reformation, though he kept much Catholic teaching himself.
+p:karl|He led the first removal of images from churches in Wittenberg, and held one of the first Protestant communion services there.
+p:buce|He helped Thomas Cranmer with the second Book of Common Prayer, and influenced the young John Calvin.
+p:munt|He put church services into German before Luther did. He is now seen as a figure of political as well as church history.
+p:greb|He is seen as one of the first Christians of the Reformation to refuse to fight.
+p:katv|Her marriage to Luther set the pattern for the Protestant pastor’s family.
+p:manz|A hymn that he wrote is in the Ausbund, the hymn book which the Amish still use.
+p:satt|His confession gave the scattered Anabaptists a shared direction. He was burned at the stake for his faith.
+p:blau|Two of his hymns are in the Ausbund, the hymn book which the Amish still use.
+p:basc|The Capuchins grew into one of the three main branches of the Franciscans.
+p:huta|His communities shared all their goods, as Hutterites still do.
+p:fabe|He guided many people through the Spiritual Exercises of Ignatius. Pope Francis declared him a saint in 2013.
+p:sozz|His writing gave the name Socinianism to a movement that shaped the first Unitarians.
+p:cart|His lectures at Cambridge in 1570 gave the first public call for a Presbyterian church in England.
+p:jocr|With Teresa of Ávila he founded the Discalced Carmelites. His poems rank among the great works of Spanish literature.
+p:melv|He reorganised the University of Glasgow and led the case for a church without bishops.
+p:brow|Those who left the state church were called Brownists after him, although he later returned to it himself.
+p:perk|He wrote more than forty works, many of them printed after his death.
+p:roho|The church that he brought into union with Rome is now the Ukrainian Greek Catholic Church.
+p:ames|His Marrow of Theology was a standard textbook in New England.
+p:smyt|He came to believe in believer’s baptism and baptised himself, then his followers.
+p:mich|A letter of his from 1628 is one of the earliest reports of church life in New Amsterdam, now New York.
+p:bunt|He signed the Mayflower Compact and governed for about thirty years. His history of Plymouth is still read.
+p:helw|His book was the first in English to argue for full religious liberty for everyone. He died in prison for it.
+p:rogw|He founded the First Baptist Church in America in 1638. His ideas on freedom of religion influenced the First Amendment.
+p:baxt|He was jailed for his preaching. The Reformed Pastor and The Saints’ Everlasting Rest are still in print.
+p:fell|She wrote in defence of women’s preaching, and went to prison for her faith.
+p:rieb|The settlement that he founded became Cape Town.
+p:akij|His election was the first formal division between the Syriac Catholic and Syriac Orthodox churches.
+p:avva|His autobiography is counted among the masterpieces of Russian literature. He was burned at the stake.
+p:amma|He asked for stricter discipline and plainer dress, which still mark the Amish today.
+p:mkmi|He founded Rehobeth in Maryland, the oldest Presbyterian church in America.
+p:ersk|The Secession Church that he began later became part of the United Presbyterian Church of Scotland.
+p:vita|She was burned for heresy in 1706. The years of her movement are some of the best recorded in the history of Kongo.
+p:ardz|He was declared the first Armenian Catholic patriarch in 1740.
+p:zieg|He made the first full Tamil New Testament and brought the printing press to Protestant mission in India.
+p:mack|He later led the Brethren to America and served them there until his death.
+p:tana|The Melkite Greek Catholic Church, in union with Rome, dates from his election in 1724.
+p:law|William Wilberforce was deeply moved by his Serious Call, and his writings remain in print.
+p:palp|His churches were the start of the Free Will Baptists in the American South.
+p:harr2|He was the first Methodist open-air preacher, and founded a religious community at Trefeca.
+p:rowl|Crowds of more than a thousand came to hear him at Llangeitho, so that he had to preach outdoors.
+p:bohl|He helped to found the towns of Nazareth and Bethlehem in Pennsylvania.
+p:schm|Moravian missionaries came back to his valley later, and South Africa’s first teachers’ training college opened there in 1838.
+p:with|He chaired the opening of the first Presbyterian General Assembly in the United States, in 1789.
+p:lins|His revised prayer book of 1774 inspired more than a dozen others.
+p:seab|He was consecrated by Scottish bishops in 1784, which gave the American church its own line of bishops.
+p:flet|His writing on entire sanctification shaped the Holiness movement, and later Pentecostal teaching.
+p:annl|She brought a small group of followers to New York in 1774. The Shakers are remembered for equality, celibacy and simple, well-made furniture.
+p:whib|His pamphlet of 1782 set out how an American church could govern itself after the war with Britain.
+p:koor|His small church still exists, and a high court confirmed its independence in 1862.
+p:dgeo|His account of his own life is an important early story written by a man who had been enslaved.
+p:coke|The overseas missions that he began spread Methodism around the world in the nineteenth century.
+p:rand|He wrote the articles of faith for the first Free Baptist church in New England, in 1780.
+p:engl|Several groups later came out of the River Brethren. The largest took the name Brethren in Christ.
+p:tcha|He set up travelling schools and Sunday schools that taught Welsh people of all ages to read the Bible.
+p:elhi|He also wrote and spoke against slavery. The split of 1827 and 1828 lasted for more than a century.
+p:ukle|The Molokans refused war and church fasts. Many later moved to the Caucasus, and some to America.
+p:ajon|He founded the first Black Episcopal congregation, and the Free African Society with Richard Allen.
+p:haug|He wrote many books for ordinary readers, and is seen as an influence on Norway’s early industry.
+p:vari|He also ran a school in New York, first in his home and then in the church building.
+p:frwi|The union that he ordered drove many Lutherans to leave for America and Australia.
+p:vand|In 1799 he had the first book printed in South Africa. His preaching may have influenced Ntsikana.
+p:bour|He wrote the first history of the Primitive Methodists and edited their hymn book.
+p:mcad|The new church was started in his log house in Tennessee in 1810.
+p:ston|Nearly 20,000 people are said to have come to Cane Ridge. His followers later joined those of the Campbells.
+p:chal|He led about a third of the ministers out of the Church of Scotland in the Disruption of 1843.
+p:sche|He gathered about 300 families in Breslau into a Lutheran church outside the state union.
+p:goss|The church named after him in India and his mission society are still at work.
+p:jlee|In 1836 she became the first African American woman to publish her autobiography.
+p:tcam|His Declaration and Address of 1809 became a founding text of the Restoration Movement.
+p:ewin|A leading preacher of the Great Revival on the American frontier.
+p:kngs|He founded the Cumberland Church with Finis Ewing and Samuel McAdow in 1810.
+p:clow|Known as a powerful preacher, he carried Primitive Methodism to Hull and the north of England.
+p:ntsi|His Great Hymn is still sung. His influence reached King Ngqika’s court and the family of Tiyo Soga.
+p:malp|He put the Syriac liturgy into Malayalam and removed what he thought had been added since 1599.
+p:jwil|His first mission was on Raiatea, and he built his own ship to reach more islands. He was killed on Erromango in 1839.
+p:heye|The Lutheran church in Andhra Pradesh, India, grew from his mission. He also trained as a doctor.
+p:irvi|His followers formed the Catholic Apostolic Church. Many see him as a forerunner of Pentecostalism.
+p:doll2|He was put out of the Catholic Church in 1871, but never formally joined the Old Catholics.
+p:onck|He guided the growth of Baptist churches across much of Europe for half a century, and began the first Sunday school in Germany.
+p:grov|He is called the father of faith missions. George Müller, his brother-in-law, was among those he influenced.
+p:laes|His revival is still strong in northern Finland, Sweden and Norway. Several plants are named after him.
+p:wsco|He taught the way of salvation in simple steps that children could count on five fingers.
+p:puse|Members of the Oxford Movement were often called Puseyites after him.
+p:wadd|A well-known school in Calabar, the Hope Waddell Training Institution, is named after him.
+p:ried|The church in Minahasa counts him, with Schwarz, as a founder.
+p:schw|The church in Minahasa counts him, with Riedel, as a founder.
+p:casa|He advised King Moshoeshoe I, and later led the Paris mission for 25 years.
+p:arbo|He translated about fifty chapters of the Bible into an African language of the region.
+p:gray|His quarrel with Bishop Colenso of Natal led to the first Lambeth Conference in 1867.
+p:dunw|He died within six months of landing, but the work lived on. The Methodist Church Ghana dates from his arrival.
+p:sday|The Telugu Baptist mission at Nellore, India, grew from his small beginning.
+p:insk|The camp meeting that he led at Vineland, New Jersey, in 1867 is often seen as the start of the organised Holiness movement.
+p:bron|He made one of the first Assamese dictionaries, and schoolbooks in several local languages.
+p:walt|He started two church papers that shaped American Lutherans, and wrote The Proper Distinction Between Law and Gospel.
+p:gedd|He brought a printing press to Aneityum, and most of the island became Christian in his time.
+p:butl|His books on India and Mexico were standard works in their day.
+p:jbat|Known as the “apostle of the Sabbath”. He persuaded James and Ellen White to keep Saturday.
+p:post|He was the first lecturer of the theological school that later became part of the university at Potchefstroom.
+p:tjon|His gravestone calls him the founding father of the Khasi alphabet. Meghalaya keeps 22 June as Thomas Jones Day.
+p:osco|He led the convention of 1843 that formed the Wesleyan Methodist church, now the Wesleyan Church.
+p:hong|His rising controlled much of southern China for more than ten years. It was one of the deadliest wars in history.
+p:jwhi|He began the paper now called the Adventist Review, which is still published.
+p:elwh|Her writing also shaped the Adventists’ schools, hospitals and vegetarian food.
+p:cumm|He held a communion service with ministers of other churches in 1873. Criticism of it led him to leave.
+p:tupo|He united Tonga, ended serfdom and gave it a written constitution in 1875.
+p:soga|He put The Pilgrim’s Progress into Xhosa and helped to translate the Bible. His hymn Lizalis’ idinga lakho is still sung.
+p:haan|The Christian Reformed Church dates from the break that he led in 1857.
+p:brob|He opposed slavery and the renting of church pews. Roberts Wesleyan University is named after him.
+p:vdho|He gave the Transvaal its first church independent of the Cape.
+p:hbin|He also wrote hymn books, dictionaries and commentaries in the Gilbertese language.
+p:bres|The Church of the Nazarene, which he began in Los Angeles in 1895, is now at work around the world.
+p:simo|He also began a newspaper and a small seminary. He died of yellow fever at 34.
+p:jsm3|He led his church for more than fifty years.
+p:sbak|He reorganised Tonga’s money and land laws and began its state schools.
+p:nich|He translated the New Testament and the liturgy into Japanese. His cathedral in Tokyo still carries his name.
+p:elek|The Church of Tuvalu, to which most of the islands’ people belong, looks back to his landing.
+p:cull|He preached healing by faith alongside others such as A. B. Simpson, and opened homes for the sick.
+p:nomm|He was the first bishop of the Batak church, now one of the largest Protestant churches in Asia.
+p:maxw|The Presbyterian Church in Taiwan dates from the day he began work, 16 June 1865.
+p:eddy|She also founded The Christian Science Monitor, a respected newspaper that is still published.
+p:lips|He co-founded the school that is now Lipscomb University.
+p:warn|Some of his hymns are sung in other churches too.
+p:teko|Ringatū means “upraised hand”. The faith still has followers in New Zealand.
+p:mack2|He opened churches, a hospital and Oxford College, now Aletheia University.
+p:rboy|His press gave Black churches songs and lessons by Black writers. It was among the first to print the songs of enslaved people.
+p:morr|The convention had over two million members when he died. He also helped to found Arkansas Baptist College.
+p:laws|His schools at Livingstonia trained many of Malawi’s first political leaders.
+p:flie|He founded a string of mission stations and schools along the north-east coast of New Guinea.
+p:wood|Some call her the “Mother of Pentecost”. The church that she founded in Indianapolis is still open.
+p:dwan|He began teaching at 19 with a village school of 60 pupils.
+p:fyou|The mission that she founded became the South Sea Evangelical Church in the Solomon Islands.
+p:hall|At his suggestion the king opened Korea’s first Western hospital, which is now Severance Hospital.
+p:seos|He helped John Ross to translate Luke, part of the first Bible translation into Korean.
+p:unde|He helped to begin the school that became Yonsei University, and the Seoul YMCA.
+p:appe|He also helped to translate the New Testament into Korean.
+p:khra|He was one of the three candidates for patriarch in 1917.
+p:spur2|The Church of God (Cleveland), one of the oldest Pentecostal denominations, looks back to his small group.
+p:sbil|The church that grew from his mission, now the United Evangelical Church, had at least two million members in 2007.
+p:uchi|He is Japan’s best-known pacifist before the Second World War. He once refused to bow to the emperor’s signature.
+p:agli|Filipinos often call his church the Aglipayan Church. He also ran for president in 1935.
+p:isab|He is called the father of both Philippine folklore and the Philippine labour movement.
+p:pcsc|He died little more than a year after reaching Kenya, but the Africa Inland Church grew from his mission.
+p:keny|His books on faith and the believer’s place in Christ shaped Kenneth Hagin and the Word of Faith movement.
+p:lero|President of the Apostolic Faith Mission of South Africa from 1913 to 1942.
+p:hodu|He began with about 200 families in Scranton, Pennsylvania.
+p:zamo|His father is regarded as the first Filipino Protestant.
+p:ivan|He founded about fifty schools and Mar Ivanios College.
+p:toml|After he was removed as leader in 1923, he began what is now the Church of God of Prophecy. He was also the first president of the school that became Lee University.
+p:mana|His followers see him as God’s last messenger. His son Eraño led the church after him from 1963.
+p:farr|She is the first African American recorded as speaking in tongues, and is credited with bringing that teaching to William Seymour. She later took the message to Liberia.
+p:cash|Called the “Apostle of Pentecost to the South”. He brought several Holiness denominations into the Pentecostal movement.
+p:ruth|He shaped much of what Jehovah’s Witnesses teach today, and wrote 21 books for the Watch Tower Society.
+p:mach|Westminster Theological Seminary and the Orthodox Presbyterian Church grew from his stand. His New Testament Greek textbook is still in use.
+p:bodd|His parish in Sunderland became an early centre of Pentecostalism in Britain. He also wrote travel books.
+p:frau|Several Pentecostal denominations, in North America and Brazil, look back to him as founder.
+p:ewar|His history, The Phenomenon of Pentecost, is still recommended reading in the United Pentecostal Church.
+p:arno|The Bruderhof communities, which he began in 1920, still share their goods and live together.
+p:noli|He helped to shape Albanian as a national language, and translated the New Testament into English.
+p:ving|With Daniel Berg he founded the first Assemblies of God church in Brazil, in June 1911.
+p:berg|The movement that he began with Gunnar Vingren became the largest evangelical church in Brazil.
+p:cjin|He helped to revise the Chinese New Testament, and received honorary doctorates in Canada and the United States.
+p:duar|His Brazilian church honours him as Saint Carlos of Brazil.
+p:schi|He taught theology at Kampen until his death, and wrote a well-known trilogy on the suffering of Christ.
+p:orim|During the influenza of 1918, many people came to the Aladura prayer groups for healing. His church has since divided into several branches.
+p:pwei|The True Jesus Church drew several thousand people in his lifetime, and later spread outside China.
+p:rata|His mission began during the influenza epidemic of 1918, and became the largest Māori church movement.
+p:fars|He was the first patriarch of the Czechoslovak Church.
+p:lind|He managed William Branham’s campaigns and began The Voice of Healing magazine in 1948, which linked the healing evangelists together.
+p:abio|After the split of 1929 she led the Cherubim and Seraphim Society herself.
+p:escr|His book The Way has sold several million copies in 43 languages. He was declared a saint in 2002.
+p:kivu|His church has members in every large town in Kenya.
+p:aaro|His church says that it is present in more than 50 countries.
+p:lefe|A major influence on traditionalist Catholics. His Society of Saint Pius X still trains priests.
+p:wlee|He carried Watchman Nee’s teaching to Taiwan and the United States, and wrote and translated many hymns.
+p:mrnk|He founded one of the largest independent churches in Central Africa.
+p:msow|Seen as one of the most important African religious figures of the twentieth century. He built a movement across the continent without foreign money.
+p:mcke|A pioneer of Pentecostalism in Ghana. The Church of Pentecost that he founded now has branches around the world.
+p:rogr|He wrote many books on prayer. Taizé still welcomes young people from many churches.
+p:hudd|His book Naught for Your Comfort told the world about life under apartheid. The feeding scheme for children that he began is still at work.
+p:lubi|Known for her work to bring different churches and religions into conversation. A university institute at Loppiano, Italy, grew from her movement.
+p:boot|He was the first president of the Progressive National Baptist Convention, and a pastor in Cincinnati for three decades.
+p:moon|His followers call him and his wife their “True Parents”. The church also owned businesses and founded a ballet company in Korea.
+p:osho|He said that an angel told him to found the church. The Celestial Church of Christ spread from Benin to Nigeria and beyond.
+p:ahns|He had thirteen churches in Korea in his lifetime. The church that honours him has since spread to many countries.
+p:elek2|The ZCC grew from about 50,000 to 600,000 members while he led it, and became South Africa’s largest independent church.
+p:awal|Called the “architect” of the British house church movement. He wrote eleven books, including The Radical Christian.
+p:coss|The church that he began is now one of the largest evangelical churches in France.
+p:tong|His Messiah Cathedral in Jakarta is among the largest church buildings in Southeast Asia.
+p:cjas|Co-founder of Yoido Full Gospel Church in Seoul. She was known for prayer and fasting, and wrote several books about it.
+p:modi|He built a church of his own in Soweto after a career in carpentry and the funeral trade.
+p:onde|His church was registered in Kenya in 1966, and spread to many other African countries.
+p:aoko|She helped to lead Legio Maria in its early years, while still in her twenties.
+p:kiko|He won a national painting prize in Spain in 1959, before he began the Neocatechumenal Way in a Madrid slum.
+p:carh|The communities that she helped to begin numbered about 20,000 around the world by 2007.
+p:cope|His broadcast, Believer’s Voice of Victory, and his yearly convention in Fort Worth, Texas, are known around the world.
+p:soar|A well-known preacher on Brazilian television. His church is among the largest Pentecostal denominations in Brazil.
+p:virg|By the end of the 1990s his Newfrontiers was the largest group of new apostolic churches in the United Kingdom.
+p:litn|The Fangcheng Fellowship was thought to have about ten million members in 2010.
+p:pira|She also set up a foundation that gives social help.
+p:yoha|He founded the mission now called GFA World, and spoke on the radio programme Athmeeya Yathra.
+p:hybe|Creator of the Global Leadership Summit, and author of many books on leadership.
+p:mace|He has owned Record, one of Brazil’s largest television networks, since 1989.
+p:solo|The Elim church in El Salvador was once known as the second largest single church in the world.
+p:vill|His church said in 2007 that it had over five million members in 60 countries.
+p:oakh|When he died in 2010, 40,000 people came to his church in Seoul each Sunday.
+p:bhou|He led the Australian branch of the Assemblies of God from 1997 to 2009.
+p:bobb|She began Hillsong with Brian Houston. The first service was held in a school hall on 14 August 1983.
+p:neme|His church could only meet in secret under Communist rule. Its centre in Budapest now has over 150,000 members, by one count.
+p:ekma|He founded a Bible school and a university in Uppsala, Sweden. He became a Catholic in 2014.
+p:ppri|He also founded a school in Sydney, and is known as a mentor of Kong Hee in Singapore.
+p:ksam|His church has started more than thirty others.
+p:khon|He also founded TOUCH Community Services, a welfare charity in Singapore.
+p:cast|His G12 way of growing a church through small groups has been taken up in many countries. It was inspired by David Yonggi Cho’s church in Korea.
+p:ecas|A lawyer who also served in Colombian politics. She ran for president in 1990.
+p:gski|He and Marilyn Skinner also began Watoto Child Care Ministries and its well-known children’s choir.
+p:vela|His movement is said to have between three and seven million followers.
+p:hayo|He founded Duranno, a Christian publishing house in Seoul.
+p:rcla|Reports say that the meetings in Toronto also shaped the Brownsville Revival in Florida.
+p:gumb|He made the Alpha Course what it is today. By 2018 more than 24 million people had taken it, its website says.
+p:heru|His church helped to make the March for Jesus one of Brazil’s largest Christian events.
+p:jint|His house church in Beijing grew from 10 members to about 1,000 by 2011.
+p:luna|His church in Guatemala City says that 25,000 people attend each week.
+p:groc|Life.Church became one of the largest churches in the United States, with 46 places of worship.
+p:ntia|His church building seats 10,000 people, and is described as the largest in Akwa Ibom.
+p:sule|He names Enoch Adeboye as his spiritual father.
+p:saku|His church in Hyderabad had 225,000 members in 2019.
+p:wyi|A law teacher before he was a pastor, he was named among China’s fifty most influential public thinkers in 2004.
+p:selm|He trained as a chemical engineer at Ahmadu Bello University in Zaria, where his ministry began among students.
+p:murl|He and Rice Broocks were among the founders of Every Nation, which works in many countries.

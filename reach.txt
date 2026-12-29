@@ -161,3 +161,8 @@ c:carh|23 charterhouses|2026|r|Carthusians
 c:ocuk|6,185 parishes|2022|r|Orthodox Church of Ukraine
 c:uocm|8,097 parishes|2024|r|Ukrainian Orthodox Church (Moscow Patriarchate)
 c:sspx|733 priests and about 1,480 workers in all||r|Society of Saint Pius X
+c:aogb|654 congregations in Great Britain|2025|r|Assemblies of God in Great Britain
+c:calv|1,800 congregations||r|Calvary Chapel Association
+c:c3|more than 500 churches|2019|r|C3 Church Global
+c:gmc|7,000 congregations|2026|o|Global Methodist Church
+c:evna|churches in 86 countries|2026|r|Every Nation Churches & Ministries

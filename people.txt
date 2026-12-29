@@ -500,7 +500,7 @@ msow|Johane Masowe|1932|1973|leka|x|pent|1914||Zimbabwean prophet whose name mea
 ried|Johann Friedrich Riedel|1829|1860|goss|x|ref|1798||German missionary who baptized more than 9,000 people in Minahasa, Indonesia.|
 schw|Johann Gottlieb Schwarz|1829|1859|ried|w|ref|1800||German missionary in Langowan, Indonesia.|
 mach|J. Gresham Machen|1906|1937|kuyp|x|ref|1881||Professor at Princeton who opposed liberal theology. He founded Westminster Seminary and the Orthodox Presbyterian Church.|
-cnku|Christina Nku|1924|1988|leka|x|pent|||South African prophetess and healer, known as Mma Nku. She founded St John Apostolic Faith Mission.|
+cnku|Christina Nku|1924|1988|leka|x|pent|1894||South African prophetess and healer, known as Mma Nku. She founded St John Apostolic Faith Mission.|
 mita|Juanita García Peraza|1940|1970|frau|x|other||Mita Congregation|Known as Mita. She founded the Mita Congregation in Puerto Rico.|
 rogr|Brother Roger Schütz|1940|2005|bonh|x|ref|1915|Brother Roger|Swiss founder of Taizé, a community of brothers from many churches who live and pray together.|
 akny|Isaac B. Akinyele|1924|1964|shad|x|pent|1882|Isaac Babalola Akinyele|Leader of the Christ Apostolic Church and king of Ibadan.|

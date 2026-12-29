@@ -6,7 +6,7 @@ novat|Novatian|
 dona|Donatus Magnus|
 arian|Arius|
 east|Thomas (by tradition);Addai (by tradition)|Awa III, Catholicos-Patriarch
-cypr|Barnabas (by tradition)|
+cypr|Barnabas (by tradition)|George III, Archbishop of Cyprus
 copt|Mark (by tradition)|Pope Tawadros II
 geor|Andrew the Apostle (by tradition);Saint Nino|Shio III, Catholicos-Patriarch
 arme|Gregory the Illuminator|Karekin II, Catholicos
@@ -19,7 +19,7 @@ orth|=The early churches of the East. It names no single founder but Christ|Bart
 cath|Peter (by tradition)|Pope Leo XIV, Bishop of Rome
 cist|Robert of Molesme;Alberic of Cîteaux;Stephen Harding;Bernard of Clairvaux|Mauro-Giuseppe Lepori, Abbot General
 wald|Peter Waldo|
-fran|Francis of Assisi|
+fran|Francis of Assisi|Massimo Fusarelli, Minister General of the Friars Minor
 domi|Dominic|Gerard Francisco Timoner III, Master
 serb|Saint Sava|Porfirije, Patriarch
 russ|Vladimir of Kyiv|Kirill, Patriarch of Moscow
@@ -77,7 +77,7 @@ prim|Hugh Bourne;William Clowes|
 burm|Adoniram Judson|
 ecbr||Silvia Beatrice Genz, Presiding Pastor
 ielb|=The Lutheran Church – Missouri Synod. No single founder|Geraldo Walmir Schüler, President
-ipbr|Ashbel Green Simonton|
+ipbr|Ashbel Green Simonton|Roberto Brasileiro Silva, President of the Supreme Council
 fwct||Tevita Koloa‘ia Havea, President
 plym|John Nelson Darby;Anthony Norris Groves;George Müller|
 hick|Elias Hicks|
@@ -103,7 +103,7 @@ mela|George Selwyn|Leonard Dawea, Archbishop
 nzan|=Samuel Marsden began the mission, and George Selwyn was the first bishop|Don Tamihere, Primate;Justin Duckworth, Primate;Sione Ulu‘ilakepa, Primate
 taip|Hong Xiuquan|
 cgse|Gilbert Cranmer|Loren Stacy, President
-free|B. T. Roberts|
+free|B. T. Roberts|Keith Cowart, Bishop in the United States;Kaye Kolde, Bishop in the United States;Kenny Martin, Bishop in the United States
 coch|Joseph Smith III|Stassi D. Cramm, Prophet-President
 bata|Ludwig Ingwer Nommensen|Victor Tinambunan, Ephorus
 adve|Ellen G. White;James White;Joseph Bates|Erton Köhler, President
@@ -114,7 +114,7 @@ malg|=The Norwegian Missionary Society. Rainisoalambo began its revival movement
 holi|Phoebe Palmer|
 ring|Te Kooti|
 cpsa|Robert Gray|Thabo Makgoba, Archbishop of Cape Town
-elcn|=The Finnish Missionary Society. Leonard Auala was the first Namibian bishop|Shekutaamba Nambala, Presiding Bishop
+elcn|=The Finnish Missionary Society. Leonard Auala was the first Namibian bishop|
 jw|Charles Taze Russell;Joseph Franklin Rutherford|
 naga||Mar Pongener, General Secretary
 rece|George David Cummins|Ray R. Sutton, Presiding Bishop
@@ -132,7 +132,7 @@ mart|Abraham Malpan|Theodosius Mar Thoma, Metropolitan
 pcea|Thomas Watson|Thegu Mutahi, Moderator
 ethi|Mangena Mokone|
 nbc|Elias Camp Morris|Boise Kimber, President
-aic|Peter Cameron Scott|
+aic|Peter Cameron Scott|Abraham Mulwa, Presiding Bishop in Kenya
 dowi|John Alexander Dowie|
 cogic|Charles H. Mason|John Drew Sheard, Presiding Bishop
 pncc|Franciszek Hodur|Anthony Mikovsky, Prime Bishop
@@ -147,10 +147,10 @@ mari|Maria Franciszka Kozłowska|Jarosław Jan Opala, Prime Bishop
 apfp|Florence Crawford|Olusola Adesope, Superintendent General
 abcu|=Baptists who had formed the Triennial Convention for missions. No single founder|Gina C. Jacobs-Strain, General Secretary
 naza|Phineas F. Bresee|
-afm|John G. Lake;Thomas Hezmalhalch|
+afm|John G. Lake;Thomas Hezmalhalch|Henri Weideman, President
 apfb|William Oliver Hutchinson|
 chil|Willis Hoover|
-iem|Nicolás Zamora|
+iem|Nicolás Zamora|Noel M. Abiog, General Superintendent
 shem|Isaiah Shembe|
 ccb|Luigi Francescon|
 adbr|Daniel Berg;Gunnar Vingren|José Wellington Costa Junior, President of its largest convention
@@ -160,7 +160,7 @@ swpe|Lewi Pethrus|
 ag|=About 300 preachers and lay people who met at Hot Springs, Arkansas, in 1914. No single founder|Dominic Yeo, Chairman of the World Assemblies of God Fellowship
 incr|Felix Manalo|Eduardo V. Manalo, Executive Minister
 pawo|=J. J. Frazier, a Oneness minister, formed an early group in 1914. G. T. Haywood led another that joined with it|Theodore L. Brooks, Presiding Bishop
-elim|George Jeffreys|
+elim|George Jeffreys|Mark Pugh, General Superintendent
 nbca|R. H. Boyd|Samuel C. Tolbert Jr., President
 apcw|Daniel Powell Williams|
 agin|=Missionaries of the American Assemblies of God. No single founder|Abraham Thomas, Superintendent
@@ -185,15 +185,15 @@ zcc|Engenas Lekganyane|Barnabas Lekganyane, Bishop
 cher|Moses Orimolade;Christianah Abiodun Akinsowon|
 rata|Tahupōtiki Wiremu Rātana|
 ucan|=A union of Methodists, Congregationalists and most Presbyterians. George C. Pidgeon was the first moderator|Kimberly Heath, Moderator
-zccz|Samuel Mutendi|
+zccz|Samuel Mutendi|Nehemiah Mutendi, Bishop
 aafc|Francisco F. Llorente;Antonio Castañeda Nava|
 lldm|Aarón Joaquín González|Naasón Joaquín García
 four|Aimee Semple McPherson|Randy Remington, President
 opus|Josemaría Escrivá|Fernando Ocáriz Braña, Prelate
 smal|Geevarghese Ivanios|Baselios Cleemis, Major Archbishop
-clal|Josiah Olunowo Ositelu|
+clal|Josiah Olunowo Ositelu|Rufus Okikiola Ositelu, Primate
 apng||L. O. Oladele, President
-mara|Johane Maranke|
+mara|Johane Maranke|Nimrod Taguta, High Priest
 maso|Johane Masowe|
 eccg|=Protestant missions that began to work together in 1902. No single founder|André Bokundoa, President
 opc|J. Gresham Machen|Everett A. Henes, Moderator
@@ -203,11 +203,11 @@ cac|Joseph Ayo Babalola;Isaac B. Akinyele;David O. Odubanjo|S. O. Oladele, Presi
 foco|Chiara Lubich|Margaret Karram, President
 upci|=A union of two Oneness churches. No single founder|David K. Bernard, General Superintendent
 csi|=A union of several churches. No single founder|K. Reuben Mark, Moderator
-cele|Samuel Oshoffa|
+cele|Samuel Oshoffa|Emmanuel Oshoffa, Pastor Head
 uccp|=A union of several Protestant churches in 1948. No single founder|Joseph G. Agpaoa, General Secretary
 ekdg|=A union of regional churches. No single founder|Kirsten Fehrs, Chair of the Council
 heal|William Branham;Oral Roberts|
-steg|Edward Lekganyane|
+steg|Joseph Lekganyane|Engenas Joseph Lekganyane, Bishop
 rccg|Josiah Akindayomi|Enoch Adeboye, General Overseer
 gyps|Clément Le Cossec|
 lump|Alice Lenshina|
@@ -216,13 +216,13 @@ unif|Sun Myung Moon|Hak Ja Han, acting leader
 ecwa|=The Sudan Interior Mission, begun in 1893 by Walter Gowans, Roland Bingham and Thomas Kent|Job Ayuba Bagat Mallam, President
 ptem|Jim Jones|
 ucc|=A union of two churches. No single founder|Karen Georgia Thompson, General Minister and President
-lago|José Rego do Nascimento|
-yoid|David Yonggi Cho;Choi Ja-shil|
+lago|José Rego do Nascimento|André Valadão, Global Senior Pastor
+yoid|David Yonggi Cho;Choi Ja-shil|Young Hoon Lee, Senior Pastor
 meka|=Missions from Sweden and other parts of northern Europe. No single founder|Yonas Yigezu, President
 ethio|Frumentius (by tradition)|Mathias, Patriarch
 lake|John Osteen;Dolores Osteen|Joel Osteen, Senior Pastor
 char|Dennis Bennett|
-zaog|Ezekiel Guti|
+zaog|Ezekiel Guti|Joseph Guti, Presiding Bishop
 pnbc|L. Venchael Booth|David Peoples, President
 ugan|=The Church Missionary Society, whose first missionaries came in 1877. Alfred Tucker was the first bishop of Uganda|Stephen Kaziimba, Archbishop
 ihpc|Frederick Samuel Modise|
@@ -230,7 +230,7 @@ wof|Kenneth E. Hagin;E. W. Kenyon|
 elct|=Seven Lutheran churches that joined together. Stefano Moshi was the first presiding bishop|Alex Gehaz Malasusa, Presiding Bishop
 legi|Simeo Ondetto;Gaudencia Aoko|
 wmsc|Ahn Sahng-hong|Kim Joo-cheol, General Pastor
-neoc|Kiko Argüello;Carmen Hernández|
+neoc|Kiko Argüello;Carmen Hernández|Kiko Argüello, leader for life;Mario Pezzi, priest on the leading team;María Ascensión Romero, member of the leading team
 calv|Chuck Smith|
 jesm|Lonnie Frisbee|
 mkdo|=Dositej II, the first archbishop after the church was restored|Stefan, Archbishop of Ohrid
@@ -249,21 +249,21 @@ ucau|=A union of three churches. No single founder|Charissa Suli, President
 mcgi|Eli Soriano|Daniel Razon, Overall Servant
 jilc|Eddie Villanueva|
 sara|Oak Han-heum|
-rhem|Ray McCauley|
+rhem|Ray McCauley|Joshua McCauley, Senior Pastor
 nige|=The Church Missionary Society began in 1842, and Samuel Ajayi Crowther was the first African bishop. Timothy Olufosoye was the first archbishop, from 1979|Henry Ndukuba, Primate
 actc|Nicholas Duncan-Williams|Nicholas Duncan-Williams, General Overseer
 c3|Phil Pringle;Christine Pringle|
-sadl|Rick Warren;Kay Warren|
+sadl|Rick Warren;Kay Warren|Andy Wood, Senior Pastor
 newf|Terry Virgo|
 winn|David Oyedepo|David Oyedepo, Presiding Bishop
 vine|Kenn Gulliksen;John Wimber|
-hill|Brian Houston;Bobbie Houston|
+hill|Brian Houston;Bobbie Houston|Phil Dooley, Global Senior Pastor with Lucinda Dooley
 gbcs|Mosa Sono|Mosa Sono, Presiding Bishop
 ncsg|Joseph Prince|Joseph Prince, Senior Pastor
-mcib|César Castellanos;Emma Claudia Castellanos|
+mcib|César Castellanos;Emma Claudia Castellanos|César Castellanos, head with Emma Claudia Castellanos
 wols|Ulf Ekman|David Ekerbring, Senior Pastor
 icgc|Mensa Otabil|Mensa Otabil, General Overseer
-wato|Gary Skinner;Marilyn Skinner|
+wato|Gary Skinner;Marilyn Skinner|Julius Rwotlonyo, leader with Vernita Rwotlonyo
 shin|Lee Man-hee|Lee Man-hee
 ccff|Peter Tan-Chi|Peter Tan-Chi, Senior Pastor
 kojc|Apollo Quiboloy|
@@ -290,14 +290,14 @@ crcb|At Boshoff|At Boshoff
 hotr|Paul Adefarasin|Paul Adefarasin
 nar|C. Peter Wagner|
 duna|Paul Enenche|Paul Enenche, Senior Pastor
-lifc|Craig Groeschel|
+lifc|Craig Groeschel|Craig Groeschel, Senior Pastor
 potd|T. D. Jakes|Sarah Jakes Roberts, Senior Pastor
-doxa|Alan Platt|
+doxa|Alan Platt|Jean Symons, leader with Willianna Symons
 grac|Joseph Prince|
 salm|David Ibiyeomie|David Ibiyeomie
 impd|Valdemiro Santiago|
 fuli|Ntia Ime Ntia|Ukamaka Ntia
-hghl|Chris Hodges|
+hghl|Chris Hodges|Mark Pettus, Lead Pastor
 rcnm|Arome Osayi|Arome Osayi, President
 ufic|Emmanuel Makandiwa|Emmanuel Makandiwa
 acna|=Anglican dioceses and groups that joined together. Robert Duncan was the first archbishop|Julian Dobbs, Provincial Dean, acting while the office of archbishop is vacant
@@ -325,22 +325,22 @@ paul|Constantine-Silvanus|
 bogo|Bogomil|
 cathar|=No founder is known|
 begu|=No founder. Groups of women began it in several towns|
-icel|=The Icelandic Reformation, led by Bishop Gissur Einarsson|
+icel|=The Icelandic Reformation, led by Bishop Gissur Einarsson|Guðrún Karls Helgudóttir, Bishop of Iceland
 hugu|John Calvin|
 hung|=Hungarian preachers. No single founder is confirmed|
 drcn|=Dutch Calvinists. No single founder|
 gpin|=Dutch Protestants in the East Indies. No single founder|
-rca|Jonas Michaelius|
-ruth|=Priests of the Union of Uzhhorod in 1646|
-ngk|Jan van Riebeeck|
+rca|Jonas Michaelius|Eddy Alemán, General Secretary
+ruth|=Priests of the Union of Uzhhorod in 1646|William C. Skurla, Archeparch of Pittsburgh
+ngk|Jan van Riebeeck|Jan Lubbe, Moderator of the General Synod
 syrc|Andrew Akijan|
-oldb|Avvakum|
-oldc|Ignaz von Döllinger|
+oldb|Avvakum|Cornelius Titov, Metropolitan of the Russian Orthodox Old-Rite Church
+oldc|Ignaz von Döllinger|Bernd Wallet, Archbishop of Utrecht
 fwb|Paul Palmer;Benjamin Randall|
 sece|Ebenezer Erskine|
 armc|Abraham Petros I Ardzivian|
 molo|Semyon Uklein|
-unir|Theophilus Lindsey|
+unir|Theophilus Lindsey|Sofía Betancourt, President of the Unitarian Universalist Association
 bic|Jacob Engle|
 pcus|Francis Makemie;John Witherspoon|
 maoh|=Missionaries of the London Missionary Society|
@@ -349,31 +349,31 @@ wels|Howell Harris;Daniel Rowland;Thomas Charles|
 prus|Frederick William III of Prussia|
 bsa|=British and German settlers. The first church was in Grahamstown|
 amez|James Varick|
-cook|John Williams|
+cook|John Williams|Tuaine Ngametua, President
 prib|=Baptists who met at Black Rock, Maryland, in 1832|
-basg|=Missionaries of the Basel Mission, such as Andreas Riis|
+basg|=Missionaries of the Basel Mission, such as Andreas Riis|Abraham Nana Opare Kwakye, Moderator
 oldl|Johann Gottfried Scheibel|
 samo|John Williams|
 leso|Eugène Casalis;Thomas Arbousset|
-metg|Joseph Dunwell|
+metg|Joseph Dunwell|J. Kwabena Asamoah-Gyadu, Presiding Bishop
 telu|Samuel Day|Ch. V. Bhaskarao, President
-cbne|Miles Bronson|
+cbne|Miles Bronson|Namseng R. Marak, General Secretary
 vanu|John Geddie|
 aelc|John Christian Frederick Heyer|
 mesw|=Southern bishops and conferences, led by James Osgood Andrew and Joshua Soule|
-goss|Johannes Evangelista Gossner|
-pcng|Hope Waddell|
-epgh|=German missionaries|
-wisc|Johannes Muehlhaeuser|
+goss|Johannes Evangelista Gossner|Marshall Kerketta, Moderator
+pcng|Hope Waddell|Ekpenyong Akpanika, Prelate and Moderator
+epgh|=German missionaries|Frederick Mawusi Yao Amevenku, Moderator from January 2027
+wisc|Johannes Muehlhaeuser|Mark G. Schroeder, President
 nghk|Dirk van der Hoff|
 egyp|=American Presbyterian missionaries|
 prpk|=American and Scottish Presbyterian missionaries|
 meci|William Butler|
 crc|Gijsbert Haan|
-kiri|Hiram Bingham II|
+kiri|Hiram Bingham II|Reirei Kouraabi, Moderator
 mars|=American missionaries|
 mbre|=Mennonites in Molotschna, touched by the preaching of Eduard Wüst|
-japo|Nicholas of Japan|
+japo|Nicholas of Japan|Seraphim Tsujie, Metropolitan of All Japan
 nias|Ernst Ludwig Denninger|
 tuva|Elekana|
 rusb|Nikita Voronin|
@@ -388,9 +388,9 @@ efca|=Scandinavian free churches in America|
 roma|=Andrew the Apostle (by tradition)|Daniel, Patriarch
 ecov|=Swedish immigrants shaped by the Mission Friends|
 fcot|Shirley Baker;George Tupou I|
-pccm|=Missionaries of the Basel Mission|
-elpn|Johannes Flierl|
-qibo|Samuel Bill|
+pccm|=Missionaries of the Basel Mission|Miki Hans Abia, Moderator
+elpn|Johannes Flierl|Jack Urame, Head Bishop
+qibo|Samuel Bill|Samuel Udeme Ebukiba, Chairman of Conference
 shon|Andrew Louw|
 pcsa|=Scottish settlers and missionaries|
 rczm|=Missionaries of the Dutch Reformed Church|
@@ -403,21 +403,21 @@ chco|David Lipscomb|
 pckr|Horace Allen;Horace Underwood|
 cbbr|William Bagby|
 agsa|=Pentecostal missionaries. Nicholas Bhengu and James Mullan were later leaders|
-fgc|=George Bowie, sent by the Bethel Pentecostal Assembly in New Jersey|
+fgc|=George Bowie, sent by the Bethel Pentecostal Assembly in New Jersey|Stafford Petersen, Moderator
 viet|=Missionaries of the Christian and Missionary Alliance|
-lccn|Niels Brønnum|
+lccn|Niels Brønnum|Musa Filibus, Archbishop
 nomi|Johana Owalo|
 onen|Frank Ewart;Glenn Cook|
 alad|Joseph Shadare|
 ukrb|=Ukrainian peasants who met German Baptists. No single founder|
 paoc|R. E. McAlister|
 telc|Bartholomäus Ziegenbalg|
-czhu|Karel Farský|
-waln|=Parliament separated it from the Church of England. Its first archbishop was A. G. Edwards|
+czhu|Karel Farský|Tomáš Butta, Patriarch
+waln|=Parliament separated it from the Church of England. Its first archbishop was A. G. Edwards|Cherry Vann, Archbishop of Wales
 rere|=Hungarian-speaking Reformed churches in Transylvania|
-gpdi|Cornelius Groesbeek|
+gpdi|Cornelius Groesbeek|John Weol, leader
 rpcs|=African congregations begun by Scottish missionaries|
-eync|=Church of the Brethren missionaries|
+eync|=Church of the Brethren missionaries|Daniel Mbaya, President
 ccap|Robert Laws|
 ipc|K. E. Abraham|
 oldk|=Greek believers who kept the old church calendar after 1924|
@@ -427,13 +427,13 @@ kale|=Missionaries of the Sudan Interior Mission, led by Thomas Lambie|
 cchi|Cheng Jingyi|
 latr|Maria Fraser|
 sibm|Hudson Southwell;Frank Davidson|
-ctng|=Methodists in Tonga who joined, or stayed out of, the 1924 union|
+ctng|=Methodists in Tonga who joined, or stayed out of, the 1924 union|Tu‘ipulotu Lofitu Katoanga, President
 kome|Henry Appenzeller|
 ifb|=Pastors who left larger Baptist bodies. J. Frank Norris was an early voice|
 iepc|Willis Hoover|
 conf|Martin Niemöller;Karl Barth;Dietrich Bonhoeffer|
-aogn|=Nigerian prayer groups who joined with the Assemblies of God in 1934|
-gmim|Johann Friedrich Riedel;Johann Gottlieb Schwarz|
+aogn|=Nigerian prayer groups who joined with the Assemblies of God in 1934|Chidi Okoroafor, General Superintendent
+gmim|Johann Friedrich Riedel;Johann Gottlieb Schwarz|Adolf K. Wenas, leader
 aoga|=Pentecostal assemblies that joined together in 1937|
 stjo|Christina Nku|
 mita|Juanita García Peraza|
@@ -441,43 +441,43 @@ uccj|=The government made 34 Protestant churches join. No single founder|
 sojc|Jun Murai|
 nine|Daudi Zakayo Kivuli|
 libe|Klaas Schilder|
-icab|Carlos Duarte Costa|
+icab|Carlos Duarte Costa|José Carlos Ferreira Lucas, President
 gmit|=Churches in Timor that had been under the Dutch state church|
 lrai|George Hawtin;Percy Hunt|
 adit|=Italian emigrants who came home with the Pentecostal message|
-mese|=American Mennonite missionaries|
+mese|=American Mennonite missionaries|Desalegn Abebe, President
 kosi|=Pastors who had refused to worship at Japanese shrines, such as Han Sang-dong|
 beth|Robert Doherty|Bill Johnson, Senior Leader
 kiha|Kim Jae-jun|
 hous|=Believers who stayed outside the state church, such as Wang Mingdao and Allen Yuan|
 bpcr|Manoel de Mello|
-ccpa|=Catholics who accepted government control in 1957|
+ccpa|=Catholics who accepted government control in 1957|Joseph Li Shan, President
 ppc|=Members who left the AFM in 1958|
 hapd|=One side of a split in 1959|
 tong|Seo Sang-ryun|
-stec|=Clergy and members who left the Mar Thoma Church in 1961|
+stec|=Clergy and members who left the Mar Thoma Church in 1961|Abraham Chacko, Presiding Bishop
 ipda|David Miranda|
 zamb|=Congregational, Presbyterian and Methodist churches that joined|
 ccr|Ralph Keifer;William Storey|
 uccs|=Congregational churches that joined in 1967|
 efgb|=Students at Addis Ababa and Harar|Lako Bedasso, President
-anci|Thomas Darmo|
-fjkm|=Three Protestant churches that joined in 1968|
+anci|Thomas Darmo|Yacob III Daniel, Patriarch
+fjkm|=Three Protestant churches that joined in 1968|Zaka Andriamampianina, President
 born|Peter Xu|
 indc|=Churches of the Stone and Campbell movement that wanted to stay independent|
 ucpn|=Methodist and Papua Ekalesia churches that joined in 1968|
 hchm|Bryn Jones;Arthur Wallis|
-pkis|=Anglican, Methodist, Presbyterian and Lutheran churches that joined in 1970|
+pkis|=Anglican, Methodist, Presbyterian and Lutheran churches that joined in 1970|Azad Marshall, Moderator
 fang|Li Tian’en|
 elcs|=Four regional Lutheran churches that joined in 1975|
 cont|=Clergy and members who met at St Louis in 1977|
 elms|Sergio Solórzano;Mario Vega|Mario Vega, Senior Pastor
 fahu|Sándor Németh|Sándor Németh
-myun|Kim Sam-whan|
+myun|Kim Sam-whan|Kim Ha Na, Senior Pastor
 iigd|R. R. Soares|R. R. Soares
 elsh|Mike Velarde|Mike Velarde
 onnu|Ha Yong-jo|
-fcbc|Lawrence Khong|
+fcbc|Lawrence Khong|Daniel Khong, Senior Pastor
 apk|=Members who left the Dutch Reformed Church (NGK)|
 grii|Stephen Tong|Stephen Tong
 eali|Zhao Weishan|
@@ -489,7 +489,7 @@ casa|Cash Luna|
 ucsi|=Members in the Solomon Islands, when the joint church divided in 1996|
 lcmc|=ELCA congregations that objected to an agreement with the Episcopal Church|
 pknn|=Three Dutch churches that joined in 2004|
-plsh|Russell Evans|
+plsh|Russell Evans|Russell Evans, Senior Pastor with Samantha Evans
 cthy|Satish Kumar|Satish Kumar
 earl|Wang Yi|
 ecgj|Shepherd Bushiri|Shepherd Bushiri
@@ -511,10 +511,10 @@ pata|Arialdo|
 carh|Bruno of Cologne|
 petb|Peter of Bruys|
 prem|Norbert of Xanten|
-carm|=No single founder is known. Hermits on Mount Carmel received a rule from Albert, patriarch of Jerusalem.|
+carm|=No single founder is known. Hermits on Mount Carmel received a rule from Albert, patriarch of Jerusalem.|Desiderio García Martínez, Prior General
 clas|Clare of Assisi;Francis of Assisi|
 bosc|=No single founder is known.|
-ausf|=The pope formed it by joining groups of hermits, so it has no single founder.|
+ausf|=The pope formed it by joining groups of hermits, so it has no single founder.|Joseph Farrell, Prior General
 spif|Angelo Clareno|
 hesy|Gregory of Sinai;Gregory Palamas|
 ewos|Ewostatewos|

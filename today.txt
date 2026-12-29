@@ -1,41 +1,41 @@
-east||2021|l
-copt||2012|l
-geor||2026|l
+east|1975|2021|p
+copt|1952|2012|p
+geor|1969|2026|p
 arme||1999|l
-syri||2014|l
-anti||2012|l
-maro||2011|l
-bulg||2024|l
-orth||1991|l
-cath||2025|l
-serb||2021|l
-russ||2009|l
-swed||2022|l
-finl||2018|l
-angl||2026|l
-brest||2011|l
-syrm||2024|l
+syri|1965|2014|p
+anti|1955|2012|p
+maro|1940|2011|p
+bulg|1972|2024|p
+orth|1940|1991|p
+cath|1955|2025|p
+serb|1961|2021|p
+russ|1946|2009|p
+swed|1962|2022|p
+finl|1962|2018|p
+angl|1962|2026|p
+brest|1970|2011|p
+syrm|1956|2024|p
 acau||2025|l
-epis||2024|l
-lds||2025|l
+epis|1975|2024|p
+lds|1932|2025|p
 disc||2017|l
-sbc||2026|l
-lcms||2010|l
-gree||2008|l
+sbc|1969|2026|p
+lcms|1962|2010|p
+gree|1938|2008|p
 adve||2025|l
-salv||2023|l
-rece||2017|l
-mart||2020|l
-agli||2023|l
-mala||2021|l
-incr||2009|l
-esto||2015|l
+salv|1962|2023|p
+rece|1950|2017|p
+mart|1949|2020|p
+agli|1961|2023|p
+mala|1949|2021|p
+incr|1955|2009|p
+esto|1973|2015|p
 ucan||2025|l
-mcgi||2021|l
-jeru||2005|l
-roma||2007|l
-ethio||2013|l
-oca||2012|l
+mcgi|1967|2021|p
+jeru|1952|2005|p
+roma|1951|2007|p
+ethio|1941|2013|p
+oca|1966|2012|p
 jesu|1948|2016|p
 norw|1960|2020|p
 cist|1959|2010|p
@@ -56,7 +56,7 @@ opus|1944|2017|p
 smal|1959|2007|p
 upci|1956|2009|p
 ekdg|1961|2024|p
-cope||2018|p
+cope|1965|2018|p
 unif|1943||p
 lake|1963|1999|p
 ugan|1962|2020|p
@@ -78,7 +78,7 @@ scoa|1968|2021|p
 cpwi|1967|2025|p
 tanz|1968|2018|p
 csi|1961|2025|p
-nbc||2025|c
+nbc|1959|2025|p
 kimb||2001|c
 taiz||2023|c
 ucc||2023|c
@@ -86,9 +86,9 @@ ag||2023|c
 fgbf||2015|c
 albo||2025|c
 msa||2025|c
-acna||2025|c
-misc||2001|c
-bata||2024|c
+acna|1968|2025|p
+misc|1956|2001|p
+bata|1964|2024|p
 pawo||2018|c
 cogp||2022|c
 four||2020|c
@@ -97,3 +97,51 @@ foco||2021|c
 elct||2024|c
 cnic||2025|c
 ecwa||2024|c
+ceyl|1968|2020|p
+cesa|1961|2024|p
+mkdo|1955|1999|p
+erit|1954|2025|p
+fran|1963||p
+icel|1969|2024|p
+ruth|1956|2012|p
+oldb|1947|2005|p
+oldc|1971|2020|p
+unir||2023|p
+japo|1951|2023|p
+lccn|1960|2017|p
+czhu|1958|2006|p
+waln|1958|2025|p
+cele|1948|2002|p
+ccpa|1965||p
+lago|1978|2022|p
+basg||2023|p
+plsh|1967||p
+carm||2025|c
+ausf||2025|c
+rca||2018|c
+cook||2013|c
+ctng||2012|c
+elim||2024|c
+yoid||2008|c
+anci||2022|c
+pkis||2021|p
+sadl||2022|c
+fcbc||2019|c
+metg||2024|p
+aogn||2026|c
+doxa||2023|c
+hill||2023|c
+epgh||2027|s|MyJoyOnline|https://www.myjoyonline.com/rev-prof-frederick-amevenku-elected-15th-moderator-of-e-p-church-ghana/
+pccm||2025|s|the church’s own site|https://pcconline.org/the-institution-and-induction-of-the-moderator-and-synod-clerk-of-the-pcc
+fjkm||2025|s|the Council for World Mission|https://www.cwmission.org/?p=38464
+zaog||2024|s|Pindula News|https://pindula.co.zw/2024/09/25/joseph-guti-ordained-as-presiding-bishop-of-zaoga
+afm|||s|the church’s 2026 pastoral letter|https://afm-ags.org/wp-content/uploads/2026/04/ENG-PN-1st-QUARTER-2026.pdf
+ngk|||s|Kerkbode, January 2026|https://kerkbode.christians.co.za/wp-content/uploads/sites/2/2026/01/30-Januarie-2026.pdf
+steg||1975|s|the University of South Africa|https://www.unisa.ac.za/sites/corporate/default/News-&-Media/Articles/Unisa-to-honour-eminent-cleric
+rhem||2022|s|Gateway News|https://gatewaynews.co.za/pastor-ray-mccauley-75-gone-to-be-with-the-lord
+pcng||2022|s|The Guardian (Nigeria)|https://guardian.ng/?p=2899408
+eync||2024|s|Leadership (Nigeria)|https://leadership.ng/new-eyn-church-leadership-assumes-duty-in-adamawa
+aic|||s|Citizen Digital (Kenya)|https://citizen.digital/news/president-kenyatta-attends-installation-of-new-aic-presiding-bishop-315704
+zccz||1977|s|Pindula|https://pindula.co.zw/Zion_Christian_Church
+mara||2022|s|Pindula News|https://news.pindula.co.zw/2022/05/15/nimrod-taguta-ordained-new-johane-marange-apostolic-church-high-priest/
+fgc|||s|Faith News|https://www.faithnews.cc/?p=33196
