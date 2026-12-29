@@ -850,7 +850,7 @@ p:suho|They founded the church together.
 p:rcla|He joined the Vineyard churches after one of their teams served in his church.
 p:murl|They founded Every Nation together with Rice Broocks.
 p:broo|They founded Every Nation together with Steve Murrell.
-p:vals|He was a pastor in Macedo’s church and left after disagreements with him.
+p:vals|He was a pastor in Macedo’s church. He says that he left by his own choice, after misunderstandings with Macedo.
 p:wyi|His church follows the Reformed teaching that goes back to Calvin.
 p:thmo2|They founded the church together.
 p:brya|Dowie sent him to South Africa.

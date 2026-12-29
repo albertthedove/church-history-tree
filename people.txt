@@ -492,7 +492,7 @@ frsr|Maria Fraser|1928|1950|lake|x|pent||Apostolic Faith Mission of South Africa
 sout|Hudson Southwell|1928|1999|hudt|x|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo, and later wrote its story.|
 davi|Frank Davidson|1928|1942|sout|w|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo.|
 nsib|Simeoni Nsibambi|1929|1978|crow|x|angl||East African Revival|Ugandan Christian whose search for a holy life helped to start the East African Revival.|
-jchu|Joe Church|1929|1989|nsib|w|angl|1899|John Edward Church|English missionary doctor in Rwanda, and a leader of the East African Revival.|
+jchu|Joe Church|1929|1989|nsib|w|angl|1899|John Edward Church|English missionary doctor who went to Rwanda in 1927, and a leader of the East African Revival.|
 osit|Josiah Olunowo Ositelu|1925|1966|orim|x|pent|1902||Nigerian prophet who founded the Church of the Lord (Aladura).|
 ivan|Geevarghese Ivanios|1900|1953|malp|x|cath|1882||Bishop who led a group from the Malankara Church into union with Rome.|
 mrnk|Johane Maranke|1932|1963|leka|x|pent|1912|Johane Marange|Zimbabwean prophet who founded the Apostles of Johane Maranke.|
@@ -578,14 +578,14 @@ hayo|Ha Yong-jo|1984|2011|oakh|x|ref|1946||Founded Onnuri Church in Seoul with t
 khon|Lawrence Khong|1981|now|chom|x|bapt|1952||Founder of Faith Community Baptist Church in Singapore. He is also a stage magician.|
 heru|Estevam Hernandes|1986|now|mell|x|pent||Reborn in Christ Church|Founded the Reborn in Christ Church in São Paulo with his wife Sônia.|
 sher|Sônia Hernandes|1986|now|heru|w|pent||Reborn in Christ Church|Bishop who founded the Reborn in Christ Church in São Paulo with her husband Estevam.|
-kong|Kong Hee|1989|now|chom|x|pent|1964||Founder and senior pastor of City Harvest Church in Singapore. A court found him guilty in 2015 of misusing church funds.|
+kong|Kong Hee|1989|now|chom|x|pent|1964||Founder and senior pastor of City Harvest Church in Singapore.|
 suho|Sun Ho|1989|now|kong|w|pent||Ho Yeow Sun|Pastor and former pop singer, who co-founded City Harvest Church with her husband Kong Hee.|
 tong|Stephen Tong|1957|now|song|x|ref|1940||Evangelist and musician who founded the Reformed Evangelical Church of Indonesia and built its great cathedral in Jakarta.|
-zhao|Zhao Weishan|1989|now|wlee|x|other|1951|Eastern Lightning|Former physics teacher who founded Eastern Lightning. It teaches that Jesus has come back as a Chinese woman.|
+zhao|Zhao Weishan|1991|now|wlee|x|other|1951|Eastern Lightning|Former physics teacher who founded Eastern Lightning. It teaches that Jesus has come back as a Chinese woman.|
 mort|Paul S. Morton|1972|now|maso|x|bapt|1950||Pastor and gospel singer who founded the Full Gospel Baptist Church Fellowship.|
 mkea|Kip McKean|1979|now|camp|x|other|1954||Founder of the International Churches of Christ, which stress one-to-one discipleship.|
 yoha|K. P. Yohannan|1974|2024|grah|x|other|1950||Founder of Gospel for Asia and first metropolitan of the Believers Eastern Church.|
-jint|Jin Tianming|1993|now|wang|x|other||Shouwang Church|Engineer who founded Shouwang Church, a well-known house church in Beijing.|
+jint|Jin Tianming|1993|now|wang|x|other||Shouwang Church|Engineering graduate who founded Shouwang Church, a well-known house church in Beijing.|
 arnt|John Arnott|1994|now|hinn|x|pent||Toronto Blessing|Pastor of the Toronto church where the Toronto Blessing began.|
 rcla|Randy Clark|1984|now|wimb|c|pent||Toronto Blessing|Former Baptist pastor who preached at the first meetings of the Toronto Blessing.|
 pbon|Phil Bonasso|1994|now|smit|x|pent||Every Nation Churches & Ministries|American evangelist who co-founded Every Nation.|
@@ -600,7 +600,7 @@ hodg|Chris Hodges|2001|now|hybe|x|pent||Church of the Highlands|Founded Church o
 muok|Lazarus Muoka|1994|now|kumu|x|pent|||Founder of The Lord’s Chosen in Lagos, Nigeria.|
 evan|Russell Evans|2004|now|bhou|x|pent|1967|Russell Evans (pastor)|Founded Planetshakers in Melbourne with his wife Samantha.|
 saku|Satish Kumar|2005|now|bonn|x|pent||Satish Kumar (pastor)|Founder of Calvary Temple in Hyderabad, India. It had about 225,000 members in 2019.|
-wyi|Wang Yi|2005|now|calv|i|ref|1973|Wang Yi (pastor)|Former law lecturer who founded Early Rain Church in Chengdu. He has been in prison for his work since 2018.|
+wyi|Wang Yi|2005|now|calv|i|ref|1973|Wang Yi (pastor)|Former law lecturer who founded Early Rain Church in Chengdu. He was arrested in 2018 and sentenced in 2019 to nine years in prison, on charges of inciting subversion and illegal business.|
 bush|Shepherd Bushiri|2010|now|maka|x|pent|1983||Malawian preacher who founded the Enlightened Christian Gathering, now The Jesus Nation.|
 thmo2|Thato Molaolwe|2020|now|mola|w|pent|||Founded Mmuso Church in Pretoria with her husband Koketso.|
 insk|John Inskip|1835|1884|asbu|x|meth|1816|John Swanel Inskip|Methodist minister who led the great holiness camp meetings after the American Civil War.|
