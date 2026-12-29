@@ -345,3 +345,87 @@ c:beth|faith|y|Teaches that we are saved by God’s grace, through faith in the 
 c:wcre|creed|y|Teaches one God in three persons, and Jesus as fully God and fully human.|Willow Creek: Core beliefs|https://www.willowcreek.org/wp-content/uploads/2022/11/Master-Core-Beliefs-2024.pdf
 c:wcre|bible|y|The Bible is the sole basis of its central beliefs.|Willow Creek: Core beliefs|https://www.willowcreek.org/wp-content/uploads/2022/11/Master-Core-Beliefs-2024.pdf
 c:wcre|faith|y|Teaches that each person can receive salvation through faith in the life, death and resurrection of Jesus.|Willow Creek: Core beliefs|https://www.willowcreek.org/wp-content/uploads/2022/11/Master-Core-Beliefs-2024.pdf
+c:marci|bible|n|Marcion rejected the Old Testament and drew up his own canon of eleven books.|Wikipedia: Marcionism|https://en.wikipedia.org/wiki/Marcionism
+c:marci|faith|m|He set faith and grace against law and works, as Paul does, but tied them to a second God. Irenaeus says he limited salvation to those who learned his doctrine.|Wikipedia: Marcionism|https://en.wikipedia.org/wiki/Marcionism
+c:marci|christ|m|Called Jesus the saviour, but as a spirit sent by a different God from the Creator.|Wikipedia: Marcionism|https://en.wikipedia.org/wiki/Marcionism
+c:paul|christ|m|Refused all veneration of Mary. They also held that Christ came to free people from the body, and may have denied that He was truly human.|Wikipedia: Paulicianism|https://en.wikipedia.org/wiki/Paulicianism
+c:bogo|christ|m|Called the veneration of saints and relics idolatry. They also saw Jesus as an angel in human form, and not as God the Son.|Wikipedia: Bogomilism|https://en.wikipedia.org/wiki/Bogomilism
+c:cathar|christ|n|Denied prayers to saints, but looked for salvation through their own rite of consolation, and denied that Christ truly took flesh and rose.|Wikipedia: Catharism|https://en.wikipedia.org/wiki/Catharism
+c:tabo|christ|y|The radical Hussites rejected the veneration of saints and images, because they found no basis for it in the Bible.|Wikipedia: Hussites|https://en.wikipedia.org/wiki/Hussites
+c:quak|christ|m|Friends have no priests, and many know Christ as Teacher and Lord. Some Friends today hold that there are many paths to God.|Wikipedia: Quakers|https://en.wikipedia.org/wiki/Quakers
+c:frik|bible|y|Kenyan Friends come from the evangelical branch, which calls the Bible God’s infallible Word.|Wikipedia: Quakers|https://en.wikipedia.org/wiki/Quakers
+c:frik|faith|l|Evangelical Friends teach salvation through Christ’s death for sin. No statement by the Kenyan church itself was found.|Wikipedia: Quakers|https://en.wikipedia.org/wiki/Quakers
+c:frik|christ|y|Evangelical Friends hold Jesus Christ as their personal Lord and Saviour, and Friends reject the idea of priests.|Wikipedia: Quakers|https://en.wikipedia.org/wiki/Quakers
+c:shak|christ|n|Believed that Christ’s second coming was made known in Ann Lee.|Wikipedia: Shakers|https://en.wikipedia.org/wiki/Shakers
+c:remo|creed|m|Has no binding creed. It has issued confessions, in 1621, 1940 and 2006, and most members write their own.|Wikipedia: Remonstrants|https://en.wikipedia.org/wiki/Remonstrants
+c:remo|faith|y|The Five Articles teach that salvation is by faith and grace, and that a person can resist that grace or fall away.|Wikipedia: Remonstrants|https://en.wikipedia.org/wiki/Remonstrants
+c:unir|christ|m|Many honour Jesus as saviour, but not as God, and reject the teaching that He died in the place of sinners.|Wikipedia: Unitarianism|https://en.wikipedia.org/wiki/Unitarianism
+c:newc|christ|y|Worships the Lord Jesus Christ alone as God and Saviour, and directs prayer to Him only.|Wikipedia: The New Church|https://en.wikipedia.org/wiki/The_New_Church_(Swedenborgian)
+c:lds|christ|n|Calls Christ’s death an infinite sacrifice for sin, but also requires ordinances performed by its own priesthood, and temple marriage for the highest salvation.|Wikipedia: Beliefs and practices of the LDS Church|https://en.wikipedia.org/wiki/Beliefs_and_practices_of_the_Church_of_Jesus_Christ_of_Latter-day_Saints
+c:coch|bible|n|Uses the Bible, the Book of Mormon and the Doctrine and Covenants. Members need not accept the Book of Mormon.|Wikipedia: Community of Christ|https://en.wikipedia.org/wiki/Community_of_Christ
+c:coch|faith|y|Stresses salvation by grace alone, though it leaves the matter to each person and has no fixed dogma on it.|Wikipedia: Community of Christ|https://en.wikipedia.org/wiki/Community_of_Christ
+c:csci|bible|n|Its tenets call the Bible the sufficient guide to eternal life, but Mary Baker Eddy’s Science and Health is read beside it as the church’s pastor.|Wikipedia: Christian Science|https://en.wikipedia.org/wiki/Christian_Science
+c:csci|faith|n|Teaches that each person goes on after death until they have worked out their own salvation.|Wikipedia: Christian Science|https://en.wikipedia.org/wiki/Christian_Science
+c:csci|christ|n|Saw Jesus as one who shows the way, not as God’s sacrifice for sin.|Wikipedia: Christian Science|https://en.wikipedia.org/wiki/Christian_Science
+c:cgse|faith|y|Its largest body teaches salvation by grace, received by faith in Jesus Christ, apart from good works.|Wikipedia: Church of God (Seventh Day)|https://en.wikipedia.org/wiki/Church_of_God_(Seventh_Day)
+c:cgse|christ|y|Calls people to accept Jesus Christ as their personal Saviour. Prayer to saints is not part of its teaching.|Wikipedia: Church of God (Seventh Day)|https://en.wikipedia.org/wiki/Church_of_God_(Seventh_Day)
+c:taip|bible|n|Hong Xiuquan’s own visions shaped its faith alongside the Bible.|Wikipedia: Taiping Heavenly Kingdom|https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom
+c:taip|christ|n|Hong called himself the younger brother of Jesus and ruled as a king sent from heaven.|Wikipedia: Taiping Heavenly Kingdom|https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom
+c:coga|faith|y|Teaches that salvation through Jesus Christ is what makes a person a member of the church.|Wikipedia: Church of God (Anderson)|https://en.wikipedia.org/wiki/Church_of_God_(Anderson,_Indiana)
+c:incr|faith|n|Teaches that grace and faith in Jesus are not enough, and that only members of Iglesia ni Cristo are saved.|Wikipedia: Iglesia ni Cristo|https://en.wikipedia.org/wiki/Iglesia_ni_Cristo
+c:incr|christ|n|Calls Jesus the mediator, but not God, and ties salvation to its own church and its “Last Messenger”, Felix Manalo.|Wikipedia: Iglesia ni Cristo|https://en.wikipedia.org/wiki/Iglesia_ni_Cristo
+c:kimb|christ|n|Teaches that Simon Kimbangu is the Holy Spirit, and that two of his family were later human forms of the Spirit.|Wikipedia: Kimbanguism|https://en.wikipedia.org/wiki/Kimbanguism
+c:tjc|faith|n|Teaches that the way a person is baptised decides whether they are saved.|Wikipedia: True Jesus Church|https://en.wikipedia.org/wiki/True_Jesus_Church
+c:loca|bible|y|Holds that the Bible is the Word of God, inspired word by word.|Wikipedia: Local churches|https://en.wikipedia.org/wiki/Local_churches_(affiliation)
+c:loca|faith|y|Teaches salvation by grace alone, through faith alone, in Christ alone.|Wikipedia: Local churches|https://en.wikipedia.org/wiki/Local_churches_(affiliation)
+c:loca|christ|y|Teaches salvation by grace alone, through faith alone, in Christ alone.|Wikipedia: Local churches|https://en.wikipedia.org/wiki/Local_churches_(affiliation)
+c:lldm|bible|m|Calls the Bible the only source of teaching, but follows it as its living apostle explains it.|Wikipedia: La Luz del Mundo|https://en.wikipedia.org/wiki/La_Luz_del_Mundo
+c:lldm|faith|n|Teaches that salvation is found in its own church, by following its leader’s teaching.|Wikipedia: La Luz del Mundo|https://en.wikipedia.org/wiki/La_Luz_del_Mundo
+c:lldm|christ|n|Calls Jesus the Saviour, but teaches that no one could be saved between about AD 96 and 1926, when its first apostle was called.|Wikipedia: La Luz del Mundo|https://en.wikipedia.org/wiki/La_Luz_del_Mundo
+c:rata|bible|n|Uses the Bible together with its own Blue Book of prayers and hymns, many by T. W. Rātana.|Wikipedia: Rātana|https://en.wikipedia.org/wiki/R%C4%81tana
+c:rata|christ|n|Adds the Holy and Faithful Angels to its prayers, and honours T. W. Rātana as the mouthpiece of God.|Wikipedia: Rātana|https://en.wikipedia.org/wiki/R%C4%81tana
+c:unif|christ|n|Teaches that Sun Myung Moon came to complete the work of Jesus, and that its marriage blessing frees couples from sin.|Wikipedia: Unification Church|https://en.wikipedia.org/wiki/Unification_Church
+c:unif|faith|n|Ties freedom from sin to its marriage blessing, and a person’s place after death to how far their life matches its teaching.|Wikipedia: Unification Church|https://en.wikipedia.org/wiki/Unification_Church
+c:mcgi|bible|y|Teaches that only the Holy Scriptures may be used as the basis for serving God.|Wikipedia: Members Church of God International|https://en.wikipedia.org/wiki/Members_Church_of_God_International
+c:mcgi|christ|y|Calls Christ the only Saviour of mankind, the only way to God, and the Mediator.|Wikipedia: Members Church of God International|https://en.wikipedia.org/wiki/Members_Church_of_God_International
+c:wmsc|faith|n|Teaches that forgiveness and eternal life come through keeping its Passover.|Wikipedia: World Mission Society Church of God|https://en.wikipedia.org/wiki/World_Mission_Society_Church_of_God
+c:wmsc|christ|n|Teaches that Ahn Sahng-hong was the second coming of Christ, and that a living woman is God the Mother.|Wikipedia: World Mission Society Church of God|https://en.wikipedia.org/wiki/World_Mission_Society_Church_of_God
+c:shin|bible|n|Teaches that Revelation was written in secret parables whose meaning God showed only to its chairman, Lee Man-hee.|Wikipedia: Shincheonji|https://en.wikipedia.org/wiki/Shincheonji_Church_of_Jesus
+c:shin|faith|n|Teaches that it is the one true religion, and that its own members will be saved.|Wikipedia: Shincheonji|https://en.wikipedia.org/wiki/Shincheonji_Church_of_Jesus
+c:shin|christ|n|Teaches that its chairman, Lee Man-hee, is the pastor promised in the New Testament.|Wikipedia: Shincheonji|https://en.wikipedia.org/wiki/Shincheonji_Church_of_Jesus
+c:kojc|faith|n|Teaches that only its own members are saved.|Wikipedia: Kingdom of Jesus Christ (church)|https://en.wikipedia.org/wiki/Kingdom_of_Jesus_Christ_(church)
+c:kojc|christ|n|Believes that its founder is the “Appointed Son of God”.|Wikipedia: Kingdom of Jesus Christ (church)|https://en.wikipedia.org/wiki/Kingdom_of_Jesus_Christ_(church)
+c:eali|bible|n|Follows the sayings of its own leader, collected in The Word Appears in the Flesh. One scholar reports that it sees the Bible as a flawed human work.|Wikipedia: Eastern Lightning|https://en.wikipedia.org/wiki/Eastern_Lightning
+c:eali|faith|n|Teaches that Jesus saved people but did not end their sinful nature, and that a second work by its own Almighty God is needed.|Wikipedia: Eastern Lightning|https://en.wikipedia.org/wiki/Eastern_Lightning
+c:eali|christ|n|Teaches that Jesus has come back to earth as a Chinese woman.|Wikipedia: Eastern Lightning|https://en.wikipedia.org/wiki/Eastern_Lightning
+c:mita|christ|n|Teaches that its founder, Mita, was the Holy Spirit of God, and that her successor Aarón guides members to salvation.|Wikipedia: Mita Congregation|https://en.wikipedia.org/wiki/Mita_Congregation
+c:mita|bible|m|Bases its teaching on a Spanish Bible, but adds the revelation given through its founder.|Wikipedia: Mita Congregation|https://en.wikipedia.org/wiki/Mita_Congregation
+c:legi|christ|n|Sees its founder Simeo Ondetto as God present in history, and looks to Mary and the saints for help.|Wikipedia: Legio Maria|https://en.wikipedia.org/wiki/Legio_Maria
+c:legi|faith|n|Teaches that salvation can also be found through other religions and revelations of God.|Wikipedia: Legio Maria|https://en.wikipedia.org/wiki/Legio_Maria
+c:legi|bible|n|Builds much of its teaching on visions and on the coming of a Black Christ in its founder.|Wikipedia: Legio Maria|https://en.wikipedia.org/wiki/Legio_Maria
+c:jw|bible|m|Holds the whole Bible to be God’s word without error, but says it can only be understood rightly through the Governing Body.|Wikipedia: Beliefs of Jehovah’s Witnesses|https://en.wikipedia.org/wiki/Jehovah%27s_Witnesses_beliefs
+c:tspm|bible|y|Its 2008 church order calls the Bible the highest authority in matters of faith.|Wikipedia: Three-Self Patriotic Movement|https://en.wikipedia.org/wiki/Three-Self_Patriotic_Movement
+c:tspm|faith|y|Its 2008 church order teaches that people are saved through faith and the grace of Jesus Christ.|Wikipedia: Three-Self Patriotic Movement|https://en.wikipedia.org/wiki/Three-Self_Patriotic_Movement
+c:stec|creed|y|Lists the Trinity among its core beliefs.|Wikipedia: St Thomas Evangelical Church|https://en.wikipedia.org/wiki/St._Thomas_Evangelical_Church_of_India
+c:stec|bible|y|Teaches Scripture alone, in the 66 books of the Bible.|Wikipedia: St Thomas Evangelical Church|https://en.wikipedia.org/wiki/St._Thomas_Evangelical_Church_of_India
+c:stec|faith|y|Teaches salvation by faith and not by works.|Wikipedia: St Thomas Evangelical Church|https://en.wikipedia.org/wiki/St._Thomas_Evangelical_Church_of_India
+c:beli|creed|y|Holds to the Nicene Creed, and confesses it in worship.|Wikipedia: Believers Eastern Church|https://en.wikipedia.org/wiki/Believers_Eastern_Church
+c:beli|bible|m|Calls the Bible the inspired Word of God, and holds to the traditions of the historic church beside it.|Wikipedia: Believers Eastern Church|https://en.wikipedia.org/wiki/Believers_Eastern_Church
+c:beli|faith|y|Teaches forgiveness through repentance and accepting Jesus Christ, offered freely to all by His grace.|Wikipedia: Believers Eastern Church|https://en.wikipedia.org/wiki/Believers_Eastern_Church
+c:mari|christ|n|The smaller Catholic Mariavite branch honoured its founder, Maria Franciszka Kozłowska, as a new redeemer after her death.|Wikipedia: Mariavite Church|https://en.wikipedia.org/wiki/Mariavite_Church
+c:brea|creed|y|Teaches one God in three persons.|Bread of Life Church: Articles of faith|https://www.breadoflifechurch.org/english/about/articles-of-faith/
+c:brea|bible|y|Teaches that every word of the Bible is inspired by God.|Bread of Life Church: Articles of faith|https://www.breadoflifechurch.org/english/about/articles-of-faith/
+c:brea|faith|y|Teaches eternal life by faith alone, apart from works.|Bread of Life Church: Articles of faith|https://www.breadoflifechurch.org/english/about/articles-of-faith/
+c:ecwa|bible|y|Calls the Bible the divine and final authority for all Christian faith and practice.|ECWA: Articles of Faith|https://ecwaglobal.org/our-beleifs/
+c:ecov|creed|y|Affirms one God as Father, Son and Holy Spirit.|Evangelical Covenant Church: Covenant Affirmations|https://covchurch.org/wp-content/uploads/2010/04/CovenantAffirmationsBriefForm.pdf
+c:ecov|bible|y|Calls the Bible the only perfect rule for faith, doctrine and conduct.|Evangelical Covenant Church: Covenant Affirmations|https://covchurch.org/wp-content/uploads/2010/04/CovenantAffirmationsBriefForm.pdf
+c:ecov|faith|y|Teaches that we are saved by God’s grace alone, through faith alone.|Evangelical Covenant Church: Covenant Affirmations|https://covchurch.org/wp-content/uploads/2010/04/CovenantAffirmationsBriefForm.pdf
+c:earl|bible|y|Its leaders wrote in 2015 that only the Bible is God’s inerrant word and the only standard of teaching.|Early Rain: 95 theses|https://chinapartnership.org/blog/2015/08/95-theses-reaffirming-our-stance-on-the-house-church/
+c:earl|faith|y|Its leaders wrote in 2015 that God forgives the sins of all who believe in Christ, through His death on the cross.|Early Rain: 95 theses|https://chinapartnership.org/blog/2015/08/95-theses-reaffirming-our-stance-on-the-house-church/
+c:zccz|christ|m|Its founder, Samuel Mutendi, told people that he was not Christ and that only Jesus could bring them into heaven. He also said he would vouch for his followers before God.|Journal of African Christian Biography, 2018|https://www.dacb.org/resources/journal/3-2/3-2-APRIL2018-JACB-booklet.pdf
+c:zccz|bible|m|Preached from the Bible, and also kept Mutendi’s own sacred writings.|Wikipedia: Samuel Mutendi|https://en.wikipedia.org/wiki/Samuel_Mutendi
+c:lump|bible|m|Mixed Christian teaching with traditional beliefs, and followed the visions of its founder, Alice Lenshina.|Wikipedia: Lumpa Church|https://en.wikipedia.org/wiki/Lumpa_Church
+c:lump|christ|m|Lenshina said that angels brought her before Jesus. Her church also saw women as go-betweens with the spirits.|Wikipedia: Lumpa Church|https://en.wikipedia.org/wiki/Lumpa_Church
+c:idmj|bible|m|Relies strongly on prophecies given to each person, and calls this its most important feature.|Wikipedia: Church of God Ministry of Jesus Christ International|https://en.wikipedia.org/wiki/Church_of_God_Ministry_of_Jesus_Christ_International
+c:oldc|creed|y|Keeps the faith of the early church as set out in its shared creeds.|Declaration of Utrecht, 1889|https://fordham.edu/Halsall/mod/1889utrecht.asp
+c:oldc|bible|n|Holds to what has been believed “everywhere, always, and by all”, so the tradition of the undivided church stands beside the Bible.|Declaration of Utrecht, 1889|https://fordham.edu/Halsall/mod/1889utrecht.asp
