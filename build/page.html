@@ -2,6 +2,11 @@
 <html lang="en"><head><meta charset="utf-8"><title>Church history tree</title>
 <meta name="claude:search" content="An interactive tree of church history from Pentecost to today, with {{C}} churches and movements and {{P}} people. It begins and ends with Jesus, shown as an unbroken gold line, with King James Bible verses. Scroll through time and click a line for its story, sources and beliefs. Seven views, a world map, a year ruler and event lines on a dark ground. A page inside explains the rules, sources and disclaimers. Also a denominations timeline or church family tree.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="From Pentecost to today: how churches began, split and spread, and the people behind them. Scroll through time and click a line for its story.">
+<meta property="og:type" content="website"><meta property="og:title" content="Church history tree"><meta property="og:description" content="From Pentecost to today: how churches began, split and spread, and the people behind them. Scroll through time and click a line for its story.">
+<meta property="og:url" content="https://albertthedove.github.io/church-history-tree/"><meta property="og:image" content="https://albertthedove.github.io/church-history-tree/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The church history tree: coloured lines branching down from one gold line">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d2227'/%3E%3Cg fill='none' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M16 5v22' stroke='%23ffd873'/%3E%3Cpath d='M16 10c0 6-8 5-8 16' stroke='%235cc3d6'/%3E%3Cpath d='M16 10c0 6 8 5 8 16' stroke='%23fd9681'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--bg:#0d2227;--up:#1f3338;--ink:#f1f4f3;--soft:#b9c3c3;--line:#3c4e52;--edge:#5a6a6d;--deep:#081619;--hi:#5cc3d6;--wm:0px;--mw:0px;--rw:44px;--jh:56px}
 *{box-sizing:border-box;min-width:0}
@@ -31,6 +36,7 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #stage.drag{cursor:grabbing;user-select:none}
 #cv{display:block;width:calc(100% - var(--wm));height:100%}
 #names .n{position:absolute;display:flex;align-items:center;min-height:26px;padding:0 6px;border:0;cursor:pointer;font-size:14px;font-weight:500;line-height:1.2;white-space:nowrap;color:#e6eeec;text-decoration:none;border-radius:6px;background:color-mix(in srgb,var(--bg) 80%,transparent)}
+#names .hang{box-shadow:inset 0 2px var(--c)}
 #names .lit{color:var(--c);font-weight:600;z-index:2}
 #names .dim{color:var(--soft)}
 #names .hot{color:#0b1214;background:var(--c);font-weight:600;z-index:4;box-shadow:0 0 0 1px var(--c),0 0 18px 3px var(--c)}
@@ -85,6 +91,15 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #jump{position:absolute;z-index:3;left:0;right:0;bottom:0;display:flex;gap:8px;padding:6px 12px;background:var(--bg);border-top:1px solid var(--line)}#yrs{flex:1;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}#tools{flex:none;display:flex;gap:6px}#jump #tools button{flex:none;border:1px solid var(--edge);border-radius:22px;color:var(--ink);padding:0 14px}#jump #tools [aria-pressed=true],#jump #tools [aria-expanded=true]{background:var(--hi);border-color:var(--hi);color:#0b1214}#bmap,#bworld{display:none}
 #jump button{flex:1 0 auto;min-height:44px;padding:0 12px;border:0;border-radius:10px;background:none;color:var(--soft);cursor:pointer;font-size:14px;font-variant-numeric:tabular-nums}
 @media(hover:hover){#list button:hover span{text-decoration:underline}#jump button:hover,#tabs button:hover{color:var(--ink)}}
+#trip{position:absolute;z-index:4;right:0;bottom:var(--jh);width:max(var(--wm),300px);max-height:calc(100% - var(--jh) - 190px);overflow:auto;padding:16px 18px;background:var(--up);border:1px solid var(--edge);border-radius:14px 0 0 0;font-size:15.5px;line-height:1.5;cursor:auto;user-select:text;-webkit-user-select:text;touch-action:pan-y}#trip[hidden]{display:none}
+#trip h2{font-size:25px;margin-top:12px;outline:none}#trip p{margin:8px 0 0}#trip .m{margin:0;padding-right:40px;font-size:14px;color:var(--soft)}#trip .when{margin-top:2px;color:#ffd873;font-size:17px;font-variant-numeric:tabular-nums}#trip p+.m{margin-top:8px}
+#trip .v{font:italic 400 17px/1.45 Spectral,Georgia,serif;border-left:3px solid #ffd873;padding-left:12px}#trip cite{display:block;font:500 14px/1.4 Figtree,system-ui,sans-serif;color:var(--soft)}
+#trip a{color:var(--hi)}#trip .bar{height:4px;margin-top:8px;border-radius:2px;background:var(--line)}#trip .bar i{display:block;height:100%;border-radius:2px;background:#ffd873}
+#trip .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}#trip .row button{min-height:44px;padding:0 16px;border:1px solid var(--edge);border-radius:22px;background:none;cursor:pointer;font-size:15px}#trip .row .btn{border:0;background:#ffd873;color:#0c1719}#trip .row button:disabled{opacity:.45;cursor:default}
+#trx{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;background:none;font-size:24px;cursor:pointer}.cpi{flex:1 1 100%;min-height:44px;padding:0 10px;border:1px solid var(--edge);border-radius:10px;background:var(--bg);font-size:14px}
+#tabs #btrip{margin-left:6px;border:1px solid #ffd87399;color:#ffd873}#tabs #btrip::before{background:#ffd873}
+.go #go{min-height:44px;padding:0 20px;border:1px solid #ffd873;border-radius:22px;background:none;color:#ffd873;cursor:pointer}
+.ph #trip{left:0;width:auto;max-height:46%;border-radius:16px 16px 0 0;padding:12px 16px}.ph #trip h2{font-size:21px;margin-top:8px}.ph.ls #trip{left:auto;top:0;width:min(360px,50vw);max-height:none;border-radius:16px 0 0 0}
 #card{position:fixed;z-index:10;width:min(380px,calc(100vw - 16px));max-height:min(74vh,560px);overflow:auto;background:var(--up);border:1px solid var(--edge);border-radius:14px;padding:16px;font-size:15px;line-height:1.5;box-shadow:0 12px 40px #0009}
 #card[hidden]{display:none}
 #card h2{font-size:23px;padding-right:32px;overflow-wrap:break-word}
@@ -189,7 +204,7 @@ body.howon{overflow:hidden}
 <p>It begins with Jesus. The gold line is His, and it runs unbroken from before the first church to beyond today.</p>
 <p>Every other line is a church, a movement or a person, branching from the line it came from. Scroll down to move through time, and click a line for its story.</p>
 <p id="boot" role="status">Drawing the tree…</p>
-<div class="go"><button class="btn" id="start">Begin with Jesus</button><button id="skip">Go to the tree</button></div>
+<div class="go"><button class="btn" id="start">Begin with Jesus</button><button id="skip">Go to the tree</button><button id="go">Take the journey to Azusa Street</button></div>
 <p class="hl"><a class="how" href="#how">How this tree was made: rules, sources and disclaimers</a></p></div></header>
 <section id="story" aria-label="What Jesus did">
 <div><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" data-i="star" data-f="0.35" style="--x:-32%;--y:14%;--z:130px"></svg><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" data-i="lamb" data-f="0.22" style="--x:104%;--y:56%;--z:120px"></svg><h2>He came</h2><p>“And the Word was made flesh, and dwelt among us”</p><cite>John 1:14</cite></div>
@@ -199,7 +214,7 @@ body.howon{overflow:hidden}
 </section>
 <nav id="bar" aria-label="Views"><div id="tabs"></div><div id="opts"></div></nav>
 <main id="tree"><div id="stage"><canvas id="cv" role="img" aria-label="Tree of churches through time. The same names are listed as links below the tree."></canvas>
-<div id="clock"><div id="year"></div><div id="era"></div><p id="now"></p></div><div id="evs"></div><div id="names"></div><div id="hint"></div><div id="key" hidden></div>
+<div id="clock"><div id="year"></div><div id="era"></div><p id="now"></p></div><div id="evs"></div><div id="names"></div><div id="hint"></div><div id="key" hidden></div><section id="trip" aria-labelledby="trt" hidden></section>
 <div id="map" title="Map of the whole tree. Drag to move."><canvas id="mapc" role="img" aria-label="Small map of the whole tree. The box marks the part on screen."></canvas><div id="box"><i id="bl" title="Drag to show more or less of the tree"></i><i id="br" title="Drag to show more or less of the tree"></i></div><div id="zb" role="group" aria-label="Zoom the tree"><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="zre">Reset</button></div></div>
 <div id="ruler" tabindex="0" role="button" aria-label="Year ruler with the number of new lines in each ten years. Press Enter for the ten years on screen."><canvas id="rulc"></canvas></div>
 <div id="world"><div id="wg" role="separator" aria-orientation="vertical" aria-label="Width of the world map" tabindex="0" title="Drag to make the map wider or narrower. Double-click for the usual width."></div><div id="wv"><canvas id="wc" role="img" aria-label="World map with a dot where each church or person on screen was. The newest are listed below it."></canvas><div id="wz"><button id="wfit" hidden>Fit</button><button id="win" class="g" aria-label="Zoom in">+</button><button id="wout" class="g" aria-label="Zoom out">−</button></div></div><div id="wb"><h3>Newest on the map</h3><ul id="wl"></ul></div></div>

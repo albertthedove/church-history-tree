@@ -2,7 +2,7 @@
 
 An interactive tree of church history, from Pentecost to today: churches and movements, the people who shaped them, why each branch began, and the events around them.
 
-`index.html` is the finished page and `p/` holds its pictures. Together they are the whole website; nothing else is needed to run it.
+`index.html` is the finished page and `p/` holds its pictures. Together they are the whole website; nothing else is needed to run it. `share.jpg` is the picture shown when the site's address is shared.
 
 ## Changing the content
 
@@ -25,6 +25,12 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `places.txt`, `gazetteer.txt` | Places on the world map |
 | `unsure.txt` | Links and dates that are not confirmed |
 | `unsure-people.txt` | Founders whose first or last year of work is not known |
+| `leaders.txt`, `today.txt` | Founders and today's leaders of each church |
+| `mentors.txt` | Who shaped each person, with sources |
+| `revivals.txt` | The cards of the revival moves |
+| `reach.txt`, `impact.txt` | How far a church or person reached |
+| `stories.txt` | A longer paragraph for a church card |
+| `journeys.txt` | The guided journeys, one stop a row |
 | `lite.txt` | The names shown in the small test version |
 | `before-map-version/data.js` | The first 71 churches, which the build still reads |
 
@@ -34,6 +40,10 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 node build/build.js full
 node build/pack.js
 ```
+
+## Links
+
+The address names what is open, so it can be shared: a tab (`#people`), a card (`#people/luthm`, `#churches/meth`) or a stop on a journey (`#journey/azusa/3`). The `Copy link` button on each card gives its address.
 
 ## Pictures
 

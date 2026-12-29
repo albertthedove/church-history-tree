@@ -69,6 +69,11 @@ Object.values(all).forEach(n=>n.ld&&n.ld[1]&&n.ld[1].forEach((q,k)=>{const x=pic
 rd('revivals.txt').split(/^\[(w\d+)\]$/m).slice(1).forEach((x,i,l)=>{if(i%2)return;const n=wav.find(w=>w.id===x),o=Object.fromEntries(l[i+1].trim().split('\n').map(q=>{const j=q.indexOf(': ');return[q.slice(0,j),q.slice(j+2)]}));
   n.rv={lead:o.lead.split(' | ').map(q=>{const j=q.indexOf(', '),k=q.slice(0,j),p=ppl.find(z=>z.id===k);if(!p&&/^[a-z]/.test(k))throw Error('revivals.txt '+q);return[p?p.name:k,p?k:0,q.slice(j+2)]}),kind:o.kind,focus:o.focus,took:o.took.split(' | '),impact:o.impact,used:o.verse==='chosen'?0:o.verse.split(' | ')[1],ch:o.churches.split(' ').map(k=>{if(!all['c:'+k])throw Error('revivals.txt '+k);return k})};
   if(o.text)n.verse=o.text;if(o.why)n.why0=o.why});
+// stories.txt, if there is one: c:id|a paragraph for the card|source|address (no address where the page linked on the card is the source)
+if(fs.existsSync(d+'stories.txt'))rd('stories.txt').split('\n').filter(Boolean).forEach(l=>{const a=l.split('|'),n=all[a[0]];if(a.length<2||a.length>4||!n||n.story||!a[1]||a[3]&&!/^https:/.test(a[3]))throw Error('stories.txt '+l);n.story=a.slice(1).filter(Boolean)});
+// journeys.txt: [id] title|what it is|church whose line it follows, then one stop a row: year|church|heading|text|source|address|verse|where the verse is
+const TRIPS=rd('journeys.txt').split(/^\[(\w+)\] /m).slice(1).reduce((o,x,i,l)=>{if(i%2)return o;const [h,...r]=l[i+1].trim().split('\n'),[title,about,follow]=h.split('|');if(!all['c:'+follow])throw Error('journeys.txt '+h);
+  o.push({id:x,title,about,follow,stops:r.map(q=>{const a=q.split('|');if(![6,8].includes(a.length)||!+a[0]||!all['c:'+a[1]]||!/^https:/.test(a[5]))throw Error('journeys.txt '+q);return{y:+a[0],c:a[1],h:a[2],t:a[3],u:[a[4],a[5]],v:a[6]&&a.slice(6)}})});return o},[]);
 const J=(name,l)=>`const ${name} = [\n${l.map(n=>JSON.stringify(n)).join(',\n')}\n];\n`;
 const cr=Object.fromEntries(rd('build/cred.txt').split('|').map(s=>{const [i,l,a]=s.split('~');return[i,[a,l==='GFDL'?l:l==='FREE'?'free to use with credit':'CC '+l]]}));
 rd('build/files.txt').split('|').forEach(s=>{const k=s.indexOf('~');cr[s.slice(0,k)].push(s.slice(k+1))});
@@ -95,6 +100,8 @@ const REGIONS = ${JSON.stringify({...REGIONS,oc:'Australia and the Pacific'})};
 const DOCTRINES = ${JSON.stringify(DOCTRINES).replace(/#\w{6}/g,c=>({'#f2c14e':'#89b501','#c0d86c':'#89b501','#e9a7b4':'#f85ba8','#7fd0e8':'#96ffec','#c3a6f0':'#db97fd','#7fe0a8':'#7483fe'})[c]||c)}; // gold is kept for the line of Jesus alone
 // lines across the tree for major events: y year, k church or world, n name, pl place, t what happened, c and w what it led to, d what is debated, u page
 const EVENTS = ${JSON.stringify(HIST)};
+// guided journeys: y year, c church whose line glows, h heading, t text, u source, v verse
+const JOURNEYS = ${JSON.stringify(TRIPS)};
 const CREDITS = ${JSON.stringify(cr)};
 // place, country, latitude, longitude
 const PLACES = ${JSON.stringify(PLACES)};

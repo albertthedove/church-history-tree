@@ -96,7 +96,8 @@ const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem('cht-'+k);v=
 // the world map: a column on the right that can be dragged wider or narrower, or on a phone a strip that opens above the year buttons
 const WMIN=220, wMax=()=>Math.max(WMIN,Math.min(innerWidth*.6,innerWidth-leftW()-360));
 let wide=+keep('w')||0; // the chosen width, 0 for the usual one
-const worldW=()=>phone()?open.world&&side2()?Math.round(innerWidth*.42):0:Math.round(Math.max(WMIN,Math.min(wMax(),wide||(innerWidth>=1200?Math.min(430,innerWidth*.29):250))));
+let trip=null; // the guided journey under way: {j: which journey, i: which stop}
+const worldW=()=>phone()?trip&&side2()?Math.round(Math.min(360,innerWidth*.5)):open.world&&side2()?Math.round(innerWidth*.42):0:Math.round(Math.max(WMIN,Math.min(wMax(),wide||(innerWidth>=1200?Math.min(430,innerWidth*.29):250))));
 const stripH=()=>phone()&&open.world&&!side2()?Math.round(viewH()*.36):0;
 const rulW=()=>phone()?44:innerWidth<1000?60:80, leftW=()=>mapW()+rulW(); // the year ruler stands between the small map and the tree
 // the menu slides away as the reader scrolls down. inset: whether it still takes up room at the top
@@ -187,9 +188,10 @@ const said=n=>{const p=L.id[n.p];return p?`${KIND[n.k][isP()?1:0]||KIND[n.k][0]|
 // lines for major events: which kinds are drawn, the one whose card is open, the one under the pointer, and where they are on screen
 const EV={c:true,w:true};let evOn=null, evHot=null, evHits=[];const evPool=new Map();
 function evTags(tags,mw){const cl=$('clock'),low=cl.offsetTop+cl.offsetHeight+8,edge=leftW()+viewW()/2-(phone()?70:140);evPool.forEach((a,i)=>{if(!tags.has(i)){a.remove();evPool.delete(i)}});
+  const mid=leftW()+viewW()/2, words=['era','now'].map(k=>{const q=$(k);return[cl.offsetTop+q.offsetTop,cl.offsetTop+q.offsetTop+q.offsetHeight,mid-q.offsetWidth/2-6]});
   tags.forEach((Y,i)=>{let a=evPool.get(i);if(!a){const e=EVENTS[i];a=document.createElement('button');a.type='button';a.className='ev '+e.k;a.dataset.e=i;a.innerHTML=`<b>${e.y}</b> ${esc(e.n)}`;a.setAttribute('aria-label',`${e.y}, ${e.n}. ${e.k==='c'?'Church':'World'} history`);$('evs').append(a);evPool.set(i,a)}
     a.style.transform=`translate(${mw+6}px,${Y}px) translateY(-50%)`;a.classList.toggle('hot',i===evOn||i===evHot);
-    a.w??=a.offsetWidth;a.style.visibility=Y<low&&mw+6+a.w>edge?'hidden':''})} // a label never covers the year
+    a.w??=a.offsetWidth;a.style.visibility=Y<low&&mw+6+a.w>edge||words.some(q=>Y>q[0]-13&&Y<q[1]+13&&mw+6+a.w>q[2])?'hidden':''})} // a label never covers the year or the words under it
 let dec=null, decHot=null; // the ten years whose card is open, and those under the pointer
 const perYear=t=>{let k=SC[0][1];SC.forEach(([a,b])=>{if(t>=a)k=b});return k};
 // The ruler. Ticks stand one, five or ten years apart, whichever has room. Bar length is a count, so it can be compared where the scale differs.
@@ -253,7 +255,7 @@ function backdrop(c,y,py,bar,mw,w,h,foot,gx,side){
 function drift(){if(calm())return;document.querySelectorAll('.ic').forEach(e=>{const r=e.parentElement.getBoundingClientRect(),m=r.top+r.height/2-innerHeight/2;if(Math.abs(m)<innerHeight+r.height/2)e.style.transform=`translateY(${(-m*(+e.dataset.f||.35)).toFixed(1)}px)`})}
 function draw(){
   const y=posY(), t=Math.min(NOW,Math.max(T0(),inv(y+L.y0))), [c,w,h]=fit($('cv')), bar=topH(), mw=leftW(), small=phone(), vw=w-mw;
-  const foot=$('jump').offsetHeight+stripH()+10, py=Math.max(bar+(small?90:150),(h-foot)*(small?side2()?.56:.58:.62)), rh=small?24:26;
+  const foot=$('jump').offsetHeight+stripH()+10+(trip&&small&&!side2()?$('trip').offsetHeight:0), py=Math.max(bar+(small?90:150),(h-foot)*(small?side2()?.56:.58:.62)), rh=small?24:26;
   const wh=$('world').style;if(worldW()){wh.top=(phone()?0:bar)+'px';wh.bottom=$('jump').offsetHeight+'px';wh.height=''}else{wh.top='';wh.bottom=$('jump').offsetHeight+'px';wh.height=stripH()+'px'}
   $('map').style.top=bar+'px';$('ruler').style.bottom=$('map').style.bottom=$('jump').offsetHeight+stripH()+'px';$('ruler').style.top=bar+'px';if(M&&mapOn()&&Math.abs($('mapc').clientHeight-M.h)>1)drawMap();
   const ox=mw+vw/2-camX(y)*Z, g={ox,oy:py-y,kx:Z,ky:1,l:mw,w}, gx=Math.max(mw+26,Math.min(w-26,ox));G0={ox,py,y,mw,w,h};
@@ -280,26 +282,28 @@ function draw(){
   hits=[];
     lines(c,g,Math.max(0,y-py+bar-20),y,{kinds:1,width:Math.max(.9,Math.min(1.7,1.7*Math.sqrt(Z))),alpha:.9,lit,wide:2.6,glow:1,dim:.4});
   if(top)extra(c,top,g,y);
-  for(const n of new Set([shown,hot]))if(n&&n.y<=y)glow(c,n,g,Math.max(0,y-py+bar-20),y);
+  for(const n of new Set([shown,hot,trip&&isC()?L.id[stop().c]:null]))if(n&&n.y<=y)glow(c,n,g,Math.max(0,y-py+bar-20),y);
   scaleNotes.forEach(([s,Y,q])=>{c.strokeStyle=bg;c.lineWidth=3;c.lineJoin='round';c.strokeText(s,mw+12,Y);c.fillStyle='#c6cfcf';c.textAlign='left';c.fillText(s,mw+12,Y)});
   if(ten!==null)L.nodes.forEach(n=>{if(n.on&&n.p&&n.y<=y&&Math.floor(n.s/10)*10===ten)glow(c,n,g,Math.max(0,y-py+bar-20),Math.min(y,n.y+BEND*1.4))});
   const F=c.createLinearGradient(0,bar,0,bar+190);F.addColorStop(0,bg+'d0');F.addColorStop(.5,bg+'80');F.addColorStop(1,bg+'00');c.fillStyle=F;c.fillRect(mw,0,vw,bar+190);
   // names
   const show=new Map(), bottom=h-foot-14, rows=[], maxR=Z<.95?Math.min(Math.round(1+4*Z),Math.floor((bottom-py-34)/rh)):Math.max(1,Math.floor((bottom-py-44)/rh)), wid=n=>n.tw||(c.font='500 14px Figtree,sans-serif',n.tw=c.measureText(tag(n)+n.name).width);
   const live=L.nodes.filter(n=>n.y<=y&&y<n.ye).map(n=>[n,ox+Z*X(n,y)]).filter(q=>q[1]>mw+3&&q[1]<w-3);
-  let hid=0;
+  // each name hangs from its own line. A place is taken where no other name covers that thread, and where the name covers no other thread, as long as there is one.
+  let hid=0;const legs=[], open2=(A,B,x,r,clear)=>!(rows[r]||[]).some(q=>A<q[1]&&B>q[0])&&(!clear||!legs.some(q=>q[1]>r&&q[0]>A&&q[0]<B)&&!rows.slice(0,r).some(R=>(R||[]).some(q=>x>q[0]-2&&x<q[1]+2)));
   live.sort((p,q)=>(kept?kept.has(q[0])-kept.has(p[0]):0)||q[0].on-p[0].on||(q[0].main||0)-(p[0].main||0)||Math.abs(p[1]-mw-vw/2)-Math.abs(q[1]-mw-vw/2)).forEach(([n,x])=>{
     const tw=wid(n), lx=Math.max(mw+tw/2+8,Math.min(w-tw/2-8,x)), A=lx-tw/2-8, B=lx+tw/2+8;let r=0;
-    while((rows[r]||[]).some(q=>A<q[1]&&B>q[0]))r++;
+    while(r<=maxR&&!open2(A,B,x,r,1))r++;if(r>maxR){r=0;while(!open2(A,B,x,r))r++}
     const k=colour(n);c.globalAlpha=(n.on?1:.75)*(lit&&!lit.has(n)?.6:1);
     if(r>maxR){hid++;c.fillStyle=k;c.beginPath();c.arc(x,py,2.6,0,7);c.fill();return}
-    (rows[r]=rows[r]||[]).push([A,B]);const Y=py+26+r*rh;
-    if(r){c.save();c.globalAlpha*=.3;c.strokeStyle=k;c.lineWidth=1;c.beginPath();c.moveTo(x,py+6);c.lineTo(x,Y-11);c.stroke();c.restore()}
+    (rows[r]=rows[r]||[]).push([A,B]);legs.push([x,r]);const Y=py+26+r*rh;
+    c.save();c.globalAlpha*=.7;c.strokeStyle=k;c.lineWidth=1.3;c.beginPath();c.moveTo(x,py+4);c.lineTo(x,Y-12);c.stroke();c.restore();
     c.fillStyle=k;c.beginPath();c.arc(x,py,lit&&lit.has(n)?5:Z<.6?2.6:3.4,0,7);c.fill();show.set(n,[lx,Y,'c'])});
   c.globalAlpha=1;
   // lines that have just ended
   const used=[];L.nodes.forEach(n=>{if(n.ye>y)return;const Y=py-y+n.ye;if(Y<bar+150)return;const x=ox+Z*X(n,n.ye);if(x<mw||x>w)return;c.fillStyle=colour(n);c.beginPath();c.arc(x,Y,3,0,7);c.fill();
-    const tw=wid(n),r=x+tw+16>w,A=r?x-tw-12:x+4,B=A+tw+8;if(used.some(q=>Math.abs(q[2]-Y)<20&&A<q[1]&&B>q[0]))return;used.push([A,B,Y]);show.set(n,[r?x-9:x+9,Y,r?'r':'l'])});
+    const tw=wid(n),full=q=>Math.abs(q[2]-Y)<20&&A<q[1]&&B>q[0];let r=x+tw+16>w,A=r?x-tw-12:x+4,B=A+tw+8;
+    if(!r&&!small&&busy.some(full)&&x-tw-12>mw){r=true;A=x-tw-12;B=A+tw+8}if(used.some(full)||!small&&busy.some(full))return;used.push([A,B,Y]);show.set(n,[r?x-9:x+9,Y,r?'r':'l'])});
   // the year and the words under it keep their own space
   c.font='15px Figtree,sans-serif';const mid=mw+vw/2, nw=Math.min(vw,c.measureText($('now').textContent).width+24)/2, rows2=[['year',120],['era',110],['now',nw]].flatMap(([id,q])=>{const el=$(id),a=[],Y=bar+12+el.offsetTop;for(let v=Y+8;v<Y+el.offsetHeight;v+=14)a.push([mid-q,mid+q,v]);return a});
   const under=(x,Y)=>rows2.some(q=>x>q[0]&&x<q[1]&&Math.abs(Y-q[2])<12);
@@ -310,7 +314,7 @@ function draw(){
   // names are buttons, placed over the drawing
   pool.forEach((a,n)=>{if(!show.has(n)){a.remove();pool.delete(n)}});
   show.forEach(([x,Y,al],n)=>{let a=pool.get(n);if(!a){a=document.createElement('button');a.type='button';a.className='n';a.dataset.n=n.id;a.textContent=tag(n)+n.name;if('od'.includes(n.mk?.creed?.[0]||'-')||n.cd)a.setAttribute('aria-label',n.name+('od'.includes(n.mk?.creed?.[0]||'-')?', '+MARK[n.mk?.creed[0]]:'')+(n.cd?', serious harm on record':''));if(n.mk?.creed&&n.mk?.creed[0]==='o')a.classList.add('out');$('names').append(a);pool.set(n,a)}
-    a.style.cssText=`left:${x}px;top:${Y}px;--c:${colour(n)};transform:translate(${al==='c'||al==='f'?'-50%':al==='r'?'-100%':'0'},-50%)`;a.classList.toggle('dim',!n.on||al==='l'||al==='r'||!!(lit&&!lit.has(n)));a.classList.toggle('hot',n===hot||n===shown);a.classList.toggle('float',al==='f');a.classList.toggle('lit',!!(lit&&lit.has(n)))});
+    a.style.cssText=`left:${x}px;top:${Y}px;--c:${colour(n)};transform:translate(${al==='c'||al==='f'?'-50%':al==='r'?'-100%':'0'},-50%)`;a.classList.toggle('dim',!n.on||al==='l'||al==='r'||!!(lit&&!lit.has(n)));a.classList.toggle('hot',n===hot||n===shown);a.classList.toggle('float',al==='f');a.classList.toggle('hang',al==='c');a.classList.toggle('lit',!!(lit&&lit.has(n)))});
   const off=L.nodes.some(n=>n.on&&n.y<=y&&n.ye>y&&(ox+Z*X(n,y)<mw||ox+Z*X(n,y)>w));
   $('hint').textContent=hid?Z<.95?hid+(small?' names hidden. Tap a line to see one':' names hidden to keep the tree clear. Point at a line for its name'):hid+(hid===1?' more name':' more names')+' here. Drag sideways or use the map':off?'Drag sideways or use the map to see more':'';$('hint').style.top=bottom-4+'px';$('hint').style.left=mw+'px';
   world(y,t);ruler(y,py,bar);
@@ -402,7 +406,7 @@ function render(){
   if(zoomKey!==key()){zoomKey=key();Z=1}
   W.auto=true;W.path=null;layout();Z=Math.max(Z,zMin());
   const f=follow();cam={path:f?chain(f):null,off:0};
-  $('tabs').innerHTML=Object.entries(VIEWS).map(([k,n])=>`<button id="t-${k}" style="--tc:${TINT[k][1]}" data-v="${k}" aria-pressed="${k===v}">${n}</button>`).join('');
+  $('tabs').innerHTML=Object.entries(VIEWS).map(([k,n])=>`<button id="t-${k}" style="--tc:${TINT[k][1]}" data-v="${k}" aria-pressed="${k===v}">${n}</button>`).join('')+`<button id="btrip" title="${esc(JOURNEYS[0].title)}">Guided journey</button>`;
   let h='';
   if(v==='churches'){const some=(o,k,all)=>[['',all],...Object.entries(o).map(([i,n])=>[i,n,howMany({[k]:i})])];
     h+=opt('show','Show',[['main','Major splits',howMany({show:'main'})],['all','All churches',howMany({show:'all'})]],st.show)
@@ -428,7 +432,7 @@ let auto=false; // Show was switched to all churches by a menu, not by the visit
 function reveal(n){if(st.view!=='churches'||picks(n))return;if(!n.main)st.show='all';if(st.fam&&n.fam!==st.fam)st.fam='';if(st.reg&&!n.reg.split(' ').includes(st.reg))st.reg='';auto=false}
 function followLine(n,jump){st.follow[st.view]=n?n.id:'';render();if(n&&jump)goY(Math.min(L.id[n.id].y+BEND,L.H))}
 function setView(v){if(!VIEWS[v])v='churches';const r=$('tree').getBoundingClientRect(),inTree=r.top<=0&&r.bottom>innerHeight*.6,t=inv(posY()+L.y0),end=posY()>L.H-60;st.view=v;render();if(inTree)goYear(end?NOW:Math.max(t,T0()));$('t-'+v).scrollIntoView({block:'nearest',inline:'center'})}
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const v=b.dataset.v;setView(v);try{history.replaceState(null,'','#'+v)}catch{}$('t-'+v).focus({preventScroll:true})}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b?.id==='btrip'){tripGo(0,0,1)}else if(b){const v=b.dataset.v;setView(v);try{history.replaceState(null,'','#'+v)}catch{}$('t-'+v).focus({preventScroll:true})}});
 $('opts').addEventListener('change',e=>{
   if(e.target.type==='checkbox'){EV[e.target.value[3]]=e.target.checked;hideCard();drawMap();draw();return}
   const id=e.target.id, val=e.target.value;
@@ -498,8 +502,35 @@ function goBack(){const q=trail.pop();if(!q)return;nav=true;q.redo();nav=false;$
 function showOnTree(t,id){const v=TAB[t],n=BY[t].get(id);if(st.view!==v){st.view=v;try{history.replaceState(null,'','#'+v)}catch{}}reveal(n);followLine(n,1);$('t-'+v).scrollIntoView({block:'nearest',inline:'center'});$('t-'+v).focus({preventScroll:true})}
 let cardOf=null, from=null;
 const where=i=>esc(PLACES[i][0]+(PLACES[i][0]===PLACES[i][1]?'':', '+PLACES[i][1]));
-const hideCard=()=>{const back=!$('card').hidden&&$('card').contains(document.activeElement)&&from;cardOf=shown=dec=evOn=null;W.event=null;trail=[];here=null;$('card').hidden=true;if(back&&back.isConnected)back.focus({preventScroll:true})};
+const hideCard=()=>{const back=!$('card').hidden&&$('card').contains(document.activeElement)&&from;cardOf=shown=dec=evOn=null;W.event=null;trail=[];here=null;$('card').hidden=true;if(mark){mark='';setHash(base())}if(back&&back.isConnected)back.focus({preventScroll:true})};
 const close=()=>{hideCard();tick()};
+// ---------- links ----------
+// The address always says what is open: a tab, a card (#people/luthm) or a stop on a journey (#journey/azusa/3).
+const SITE='https://albertthedove.github.io/church-history-tree/';
+const setHash=h=>{try{history.replaceState(null,'','#'+h)}catch{}}, base=()=>trip?tripAt():st.view, addr=n=>(TAB[n.t]||'leaders')+'/'+n.id;
+let mark=''; // the card that the address names
+const COPY='<button class="cp">Copy link</button>';
+async function copyLink(h,b){const url=SITE+'#'+h;
+  if(matchMedia('(pointer:coarse)').matches&&navigator.share)try{return await navigator.share({title:document.title,url})}catch(e){if(e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(url);b.textContent='Link copied';setTimeout(()=>{b.textContent='Copy link'},2500)}
+  catch{const i=document.createElement('input');i.readOnly=true;i.value=url;i.className='cpi';i.setAttribute('aria-label','Link to copy');b.replaceWith(i);i.focus();i.select()}}
+// opens what an address names. Returns false when it names nothing here.
+function openHash(h){const [a,id,k]=h.split('/');
+  if(a==='journey'){const j=JOURNEYS.findIndex(q=>q.id===id);if(j<0)return false;tripGo(j,Math.max(0,Math.min(JOURNEYS[j].stops.length-1,(+k||1)-1)));return true}
+  const t=a==='leaders'?'l':Object.keys(TAB).find(q=>TAB[q]===a),n=t&&id&&BY[t].get(id);if(!n)return false;
+  if(t==='l')goYear(NOW);else showOnTree(t,id);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{draw();const m=entry(t,id),b=pool.get(m)?.getBoundingClientRect(),x=leftW()+viewW()/2;openCard(m,b||{left:x,right:x,width:0,top:innerHeight*.4,bottom:innerHeight*.4},null,1)}));return true}
+// ---------- guided journeys ----------
+const isC=()=>st.view==='churches', stop=()=>JOURNEYS[trip.j].stops[trip.i], tripAt=()=>`journey/${JOURNEYS[trip.j].id}/${trip.i+1}`;
+function tripGo(j,i,smooth){
+  const J=JOURNEYS[j], s=J.stops[i], last=J.stops.length-1;trip={j,i};hideCard();legend(false);
+  if(!isC()||st.follow.churches!==J.follow||st.fam||st.reg||!picks(BY.c.get(s.c))){st.view='churches';st.fam=st.reg='';reveal(BY.c.get(s.c));st.follow.churches=J.follow;render()}
+  $('trip').innerHTML=`<button id="trx" aria-label="Leave this journey">×</button><p class="m">${esc(J.title)}. Stop ${i+1} of ${last+1}</p><div class="bar" aria-hidden="true"><i style="width:${(i+1)/(last+1)*100}%"></i></div><h2 id="trt" tabindex="-1">${esc(s.h)}</h2><p class="when">${fy(s.y)}</p><p>${esc(s.t)}</p>${s.v?`<p class="v">${esc(s.v[0])}<cite>${esc(s.v[1])}, KJV</cite></p>`:''}<p class="m"><a href="${esc(s.u[1])}" target="_blank" rel="noopener">${esc(s.u[0])}</a></p><div class="row"><button id="trb"${i?'':' disabled'}>‹ Back</button><button id="trn" class="btn">${i<last?'Next ›':'Finish'}</button><button id="trc">Card: ${esc(BY.c.get(s.c).name)}</button>${COPY}</div>`;
+  $('trip').hidden=false;if(phone())refit();$('trip').scrollTop=0;setHash(tripAt());if(phone())menu(false);
+  $('trx').onclick=tripEnd;$('trb').onclick=()=>tripGo(j,i-1,1);$('trn').onclick=()=>i<last?tripGo(j,i+1,1):tripEnd();$('trip').querySelector('.cp').onclick=e=>copyLink(tripAt(),e.target);
+  $('trc').onclick=()=>{const r=$('trip').getBoundingClientRect();from=$('trc');openCard(entry('c',s.c),{left:r.left-200,right:r.left-200,width:0,top:r.top+60,bottom:r.top+60},null,1)};
+  goYear(s.y+(s.y<1500?12:4),smooth);tick();$('trt').focus({preventScroll:true})}
+function tripEnd(){trip=null;$('trip').hidden=true;if(phone())refit();followLine(null);setHash(st.view);$('btrip').focus({preventScroll:true})}
 const link=n=>KIND[n.k][n.t==='p'?1:0]||KIND[n.k][0]||KIND[n.k][1];
 const cite=n=>`<p class="m">Source: <a href="${esc(n.mo[2])}" target="_blank" rel="noopener">${esc(n.mo[1])}</a></p>`;
 const unsure=n=>n.mo&&n.k!=='x'?cite(n):n.wu?'<p class="m">Some names or dates in this reason are not in the linked article, so treat them as less certain.</p>':'';
@@ -539,13 +570,13 @@ function fill(n){
   let pos='';if(t==='c'&&st.by!=='family'){const d=DOCTRINES[st.by],c=placed(n);pos=`<p><b>${d[0]}:</b> ${c?c[0]:'not placed'}.</p>`}
   const flags=[n.nd&&'Start date still to be confirmed.',n.ed&&'The year this work ended is not known, so where the line ends is a guess.',n.nl&&(p?`The link to ${esc(p.name)} is not confirmed on Wikipedia, so treat it as provisional.`:'')].filter(Boolean).join(' ');
   const away=!onTree(n)||trail.length||nav;
-  $('card').innerHTML=`<button id="close" aria-label="Close">×</button><div class="top">${picture(n,n.name,'')}<div><h2>${esc(n.name)}</h2><p class="m">${when}${n.pl===undefined?'':'<br>'+where(n.pl)}</p></div></div>${n.rv?`<p class="big">${esc(n.rv.kind)}</p>`:''}${ties?`<ul class="ties">${ties}</ul>`:''}${pos}${n.verse?`<p class="v">${n.verse}</p>`:''}${n.rv?`<p class="m">${n.rv.used?esc(n.rv.used):'This verse was chosen for this page, because it fits the move.'}</p>`:''}<p>${n.text}</p>${leaders(n)}${n.rv?revival(n):''}${judged(n)}${n.mo&&n.k==='x'?`<h3>Who shaped them</h3><p>${esc(n.mo[0])}</p>${cite(n)}`:''}${n.why&&!n.rv?`<h3>${n.k==='b'||n.k==='d'?'What the split was about':'How the link came about'}</h3><p>${esc(n.why)}</p>${unsure(n)}`:''}${n.ev?`<h3>Timeline</h3><ul class="tl">${n.ev.map(e=>`<li><b>${e[0]}</b><span>${esc(e[1])}</span></li>`).join('')}</ul>`:''}${whyHere(n)}${led.length?`<h3>Leads on to</h3><ul class="ties next">${few.map(([k,q])=>`<li>${ref(t,k.id)} <span class="m">${KIND[q][2]}</span></li>`).join('')}</ul>${led.length>few.length?`<p class="m">and ${led.length-few.length} more</p>`:''}`:''}${flags?`<p class="m">${flags}</p>`:''}<div class="row"><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a>${away?'<button id="sh">Show on the tree</button>':follow()===n?'':'<button id="fl">Follow this line</button>'}</div>${photo(n)}`;
+  $('card').innerHTML=`<button id="close" aria-label="Close">×</button><div class="top">${picture(n,n.name,'')}<div><h2>${esc(n.name)}</h2><p class="m">${when}${n.pl===undefined?'':'<br>'+where(n.pl)}</p></div></div>${n.rv?`<p class="big">${esc(n.rv.kind)}</p>`:''}${ties?`<ul class="ties">${ties}</ul>`:''}${pos}${n.verse?`<p class="v">${n.verse}</p>`:''}${n.rv?`<p class="m">${n.rv.used?esc(n.rv.used):'This verse was chosen for this page, because it fits the move.'}</p>`:''}<p>${n.text}</p>${n.story?`<p>${esc(n.story[0])}</p>${n.story[2]?`<p class="m">Source: <a href="${esc(n.story[2])}" target="_blank" rel="noopener">${esc(n.story[1])}</a></p>`:''}`:''}${leaders(n)}${n.rv?revival(n):''}${judged(n)}${n.mo&&n.k==='x'?`<h3>Who shaped them</h3><p>${esc(n.mo[0])}</p>${cite(n)}`:''}${n.why&&!n.rv?`<h3>${n.k==='b'||n.k==='d'?'What the split was about':'How the link came about'}</h3><p>${esc(n.why)}</p>${unsure(n)}`:''}${n.ev?`<h3>Timeline</h3><ul class="tl">${n.ev.map(e=>`<li><b>${e[0]}</b><span>${esc(e[1])}</span></li>`).join('')}</ul>`:''}${whyHere(n)}${led.length?`<h3>Leads on to</h3><ul class="ties next">${few.map(([k,q])=>`<li>${ref(t,k.id)} <span class="m">${KIND[q][2]}</span></li>`).join('')}</ul>${led.length>few.length?`<p class="m">and ${led.length-few.length} more</p>`:''}`:''}${flags?`<p class="m">${flags}</p>`:''}<div class="row"><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a>${away?'<button id="sh">Show on the tree</button>':follow()===n?'':'<button id="fl">Follow this line</button>'}${COPY}</div>${photo(n)}`;
   $('close').onclick=close;if($('sh'))$('sh').onclick=()=>showOnTree(t,n.id);
   if($('fl'))$('fl').onclick=()=>{const below=$('tree').getBoundingClientRect().bottom<innerHeight*.6;followLine(n,below||n.ye<posY())}}
 // on a phone every card is a sheet: from the bottom when upright, on the right when the phone lies on its side
 const inTree=()=>{const q=$('jump').getBoundingClientRect();return q.top<innerHeight&&q.bottom>0};
 const floor=()=>innerHeight-(inTree()?$('jump').offsetHeight+stripH():0);
-const sheet=f=>side2()?`right:${inTree()?worldW():0}px;left:auto;top:0;bottom:${innerHeight-floor()}px;width:min(360px,50vw);max-height:none;border-radius:16px 0 0 16px`
+const sheet=f=>side2()?`right:${inTree()&&!trip?worldW():0}px;left:auto;top:0;bottom:${innerHeight-floor()}px;width:min(360px,50vw);max-height:none;border-radius:16px 0 0 16px`
   :`left:0;right:0;bottom:${innerHeight-floor()}px;width:auto;max-height:${Math.min(innerHeight*f,floor()-64)}px;border-radius:16px 16px 0 0`;
 // at: the place on screen it belongs to, or nothing to stay where the card is now. q: one point of the line, or nothing for the whole story.
 function openCard(n,at,q,keys){
@@ -559,6 +590,7 @@ function openCard(n,at,q,keys){
     if(y!==null)c.style.cssText=`left:${x}px;top:${y}px`;
     else{const right=at.right+12+w<lim;c.style.cssText=`left:${right?at.right+12:Math.max(8,at.left-w-12)}px;top:${Math.max(8,Math.min(base-h-8,at.top-h/2))}px`}}
   if(keys)($('back')||$('close')).focus({preventScroll:true});
+  if(!q&&BY[n.t].has(n.id)){mark=addr(n);setHash(mark)}
   shown=mine?n:null;tick()}
 // the card for ten years: everything that began in them, and how that compares
 const HOW={b:'broke away',d:'came from a split',g:'grew out of another',r:'began as a renewal',i:'were inspired by another',p:'were planted',u:'united with Rome',s:'became self-governing or succeeded',m:'came from a union',t:'were taught or mentored',c:'came to faith through another',w:'worked with another',x:'have no confirmed mentor',j:'joined'};
@@ -578,7 +610,8 @@ function openTen(d,keys){
   c.style.cssText=phone()?sheet(.5):`left:${leftW()+10}px;top:${bar+10}px;width:310px;max-height:${base-bar-20}px`;
   $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
 $('card').addEventListener('click',e=>{const a=e.target.closest('[data-n]'),b=e.target.closest('[data-d]');
-  if(e.target.closest('#back'))goBack();
+  if(e.target.closest('.cp'))copyLink(mark,e.target);
+  else if(e.target.closest('#back'))goBack();
   else if(a){const {t,n}=a.dataset;visit(()=>openCard(entry(t,n),null,null,1))}
   else if(e.target.closest('[data-e]')){const i=+e.target.closest('[data-e]').dataset.e;goYear(Math.min(NOW,EVENTS[i].y+(EVENTS[i].y<1500?25:8)));openEvent(i,1)}
   else if(b){const d=+b.dataset.d;goYear(Math.min(NOW,d+10));openTen(d,1)}});
@@ -616,14 +649,14 @@ function aim(x){ // hold the nearest living line, so scrolling through time stay
   const y=posY();let b,d=1e9;L.nodes.forEach(n=>{if(n.y>y||n.ye<y)return;const q=Math.abs(X(n,y)-x);if(q<d){d=q;b=n}});
   if(!b)b=L.root;cam={path:chain(b),off:x-X(tip(chain(b),y),y)};tick()}
 const sg=$('stage');
-sg.addEventListener('pointerdown',e=>{moved=false;if(e.button||e.target.closest('#map,#ruler,#world,#jump,#key,button:not(.n)'))return;drag={x:e.clientX,y:e.clientY,id:e.pointerId}});
+sg.addEventListener('pointerdown',e=>{moved=false;if(e.button||e.target.closest('#map,#ruler,#world,#jump,#key,#trip,button:not(.n)'))return;drag={x:e.clientX,y:e.clientY,id:e.pointerId}});
 addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x;if(!moved&&Math.abs(dx)<6)return;if(!moved){moved=true;hideCard();sg.classList.add('drag')}pan(-dx);drag.x=e.clientX;
   if(e.pointerType==='mouse'){scrollBy(0,drag.y-e.clientY);drag.y=e.clientY}});
 const drop=()=>{drag=null;sg.classList.remove('drag');setTimeout(()=>{moved=false},0)};
 addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
 sg.addEventListener('dragstart',e=>e.preventDefault());
 sg.addEventListener('wheel',e=>{if(e.ctrlKey&&!e.target.closest('#world')){e.preventDefault();zoomTree(Z*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.01));return}if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();pan(e.deltaX)}},{passive:false});
-sg.addEventListener('click',e=>{if(e.target.closest('a,button,#map,#ruler,#world,#jump,#key')||moved)return;const q=hitAt(e)||(l=>l&&{n:l})(lineAt(e));if(!q){const i=evAt(e);if(i===null||i===evOn)return close();from=null;return openEvent(i)}from=null;openCard(q.n,{left:e.clientX-8,right:e.clientX+8,width:16,top:e.clientY-8,bottom:e.clientY+8,height:16},q.x===undefined?null:q)});
+sg.addEventListener('click',e=>{if(e.target.closest('a,button,#map,#ruler,#world,#jump,#key,#trip')||moved)return;const q=hitAt(e)||(l=>l&&{n:l})(lineAt(e));if(!q){const i=evAt(e);if(i===null||i===evOn)return close();from=null;return openEvent(i)}from=null;openCard(q.n,{left:e.clientX-8,right:e.clientX+8,width:16,top:e.clientY-8,bottom:e.clientY+8,height:16},q.x===undefined?null:q)});
 // the line under the pointer
 const lineAt=e=>{const r=sg.getBoundingClientRect(),x=e.clientX-r.left,Y=e.clientY-r.top;if(!G0||x<G0.mw||x>G0.w||Y>G0.py+8)return null;
   const v=Math.max(0,Math.min(G0.y,G0.y-(G0.py-Y)));let b=null,d=11;for(const n of L.nodes){if(n.y>v||n.ye<v-6)continue;const q=Math.abs(G0.ox+Z*X(n,v)-x);if(q<d||q===d&&n.s>b.s){d=q;b=n}}return b};
@@ -666,7 +699,7 @@ $('zout').onclick=()=>zoomTree(Z/1.4);$('zin').onclick=()=>zoomTree(Z*1.4);
 $('zre').onclick=()=>{Z=1;hideCard();const f=follow();cam={path:f?chain(f):null,off:0};tick()};
 // two fingers on the tree
 const two=new Map();
-sg.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!e.target.closest('#map,#ruler,#world,#jump,#key'))two.set(e.pointerId,[e.clientX,e.clientY])},true);
+sg.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!e.target.closest('#map,#ruler,#world,#jump,#key,#trip'))two.set(e.pointerId,[e.clientX,e.clientY])},true);
 addEventListener('pointermove',e=>{if(!two.has(e.pointerId))return;if(two.size===2){const o=[...two].find(([i])=>i!==e.pointerId)[1],p=two.get(e.pointerId),a=Math.hypot(p[0]-o[0],p[1]-o[1]),b=Math.hypot(e.clientX-o[0],e.clientY-o[1]);drag=null;moved=true;if(a>9)zoomTree(Z*b/a)}two.set(e.pointerId,[e.clientX,e.clientY])});
 for(const t of ['pointerup','pointercancel'])addEventListener(t,e=>two.delete(e.pointerId));
 const mapTo=e=>{const r=$('mapc').getBoundingClientRect();goY(Math.max(0,Math.min(L.H,(e.clientY-r.top-M.top)/M.ky+12)));const x=(e.clientX-r.left-M.cx)/M.kx,h=L.half[Math.min(L.R-1,posY()/ROW|0)];if(h*2*Z>viewW()-60)aim(Math.max(-h,Math.min(h,x)));else if(!follow())cam={path:null,off:0};tick()};
@@ -675,7 +708,8 @@ map.addEventListener('pointermove',e=>{if(onMap)mapTo(e)});
 map.addEventListener('pointerup',()=>{onMap=false});map.addEventListener('pointercancel',()=>{onMap=false});
 $('yrs').innerHTML=[30,325,451,1054,1517,1738,1906,NOW].map(y=>`<button data-y="${y}">${y===NOW?'Today':y===30?'AD 30':y}</button>`).join('');
 $('jump').addEventListener('click',e=>{const b=e.target.closest('[data-y]');if(b)goYear(+b.dataset.y,1)});
-$('start').onclick=()=>$('story').scrollIntoView({behavior:calm()?'auto':'smooth'});$('skip').onclick=()=>goYear(T0());
+$('start').onclick=()=>$('story').scrollIntoView({behavior:calm()?'auto':'smooth'});$('skip').onclick=()=>goYear(T0());$('go').onclick=()=>tripGo(0,0,1);
+for(const t of ['pointerdown','click'])$('trip').addEventListener(t,e=>e.stopPropagation());
 // every nation in gold light, behind the last verses
 function nations(){const [c,w,h]=fit($('nat')),k=Math.max(w,h*1.3),z=k/1000;c.translate(w/2-k*.5,h*.5-k*.39);c.scale(z,z);c.fillStyle=GOLD;c.globalAlpha=.3;c.fill(LAND)}
 addEventListener('keydown',e=>{if(!$('how').hidden){if(e.key==='Escape')how(false);return}if(e.key==='Escape'){close();if(!$('key').hidden){legend(false);if($('key').contains(document.activeElement))$('bkey').focus()}}
@@ -690,12 +724,8 @@ function menuTurn(){const s=scrollY,d=s-lastS;lastS=s;
   if(onMap||side||performance.now()<still){run=0;return}
   if(d*run<0)run=0;run+=d;if(run>24&&document.activeElement!==$('find'))menu(false);else if(run<-30)menu(true)}
 $('bar').addEventListener('focusin',()=>menu(true));
-let keyT=0;
-function legend(on){clearTimeout(keyT);$('key').hidden=!on;$('bkey').setAttribute('aria-expanded',on)}
-$('bkey').onclick=()=>{legend($('key').hidden);keep('key','1')};
-// on a first visit the key stands open for a few seconds, then folds away, unless the pointer is on it
-function greet(){if(phone()||keep('key'))return;legend(true);keep('key','1');const shut=()=>{keyT=setTimeout(()=>$('key').matches(':hover')?shut():legend(false),8000)};shut()}
-new IntersectionObserver((l,o)=>{if(l.some(e=>e.isIntersecting)){o.disconnect();greet()}},{threshold:.9}).observe($('stage'));
+function legend(on){$('key').hidden=!on;$('bkey').setAttribute('aria-expanded',on)}
+$('bkey').onclick=()=>legend($('key').hidden);
 sg.addEventListener('pointerdown',e=>{if(phone()&&!$('key').hidden&&!e.target.closest('#key,#bkey'))legend(false)});
 for(const [id,k,other] of [['bmap','map','world'],['bworld','world','map']])$(id).onclick=()=>{hideCard();legend(false);open[k]=!open[k];open[other]=false;refit()};
 const wg=$('wg');let grip=null;
@@ -716,10 +746,10 @@ function how(on){const h=$('how');if(on===!h.hidden)return;h.hidden=!on;document
 document.querySelectorAll('a.how').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();howFrom=a;how(true);try{history.replaceState(null,'','#how')}catch{}}));
 $('howx').onclick=$('howy').onclick=()=>how(false);
 document.querySelector('.hn').addEventListener('click',e=>{const b=e.target.closest('button');if(b)$(b.dataset.h).scrollIntoView({behavior:calm()?'auto':'smooth'})});
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='how')how(true);else{const q=fromHash(v);if(q){how(false);setView(q)}}});
-const h0=location.hash.slice(1);st.view=fromHash(h0)||st.view;
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='how')how(true);else if(v.includes('/')&&BY){how(false);openHash(v)}else{const q=fromHash(v);if(q){how(false);setView(q)}}});
+const h0=location.hash.slice(1);st.view=fromHash(h0.split('/')[0])||st.view;
 $('full').textContent=CHURCHES.length<FULL[0]?`This is a light test version with ${CHURCHES.length} of ${FULL[0]} churches and ${PEOPLE.length} of ${FULL[1]} people. The rest are saved and will come back.`:'No tree can hold every church. Most local, independent and national churches are not here.';
-document.querySelectorAll('.ic').forEach(e=>{e.innerHTML=`<path d="${ICON[e.dataset.i]}"/>`});render();nations();drift();$('boot').remove();if(h0==='how')how(true);
+document.querySelectorAll('.ic').forEach(e=>{e.innerHTML=`<path d="${ICON[e.dataset.i]}"/>`});render();nations();drift();$('boot').remove();if(h0==='how')how(true);if(h0.includes('/'))openHash(h0);
 // The fonts come from another site, so they are fetched after the page is drawn and never hold it up.
 const fl=document.createElement('link');fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap';
 fl.onload=()=>Promise.all(['400 13px Figtree','500 14px Figtree','italic 400 36px Spectral'].map(f=>document.fonts.load(f))).then(()=>{L.nodes.forEach(n=>{n.tw=0});drawMap();draw()}).catch(()=>{});

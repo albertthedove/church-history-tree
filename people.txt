@@ -578,7 +578,7 @@ hayo|Ha Yong-jo|1984|2011|oakh|x|ref|1946||Founded Onnuri Church in Seoul with t
 khon|Lawrence Khong|1981|now|chom|x|bapt|1952||Founder of Faith Community Baptist Church in Singapore. He is also a stage magician.|
 heru|Estevam Hernandes|1986|now|mell|x|pent||Reborn in Christ Church|Founded the Reborn in Christ Church in São Paulo with his wife Sônia.|
 sher|Sônia Hernandes|1986|now|heru|w|pent||Reborn in Christ Church|Bishop who founded the Reborn in Christ Church in São Paulo with her husband Estevam.|
-kong|Kong Hee|1989|now|ppri|t|pent|1964||Founder and senior pastor of City Harvest Church in Singapore.|
+kong|Kong Hee|1989|now|ppri|t|pent|1964||Founder and senior pastor of City Harvest Church in Singapore. In 2015 a court convicted him of criminal breach of trust over church funds, which were returned to the church, and he was in prison from 2017 to 2019. In a statement to the church on 24 August 2019 he said, “I am very sorry for everything that has happened.”|
 suho|Sun Ho|1989|now|kong|w|pent||Ho Yeow Sun|Pastor and former pop singer, who co-founded City Harvest Church with her husband Kong Hee.|
 tong|Stephen Tong|1957|now|song|x|ref|1940||Evangelist and musician who founded the Reformed Evangelical Church of Indonesia and built its great cathedral in Jakarta.|
 zhao|Zhao Weishan|1991|now|wlee|x|other|1951|Eastern Lightning|Former physics teacher who founded Eastern Lightning. It teaches that Jesus has come back as a Chinese woman.|
