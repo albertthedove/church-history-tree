@@ -511,3 +511,8 @@ Port Harcourt|Nigeria|4.82|7.03
 Greytown|South Africa|-29.06|30.59
 Bindura|Zimbabwe|-17.3|31.33
 Kumasi|Ghana|6.69|-1.62
+Munich|Germany|48.14|11.58
+Axum|Ethiopia|14.13|38.72
+Tranquebar|India|11.03|79.85
+New Durham|United States|43.44|-71.17
+New London|United States|41.36|-72.1

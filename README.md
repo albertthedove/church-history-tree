@@ -22,6 +22,7 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `revivals.txt` | Leaders, focus, events, impact and verse for each revival move |
 | `places.txt`, `gazetteer.txt` | Places on the world map |
 | `unsure.txt` | Links and dates that are not confirmed |
+| `unsure-people.txt` | Founders whose first or last year of work is not known |
 | `lite.txt` | The names shown in the small test version |
 | `before-map-version/data.js` | The first 71 churches, which the build still reads |
 

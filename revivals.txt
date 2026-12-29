@@ -48,7 +48,7 @@ impact: Black churches became centres of worship, schooling and public life, and
 verse: used | “Go Down, Moses” is built on this verse.
 churches: silv ame amez nbc cme
 [w7]
-lead: palm, led the Tuesday Meetings | John Inskip, led the national camp meetings | simp, preached a deeper life and healing | booc, co-founded the Salvation Army and took Palmer as a model
+lead: palm, led the Tuesday Meetings | insk, led the national camp meetings | simp, preached a deeper life and healing | booc, co-founded the Salvation Army and took Palmer as a model
 kind: A movement for a holy life
 focus: Giving yourself wholly to God, and being made holy by faith.
 took: Palmer dated her own experience of full surrender to 26 July 1837. | Her Tuesday Meetings in a New York home drew Christians from many churches. | Up to 10,000 people came to the camp meeting at Vineland, New Jersey, in 1867.
@@ -56,7 +56,7 @@ impact: It gave rise to many new churches, and to the search for a baptism of th
 verse: chosen
 churches: holi wesc free salv coga naza cma
 [w8]
-lead: lero, led the first Zionist congregation | dowi, sent the healing message from America | Daniel Bryant, sent by Dowie in 1903 | lake, began the AFM | leka, founded the ZCC
+lead: lero, led the first Zionist congregation | dowi, sent the healing message from America | brya, sent by Dowie in 1903 | lake, began the AFM | leka, founded the ZCC
 kind: A healing and Pentecostal revival
 focus: Prayer for healing, baptism by immersion and the power of the Spirit.
 took: Healing was at the centre of Dowie’s message, and his magazine Leaves of Healing printed people’s own accounts of it. | The AFM’s first services in Doornfontein in 1908 were racially mixed, and many who came were Zionists. That mixing did not last. | The AFM’s churches became one again in 1996.
@@ -72,7 +72,7 @@ impact: Missionaries and visitors carried it to many countries, and Pentecostali
 verse: used | Seymour preached on this verse just before the revival began.
 churches: pent apfp cogic ag afm
 [w10]
-lead: bran, began the large healing campaigns | orob, preached in a great tent, then on television | aaal, held tent meetings | osbo, took the campaigns to other countries | Gordon Lindsay, edited The Voice of Healing
+lead: bran, began the large healing campaigns | orob, preached in a great tent, then on television | aaal, held tent meetings | osbo, took the campaigns to other countries | lind, edited The Voice of Healing
 kind: A healing revival
 focus: Prayer for the sick, and miracles as a sign of the gospel.
 took: Branham said that an angel visited him on 7 May 1946 and gave him a gift of healing. | About 25,000 people were reported at his meetings in Jonesboro, Arkansas. | Time magazine reported in 1947 on about 4,000 sick people who came to Vandalia, Illinois. | Many said they were healed. Few of the healings were checked by doctors.
@@ -80,7 +80,7 @@ impact: It took Pentecostal preaching to people outside its churches, and prepar
 verse: chosen
 churches: heal lrai wof
 [w11]
-lead: benn, told his Episcopal parish in 1960 | dupl, carried the message to the older churches | Ralph Keifer, a teacher at Duquesne | William Storey, a teacher at Duquesne
+lead: benn, told his Episcopal parish in 1960 | dupl, carried the message to the older churches | keif, a teacher at Duquesne | stor, a teacher at Duquesne
 kind: A renewal inside the older churches
 focus: The baptism and gifts of the Spirit, without leaving your church.
 took: Bennett told his parish on 3 April 1960 and had to resign. Newsweek and Time reported it. | He then led St Luke’s in Seattle, which became a centre of the renewal. | In February 1967, students from Duquesne University met for a weekend retreat, and many said they were baptised in the Holy Spirit.

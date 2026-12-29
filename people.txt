@@ -299,3 +299,310 @@ orok|Michael Orokpo|2019|now|osay|t|pent|1981||Apostle and chemist who leads Enc
 mola|Koketso Molaolwe|2020|now|bosh|x|pent|||Pastor who founded Mmuso Church in Pretoria with his wife Thato. He also leads Mmuso Worship.|
 akpa|John Akpami|1987|now|idah|x|pent|1956||Pastor and author who began the Christian Teaching Centre in Zaria, Nigeria, and trains younger ministers.|
 watk|Sherman Watkins|1970|now|seym|x|pent|||Bishop in Columbus, Ohio, who founded Higher Ground Always Abounding Assemblies in 1988.|
+vlnt|Valentinus|140|165|jesus|x|other|100|Valentinus (Gnostic)|The best-known Christian Gnostic teacher of his time. He founded a school in Rome.|
+basl|Basilides|117|161|jesus|x|other|||Gnostic teacher in Alexandria. He is believed to have written 24 books of comment on the Gospel.|
+mont|Montanus|156|180|jesus|x|other||Montanism|Began the movement he called the New Prophecy, in Phrygia. Scholars are not sure of his dates.|
+prsc|Priscilla|157|180|mont|w|other||Montanism|Prophetess in the Montanist movement, also called Prisca. Scholars are not sure of her dates.|
+mxim|Maximilla|157|180|mont|w|other||Montanism|Prophetess in the Montanist movement. Scholars are not sure of her dates.|
+nova|Novatian|250|258|tert|x|other|200||Priest in Rome and the first Roman theologian to write in Latin. He refused to take back Christians who had denied the faith under persecution.|
+dona|Donatus Magnus|313|355|cypr|x|other|270||Bishop of Carthage who led the Donatists of North Africa after the great persecution.|
+adda|Addai|35|100|thom|x|orth||Addai of Edessa|By Eastern tradition, one of the seventy disciples, who took the gospel to Edessa. His dates are not known.|
+andr|Andrew the Apostle|28|60|jesus|t|orth|||Fisherman and brother of Peter. The Orthodox call him the First-Called.|
+nino|Saint Nino|320|338|andr|x|orth|||Her preaching led the kingdom of Iberia, now Georgia, to become Christian.|
+grei|Gregory the Illuminator|301|331|thom|x|orth|257||First head of the Armenian Church. He led the Armenian king to Christ, and Armenia became the first state to adopt Christianity.|
+cons|Constantine-Silvanus|653|684|paul|i|other|||Founded the Paulicians in Armenia, who wanted to return to the church of Paul’s time.|
+marn|Maron|380|410|anth|x|cath|||Hermit monk of the Taurus Mountains. The Maronite Church carries his name.|
+jmar|John Maron|687|707|marn|c|cath|||Remembered as the first Maronite patriarch. Some scholars doubt that he existed.|
+wilq|William I of Aquitaine|893|918|bend|x|cath|875|William I, Duke of Aquitaine|Duke who gave the land and the charter for the abbey of Cluny.|
+bern2|Berno|890|927|bend|i|cath|850|Berno of Cluny|First abbot of Cluny. He began the reforms that his successors spread across Europe.|
+bori|Boris I of Bulgaria|864|907|cyme|w|orth|||Ruler who brought Bulgaria into the Christian faith.|
+bogm|Bogomil|930|969|cyme|x|other||Bogomil (priest)|Bulgarian priest linked with the start of the Bogomils. Little is known about him, and his dates are uncertain.|
+robm|Robert of Molesme|1070|1111|bend|i|cath|1028||Abbot who founded Molesme and then Cîteaux, the first Cistercian house.|
+albc|Alberic of Cîteaux|1075|1109|robm|w|cath|||One of the three founders of the Cistercians, and an abbot of Cîteaux.|
+hard|Stephen Harding|1098|1134|robm|w|cath|1060||English monk who helped to found the Cistercian order.|
+ssav|Saint Sava|1192|1236|cyme|x|orth|1174||Serbian prince who became a monk on Mount Athos, and then the first archbishop of the Serbian Church.|
+manz|Felix Manz|1523|1527|zwin|b|bapt|1498||Co-founder of the first Swiss Brethren church in Zürich, and the first Swiss Anabaptist put to death by Protestants.|
+blau|George Blaurock|1525|1529|greb|w|bapt|1491||Former priest and evangelist, who began the Swiss Brethren with Conrad Grebel and Felix Manz.|
+ansg|Ansgar|829|865|boni|x|cath|801||Called the Apostle of the North. He took the gospel to Denmark and Sweden.|
+huta|Jakob Hutter|1529|1536|blau|x|bapt|1500||Hat maker and Anabaptist leader from Tyrol. The Hutterites carry his name.|
+basc|Matteo da Bascio|1525|1552|fraa|i|cath|1495||Franciscan friar who co-founded the Capuchins and was their first leader.|
+henr|Henry VIII|1509|1547|eras|x|angl|1491||King of England who broke with Rome and made himself head of the Church of England.|
+fabe|Peter Faber|1534|1546|loyo|w|cath|1506||Priest from Savoy who co-founded the Jesuits with Ignatius of Loyola and Francis Xavier.|
+melv|Andrew Melville|1574|1622|beza|w|ref|1545||Scottish scholar who shaped the Presbyterian Church after John Knox.|
+sozz|Fausto Sozzini|1562|1604|eras|x|other|1539||Italian thinker who denied the Trinity. The Polish Brethren took up his teaching.|
+roho|Michael Rohoza|1588|1599|phot|x|cath|||Metropolitan of Kyiv who signed the Union of Brest with Rome.|
+mich|Jonas Michaelius|1605|1638|beza|x|ref|1576||First minister to lead a Dutch Reformed church in America.|
+fell|Margaret Fell|1652|1702|fox|c|other|1614||Known as the mother of Quakerism. She opened her home to Quaker meetings.|
+rieb|Jan van Riebeeck|1652|1677|beza|x|ref|1619||Dutch merchant and first commander at the Cape. The Dutch Reformed Church came to South Africa with his settlement.|
+akij|Andrew Akijan|1652|1677|xavi|x|cath|1622|Ignatius Andrew Akijan|First patriarch of the Syriac Catholic Church.|
+avva|Avvakum|1652|1682|phot|x|orth|1620||Russian priest who led the Old Believers against the reforms of Patriarch Nikon. He wrote his own life story in prison.|
+amma|Jakob Ammann|1680|1712|menno|x|bapt|1644||Swiss Anabaptist leader. The Amish carry his name. He died between 1712 and 1730.|
+vita|Kimpa Vita|1704|1706|xavi|x|other|1684||Prophetess of the Kongo kingdom. She taught that Jesus was from Kongo.|
+mack|Alexander Mack|1708|1735|spen|i|bapt|1679||First minister of the Schwarzenau Brethren, who later moved to America.|
+doll2|Ignaz von Döllinger|1822|1890|schl|x|cath|1799||German priest and church historian who rejected papal infallibility. He helped to shape the Old Catholics.|
+tana|Cyril VI Tanas|1724|1760|xavi|x|cath|1680||First patriarch of the Melkite Greek Catholic Church.|
+palp|Paul Palmer|1727|1747|smyt|x|bapt||Paul Palmer (minister)|Baptist minister who founded the first known Baptist church in North Carolina, in about 1727.|
+rand|Benjamin Randall|1776|1808|whit|c|bapt|1749||Main organizer of the Free Will Baptists in the north-east of the United States.|
+ersk|Ebenezer Erskine|1703|1754|knox|x|ref|1680||Scottish minister whose stand led to the Secession Church.|
+schm|Georg Schmidt|1737|1744|zinz|t|luth||Genadendal|Moravian missionary who began the first Protestant mission in southern Africa, at Genadendal.|
+ardz|Abraham Petros I Ardzivian|1706|1749|xavi|x|cath|1679||First patriarch of the Armenian Catholic Church.|
+annl|Ann Lee|1758|1784|fox|x|other|1736||Led the Shakers from Manchester to America. Followers called her Mother Ann.|
+ukle|Semyon Uklein|1779|1809|avva|x|other|1733|Molokans|Founded the Molokans in Russia. He held to the text of the Gospels.|
+koor|Abraham Koorilose I|1772|1802|thom|x|orth||Malabar Independent Syrian Church|Bishop whose followers became the independent church at Thozhiyur in India.|
+dgeo|David George|1773|1810|liel|w|bapt|1742|David George (Baptist)|Born into slavery. He helped to found the first black Baptist church in South Carolina, then churches in Nova Scotia and Sierra Leone.|
+lins|Theophilus Lindsey|1746|1808|sozz|x|other|1723||Clergyman who left the Church of England and opened the first Unitarian congregation in the country.|
+engl|Jacob Engle|1776|1833|menno|x|bapt|1753||First bishop of the River Brethren in Pennsylvania, now the Brethren in Christ.|
+seab|Samuel Seabury|1753|1796|cran|x|angl|1729||First bishop of the Episcopal Church in the United States.|
+whib|William White|1770|1836|cran|x|angl|1748|William White (bishop of Pennsylvania)|First Presiding Bishop of the Episcopal Church, and chaplain to the United States Senate.|
+mkmi|Francis Makemie|1681|1708|knox|x|ref|1658||Irish minister, widely seen as the founder of Presbyterianism in America.|
+with|John Witherspoon|1745|1794|knox|x|ref|1723||Scottish minister who led the college at Princeton. He also signed the Declaration of Independence.|
+haug|Hans Nielsen Hauge|1796|1824|fran|x|luth|1771||Farmer’s son and lay preacher who led a great revival in Norway. He also started many businesses.|
+ewin|Finis Ewing|1810|1841|edwa|x|ref|1773||Revival preacher and the main founder of the Cumberland Presbyterian Church.|
+kngs|Samuel King|1810|1842|ewin|w|ref|1775|Samuel King (minister)|Presbyterian minister who co-founded the Cumberland Presbyterian Church.|
+mcad|Samuel McAdow|1800|1844|edwa|x|ref|1760||Presbyterian minister who co-founded the Cumberland Presbyterian Church.|
+bour|Hugh Bourne|1799|1852|wesl|i|meth|1772||Carpenter who co-founded Primitive Methodism, the largest movement to leave Wesleyan Methodism.|
+clow|William Clowes|1810|1851|bour|c|meth|1780|William Clowes (Primitive Methodist)|Potter and preacher who co-founded Primitive Methodism.|
+harr2|Howell Harris|1735|1773|law|x|ref|1714||One of the main leaders of the Methodist revival in Wales. He preached outdoors when churches were closed to him.|
+rowl|Daniel Rowland|1735|1790|harr2|w|ref|1713|Daniel Rowland (preacher)|One of the leading preachers in Wales for 55 years.|
+tcha|Thomas Charles|1778|1814|rowl|c|ref|1755||Leader of the Calvinistic Methodists of Wales, who also helped to begin the Bible Society.|
+frwi|Frederick William III of Prussia|1797|1840|schl|x|luth|1770|Frederick William III|King who joined the Lutheran and Reformed churches of Prussia into one.|
+vari|James Varick|1796|1827|asbu|x|meth|1750||First bishop of the African Methodist Episcopal Zion Church.|
+jwil|John Williams|1816|1839|care|x|ref|1796|John Williams (missionary)|English missionary who took the gospel to many islands of the South Pacific.|
+grov|Anthony Norris Groves|1825|1853|care|x|other|1795||Dentist who became a missionary in Baghdad and India. He trusted God for his needs and shaped the first Brethren.|
+elhi|Elias Hicks|1778|1830|fox|x|other|1748||Travelling Quaker minister from Long Island. The dispute over his teaching split the American Quakers.|
+sche|Johann Gottfried Scheibel|1804|1843|luthm|x|luth|1783||Professor in Breslau who led the Old Lutherans when they refused the Prussian union.|
+ston|Barton W. Stone|1801|1844|wesl|x|other|1772||Preacher at the Cane Ridge revival, who gave up denominational names and asked to be called only a Christian.|
+tcam|Thomas Campbell|1809|1854|ersk|x|other|1763|Thomas Campbell (minister)|Minister from Ireland who began a movement for Christian unity on the American frontier. Alexander Campbell was his son.|
+wsco|Walter Scott|1826|1861|camp|w|other|1796|Walter Scott (clergyman)|Evangelist from Scotland and one of the four main early leaders of the Restoration Movement.|
+puse|Edward Pusey|1828|1882|kebl|w|angl|1800|Edward Bouverie Pusey|Professor of Hebrew at Oxford for more than fifty years, and a leader of the Oxford Movement.|
+casa|Eugène Casalis|1832|1891|vand|x|ref|1812||French missionary who helped to found the church in Lesotho and wrote about its people.|
+arbo|Thomas Arbousset|1832|1877|casa|w|ref|1810||French missionary who served in Lesotho and later in Tahiti.|
+onck|Johann Gerhard Oncken|1823|1884|care|x|bapt|1800||Called the father of the Baptists on the continent of Europe.|
+dunw|Joseph Dunwell|1835|1835|coke|x|meth||Methodist Church Ghana|First Methodist missionary to the Gold Coast, now Ghana. He arrived on 1 January 1835.|
+sday|Samuel Day|1835|1871|juds|x|bapt|1808|Samuel S. Day|Baptist missionary who began the mission to the Telugu people of India.|
+bron|Miles Bronson|1836|1883|juds|x|bapt|1812||Baptist missionary in Assam, in north-east India.|
+tjon|Thomas Jones|1841|1849|tcha|x|ref|1810|Thomas Jones (missionary)|Welsh missionary to the Khasi people of India. He first wrote their language in Roman letters.|
+gedd|John Geddie|1838|1872|jwil|x|ref|1815|John Geddie (missionary)|Called the father of Presbyterian missions in the South Seas. He served in the islands now called Vanuatu.|
+heye|John Christian Frederick Heyer|1820|1873|zieg|x|luth|1793||First missionary sent abroad by Lutherans in the United States. He founded the mission in Guntur, India.|
+osco|Orange Scott|1843|1847|asbu|x|meth|1800||Minister who left the Methodist Episcopal Church over slavery and led the new Wesleyan Methodist church.|
+chal|Thomas Chalmers|1803|1847|wilb|i|ref|1780||Scottish minister, professor and helper of the poor. He was the first leader of the Free Church of Scotland.|
+laes|Lars Levi Laestadius|1825|1861|spen|x|luth|1800||Pastor and botanist whose revival fought drunkenness among the Sami people of Lapland.|
+goss|Johannes Evangelista Gossner|1804|1858|fran|x|luth|1773|Johannes Gossner|Former Catholic priest in Germany who sent missionaries to India.|
+wadd|Hope Waddell|1829|1895|care|x|ref|1804|Hope Masterton Waddell|Irish missionary in Jamaica, and then in Calabar, Nigeria.|
+walt|C. F. W. Walther|1837|1887|luthm|x|luth|1811||First president of the Lutheran Church – Missouri Synod, and its most influential teacher.|
+mueh|Johannes Muehlhaeuser|1850|1867|luthm|x|luth||Wisconsin Evangelical Lutheran Synod|First president of the Wisconsin Synod.|
+hong|Hong Xiuquan|1843|1864|care|x|other|1814||Leader of the Taiping Rebellion in China. He said that he was the younger brother of Jesus.|
+vdho|Dirk van der Hoff|1852|1881|rieb|x|ref|1814|Dirk Van der Hoff|Dutch minister who served the Voortrekkers in the Transvaal, and the first minister of the Hervormde Kerk.|
+butl|William Butler|1839|1899|coke|x|meth|1818|William Butler (missionary)|Irish-born missionary who founded Methodist missions in India and in Mexico.|
+haan|Gijsbert Haan|1847|1874|mich|x|ref|1801||Church elder who led the group that became the Christian Reformed Church in America.|
+hbin|Hiram Bingham II|1856|1908|jwil|x|ref|1831||Missionary born in Honolulu, who translated the Bible into the language of the Gilbert Islands.|
+cran2|Gilbert Cranmer|1858|1903|wmil|i|other|1814|Church of God (Seventh Day)|Minister in Michigan who led an early Sabbath-keeping group. He did not accept the Trinity.|
+post|Dirk Postma|1840|1890|calv|x|ref|1818||First minister of the Reformed Churches in South Africa, often called the Doppers.|
+simo|Ashbel Green Simonton|1859|1867|care|x|ref|1833||American missionary who founded the Presbyterian Church of Brazil.|
+brob|B. T. Roberts|1848|1893|palm|x|meth|1823|Benjamin Titus Roberts|Minister who was put out of the Methodist Episcopal Church and founded the Free Methodists.|
+jsm3|Joseph Smith III|1860|1914|joss|t|other|1832||Son of Joseph Smith. He led the Reorganized Church, now the Community of Christ, and rejected plural marriage.|
+nomm|Ludwig Ingwer Nommensen|1862|1918|fran|x|luth|1834||Missionary to the Batak people of Sumatra. He translated the New Testament into their language.|
+nich|Nicholas of Japan|1861|1912|cyme|x|orth|1836||Russian monk who brought the Orthodox Church to Japan.|
+elwh|Ellen G. White|1844|1915|wmil|i|other|1827||Writer and co-founder of the Seventh-day Adventist Church. Its members see her as a prophet.|
+jwhi|James White|1843|1881|wmil|i|other|1821|James S. White|Co-founder of the Seventh-day Adventist Church and husband of Ellen G. White.|
+jbat|Joseph Bates|1839|1872|wmil|i|other|1792|Joseph Bates (Adventist)|Sea captain and co-founder of the Adventists who keep the Sabbath.|
+denn|Ernst Ludwig Denninger|1865|1876|nomm|x|luth||Protestant Christian Church of Nias|German missionary who began the work on the island of Nias.|
+maxw|James Laidlaw Maxwell|1864|1921|knox|x|ref|1836||Doctor and first Presbyterian missionary to Taiwan.|
+mack2|George Leslie Mackay|1871|1901|maxw|x|ref|1844||Canadian missionary and first Presbyterian to serve northern Taiwan.|
+elek|Elekana|1861|1870|jwil|x|ref|||Deacon from Manihiki, blown off course at sea in 1861. He brought the gospel to the islands where he landed, now Tuvalu.|
+voro|Nikita Voronin|1867|1905|onck|x|bapt||Russian Union of Evangelical Christians-Baptists|His baptism in Tbilisi in 1867 is counted as the start of the Russian Baptists.|
+teko|Te Kooti|1868|1893|jwil|x|other|1832||Māori leader who founded the Ringatū faith while he was a prisoner on the Chatham Islands.|
+gray|Robert Gray|1834|1872|kebl|x|angl|1809|Robert Gray (bishop of Cape Town)|First Anglican bishop of Cape Town.|
+mile|William Henry Miles|1870|1892|asbu|x|meth|1828|Christian Methodist Episcopal Church|First bishop of the Colored, now Christian, Methodist Episcopal Church.|
+ruth|Joseph Franklin Rutherford|1906|1942|ctru|t|other|1869||Lawyer who led the Watch Tower Society after Russell and gave Jehovah’s Witnesses their name.|
+cumm|George David Cummins|1845|1876|sime|x|angl|1822||Bishop who left the Episcopal Church and founded the Reformed Episcopal Church.|
+hbat|T. D. Harford-Battersby|1875|1883|wesl|x|angl||Keswick Convention|Anglican canon who began the Keswick Convention with the Quaker Robert Wilson.|
+bert|Paul Berthoud|1875|1929|casa|x|ref||Evangelical Presbyterian Church in South Africa|Swiss missionary who began the mission at Valdezia with Ernest Creux.|
+creu|Ernest Creux|1875|1929|bert|w|ref||Evangelical Presbyterian Church in South Africa|Swiss missionary who began the mission at Valdezia with Paul Berthoud.|
+eddy|Mary Baker Eddy|1866|1910|finc|x|other|1821||Writer who founded Christian Science, which teaches healing through prayer alone.|
+warn|Daniel Sidney Warner|1867|1895|palm|x|meth|1842||Preacher who called Christians to holiness and unity, and helped to found the Church of God (Anderson).|
+tile|Nehemiah Tile|1879|1891|wesl|x|meth|||Methodist minister who began the Thembu Church, an early independent African church in South Africa.|
+sbak|Shirley Baker|1860|1903|wesl|x|meth|1836|Shirley Waldemar Baker|Missionary in Tonga who became its prime minister and helped to form the Free Church.|
+tupo|George Tupou I|1845|1893|wesl|x|meth|1797||First king of modern Tonga, who became a Christian and led his people to do the same.|
+spur2|Richard Spurling|1886|1935|spur|x|pent|1858|R. G. Spurling|Preacher in the mountains of Tennessee, and first minister of the group that became the Church of God.|
+flie|Johannes Flierl|1878|1947|walt|x|luth|1858|Johann Flierl|First Lutheran missionary in New Guinea.|
+sbil|Samuel Bill|1887|1942|moll|i|ref|1864||Missionary from Belfast who founded the Qua Iboe Mission in Nigeria.|
+malp|Abraham Malpan|1815|1845|thom|x|orth|1796||Priest and teacher who reformed the worship of his church in Kerala. The Mar Thoma Church grew from his work.|
+wats|Thomas Watson|1891|1900|livi|x|ref||Presbyterian Church of East Africa|Scottish missionary who moved the mission to Kikuyu in Kenya.|
+louw|Andrew Louw|1891|1950|murr|x|ref||Reformed Church in Zimbabwe|Founding missionary of the Reformed Church in Zimbabwe.|
+morr|Elias Camp Morris|1874|1922|liel|x|bapt|1855||Born into slavery. He became the first president of the National Baptist Convention.|
+pcsc|Peter Cameron Scott|1890|1896|livi|i|other|1867||Missionary who founded the Africa Inland Mission.|
+hodu|Franciszek Hodur|1893|1953|doll2|x|cath|1866|Francis Hodur|Priest who founded the Polish National Catholic Church in America.|
+crum|Abner Blackmon Crumpler|1900|1908|palm|x|meth||International Pentecostal Holiness Church|Methodist evangelist who founded the Pentecostal Holiness Church in North Carolina.|
+irwi|Benjamin H. Irwin|1898|1900|wesl|x|pent||International Pentecostal Holiness Church|Former Baptist preacher who organized the Fire-Baptized Holiness Church.|
+dwan|James Mata Dwane|1881|1916|moko|w|angl|1848||Former Methodist minister who led the Order of Ethiopia into the Anglican Church.|
+uchi|Uchimura Kanzō|1888|1930|moll|x|other|1861||Japanese writer and evangelist who began the Nonchurch Movement.|
+agli|Gregorio Aglipay|1889|1940|doll2|x|cath|1860||Priest and revolutionary who became the first head of the Philippine Independent Church.|
+isab|Isabelo de los Reyes|1889|1938|agli|w|cath|1864||Writer and union leader who proclaimed the Philippine Independent Church.|
+hotc|Willis Hotchkiss|1902|1948|pcsc|x|other||Quakers in Africa|One of three Friends who sailed from New York to begin the Quaker mission in Kenya.|
+chil|Arthur Chilson|1902|1939|hotc|w|other||Quakers in Africa|One of the three who began the Quaker mission in Kenya. He later founded one in Burundi.|
+hole|Edgar Hole|1902|1941|hotc|w|other||Quakers in Africa|One of the three who began the Quaker mission in Kenya.|
+kumm|Karl Kumm|1904|1930|hudt|x|other||Church of Christ in Nations|Missionary who founded the Sudan United Mission. The Church of Christ in Nations in Nigeria grew from it.|
+fyou|Florence Young|1882|1940|darb|c|other|1856||Missionary to Pacific islanders who worked in the sugar fields of Queensland, and then in the Solomon Islands.|
+lips|David Lipscomb|1866|1917|camp|i|other|1831||Editor and teacher who led the Churches of Christ as they parted from the Disciples of Christ.|
+kozl|Maria Franciszka Kozłowska|1887|1921|jocr|x|cath|1862|Feliksa Kozłowska|Polish nun whose visions began the Mariavites, who called priests to a simple life.|
+hall|Horace Allen|1884|1932|hudt|x|ref|1858|Horace Newton Allen|Doctor and one of the first Protestant missionaries to live in Korea. He was later an American diplomat there.|
+unde|Horace Underwood|1885|1916|hall|w|ref|1859|Horace Grant Underwood|Missionary, teacher and translator who gave his life to Korea.|
+appe|Henry Appenzeller|1885|1902|unde|w|meth|1858||Missionary who founded the first Methodist church in Korea, and a school that still runs.|
+bagb|William Bagby|1882|1939|juds|x|bapt||Brazilian Baptist Convention|Missionary who helped to begin the Baptist work in Brazil.|
+bres|Phineas F. Bresee|1857|1915|wesl|i|meth|1838||Methodist pastor who became the main founder of the Church of the Nazarene.|
+hezm|Thomas Hezmalhalch|1906|1934|seym|t|pent|1847||Known as Brother Tom. He took the Pentecostal message to South Africa with John G. Lake.|
+hutc|William Oliver Hutchinson|1908|1928|evro|x|pent||Apostolic Church (1916 denomination)|Leader of the first Pentecostal denomination in Britain, in Bournemouth. The Welsh churches left when he claimed all authority as Chief Apostle.|
+hoov|Willis Hoover|1902|1936|coke|x|pent||Pentecostal revival movement in Chile|Methodist minister in Valparaíso whose church began the Pentecostal movement in Chile.|
+zamo|Nicolás Zamora|1899|1914|butl|x|meth|1875||First Filipino Protestant minister. He founded the first independent Protestant church in the Philippines.|
+berg|Daniel Berg|1910|1963|durh|x|pent|1884|Daniel Berg (evangelist)|Swedish evangelist who helped to begin the Assemblies of God in Brazil.|
+ving|Gunnar Vingren|1909|1933|durh|x|pent|1879||Swedish pastor who began the Assemblies of God in Brazil with Daniel Berg.|
+bron2|Niels Brønnum|1913|1956|kumm|t|luth||Lutheran Church of Christ in Nigeria|Danish doctor and missionary who founded the Lutheran mission at Numan, Nigeria.|
+mana|Felix Manalo|1904|1963|zamo|x|other|1886||Founder of Iglesia ni Cristo in the Philippines. Its members believe that he was God’s last messenger.|
+owal|Johana Owalo|1907|1920|livi|x|other|||Kenyan preacher who founded the Nomiya Luo Church, one of the first independent churches in Kenya.|
+rboy|R. H. Boyd|1871|1922|liel|x|bapt|1843|Richard Henry Boyd|Born into slavery. He built a publishing house for black Baptists and helped to found the National Baptist Convention of America.|
+ewar|Frank Ewart|1908|1947|durh|x|pent|1876||Preacher from Australia and a founder of Oneness Pentecostalism.|
+gcoo|Glenn Cook|1914|1948|ewar|w|pent||Oneness Pentecostalism|Evangelist who carried the Oneness message to the Midwest of the United States.|
+dpwi|Daniel Powell Williams|1916|1947|hutc|b|pent||Apostolic Church (1916 denomination)|Welsh preacher and first leader of the Apostolic Church.|
+pwei|Paul Wei|1917|1919|cjin|i|other|1879||Cloth merchant in Beijing who founded the True Jesus Church.|
+shad|Joseph Shadare|1918|1962|crow|x|pent||Christ Apostolic Church|Anglican elder who led the prayer group at Ijebu-Ode, where the Aladura churches began.|
+mcal|R. E. McAlister|1906|1953|seym|c|pent||Pentecostal Assemblies of Canada|Pastor who helped to found the Pentecostal Assemblies of Canada.|
+zieg|Bartholomäus Ziegenbalg|1706|1719|fran|t|luth|1683||First Protestant missionary to India. He translated the New Testament into Tamil.|
+sinc|John C. Sinclair|1919|1936|durh|x|pent||Pentecostal Church of God|Pastor in Chicago and first leader of the Pentecostal Church of God.|
+arno|Eberhard Arnold|1908|1935|huta|i|bapt|1883||German writer who founded the Bruderhof, whose members share all they own.|
+fars|Karel Farský|1920|1927|hus|i|cath|1880||Priest who founded the Czechoslovak Hussite Church and was its first patriarch.|
+khra|Anthony Khrapovitsky|1885|1936|phot|x|orth|1863|Antony Khrapovitsky|Metropolitan of Kyiv who went into exile and led the Russian Orthodox Church outside Russia.|
+jing|Jing Dianying|1921|1957|pwei|x|pent|1890||Founded the Jesus Family in Shandong, whose members lived and farmed together.|
+groe|Cornelius Groesbeek|1921|1950|craw|x|pent||Pentecostal Church in Indonesia|Missionary from the Bethel Temple in Seattle who took the Pentecostal message to Indonesia.|
+wlee|Witness Lee|1932|1997|nee|t|other|1905||Preacher and hymn writer who took the local churches to Taiwan and the United States.|
+noli|Fan Noli|1908|1965|khra|x|orth|1882||Bishop, writer and founder of the Albanian Orthodox Church. He was also prime minister of Albania in 1924.|
+toml|A. J. Tomlinson|1903|1943|spur2|w|pent|1865|Ambrose Jessup Tomlinson|First general overseer of the Church of God. After a split in 1923 he led the Church of God of Prophecy.|
+laws|Robert Laws|1875|1934|livi|i|ref|1851||Doctor who led the Livingstonia mission in Malawi for more than fifty years.|
+keab|K. E. Abraham|1924|1974|malp|x|pent||Indian Pentecostal Church of God|Founder of the Indian Pentecostal Church of God in Kerala.|
+abio|Christianah Abiodun Akinsowon|1925|1994|orim|w|pent|1907|Christiana Abiodun Emanuel|Co-founder of the Cherubim and Seraphim. After a split she led her own society.|
+rata|Tahupōtiki Wiremu Rātana|1918|1939|teko|x|other|1873|T. W. Ratana|Māori faith healer who founded the Rātana Church in New Zealand.|
+llor|Francisco F. Llorente|1912|1928|seym|x|pent||Apostolic Assembly of the Faith in Christ Jesus|First leader of the Apostolic Assembly, a Oneness church of Mexican believers in California.|
+nava|Antonio Castañeda Nava|1925|1999|llor|w|pent||Apostolic Assembly of the Faith in Christ Jesus|Early leader of the Apostolic Assembly.|
+klib|Carl Georg Klibbe|1889|1931|irvi|x|other||Old Apostolic Church|Former Lutheran pastor who led the Old Apostolic Church in South Africa.|
+ngan|Joseph Ng’ang’a|1926|1934|wats|x|other||Holy Ghost Church of East Africa|Founder of the Akurinu in Kenya. He was shot dead while he was praying in a cave.|
+aaro|Aarón Joaquín González|1926|1964|llor|x|other|1896|La Luz del Mundo|Founder of La Luz del Mundo in Mexico. Its members see him as an apostle.|
+cjin|Cheng Jingyi|1910|1939|hudt|x|other|1881||Chinese pastor who worked for one united church led by Chinese Christians.|
+escr|Josemaría Escrivá|1925|1975|lisi|x|cath|1902||Spanish priest who founded Opus Dei, which teaches that everyday work can be holy.|
+frsr|Maria Fraser|1928|1950|lake|x|pent||Apostolic Faith Mission of South Africa|Led a group out of the Apostolic Faith Mission in 1928 and began the Latter Rain Mission.|
+sout|Hudson Southwell|1928|1999|hudt|x|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo, and later wrote its story.|
+davi|Frank Davidson|1928|1942|sout|w|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo.|
+nsib|Simeoni Nsibambi|1929|1978|crow|x|angl||East African Revival|Ugandan Christian whose search for a holy life helped to start the East African Revival.|
+jchu|Joe Church|1929|1989|nsib|w|angl|1899|John Edward Church|English missionary doctor in Rwanda, and a leader of the East African Revival.|
+osit|Josiah Olunowo Ositelu|1925|1966|orim|x|pent|1902||Nigerian prophet who founded the Church of the Lord (Aladura).|
+ivan|Geevarghese Ivanios|1900|1953|malp|x|cath|1882||Bishop who led a group from the Malankara Church into union with Rome.|
+mrnk|Johane Maranke|1932|1963|leka|x|pent|1912|Johane Marange|Zimbabwean prophet who founded the Apostles of Johane Maranke.|
+msow|Johane Masowe|1932|1973|leka|x|pent|1914||Zimbabwean prophet whose name means John of the Wilderness. He founded the Gospel of God Church.|
+ried|Johann Friedrich Riedel|1829|1860|goss|x|ref|1798||German missionary who baptized more than 9,000 people in Minahasa, Indonesia.|
+schw|Johann Gottlieb Schwarz|1829|1859|ried|w|ref|1800||German missionary in Langowan, Indonesia.|
+mach|J. Gresham Machen|1906|1937|kuyp|x|ref|1881||Professor at Princeton who opposed liberal theology. He founded Westminster Seminary and the Orthodox Presbyterian Church.|
+cnku|Christina Nku|1924|1988|leka|x|pent|||South African prophetess and healer, known as Mma Nku. She founded St John Apostolic Faith Mission.|
+mita|Juanita García Peraza|1940|1970|frau|x|other||Mita Congregation|Known as Mita. She founded the Mita Congregation in Puerto Rico.|
+rogr|Brother Roger Schütz|1940|2005|bonh|x|ref|1915|Brother Roger|Swiss founder of Taizé, a community of brothers from many churches who live and pray together.|
+akny|Isaac B. Akinyele|1924|1964|shad|x|pent|1882|Isaac Babalola Akinyele|Leader of the Christ Apostolic Church and king of Ibadan.|
+odub|David O. Odubanjo|1918|1959|shad|x|pent||Christ Apostolic Church|One of the founders of the Christ Apostolic Church in Nigeria.|
+mura|Jun Murai|1941|1970|pwei|i|pent||Spirit of Jesus Church|Japanese pastor who founded the Spirit of Jesus Church.|
+kivu|Daudi Zakayo Kivuli|1925|1974|mcal|x|pent|1896|African Israel Church Nineveh|Kenyan preacher who founded the African Israel Church Nineveh.|
+lubi|Chiara Lubich|1943|2008|lisi|x|cath|1920||Italian teacher who founded the Focolare Movement, which works for unity among people.|
+schi|Klaas Schilder|1914|1952|kuyp|x|ref|1890||Dutch professor who led the Reformed Churches (Liberated). The Germans arrested him in 1940.|
+duar|Carlos Duarte Costa|1911|1961|doll2|x|cath|1888||Bishop who founded the Brazilian Catholic Apostolic Church.|
+osho|Samuel Oshoffa|1947|1985|orim|x|pent|1909||Carpenter from Benin who founded the Celestial Church of Christ.|
+hawt|George Hawtin|1947|1994|bran|i|pent||Latter Rain (post–World War II movement)|Canadian pastor who led the Latter Rain revival at North Battleford.|
+phun|Percy Hunt|1947|1960|hawt|w|pent||Latter Rain (post–World War II movement)|Canadian pastor who began the Sharon school with George Hawtin.|
+elek2|Edward Lekganyane|1949|1967|leka|t|pent|1922||Bishop of the Zion Christian Church. It grew from about 50,000 to 600,000 members in his time.|
+dohe|Robert Doherty|1952|1968|mcph|x|pent||Bethel Church (Redding)|Began Bethel Church in Redding, California, as a house church.|
+coss|Clément Le Cossec|1952|2001|wigg|x|pent||Gypsy Evangelical Mission in France (Life and Light)|French pastor who began the great revival among the Roma people.|
+mcke|James McKeown|1937|1989|dpwi|x|pent|1900|James McKeown (missionary)|Irish missionary who founded the Church of Pentecost in Ghana.|
+lens|Alice Lenshina|1953|1978|livi|x|other|1920||Zambian prophetess who founded the Lumpa Church. About 700 people died when it clashed with the government in 1964.|
+kjae|Kim Jae-jun|1953|1987|song|x|ref||Presbyterian Church in the Republic of Korea|Korean theologian whose teaching led to a new Presbyterian church.|
+moon|Sun Myung Moon|1946|2012|song|x|other|1920||Founder of the Unification Church, known for its mass weddings. He claimed to be the Messiah.|
+mell|Manoel de Mello|1956|1990|orob|x|pent|1929|Brazil for Christ Pentecostal Church|Construction worker who became a healing evangelist and founded Brazil for Christ. He preached on the radio for twenty years.|
+rego|José Rego do Nascimento|1957|1980|mell|x|bapt||Lagoinha Church|Pastor who founded the Lagoinha Church in Belo Horizonte.|
+cjas|Choi Ja-shil|1958|1989|chom|x|pent|1915||Korean pastor who founded the Yoido Full Gospel Church with David Yonggi Cho, later her son-in-law.|
+frum|Frumentius|328|383|atha|t|orth|||First bishop of Axum. He was taken there as a boy and brought the gospel to its king.|
+seos|Seo Sang-ryun|1884|1926|hall|x|ref|1848||Ginseng trader who founded the first Protestant church in Korea with his brother.|
+jost|John Osteen|1959|1999|hagi|x|pent|1921||Founded Lakewood Church in Houston. His television program reached almost 50 countries.|
+dost|Dolores Osteen|1959|2025|jost|w|pent||John Osteen|Known as Dodie. She founded Lakewood Church with her husband John.|
+boot|L. Venchael Booth|1943|2002|thur|x|bapt|1919||Founder and first president of the Progressive National Baptist Convention.|
+modi|Frederick Samuel Modise|1962|1998|leka|x|pent|1914||Founder of the International Pentecost Holiness Church in South Africa.|
+mira|David Miranda|1962|2015|mell|x|pent||God Is Love Pentecostal Church|Founded the God Is Love church in São Paulo.|
+onde|Simeo Ondetto|1962|1991|harrw|x|other||Legio Maria|Catholic catechist who led the Legio Maria movement in Kenya. Its members see him as the Son of God returned.|
+aoko|Gaudencia Aoko|1963|1971|onde|w|other|1943||Preacher and healer in the first years of Legio Maria. She later left and founded a church of her own. Sources disagree on when she died.|
+ahns|Ahn Sahng-hong|1948|1985|elwh|c|other|1918||Founder of a Church of God in Busan. After his death, one group of followers declared that he was Christ come again.|
+kiko|Kiko Argüello|1964|now|jpii|x|cath|1939||Spanish artist who began the Neocatechumenal Way in a poor quarter of Madrid.|
+carh|Carmen Hernández|1964|2016|kiko|w|cath||Neocatechumenal Way|Co-founder of the Neocatechumenal Way.|
+keif|Ralph Keifer|1967|1987|benn|x|cath||Catholic Charismatic Renewal|Teacher at Duquesne University and one of the first Catholics in the Charismatic renewal.|
+stor|William Storey|1967|2014|keif|w|cath||Catholic Charismatic Renewal|History professor at Duquesne University and one of the first Catholics in the Charismatic renewal.|
+darm|Thomas Darmo|1968|1969|thom|x|orth||Ancient Church of the East|First patriarch of the Ancient Church of the East. He opposed the passing of the office from uncle to nephew.|
+pxu|Peter Xu|1968|now|song|x|other|1940||Leader of the Born Again Movement, a large network of house churches in China. He was jailed for his work.|
+bjon|Bryn Jones|1960|2003|awal|w|pent||British New Church Movement|Welsh leader in the British house church movement.|
+awal|Arthur Wallis|1951|1988|darb|x|other|1922|Arthur Wallis (Bible teacher)|Bible teacher and writer, called the architect of the British house church movement.|
+lefe|Marcel Lefebvre|1929|1991|lisi|x|cath|1905||French archbishop who opposed the changes of the Second Vatican Council and founded the Society of Saint Pius X.|
+send|H. L. Senduk|1946|2008|groe|x|pent||Indonesian Bethel Church|Indonesian pastor who founded the Bethel Church.|
+litn|Li Tian’en|1970|2016|wang|x|other||Fangcheng Fellowship|Evangelist who began the Fangcheng house church network in Henan.|
+mitc|Wayman O. Mitchell|1969|2020|mcph|c|pent||Potter's House Christian Fellowship|American pastor whose church in Arizona grew from the hippie years into a worldwide fellowship.|
+lmor|Luis Eduardo Moreno|1972|1996|frau|x|pent|1934||Colombian preacher who co-founded the Church of God Ministry of Jesus Christ International.|
+pira|María Luisa Piraquive|1972|now|lmor|w|pent|1949||Leader of the Church of God Ministry of Jesus Christ International since her husband died.|
+hybe|Bill Hybels|1975|now|grah|x|other|1951||Founded Willow Creek, one of the best-known churches for people who do not go to church. He led it until 2018.|
+mace|Edir Macedo|1975|now|orob|x|pent|1945||Bishop who founded the Universal Church of the Kingdom of God. He also owns one of the largest television networks in Brazil.|
+solo|Sergio Solórzano|1977|1995|chom|x|pent||Misión Cristiana Elim Internacional|Founded the Elim church in El Salvador.|
+vega|Mario Vega|1980|now|chom|x|pent|1958|Mario Vega (pastor)|Leader of the Elim church in San Salvador, one of the largest churches in Latin America.|
+marh|Charles Marnham|1977|now|stot|x|angl||Alpha course|Priest at Holy Trinity Brompton in London who began the Alpha course.|
+gumb|Nicky Gumbel|1986|now|marh|w|angl|1955||Priest who opened the Alpha course to people outside the church and took it around the world.|
+vill|Eddie Villanueva|1978|now|grah|x|pent|1946||Former activist who founded the Jesus Is Lord Church in the Philippines, with 15 people from his Bible study.|
+oakh|Oak Han-heum|1978|2010|stot|x|ref||SaRang Community Church|Founder of SaRang Church in Seoul. It had about 80,000 members when he died.|
+neme|Sándor Németh|1979|now|hagi|x|pent||Faith Church, Hungary|Founder of Faith Church in Hungary, which began in secret under communism.|
+ppri|Phil Pringle|1980|now|chom|x|pent|1952||New Zealand pastor who founded C3 Church in Sydney, now a worldwide movement.|
+cpri|Christine Pringle|1980|now|ppri|w|pent||C3 Church Global|Founded C3 Church in Sydney with her husband Phil.|
+ksam|Kim Sam-whan|1980|now|chom|x|ref||Myungsung Presbyterian Church|Founder of Myungsung Church in Seoul, known for its dawn prayer meetings.|
+soar|R. R. Soares|1968|now|osbo|i|pent|1947||Television preacher who founded the International Grace of God Church in Brazil.|
+kwar|Kay Warren|1980|now|warr|w|bapt||Saddleback Church|Founded Saddleback Church with her husband Rick.|
+virg|Terry Virgo|1968|now|awal|w|pent|||Founder of Newfrontiers, a family of churches in many nations.|
+gull|Kenn Gulliksen|1974|now|smit|c|pent||Association of Vineyard Churches|Founded the first Vineyard church in Los Angeles, and later passed its leadership to John Wimber.|
+jaer|Jaerock Lee|1982|2023|chom|x|pent|1943||Founder of Manmin Central Church in Seoul.|
+bhou|Brian Houston|1978|now|chom|x|pent|1954||Founded Hillsong Church in Sydney, whose songs are sung around the world. He led it until 2022.|
+bobb|Bobbie Houston|1978|now|bhou|w|pent|1957||Founded Hillsong Church in Sydney with her husband Brian.|
+cast|César Castellanos|1983|now|chom|i|pent|1957|César Castellanos (pastor)|Colombian pastor who created the G12 plan of growing a church through groups of twelve.|
+ecas|Emma Claudia Castellanos|1983|now|cast|w|pent|1960||Pastor, lawyer and senator in Colombia. She founded the church in Bogotá with her husband César.|
+ekma|Ulf Ekman|1979|now|hagi|t|pent|1950||Swedish pastor who founded Word of Life in Uppsala. He became a Catholic in 2014.|
+gski|Gary Skinner|1984|now|bonn|x|pent||Watoto Church|Canadian missionary who founded Watoto Church in Kampala. He led it for almost forty years.|
+mski|Marilyn Skinner|1984|now|gski|w|pent||Watoto Church|Founded Watoto Church in Kampala with her husband Gary.|
+vela|Mike Velarde|1984|now|keif|x|cath|||Founder of El Shaddai, a Catholic charismatic movement in the Philippines with millions of followers.|
+mhle|Lee Man-hee|1984|now|song|x|other|1931||Founder of Shincheonji in South Korea. Its members believe that he is the promised pastor of the New Testament.|
+quib|Apollo Quiboloy|1985|now|bran|x|other|1950||Founder of the Kingdom of Jesus Christ in Davao. He calls himself the Appointed Son of God.|
+hayo|Ha Yong-jo|1984|2011|oakh|x|ref|1946||Founded Onnuri Church in Seoul with twelve families, and modelled it on the book of Acts.|
+khon|Lawrence Khong|1981|now|chom|x|bapt|1952||Founder of Faith Community Baptist Church in Singapore. He is also a stage magician.|
+heru|Estevam Hernandes|1986|now|mell|x|pent||Reborn in Christ Church|Founded the Reborn in Christ Church in São Paulo with his wife Sônia.|
+sher|Sônia Hernandes|1986|now|heru|w|pent||Reborn in Christ Church|Bishop who founded the Reborn in Christ Church in São Paulo with her husband Estevam.|
+kong|Kong Hee|1989|now|chom|x|pent|1964||Founder and senior pastor of City Harvest Church in Singapore. A court found him guilty in 2015 of misusing church funds.|
+suho|Sun Ho|1989|now|kong|w|pent||Ho Yeow Sun|Pastor and former pop singer, who co-founded City Harvest Church with her husband Kong Hee.|
+tong|Stephen Tong|1957|now|song|x|ref|1940||Evangelist and musician who founded the Reformed Evangelical Church of Indonesia and built its great cathedral in Jakarta.|
+zhao|Zhao Weishan|1989|now|wlee|x|other|1951|Eastern Lightning|Former physics teacher who founded Eastern Lightning. It teaches that Jesus has come back as a Chinese woman.|
+mort|Paul S. Morton|1972|now|maso|x|bapt|1950||Pastor and gospel singer who founded the Full Gospel Baptist Church Fellowship.|
+mkea|Kip McKean|1979|now|camp|x|other|1954||Founder of the International Churches of Christ, which stress one-to-one discipleship.|
+yoha|K. P. Yohannan|1974|2024|grah|x|other|1950||Founder of Gospel for Asia and first metropolitan of the Believers Eastern Church.|
+jint|Jin Tianming|1993|now|wang|x|other||Shouwang Church|Engineer who founded Shouwang Church, a well-known house church in Beijing.|
+arnt|John Arnott|1994|now|hinn|x|pent||Toronto Blessing|Pastor of the Toronto church where the Toronto Blessing began.|
+rcla|Randy Clark|1984|now|wimb|c|pent||Toronto Blessing|Former Baptist pastor who preached at the first meetings of the Toronto Blessing.|
+pbon|Phil Bonasso|1994|now|smit|x|pent||Every Nation Churches & Ministries|American evangelist who co-founded Every Nation.|
+murl|Steve Murrell|1994|now|pbon|w|pent||Every Nation Churches & Ministries|Led Victory church in Manila and co-founded Every Nation. He is its president.|
+broo|Rice Broocks|1994|now|pbon|w|pent||Every Nation Churches & Ministries|Evangelist who co-founded Every Nation. The film God’s Not Dead was inspired by his book.|
+luna|Cash Luna|1994|now|hinn|x|pent|1962||Television preacher who founded Casa de Dios in Guatemala City, one of the largest churches in Latin America.|
+groc|Craig Groeschel|1996|now|hybe|x|other|1967||Founder and senior pastor of Life.Church, which meets in 12 American states.|
+plat|Alan Platt|1996|now|lake|x|pent||Doxa Deo Church|Founder of Doxa Deo in Pretoria.|
+vals|Valdemiro Santiago|1998|now|mace|b|pent|1963||Founder of the World Church of God’s Power in Brazil.|
+ntia|Ntia Ime Ntia|2000|now|idah|x|pent||Full Life Christian Centre|Founder of Full Life Christian Centre in Uyo, Nigeria. About 10,000 people attend each week.|
+hodg|Chris Hodges|2001|now|hybe|x|pent||Church of the Highlands|Founded Church of the Highlands in Alabama with 34 people.|
+muok|Lazarus Muoka|1994|now|kumu|x|pent|||Founder of The Lord’s Chosen in Lagos, Nigeria.|
+evan|Russell Evans|2004|now|bhou|x|pent|1967|Russell Evans (pastor)|Founded Planetshakers in Melbourne with his wife Samantha.|
+saku|Satish Kumar|2005|now|bonn|x|pent||Satish Kumar (pastor)|Founder of Calvary Temple in Hyderabad, India. It had about 225,000 members in 2019.|
+wyi|Wang Yi|2005|now|calv|i|ref|1973|Wang Yi (pastor)|Former law lecturer who founded Early Rain Church in Chengdu. He has been in prison for his work since 2018.|
+bush|Shepherd Bushiri|2010|now|maka|x|pent|1983||Malawian preacher who founded the Enlightened Christian Gathering, now The Jesus Nation.|
+thmo2|Thato Molaolwe|2020|now|mola|w|pent|||Founded Mmuso Church in Pretoria with her husband Koketso.|
+insk|John Inskip|1835|1884|asbu|x|meth|1816|John Swanel Inskip|Methodist minister who led the great holiness camp meetings after the American Civil War.|
+brya|Daniel Bryant|1904|1912|dowi|t|pent||Zion Christian Church|Sent from Zion City in America to South Africa, where he baptized the first Zionists.|
+lind|Gordon Lindsay|1924|1973|lake|t|pent|1906|James Gordon Lindsay|Managed William Branham’s campaigns, began the Voice of Healing magazine and founded a Bible school in Dallas.|

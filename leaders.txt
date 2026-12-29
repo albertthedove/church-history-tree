@@ -8,10 +8,10 @@ arian|Arius|
 east|Thomas (by tradition);Addai (by tradition)|Awa III, Catholicos-Patriarch
 cypr|Barnabas (by tradition)|
 copt|Mark (by tradition)|Pope Tawadros II
-geor|Andrew the Apostle and Saint Nino (by tradition)|Shio III, Catholicos-Patriarch
+geor|Andrew the Apostle (by tradition);Saint Nino|Shio III, Catholicos-Patriarch
 arme|Gregory the Illuminator|Karekin II, Catholicos
-syri|Peter and Paul (by tradition)|Ignatius Aphrem II, Patriarch
-anti|Peter and Paul (by tradition)|John X, Patriarch
+syri|Peter (by tradition);Paul (by tradition)|Ignatius Aphrem II, Patriarch
+anti|Peter (by tradition);Paul (by tradition)|John X, Patriarch
 bene|Benedict of Nursia|Jeremias Schröder, Abbot Primate
 maro|Maron;John Maron|Bechara Boutros al-Rahi, Patriarch
 bulg|Boris I of Bulgaria|Daniil, Patriarch
@@ -154,7 +154,7 @@ iem|Nicolás Zamora|
 shem|Isaiah Shembe|
 ccb|Luigi Francescon|
 adbr|Daniel Berg;Gunnar Vingren|José Wellington Costa Junior, President of its largest convention
-mala|Thomas the Apostle (by tradition)|Baselios Marthoma Mathews III, Catholicos
+mala|Thomas (by tradition)|Baselios Marthoma Mathews III, Catholicos
 harr|William Wadé Harris|
 swpe|Lewi Pethrus|
 ag||Dominic Yeo, Chairman of the World Assemblies of God Fellowship
@@ -259,7 +259,7 @@ winn|David Oyedepo|David Oyedepo, Presiding Bishop
 vine|Kenn Gulliksen;John Wimber|
 hill|Brian Houston;Bobbie Houston|
 gbcs|Mosa Sono|Mosa Sono, Presiding Bishop
-ncsg|Joseph Prince and others|Joseph Prince, Senior Pastor
+ncsg|Joseph Prince|Joseph Prince, Senior Pastor
 mcib|César Castellanos;Emma Claudia Castellanos|
 wols|Ulf Ekman|David Ekerbring, Senior Pastor
 icgc|Mensa Otabil|Mensa Otabil, General Overseer
@@ -436,7 +436,7 @@ aogn|=Nigerian prayer groups who joined with the Assemblies of God in 1934|
 gmim|Johann Friedrich Riedel;Johann Gottlieb Schwarz|
 aoga|=Pentecostal assemblies that joined together in 1937|
 stjo|Christina Nku|
-mita|Mita Tomokichi|
+mita|Juanita García Peraza|
 uccj|=The government made 34 Protestant churches join. No single founder|
 sojc|Jun Murai|
 nine|Daudi Zakayo Kivuli|

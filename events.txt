@@ -771,3 +771,272 @@ c:koin|2011 The network is founded
 c:mmus|2020 Begins in a parking lot during lockdown
 p:akpa|1987 Begins the Christian Teaching Centre in Zaria
 p:watk|1970 Starts a storefront church;1988 Founds Higher Ground Always Abounding Assemblies
+p:nova|251 Made a rival bishop of Rome;251 Put out of the church by a council
+p:dona|313 Becomes bishop of Carthage
+p:grei|301 Armenia adopts Christianity, by the traditional date
+p:bern2|890 Founds the monastery of Gigny;909 Becomes abbot of Cluny
+p:bori|864 Bulgaria becomes Christian
+p:robm|1075 Founds Molesme;1098 Founds Cîteaux
+p:albc|1098 Helps to found Cîteaux
+p:hard|1098 Helps to found Cîteaux
+p:ssav|1219 The Serbian Church gains its independence
+p:manz|1527 Put to death in Zürich
+p:blau|1525 Baptized as an adult in Zürich;1529 Put to death
+p:ansg|831 Becomes a bishop
+p:huta|1536 Put to death
+p:henr|1534 Declared head of the Church of England
+p:fabe|1534 Joins the first vows of the group in Paris
+p:melv|1584 Escapes to England after a charge of treason
+p:roho|1595 Signs the union with Rome
+p:mich|1628 Begins the church in New Amsterdam
+p:fell|1664 Arrested over the meetings in her home
+p:rieb|1652 Lands at the Cape
+p:akij|1656 Becomes a bishop;1662 Becomes patriarch
+p:avva|1682 Put to death
+p:amma|1693 Parts from the other Swiss Brethren
+p:vita|1706 Put to death
+p:mack|1708 The first eight are baptized at Schwarzenau
+p:doll2|1871 Put out of the Catholic Church
+p:tana|1724 Elected patriarch in Damascus
+p:palp|1727 Founds the church in North Carolina
+p:rand|1780 Founds the first Free Baptist church
+p:ersk|1733 Leaves the Church of Scotland with others
+p:schm|1738 Begins the mission
+p:ardz|1710 Becomes bishop of Aleppo;1740 Becomes patriarch
+p:annl|1774 Sails to America
+p:koor|1794 Makes his brother a bishop
+p:lins|1774 Opens the chapel in Essex Street, London
+p:seab|1784 Made a bishop in Aberdeen, Scotland
+p:whib|1787 Becomes bishop of Pennsylvania
+p:mkmi|1707 Jailed in New York for preaching without a license
+p:with|1768 Becomes president of the college
+p:haug|1796 Begins to preach
+p:ewin|1810 Founds the church with two others
+p:kngs|1810 Founds the church with two others
+p:mcad|1810 Founds the church with two others
+p:bour|1807 Holds an open-air camp meeting at Mow Cop
+p:tcha|1811 The first Welsh Calvinistic Methodist ministers are ordained
+p:frwi|1817 Joins the churches
+p:vari|1822 Becomes the first bishop
+p:jwil|1839 Killed on the island of Erromango
+p:elhi|1827 The Quakers of Philadelphia divide
+p:ston|1801 The revival at Cane Ridge;1832 His followers join with those of Alexander Campbell
+p:tcam|1809 Writes a call for Christian unity
+p:casa|1833 Begins the mission in Lesotho
+p:arbo|1833 Begins the mission in Lesotho
+p:onck|1834 Founds a Baptist church in Hamburg
+p:sday|1840 Begins the mission at Nellore
+p:bron|1845 Helps to found the first Baptist church in Guwahati
+p:gedd|1848 Begins on the island of Aneityum
+p:heye|1842 Begins the mission in Guntur
+p:osco|1843 Leads the meeting that forms the new church
+p:chal|1843 Leads the walkout that forms the Free Church
+p:laes|1844 A Sami woman named Mary helps him to a living faith
+p:goss|1836 Founds the Gossner Mission
+p:wadd|1846 Begins the mission in Calabar
+p:walt|1847 The Missouri Synod is founded
+p:mueh|1850 The synod is founded in Milwaukee
+p:hong|1851 The rebellion begins
+p:butl|1856 Begins the mission in India
+p:haan|1857 Leaves the Reformed Church in America
+p:hbin|1857 Lands in the Gilbert Islands
+p:cran2|1858 Parts from the group around Ellen and James White
+p:post|1859 The church begins at Rustenburg
+p:simo|1862 Organizes the first church in Rio de Janeiro
+p:brob|1860 The Free Methodist Church begins;1866 Founds a school in North Chili, New York
+p:jsm3|1860 Becomes leader of the church
+p:nomm|1864 Settles among the Batak
+p:nich|1880 Becomes a bishop
+p:elwh|1863 The church is organized
+p:jwhi|1849 Starts the magazine The Present Truth;1863 The church is organized
+p:denn|1865 Begins the mission on Nias
+p:maxw|1865 Begins the work in Taiwan
+p:mack2|1872 Settles in northern Taiwan
+p:elek|1861 Lands on Nukulaelae
+p:voro|1867 Baptized in the Kura river
+p:teko|1868 Leads the escape from the islands
+p:gray|1847 Becomes bishop of Cape Town
+p:mile|1870 The church is organized in Jackson, Tennessee
+p:ruth|1917 Becomes president of the society;1931 Chooses the name Jehovah’s Witnesses
+p:cumm|1873 Founds the Reformed Episcopal Church
+p:hbat|1875 The first convention at Keswick
+p:bert|1875 Begins the mission at Valdezia
+p:creu|1875 Begins the mission at Valdezia
+p:eddy|1879 Founds the Church of Christ, Scientist;1908 Founds The Christian Science Monitor
+p:warn|1881 Leaves the denominations
+p:tile|1884 Begins the Thembu Church
+p:sbak|1881 Becomes prime minister;1885 The Free Church of Tonga begins
+p:tupo|1885 The Free Church of Tonga begins
+p:spur2|1886 The church is founded
+p:flie|1886 Begins the mission in New Guinea
+p:malp|1836 Begins his reform
+p:wats|1900 Dies of pneumonia at Kikuyu
+p:louw|1891 Begins the mission at Morgenster
+p:morr|1895 Becomes president of the convention
+p:pcsc|1895 Founds the Africa Inland Mission
+p:hodu|1898 Put out of the Catholic Church;1907 Becomes a bishop
+p:crum|1900 Founds the new church
+p:irwi|1898 Organizes the church across the nation
+p:dwan|1900 The Order of Ethiopia begins
+p:agli|1902 The church is proclaimed
+p:isab|1902 Proclaims the church
+p:hotc|1902 Sails to Kenya
+p:chil|1902 Sails to Kenya;1934 Founds the church in Burundi
+p:hole|1902 Sails to Kenya
+p:kumm|1904 The mission begins in Nigeria
+p:fyou|1886 Founds the Queensland Kanaka Mission;1904 Leads a group to Malaita
+p:lips|1891 Co-founds a Bible school in Nashville;1906 The Churches of Christ are counted apart
+p:kozl|1893 Her first vision;1906 Put out of the Catholic Church
+p:hall|1884 Arrives in Korea
+p:unde|1885 Arrives in Korea
+p:appe|1885 Founds the church in Seoul
+p:bagb|1882 The first Baptist church in Salvador, Bahia
+p:bres|1895 Founds the church in Los Angeles
+p:hezm|1908 Helps to found the Apostolic Faith Mission
+p:hutc|1916 The Welsh churches leave
+p:hoov|1909 The revival in Valparaíso
+p:zamo|1909 Founds the church
+p:berg|1910 Arrives in Belém;1911 The church begins
+p:ving|1910 Arrives in Belém;1911 The church begins
+p:bron2|1913 Begins the mission
+p:mana|1914 Registers the church
+p:rboy|1915 The convention divides
+p:ewar|1914 Begins to baptize only in the name of Jesus
+p:gcoo|1914 Baptized again, in the name of Jesus
+p:dpwi|1916 Leaves Hutchinson’s church
+p:pwei|1917 Founds the church
+p:shad|1918 The prayer group begins
+p:mcal|1919 The Pentecostal Assemblies of Canada begin
+p:zieg|1706 Lands at Tranquebar
+p:sinc|1919 The church begins
+p:arno|1920 Founds the Bruderhof at Sannerz
+p:fars|1920 The church is founded
+p:khra|1897 Becomes a bishop;1921 Settles in Serbia
+p:groe|1921 The mission begins
+p:wlee|1949 Moves to Taiwan;1962 Moves to the United States
+p:noli|1908 Leads the first church service in Albanian;1924 Prime minister of Albania
+p:toml|1903 Joins the church at Camp Creek;1923 The church divides
+p:laws|1894 Moves the mission to Livingstonia
+p:keab|1924 The church begins
+p:abio|1925 The movement begins in Lagos
+p:rata|1918 His first vision
+p:llor|1925 Elected first Bishop President
+p:klib|1889 Arrives in South Africa;1893 Becomes an apostle
+p:ngan|1934 Shot by British soldiers
+p:aaro|1926 A vision gives him the name Aarón;1934 Builds the first temple
+p:cjin|1910 Speaks at the mission conference in Edinburgh;1927 The Church of Christ in China is formed
+p:escr|1928 Founds Opus Dei;1950 The pope gives final approval
+p:frsr|1928 Begins the Latter Rain Mission
+p:sout|1928 The mission begins
+p:davi|1928 The mission begins
+p:nsib|1929 Prays with Joe Church
+p:jchu|1929 Prays with Simeoni Nsibambi
+p:osit|1925 His visions begin
+p:ivan|1930 Joins the Catholic Church
+p:mrnk|1932 Founds the church
+p:msow|1932 Begins to preach
+p:ried|1831 Settles in Tondano
+p:schw|1847 Opens the first church in Langowan
+p:mach|1929 Founds Westminster Seminary;1936 Founds the church
+p:mita|1940 Founds the church in Arecibo
+p:rogr|1940 Begins the community at Taizé
+p:akny|1955 Becomes king of Ibadan
+p:mura|1941 Founds the church
+p:kivu|1925 Baptized at the Pentecostal mission;1942 Founds the church
+p:lubi|1943 The movement begins during the war
+p:schi|1940 Arrested by the Germans;1944 The churches divide
+p:duar|1945 Founds the church, and is put out of the Catholic Church
+p:osho|1947 Founds the church in Porto-Novo
+p:hawt|1948 The revival begins
+p:phun|1948 The revival begins
+p:elek2|1949 Becomes bishop
+p:dohe|1952 Begins the church
+p:coss|1952 Begins the mission in Brest
+p:mcke|1937 Arrives in the Gold Coast
+p:lens|1964 The Lumpa uprising
+p:kjae|1953 The church divides
+p:moon|1954 Founds the church in Seoul
+p:mell|1956 Founds his church;1986 Leaves the leadership of the church
+p:rego|1957 Founds the church;1972 Márcio Valadão becomes pastor
+p:cjas|1958 Founds the church with Cho
+p:frum|328 Becomes bishop, by the traditional date
+p:seos|1884 Founds the church in Sorae
+p:jost|1959 Founds Lakewood Church
+p:dost|1959 Founds Lakewood Church
+p:boot|1961 Founds the convention
+p:modi|1962 Founds the church
+p:mira|1962 Founds the church
+p:onde|1963 The movement leaves the Catholic Church
+p:aoko|1971 Founds her own church
+p:ahns|1964 Founds the church
+p:kiko|1964 Begins the Way in Madrid
+p:carh|1964 Joins Kiko Argüello in Madrid
+p:keif|1967 Baptized in the Holy Spirit
+p:stor|1967 Baptized in the Holy Spirit
+p:darm|1968 Becomes patriarch
+p:pxu|1997 Sentenced to three years in prison
+p:bjon|1976 The movement divides into two streams
+p:awal|1981 Writes The Radical Christian
+p:lefe|1970 Founds the society;1988 Put out of the church for making bishops without the pope’s leave
+p:send|1970 The church is registered
+p:mitc|1970 Begins at Prescott, Arizona
+p:lmor|1972 Founds the church in Bogotá
+p:pira|1996 Becomes leader of the church
+p:hybe|1975 Founds Willow Creek;1995 The leadership summit begins
+p:mace|1977 Founds the church;1989 Buys the television network Record
+p:solo|1977 Founds the church
+p:vega|1997 Becomes leader of the church
+p:marh|1977 Begins the Alpha course
+p:gumb|1990 Takes over the Alpha course;2005 Becomes vicar of Holy Trinity Brompton
+p:vill|1978 Founds the church
+p:oakh|1978 Founds the church;2003 Announces his retirement
+p:neme|1979 Founds the church with six others
+p:ppri|1980 Begins the church in Sydney
+p:cpri|1980 Begins the church in Sydney
+p:ksam|1980 Founds the church
+p:soar|1980 Founds his church
+p:kwar|1980 Founds the church;2003 Begins the P.E.A.C.E. Plan with Rick
+p:gull|1974 Founds the first Vineyard church
+p:jaer|1982 Founds the church
+p:bhou|1983 Founds the church with his wife Bobbie
+p:bobb|1983 Founds the church with her husband
+p:cast|1983 Founds the church in Bogotá
+p:ecas|1983 Founds the church in Bogotá;1991 Becomes a senator
+p:ekma|1983 Founds Word of Life;2014 Becomes a Catholic
+p:gski|1984 Founds the church;2023 Steps down as leader
+p:mski|1984 Founds the church;2023 Steps down as leader
+p:vela|1984 Founds the movement
+p:mhle|1984 Founds the church
+p:quib|1985 Founds the church
+p:hayo|1984 Founds the church
+p:khon|1986 Founds the church
+p:heru|1986 Founds the church
+p:sher|1986 Founds the church
+p:kong|1989 Founds the church
+p:suho|1989 Founds the church;2015 Becomes a reverend and executive pastor
+p:tong|1978 Begins his evangelistic ministry;1989 Founds the church
+p:zhao|2001 Given asylum in the United States
+p:mort|1993 Becomes a bishop
+p:mkea|1979 Begins the movement in Boston
+p:yoha|1979 Founds Gospel for Asia
+p:jint|1993 Founds the church
+p:arnt|1994 The Toronto Blessing begins
+p:rcla|1994 Preaches at the first meetings in Toronto
+p:pbon|1994 Visits Manila, and Every Nation begins
+p:murl|1994 Every Nation begins in Manila
+p:broo|1994 Visits Manila, and Every Nation begins
+p:luna|1994 Founds the church
+p:groc|1996 Founds the church
+p:plat|1996 Founds the church;2023 Hands over the leadership
+p:vals|1998 Founds the church
+p:ntia|2000 Founds the church
+p:hodg|2001 Founds the church
+p:muok|1994 Leaves the church where he was a pastor;2002 Founds The Lord’s Chosen
+p:evan|2004 Founds the church in Melbourne
+p:saku|2005 Founds the church
+p:wyi|2011 Becomes senior pastor;2018 Arrested with over 100 members
+p:bush|2010 Founds the church in Mzuzu
+p:thmo2|2020 Founds the church
+p:insk|1867 The first national holiness camp meeting, at Vineland
+p:brya|1904 Baptizes believers at Wakkerstroom
+p:lind|1948 Begins the Voice of Healing magazine

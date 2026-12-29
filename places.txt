@@ -815,3 +815,310 @@ c:ejmi|Abuja|
 c:mmus|Pretoria|
 p:akpa|Zaria|
 p:watk|Columbus, Ohio|
+p:vlnt|Alexandria|
+p:basl|Alexandria|
+p:mont|Phrygia|
+p:prsc|Phrygia|
+p:mxim|Phrygia|
+p:nova|Rome|
+p:dona|Carthage|
+p:adda|Edessa|
+p:andr|Constantinople|
+p:nino|Mtskheta|
+p:grei|Dvin|
+p:cons|Tephrike|
+p:marn|Mount Lebanon|
+p:jmar|Mount Lebanon|
+p:wilq|Cluny|
+p:bern2|Cluny|
+p:bori|Preslav|
+p:bogm|Philippopolis|
+p:robm|Cîteaux|
+p:albc|Cîteaux|
+p:hard|Cîteaux|
+p:ssav|Žiča|
+p:manz|Zürich|
+p:blau|Zürich|
+p:ansg|Uppsala|
+p:huta|Slavkov|
+p:basc|Camerino|
+p:henr|London|
+p:fabe|Rome|
+p:melv|Edinburgh|
+p:sozz|Raków|
+p:roho|Brest|
+p:mich|New York|
+p:fell|Pendle Hill|
+p:rieb|Cape Town|
+p:akij|Mount Lebanon|
+p:avva|Moscow|
+p:amma|Sainte-Marie-aux-Mines|
+p:vita|M’banza-Kongo|
+p:mack|Schwarzenau|
+p:doll2|Munich|
+p:tana|Damascus|
+p:palp|Greenville|
+p:rand|New Durham|
+p:ersk|Stirling|
+p:schm|Genadendal|
+p:ardz|Bzommar|
+p:annl|Manchester|
+p:ukle|Tambov|
+p:koor|Thozhiyur|
+p:dgeo|Beech Island|
+p:lins|London|
+p:engl|Lancaster|
+p:seab|New London|
+p:whib|Philadelphia|
+p:mkmi|Philadelphia|
+p:with|Princeton|
+p:haug|Oslo|
+p:ewin|Burns, Tennessee|
+p:kngs|Burns, Tennessee|
+p:mcad|Burns, Tennessee|
+p:bour|Stoke-on-Trent|
+p:clow|Stoke-on-Trent|
+p:harr2|Bala|
+p:rowl|Bala|
+p:tcha|Bala|
+p:frwi|Berlin|
+p:vari|New York|
+p:jwil|Rarotonga|
+p:grov|Dublin|
+p:elhi|Philadelphia|
+p:sche|Wrocław|
+p:ston|Lexington, Kentucky|
+p:tcam|Bethany, West Virginia|
+p:wsco|Lexington, Kentucky|
+p:puse|Oxford|
+p:casa|Morija|
+p:arbo|Morija|
+p:onck|Hamburg|
+p:dunw|Cape Coast|
+p:sday|Nellore|
+p:bron|Sadiya|
+p:tjon|Shillong|
+p:gedd|Port Vila|
+p:heye|Guntur|
+p:osco|Utica|
+p:chal|Edinburgh|
+p:laes|Karesuando|
+p:goss|Berlin|
+p:wadd|Calabar|
+p:walt|Chicago|
+p:mueh|Milwaukee|
+p:hong|Nanjing|
+p:vdho|Rustenburg|
+p:butl|Lucknow|
+p:haan|Grand Rapids|
+p:hbin|Tarawa|
+p:cran2|Battle Creek|
+p:post|Rustenburg|
+p:simo|Rio de Janeiro|
+p:brob|Pekin, New York|
+p:jsm3|Amboy, Illinois|
+p:nomm|Tarutung|
+p:nich|Hakodate|
+p:elwh|Battle Creek|
+p:jwhi|Battle Creek|
+p:jbat|Battle Creek|
+p:denn|Gunungsitoli|
+p:maxw|Tainan|
+p:mack2|Tainan|
+p:elek|Funafuti|
+p:voro|Tbilisi|
+p:teko|Wharekauri, Chatham Islands|
+p:gray|Cape Town|
+p:mile|Jackson, Tennessee|
+p:ruth|Pittsburgh|
+p:cumm|New York|
+p:hbat|Keswick|
+p:bert|Valdezia|
+p:creu|Valdezia|
+p:eddy|Boston, Massachusetts|
+p:warn|Anderson, South Carolina|
+p:tile|Mthatha|
+p:sbak|Lifuka|
+p:tupo|Lifuka|
+p:spur2|Barney Creek, Tennessee|
+p:flie|Lae|
+p:sbil|Uyo|
+p:malp|Maramon|
+p:wats|Kikuyu|
+p:louw|Morgenster|
+p:morr|Atlanta|
+p:pcsc|Nzaui|
+p:hodu|Scranton|
+p:crum|Anderson, South Carolina|
+p:irwi|Anderson, South Carolina|
+p:dwan|Makhanda|
+p:uchi|Tokyo|
+p:agli|Manila|
+p:isab|Manila|
+p:hotc|Kaimosi|
+p:chil|Kaimosi|
+p:hole|Kaimosi|
+p:kumm|Jos|
+p:fyou|Malaita|
+p:lips|Nashville|
+p:kozl|Płock|
+p:hall|Pyongyang|
+p:unde|Pyongyang|
+p:appe|Seoul|
+p:bagb|Rio de Janeiro|
+p:bres|Los Angeles|
+p:hezm|Johannesburg|
+p:hutc|Bournemouth|
+p:hoov|Valparaíso|
+p:zamo|Manila|
+p:berg|Belém|
+p:ving|Belém|
+p:bron2|Numan|
+p:mana|Manila|
+p:owal|Kisumu|
+p:rboy|Chicago|
+p:ewar|Los Angeles|
+p:gcoo|Los Angeles|
+p:dpwi|Penygroes|
+p:pwei|Beijing|
+p:shad|Ijebu-Ode|
+p:mcal|Ottawa|
+p:zieg|Tranquebar|
+p:sinc|Chicago|
+p:arno|Sannerz|
+p:fars|Prague|
+p:khra|Sremski Karlovci|
+p:jing|Mazhuang|
+p:groe|Surabaya|
+p:wlee|Fuzhou|
+p:noli|Tirana|
+p:toml|Cleveland, Tennessee|
+p:laws|Livingstonia|
+p:keab|Kumbanad|
+p:abio|Lagos|
+p:rata|Rātana Pā|
+p:llor|Los Angeles|
+p:nava|Los Angeles|
+p:klib|Cape Town|
+p:ngan|Limuru|
+p:aaro|Guadalajara|
+p:cjin|Shanghai|
+p:escr|Madrid|
+p:frsr|Johannesburg|
+p:sout|Lawas|
+p:davi|Lawas|
+p:nsib|Kampala|
+p:jchu|Gahini|
+p:osit|Ogere|
+p:ivan|Thiruvananthapuram|
+p:mrnk|Bocha|
+p:msow|Rusape|
+p:ried|Tomohon|
+p:schw|Tomohon|
+p:mach|Philadelphia|
+p:cnku|Evaton|
+p:mita|Arecibo|
+p:rogr|Taizé|
+p:akny|Ibadan|
+p:odub|Lagos|
+p:mura|Tokyo|
+p:kivu|Kisumu|
+p:lubi|Trento|
+p:schi|The Hague|
+p:duar|Rio de Janeiro|
+p:osho|Porto-Novo|
+p:hawt|North Battleford|
+p:phun|North Battleford|
+p:elek2|Moria|
+p:dohe|Redding|
+p:coss|Brittany|
+p:mcke|Asamankese|
+p:lens|Kasomo, Chinsali|
+p:kjae|Seoul|
+p:moon|Seoul|
+p:mell|São Paulo|
+p:rego|Belo Horizonte|
+p:cjas|Seoul|
+p:frum|Axum|
+p:seos|Seoul|
+p:jost|Houston|
+p:dost|Houston|
+p:boot|Cincinnati|
+p:modi|Zuurbekom|
+p:mira|São Paulo|
+p:onde|Kisumu|
+p:aoko|Kisumu|
+p:ahns|Busan|
+p:kiko|Madrid|
+p:carh|Madrid|
+p:keif|Pittsburgh|
+p:stor|Pittsburgh|
+p:darm|Baghdad|
+p:pxu|Henan|
+p:bjon|London|
+p:awal|London|
+p:lefe|Écône|
+p:send|Jakarta|
+p:litn|Fangcheng|
+p:mitc|Prescott, Arizona|
+p:lmor|Bogotá|
+p:pira|Bogotá|
+p:hybe|South Barrington, Illinois|
+p:mace|Rio de Janeiro|
+p:solo|San Salvador|
+p:vega|San Salvador|
+p:marh|London|
+p:gumb|London|
+p:vill|Bocaue|
+p:oakh|Seoul|
+p:neme|Budapest|
+p:ppri|Sydney|
+p:cpri|Sydney|
+p:ksam|Seoul|
+p:soar|Rio de Janeiro|
+p:kwar|Lake Forest, California|
+p:virg|Brighton|
+p:gull|Yorba Linda|
+p:jaer|Seoul|
+p:bhou|Sydney|
+p:bobb|Sydney|
+p:cast|Bogotá|
+p:ecas|Bogotá|
+p:ekma|Uppsala|
+p:gski|Kampala|
+p:mski|Kampala|
+p:vela|Parañaque|
+p:mhle|Gwacheon|
+p:quib|Davao|
+p:hayo|Seoul|
+p:khon|Singapore|
+p:heru|São Paulo|
+p:sher|São Paulo|
+p:kong|Singapore|
+p:suho|Singapore|
+p:tong|Jakarta|
+p:zhao|Henan|
+p:mort|New Orleans|
+p:mkea|Los Angeles|
+p:yoha|Thiruvalla|
+p:jint|Beijing|
+p:arnt|Toronto|
+p:rcla|Toronto|
+p:pbon|Manila|
+p:murl|Manila|
+p:broo|Manila|
+p:luna|Guatemala City|
+p:groc|Oklahoma City|
+p:plat|Pretoria|
+p:vals|Sorocaba|
+p:ntia|Uyo|
+p:hodg|Birmingham, Alabama|
+p:muok|Lagos|
+p:evan|Melbourne|
+p:saku|Hyderabad|
+p:wyi|Chengdu|
+p:bush|Mzuzu|
+p:thmo2|Pretoria|
+p:insk|Vineland|
+p:brya|Wakkerstroom|
+p:lind|Dallas|

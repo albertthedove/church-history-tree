@@ -255,7 +255,7 @@ c:jesm|Many young people had tried drugs and Eastern religion and found them emp
 c:uccs|Congregational churches from the London Missionary Society, from settlers and from an American mission shared one way of church life.
 c:anci*|Patriarch Shimun XXIII took up the new calendar and shortened Lent. Many also objected that the post passed within one family. They chose their own patriarch, Thoma Darmo.
 c:umc|The two churches shared Wesleyan roots and a hope of unity. The union also ended the separate conference for Black Methodists.
-c:hchm*|Leaders such as Arthur Wallis and Bryan Jones thought that renewal could not last inside the old denominations. They wanted churches built on the New Testament pattern.
+c:hchm*|Leaders such as Arthur Wallis and Bryn Jones thought that renewal could not last inside the old denominations. They wanted churches built on the New Testament pattern.
 c:oca|The Russian mission in America could not be run from the Soviet Union. Moscow granted self-government in 1970. Constantinople does not recognise its right to do so.
 c:sspx|Lefebvre believed that Vatican II went wrong on the Mass, religious freedom and other faiths. He consecrated four bishops in 1988 without the pope’s consent. Rome called it a schismatic act.
 c:pca|They objected to liberal theology and women’s ordination in the Southern church, and to plans for union with the Northern church. Some critics add resistance to civil rights, which the PCA has since repented of.
@@ -757,3 +757,101 @@ p:cope|He began his ministry in 1967, after he attended Hagin’s seminars for p
 p:prin*|He credits Kenneth Hagin with helping believers to see further into God’s Word. He says that God later told him that he was not preaching grace.
 p:lube*|A biography says that he loves to read E. W. Kenyon and C. S. Lewis. This is influence through books. No personal mentor was found in the sources read.
 p:orok*|A profile names Arome Osayi as his spiritual father. He was ordained in Osayi’s network in 2019.
+p:prsc|Two women, Priscilla and Maximilla, prophesied beside Montanus and claimed the same inspiration of the Spirit.
+p:mxim|Two women, Priscilla and Maximilla, prophesied beside Montanus and claimed the same inspiration of the Spirit.
+p:andr|He was a disciple of John the Baptist, then followed Jesus and brought his brother Simon Peter to him.
+p:cons|He wanted to restore the purity of the church as it was in the days of the apostle Paul.
+p:jmar|He belonged to the community that grew from the followers of the monk Maron.
+p:bern2|He brought monasteries back to the Rule that Benedict had written.
+p:bori|He gave a home to disciples of Cyril and Methodius, who taught in the Slavic language.
+p:robm|He wanted monks to live strictly by the Rule of Benedict.
+p:albc|He was one of the hermits who asked Robert of Molesme to begin a new monastery with them.
+p:hard|He joined the monastery at Molesme and left it with Robert and Alberic to found Cîteaux.
+p:manz|He had followed Zwingli, but broke with him over infant baptism and the power of the city over the church.
+p:blau|He asked Conrad Grebel to baptize him, then baptized the others in the room.
+p:basc|He wanted to keep the rule of Francis as strictly as Francis had.
+p:fabe|He shared rooms with Ignatius and Xavier when they were students in Paris.
+p:melv|He taught in Geneva, where Beza welcomed him.
+p:fell|She came to faith when George Fox visited her home, and later married him.
+p:mack|He was drawn into Pietism, the movement for a living faith that Spener had begun.
+p:rand|The preaching and then the death of George Whitefield brought him to faith.
+p:schm|The Moravians, whom Zinzendorf led, sent him to the Cape.
+p:dgeo|He met George Liele, a friend from his childhood who had become a Baptist preacher.
+p:kngs|They founded the church together in 1810, with Samuel McAdow.
+p:bour|He wanted to return to the open-air preaching of the first Methodists.
+p:clow|He came to faith in the revival that Hugh Bourne had begun.
+p:rowl|They led the Methodist revival in Wales side by side.
+p:tcha|He came to faith when he heard Daniel Rowland preach.
+p:wsco|He worked beside Alexander Campbell and steadied the movement as it left the Baptists.
+p:puse|They led the Oxford Movement together, with John Henry Newman.
+p:arbo|They were sent together from Paris.
+p:chal|A book by William Wilberforce helped to bring him to a living faith.
+p:cran2|He came out of the Adventist movement that William Miller’s preaching had begun.
+p:jsm3|He was the eldest surviving son of Joseph Smith.
+p:elwh|She was a follower of William Miller and waited for Jesus to return in 1844.
+p:jwhi|He preached William Miller’s message that Jesus would soon return.
+p:jbat|He accepted William Miller’s message that Jesus would soon return.
+p:ruth|He read Russell’s books and joined the Bible Student movement.
+p:creu|They began the Swiss mission together.
+p:sbil|A visit of D. L. Moody to Belfast stirred his interest in mission.
+p:pcsc|A visit to the tomb of David Livingstone renewed his call to Africa.
+p:dwan|He joined Mokone’s Ethiopian Church before he turned to the Anglicans.
+p:isab|He proposed Aglipay as the head of the new church.
+p:chil|They sailed to Kenya together in 1902.
+p:hole|They sailed to Kenya together in 1902.
+p:fyou|Her parents belonged to the Plymouth Brethren, whom Darby helped to begin.
+p:lips|His family had taken up the Restoration Movement of the Campbells.
+p:unde|Both were among the first Presbyterian missionaries in Korea.
+p:appe|They arrived in Korea in the same year and worked on the Bible translation together.
+p:bres|He preached the holiness that Wesley had taught.
+p:hezm|He was baptized in the Spirit in 1906, and Seymour sent him out the next year.
+p:bron2|The Danish branch of the Sudan United Mission, which Kumm had founded, sent him.
+p:gcoo|They baptized each other in the name of the Lord Jesus Christ in April 1914.
+p:dpwi|Hutchinson claimed all authority as Chief Apostle. Williams and most of the Welsh churches could not accept that, and left.
+p:pwei|Cheng Jingyi, a leading pastor in Beijing, influenced him.
+p:mcal|He went to the Azusa Street mission in 1906 and brought its message back to Canada.
+p:zieg|He studied at Halle under Francke.
+p:arno|He studied the early Anabaptists and joined his community to the Hutterites.
+p:fars|The new church looked back to Jan Hus.
+p:wlee|He read Watchman Nee’s magazines after he came to faith, and then worked with him.
+p:toml|He joined the small church in the mountains where Spurling was a minister.
+p:laws|The mission was named after David Livingstone and worked against the slave trade that he had fought.
+p:abio|He prayed for her when she was in a trance, and they began the movement together.
+p:nava|They led the first conventions of the church together.
+p:davi|They began the Borneo mission together.
+p:jchu|Their meeting in 1929 is often called the spark of the revival.
+p:schw|They were sent to Minahasa together.
+p:mura|He met Paul Wei’s True Jesus Church on a visit to Taiwan in 1941.
+p:hawt|He and others from the school heard William Branham in 1947 and were stirred by it.
+p:phun|He left the Bible school in Saskatoon with Hawtin.
+p:elek2|He was the son of Engenas Lekganyane, who founded the church.
+p:frum|Athanasius made him a bishop and sent him back to Ethiopia.
+p:dost|They were married in 1954 and founded the church together.
+p:aoko|She helped to lead the movement in its first years.
+p:ahns|An Adventist minister baptized him in 1948, in the church that Ellen White had helped to found.
+p:carh|She joined him in Madrid and linked the group to the ideas of the Second Vatican Council.
+p:stor|They sought a deeper life in the Spirit together.
+p:bjon|They led the same stream of the movement.
+p:mitc|He was a minister in the Foursquare Church, which Aimee Semple McPherson had founded.
+p:pira|They were married and founded the church together.
+p:gumb|He took up the course that Charles Marnham had begun at the same church.
+p:cpri|They moved to Sydney together to begin the church.
+p:soar|He took up faith healing after he read a book by T. L. Osborn.
+p:kwar|They moved to California together and founded the church.
+p:virg|They worked in the same stream of the British house church movement.
+p:gull|He came from Calvary Chapel Costa Mesa, where Chuck Smith was the pastor.
+p:bobb|They founded and led the church together.
+p:cast|The small groups of David Yonggi Cho’s church in Seoul inspired his own plan.
+p:ecas|They founded the church together.
+p:ekma|He studied for a year at Hagin’s Bible school in Tulsa.
+p:mski|They founded and led the church together.
+p:sher|They founded the church together.
+p:suho|They founded the church together.
+p:rcla|He joined the Vineyard churches after one of their teams served in his church.
+p:murl|They founded Every Nation together with Rice Broocks.
+p:broo|They founded Every Nation together with Steve Murrell.
+p:vals|He was a pastor in Macedo’s church and left after disagreements with him.
+p:wyi|His church follows the Reformed teaching that goes back to Calvin.
+p:thmo2|They founded the church together.
+p:brya|Dowie sent him to South Africa.
+p:lind|He was influenced by John G. Lake when he was a boy in Portland.
