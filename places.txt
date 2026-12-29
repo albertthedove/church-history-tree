@@ -1147,3 +1147,4 @@ c:stri|Pskov|
 c:tabo|Tábor|
 c:este|Gunda Gunde|
 c:kong|M’banza-Kongo|
+c:cgmi|Benin City|

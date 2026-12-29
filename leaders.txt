@@ -70,7 +70,7 @@ jamb|George Liele|Dwight Fraser, President
 meus|Francis Asbury;Thomas Coke|
 acau|=The Church of England in the colonies. William Grant Broughton was the first bishop|Mark Short, Primate
 epis|Samuel Seabury;William White|Sean W. Rowe, Presiding Bishop
-msa||Pumla Nzimande, Presiding Bishop
+msa|=Methodist soldiers at the Cape such as George Middlemiss, then missionaries such as Barnabas Shaw and William Shaw|Pumla Nzimande, Presiding Bishop
 ame|Richard Allen|Marvin C. Zanders II, President of the Council of Bishops
 haug|Hans Nielsen Hauge|
 prim|Hugh Bourne;William Clowes|
@@ -78,7 +78,7 @@ burm|Adoniram Judson|Saw Samson, President
 ecbr||Silvia Beatrice Genz, Presiding Pastor
 ielb|=The Lutheran Church – Missouri Synod. No single founder|Geraldo Walmir Schüler, President
 ipbr|Ashbel Green Simonton|Juarez Marcondes Filho, President of the Supreme Council
-fwct||Tevita Koloa‘ia Havea, President
+fwct|George Tupou I|Tevita Koloa‘ia Havea, President
 plym|John Nelson Darby;Anthony Norris Groves;George Müller|=No single leader. Elders in each assembly guide it
 hick|Elias Hicks|
 lds|Joseph Smith|Dallin H. Oaks, President of the largest body, the LDS Church
@@ -107,7 +107,7 @@ free|B. T. Roberts|Keith Cowart, Bishop in the United States;Kaye Kolde, Bishop 
 coch|Joseph Smith III|Stassi D. Cramm, Prophet-President
 bata|Ludwig Ingwer Nommensen|Victor Tinambunan, Ephorus
 adve|Ellen G. White;James White;Joseph Bates|Erton Köhler, President
-newa||Helge Mutschler, Chief Apostle
+newa|Friedrich Wilhelm Schwartz;Heinrich Geyer;Carl Louis Preuss|Helge Mutschler, Chief Apostle
 salv|William Booth;Catherine Booth|Lyndon Buckingham, General
 ptai|James Laidlaw Maxwell;George Leslie Mackay|Ti Sik-khim, Moderator
 malg|=The Norwegian Missionary Society. Rainisoalambo began its revival movement in 1894|Denis Rakotozafy, President
@@ -116,7 +116,7 @@ ring|Te Kooti|
 cpsa|Robert Gray|Thabo Makgoba, Archbishop of Cape Town
 elcn|=The Finnish Missionary Society. Leonard Auala was the first Namibian bishop|
 jw|Charles Taze Russell;Joseph Franklin Rutherford|=A Governing Body leads together
-naga||Mar Pongener, General Secretary
+naga|=Missionaries of the American Baptist mission|Mar Pongener, General Secretary
 rece|George David Cummins|Ray R. Sutton, Presiding Bishop
 csci|Mary Baker Eddy|
 conv|=Gustaf Palmquist and three others, who began a Swedish Baptist church in Illinois in 1852|John K. Jenkins, President
@@ -165,7 +165,7 @@ nbca|R. H. Boyd|Samuel C. Tolbert Jr., President
 apcw|Daniel Powell Williams|
 agin|=Missionaries of the American Assemblies of God. No single founder|Abraham Thomas, Superintendent
 tjc|Paul Wei|=An International Assembly guides the churches together
-esto||Urmas Viilma, Archbishop
+esto|=Estonian Lutherans. Johan Kõpp and Jaan Kiivit Sr. led it through its first decades|Urmas Viilma, Archbishop
 czbr|=A union of the Lutherans and Reformed of the Czech lands. No single founder|Pavel Pokorný, Synodal Senior
 zafm|Edward Lion|
 pcgd|John C. Sinclair|
@@ -176,13 +176,13 @@ kimb|Simon Kimbangu|Simon Kimbangu Kiangani
 loca|Watchman Nee;Witness Lee|=No single leader. Each city’s church is led by its own elders
 latv|=The Lutheran Reformation in Latvia. Kārlis Irbe was the first archbishop|Rinalds Grants, Archbishop of Riga
 albo|Fan Noli|John, Archbishop of Tirana
-rope||Filip Ioan, President
+rope|Gheorghe Bradin|Filip Ioan, President
 tpm|Paul Ramankutty|Abraham Mathew, Chief Pastor
 cogp|A. J. Tomlinson|Tim Coalter, Presiding Bishop
 aogb||Glyn Barrett, National Leader
-polo||Metropolitan Sawa of Warsaw
+polo|Metropolitan Dionysius (Waledyński)|Metropolitan Sawa of Warsaw
 zcc|Engenas Lekganyane|Barnabas Lekganyane, Bishop
-cher|Moses Orimolade;Christianah Abiodun Akinsowon|
+cher|Moses Orimolade;Christianah Abiodun Akinsowon|=No single leader. The movement has many separate branches
 rata|Tahupōtiki Wiremu Rātana|=Two leaders since the church divided in 2023: Manuao Tamou, based at Rātana Pā, and Andre Meihana
 ucan|=A union of Methodists, Congregationalists and most Presbyterians. George C. Pidgeon was the first moderator|Kimberly Heath, Moderator
 zccz|Samuel Mutendi|Nehemiah Mutendi, Bishop
@@ -192,7 +192,7 @@ four|Aimee Semple McPherson|Randy Remington, President
 opus|Josemaría Escrivá|Fernando Ocáriz Braña, Prelate
 smal|Geevarghese Ivanios|Baselios Cleemis, Major Archbishop
 clal|Josiah Olunowo Ositelu|Rufus Okikiola Ositelu, Primate
-apng||L. O. Oladele, President
+apng|Joseph Shadare|L. O. Oladele, President
 mara|Johane Maranke|Nimrod Taguta, High Priest
 maso|Johane Masowe|
 eccg|=Protestant missions that began to work together in 1902. No single founder|André Bokundoa, President
@@ -231,7 +231,7 @@ elct|=Seven Lutheran churches that joined together. Stefano Moshi was the first 
 legi|Simeo Ondetto;Gaudencia Aoko|
 wmsc|Ahn Sahng-hong|Kim Joo-cheol, General Pastor
 neoc|Kiko Argüello;Carmen Hernández|Kiko Argüello, leader for life;Mario Pezzi, priest on the leading team;María Ascensión Romero, member of the leading team
-calv|Chuck Smith|
+calv|Chuck Smith|=No single leader. Each church is led by its own senior pastor
 jesm|Lonnie Frisbee|
 mkdo|=Dositej II, the first archbishop after the church was restored|Stefan, Archbishop of Ohrid
 sspx|Marcel Lefebvre|Davide Pagliarani, Superior General
@@ -239,7 +239,7 @@ oca|=Eight Russian monks who began a mission in Alaska in 1794|Tikhon Mollard, M
 cnic|=A union of several churches. No single founder|Paritosh Canning, Moderator
 tanz|=Anglican missions. John Sepeku was the first archbishop, from 1970|Maimbo Mndolwa, Archbishop
 gbic|H. L. Senduk|Rubin Adi Abraham, Chairman
-phcf|Wayman O. Mitchell|
+phcf|Wayman O. Mitchell|Greg Mitchell, Senior Pastor in Prescott
 idmj|Luis Eduardo Moreno;María Luisa Piraquive|María Luisa Piraquive
 pca|=About 260 congregations that left the southern Presbyterian church in 1973. No single founder|Melton Duncan, Moderator
 deep|William Kumuyi|William Kumuyi, General Superintendent
@@ -284,7 +284,7 @@ mira|Robert Kayanja|Robert Kayanja, Senior Pastor
 fgbf|Paul S. Morton|Joseph W. Walker III, Presiding Bishop
 kicc|Matthew Ashimolowo|Matthew Ashimolowo
 beli|K. P. Yohannan|Samuel Mor Theophilus, Metropolitan
-emba|Sunday Adelaja|
+emba|Sunday Adelaja|Sunday Adelaja, Senior Pastor
 evna|Phil Bonasso;Steve Murrell;Rice Broocks|Steve Murrell, President
 crcb|At Boshoff|At Boshoff
 hotr|Paul Adefarasin|Paul Adefarasin
@@ -422,7 +422,7 @@ ccap|Robert Laws|
 ipc|K. E. Abraham|
 oldk|=Greek believers who kept the old church calendar after 1924|=No single leader. The Old Calendarists have several separate synods
 olda|Carl Georg Klibbe|
-akur|Joseph Ng’ang’a|
+akur|Joseph Ng’ang’a|=No single leader. The movement has divided into several groups
 kale|=Missionaries of the Sudan Interior Mission, led by Thomas Lambie|
 cchi|Cheng Jingyi|
 latr|Maria Fraser|
@@ -436,7 +436,7 @@ aogn|=Nigerian prayer groups who joined with the Assemblies of God in 1934|Chidi
 gmim|Johann Friedrich Riedel;Johann Gottlieb Schwarz|Adolf K. Wenas, leader
 aoga|=Pentecostal assemblies that joined together in 1937|Joel Chelliah, National President
 stjo|Christina Nku|
-mita|Juanita García Peraza|
+mita|Juanita García Peraza|Rosinin Rodriguez
 uccj|=The government made 34 Protestant churches join. No single founder|
 sojc|Jun Murai|
 nine|Daudi Zakayo Kivuli|
@@ -485,7 +485,7 @@ icoc|Kip McKean|=No single leader. Regional groups of churches send delegates wh
 erit|=The Orthodox Church in Eritrea, after independence. Abune Philipos was its first patriarch|Basilos, Patriarch
 shou|Jin Tianming|
 toro|John Arnott;Randy Clark|
-casa|Cash Luna|
+casa|Cash Luna|Cash Luna
 ucsi|=Members in the Solomon Islands, when the joint church divided in 1996|
 lcmc|=ELCA congregations that objected to an agreement with the Episcopal Church|
 pknn|=Three Dutch churches that joined in 2004|Kees van Ekris, Secretary (scriba) of the General Synod
@@ -493,8 +493,8 @@ plsh|Russell Evans|Russell Evans, Senior Pastor with Samantha Evans
 cthy|Satish Kumar|Satish Kumar
 earl|Wang Yi|
 ecgj|Shepherd Bushiri|Shepherd Bushiri
-gmc|=Congregations that left the United Methodist Church|
-mfra|Jorge H. López|
+gmc|=Congregations that left the United Methodist Church|=Bishops oversee the whole church together
+mfra|Jorge H. López|Jorge H. López, Senior Pastor
 brea|Timothy Dzao|
 shof|Fred May;Lucille May|
 unit|=Followers of Jan Hus. No single founder|
@@ -522,4 +522,7 @@ stri|=A deacon named Karp is named as its founder, though little is certain.|
 tabo|Jan Žižka;Prokop the Great|
 este|Estifanos|
 kong|Nzinga a Nkuwu;Afonso I|
-cbnb||Filipe Ahrens Espindola, President
+cbnb|=A group of 52 Baptist churches that welcomed the gifts of the Spirit|Filipe Ahrens Espindola, President
+mong|=Missionaries of the Church of the East. No single founder is known|
+tang|=No founder is named in the sources found|
+cgmi|Benson Idahosa|

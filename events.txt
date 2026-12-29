@@ -1068,3 +1068,14 @@ c:kong|1491 King Nzinga a Nkuwu baptised;1518 Henrique, a prince of Kongo, made 
 c:steg|1949 Joseph Lekganyane installed as leader;1965 Takes the name St Engenas ZCC;1972 Joseph dies;1975 His son Engenas becomes bishop
 c:stjo|1970 The church divides;1988 Christina Nku dies
 c:tson|2024 Reunited after more than 30 years of division;2025 Marks 150 years
+c:hick|1826 Hicks’s Philadelphia sermon sets the Inner Light over Scripture;1827 Philadelphia Yearly Meeting divides;1828 The split spreads to New York, Baltimore, Ohio and Indiana;1830 Elias Hicks dies
+c:zion|1904 Daniel Bryant arrives from Dowie’s Zion;1908 Most join the new Apostolic Faith Mission;1910 Daniel Nkonyane leaves Wakkerstroom and settles in Charlestown;1996 A study counts about 40% of black South Africans in Zionist churches
+c:agsa|1917 Turney’s Transvaal mission joins the Assemblies of God;1932 Separates from the American church;2002 Its racially divided groups reunite
+c:fgc|1909 George Bowie is sent from New Jersey;1910 The Pentecostal Mission begins
+c:nomi|1907 Yohana Owalo tells of visions, the date the church itself gives for its start;1912 Expelled from Maseno over his beliefs;1921 Owalo dies and is buried at Oboch
+c:tile|1882 Nehemiah Tile leaves the Methodists;1884 Founds the church at Qokolweni;1891 Tile dies and Jonas Goduka succeeds him;1895 Chief Dalindyebo returns to the Methodists
+c:zafm|1920 Engenas Lekganyane joins;1925 Lekganyane leaves and founds the ZCC;1938 Edward Lion dies and his son Solomon follows him
+c:phan|2014 Founded on 7 August;2023 “Clap for Jesus” sets a record for the longest applause;2024 Marks ten years and moves to a new site in Naguru
+c:grac|2013 Joseph Prince’s The Power of Right Believing;2014 Paul Ellis’s The Hyper-Grace Gospel, and Michael Brown’s critical reply
+c:fgbf|1992 Begins as a movement among National Baptists;1994 First conference, in New Orleans;2015 Joseph W. Walker III becomes presiding bishop
+c:cgmi|1968 Formally opened in October;1981 Idahosa becomes a bishop;1989 Idahosa ordains David Oyedepo a bishop;1998 Idahosa dies and his widow Margaret leads the church

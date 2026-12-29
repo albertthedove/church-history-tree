@@ -565,7 +565,7 @@ c:aogn|A Nigerian group, the Church of Jesus Christ, joined with the Assemblies 
 c:akur*|Joseph Ng’ang’a and others began to pray and prophesy at Limuru around 1926. They wanted a faith free of European customs. Its link to the Presbyterian mission nearby is only a guess from the place.
 c:kale*|Thomas Lambie and the Sudan Interior Mission began in southern Ethiopia in 1927. The Italians drove the missionaries out. When they came back, a handful of believers had become thousands. The mission was not tied to one church, so the line shown is the nearest stream.
 c:cchi|Chinese leaders such as Cheng Jingyi wanted one Protestant church in place of many foreign ones. Presbyterians, Congregationalists and others joined in 1927.
-c:sibm*|The Borneo Evangelical Mission worked among the Lun Bawang and Kelabit people from 1928. It was not tied to one church, so the line shown is the nearest stream.
+c:sibm|The Borneo Evangelical Mission began it in 1928. Of its founders, Hudson Southwell was a Baptist, two were Anglicans and Carey Tolley was from the Church of the Brethren, so the line shown is only the nearest stream.
 c:gmim|The Minahasa churches had been part of the Dutch colonial state church since 1876. They became the first region with a church of its own in 1934.
 c:cctt|American Presbyterian missions had founded most of the congregations. They wanted one church for all Protestants in the country, and Baptists and others joined.
 c:uccj|Japan’s wartime government forced 33 Protestant churches into one body in 1941. After the war, Anglicans, Lutherans, Baptists and others left to rebuild their own churches. It also had Presbyterian and Congregational roots.
@@ -627,7 +627,7 @@ c:bpcr|Manoel de Mello was a construction worker who was converted in the Assemb
 c:ipda|David Miranda founded it in São Paulo in 1962. No mother church is on record, so the line shown is the nearest stream.
 c:iigd|R. R. Soares worked with Edir Macedo in the Universal Church. They parted in 1978 over teaching, and Soares founded his own church in 1980.
 c:impd*|Valdemiro Santiago had been a pastor in the Universal Church before he founded his own church in Sorocaba in 1998.
-c:rena|Estevam and Sônia Hernandes founded it in São Paulo in 1986. No mother church is on record, so the line shown is the nearest stream.
+c:rena|Estevam and Sônia Hernandes founded it in São Paulo in 1986, when they separated from the Pentecostal Church of the Bible of Brazil. That church is not on this tree, so the line shown is the nearest stream.
 c:lago|José Rego founded it as a Baptist church in the Lagoinha district of Belo Horizonte in 1957.
 c:mexp|Several American churches, mostly Presbyterian, began work in Mexico around 1872. They joined their efforts in the 1890s.
 c:lldm|Eusebio Joaquín served two wandering preachers named Saulo and Silas. In 1926 he said that God had renamed him Aarón in a vision and told him to leave them. He started his own church.
@@ -715,7 +715,7 @@ c:plsh|It began in 1997 as a conference and band at Paradise Community Church in
 c:mars|American Congregational missionaries began work there in 1857.
 c:ccig|Emmanuel Iren began a student fellowship in 2008 at Covenant University, which belongs to Winners’ Chapel. The church was founded in Lagos in 2012. He did not leave Winners’ Chapel in a dispute that is on record.
 c:fuli|Ntia I. Ntia founded it in Uyo in June 2000. No mother church is on record, so the line shown is the nearest stream.
-c:wlbc|Ayo and Stella Oritsejafor began it in a warehouse in 1987. No mother church is on record, so the line shown is the nearest stream.
+c:wlbc|Ayo Oritsejafor had been a pastor in Benson Idahosa’s Church of God Mission. He said that God told him to start a new church, and he and his wife Stella began it in 1987.
 c:pere|Charles Agyinasare founded it in Tamale, in the north of Ghana, in 1987. No mother church is on record, so the line shown is the nearest stream.
 c:doxa|Alan Platt founded it in 1996 within the Apostolic Faith Mission of South Africa.
 c:crcb|At and Nyretta Boshoff began it in the Red Cross Hall in Bloemfontein in 1994. No mother church is on record, so the line shown is the nearest stream.
@@ -879,3 +879,4 @@ c:stri*|Deacon Karp objected to the fees that clergy paid to be ordained. He sai
 c:tabo*|After Jan Hus was burned, some of his followers wanted to go much further than the moderate Hussites in Prague. They expected Christ’s return and took up arms.
 c:este*|Estifanos taught that monks owe worship to God alone and should run their own affairs. Emperor Zara Yaqob punished them harshly for refusing his orders.
 c:kong*|King Nzinga a Nkuwu asked Portugal for missionaries and was baptised. His son Afonso made the church part of the kingdom’s life.
+c:cgmi|It grew from a small prayer group led by Benson Idahosa and was formally opened in October 1968. No mother church is confirmed, so the line shown is the nearest stream.

@@ -120,7 +120,7 @@ chco|Churches of Christ|1906|rest|b|other|am|||Churches of Christ|Known for unac
 mari|Mariavites|1906|cath|b|cath|eu|||Mariavite Church|Polish movement founded on Feliksa Kozłowska’s visions.|
 apfp|Apostolic Faith (Portland)|1907|pent|b|pent|am|||Apostolic Faith Church|Florence Crawford left Azusa Street and built her own church in Oregon.|
 pckr|Presbyterian Church in Korea|1907|pcus|p|ref|as|||Presbyterianism in South Korea|Formed in the year of the great Pyongyang revival.|
-apfb|Apostolic Faith Church (Bournemouth)|1908|pent|g|pent|eu|||Apostolic Faith Church|Britain’s first Pentecostal denomination.|
+apfb|Apostolic Faith Church (Bournemouth)|1908|pent|g|pent|eu||||Britain’s first Pentecostal denomination.|
 chil|Methodist Pentecostal (Chile)|1909|meth|b|pent|am|||Methodist Pentecostal Church of Chile|Willis Hoover’s Methodists in Valparaíso were put out after a Pentecostal revival.|
 ccb|Christian Congregation in Brazil|1910|pent|p|pent|am|||Christian Congregation in Brazil|Founded by the Italian-American Luigi Francescon.|
 adbr|Assemblies of God (Brazil)|1911|pent|p|pent|am|,b,b|1|Assembleias de Deus|Started in Belém by the Swedes Daniel Berg and Gunnar Vingren. Now one of the largest Pentecostal churches anywhere.|
@@ -415,7 +415,7 @@ plsh|Planetshakers (Melbourne)|2004|aoga|g|pent|oc|||Planetshakers Church|A chur
 mars|Marshall Islands Congregational|1857|cong|p|ref|oc|||United Church of Christ – Congregational in the Marshall Islands|The largest church in the Marshall Islands.|
 ccig|Celebration Church International|2012|winn|i|pent|af|||Celebration Church International|A young Nigerian church led by Emmanuel Iren, with campuses in Britain and North America.|
 fuli|Full Life Christian Centre|2000|char|i|pent|af|||Full Life Christian Centre|One of the largest congregations in the south of Nigeria.|
-wlbc|Word of Life Bible Church (Warri)|1987|pent|i|pent|af|||Word of Life Bible Church|The church founded by Ayo Oritsejafor.|
+wlbc|Word of Life Bible Church (Warri)|1987|cgmi|g|pent|af|||Word of Life Bible Church|The church founded by Ayo Oritsejafor.|
 pere|Perez Chapel (Ghana)|1987|char|i|pent|af|||Perez Chapel International|A Ghanaian church first called Word Miracle Church.|
 doxa|Doxa Deo|1996|afm|g|pent|sa|||Doxa Deo Church|A church with many campuses that works for the good of its cities. It belongs to the Apostolic Faith Mission.|
 crcb|CRC (Bloemfontein)|1994|char|i|pent|sa||||A large South African church led by At Boshoff.|
@@ -454,3 +454,4 @@ stri|Strigolniki|1350|orth|b|root|eu|||Strigolniki|A movement in Pskov and Novgo
 tabo|Taborites|1420|huss|b|luth|eu|||Taborites|The radical wing of the Hussites. They built the town of Tábor, shared their goods and rejected whatever they did not find in the Bible.|1452
 este|Stephanites|1430|aksu|r|orth|af|||Stephanites|Ethiopian monks who held closely to Scripture and refused to bow to the emperor.|1550
 kong|Catholic Church in Kongo|1491|cath|p|cath|af|||Catholic Church in Kongo|One of the first Catholic churches in sub-Saharan Africa, led largely by the Kongo’s own kings and teachers.|
+cgmi|Church of God Mission (Nigeria)|1968|pent|i|pent|af|||Church of God Mission International|Benson Idahosa’s church in Benin City, which trained many of Nigeria’s Pentecostal leaders.|

@@ -187,3 +187,8 @@ prem|||c
 telc||2023|c
 pcus-0||2026|s|the church’s own site|https://pcusa.org/news-storytelling/news/2026/7/2/pumroy-cordero-and-schondelmeyer-are-elected-moderators-first-ballot
 pcus-1||2026|s|the church’s own site|https://pcusa.org/news-storytelling/news/2026/7/2/pumroy-cordero-and-schondelmeyer-are-elected-moderators-first-ballot
+phcf||2004|s|the church’s own site|https://prescottpottershouse.com/our-staff
+emba|||c
+mita||2012|c
+casa|||c
+mfra|||c

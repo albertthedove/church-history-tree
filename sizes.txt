@@ -419,3 +419,7 @@ c:oldk||500,000 to 800,000 people in Greece, by estimate|2005|r|Old Calendarists
 c:shem||about 6.7 million followers, by one report||r|Nazareth Baptist Church
 c:hchm||roughly 400,000 people in Britain|2000|r|British New Church Movement
 c:cont||about 400,000 members in the largest group, the Traditional Anglican Communion|2014|r|Continuing Anglican movement
+c:cgmi|S|||r|Church of God Mission International
+c:pckr||about 5.7 million Presbyterians in South Korea|2021|r|Presbyterianism in South Korea
+c:maso||more than 500,000 people|1973|r|Johane Masowe
+c:zccz||more than 250,000 members in Samuel Mutendi’s time||r|Samuel Mutendi

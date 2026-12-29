@@ -153,7 +153,6 @@ c:pknn|1,458 congregations||r|Protestant Church in the Netherlands
 c:acna|1,005 congregations|2025|r|Anglican Church in North America
 c:nalc|557 congregations|2025|o|North American Lutheran Church
 c:epuf|1,000 congregations||r|United Protestant Church of France
-c:gmc|7,000 churches||o|Global Methodist Church
 c:mira|more than 1,000 churches in Uganda||r|Miracle Centre Cathedral
 c:pere|more than 400 branches in 26 countries||r|Perez Chapel International
 c:wmsc|found in 175 countries|2024|o|World Mission Society Church of God
@@ -162,7 +161,11 @@ c:ocuk|6,185 parishes|2022|r|Orthodox Church of Ukraine
 c:uocm|8,097 parishes|2024|r|Ukrainian Orthodox Church (Moscow Patriarchate)
 c:sspx|733 priests and about 1,480 workers in all||r|Society of Saint Pius X
 c:aogb|654 congregations in Great Britain|2025|r|Assemblies of God in Great Britain
-c:calv|1,800 congregations||r|Calvary Chapel Association
 c:c3|more than 500 churches|2019|r|C3 Church Global
 c:gmc|7,000 congregations|2026|o|Global Methodist Church
 c:evna|churches in 86 countries|2026|r|Every Nation Churches & Ministries
+c:metg|22 dioceses||r|Methodist Church Ghana
+c:iigd|more than 2,000 churches in Brazil|2015|r|International Grace of God Church
+c:bpcr|more than 1,000 churches in Brazil||r|Brazil for Christ Pentecostal Church
+c:mfm|over 300 churches in Nigeria||r|Mountain of Fire and Miracles Ministries
+c:zaog|found in 168 nations and states||o|Ezekiel Guti
