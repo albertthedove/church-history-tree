@@ -572,3 +572,4 @@ p:vals|His church has reported 6,000 temples in 24 countries.
 p:hodg|His church draws about 60,000 people each week.
 p:evan|Planetshakers counted more than 21,000 members in 2022.
 p:bush|His church drew over 95,000 people to its largest services in 2017.
+p:moko|His church joined the African Methodist Episcopal Church in 1896, and it opened the way for many independent African churches.

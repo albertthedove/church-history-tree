@@ -1124,3 +1124,4 @@ p:pant|180 Leads the school at Alexandria by about now;200 Dies at about this da
 p:papi|110 Writes his five books on the Lord’s sayings, by the usual dating
 p:sche|1811 Becomes a professor in Breslau;1817 Refuses the united Communion service;1830 Suspended;1832 Leaves Prussia;1843 Dies in Nuremberg
 p:engl|1776 The River Brethren gather, with him as their first bishop
+p:moko|1874 Baptized in Durban;1887 Ordained a Methodist minister;1892 Resigns and begins the Ethiopian Church;1931 Dies
