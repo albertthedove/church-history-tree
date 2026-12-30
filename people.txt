@@ -233,7 +233,7 @@ fpop|Pope Francis|1958|2025|loyo|i|cath|1936|Pope Francis|First Jesuit pope.|fra
 dupl|David du Plessis|1936|1987|wigg|i|pent|1905|David du Plessis|South African who took Pentecostal experience to older churches.|
 bhen|Nicholas Bhengu|1929|1985|lake|x|pent|1909|Nicholas Bhengu|Led the Back to God Crusade.|
 bran|William Branham|1933|1965|bosw|w|pent|1909|William M. Branham|Set off the healing revival. His later teaching was widely rejected.|
-prce|Charles S. Price|1921|1947|mcph|c|pent|1887|Charles S. Price|Congregational pastor who became a healing evangelist.|
+prce|Charles S. Price|1921|1947|mcph|c|pent|1887||Congregational pastor who became a healing evangelist.|
 kuhl|Kathryn Kuhlman|1923|1976|prce|i|pent|1907|Kathryn Kuhlman|Healing evangelist with a national television audience.|mcph:i
 orob|Oral Roberts|1947|2009|bran|w|pent|1918|Oral Roberts|Tent evangelist who took healing ministry to television.|
 aaal|A. A. Allen|1949|1970|orob|i|pent|1911|A. A. Allen|Healing evangelist who held racially mixed meetings.|
@@ -490,7 +490,7 @@ cjin|Cheng Jingyi|1910|1939|hudt|x|other|1881||Chinese pastor who worked for one
 escr|Josemaría Escrivá|1925|1975|lisi|x|cath|1902||Spanish priest who founded Opus Dei, which teaches that everyday work can be holy.|
 frsr|Maria Fraser|1928|1950|lake|x|pent||Apostolic Faith Mission of South Africa|Led a group out of the Apostolic Faith Mission in 1928 and began the Latter Rain Mission.|
 sout|Hudson Southwell|1928|1999|hudt|x|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo, and later wrote its story.|
-davi|Frank Davidson|1928|1942|sout|w|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo.|
+davi|Frank Davidson|1928|1945|sout|w|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo.|
 nsib|Simeoni Nsibambi|1929|1978|crow|x|angl||East African Revival|Ugandan Christian whose search for a holy life helped to start the East African Revival.|
 jchu|Joe Church|1929|1989|nsib|w|angl|1899|John Edward Church|English missionary doctor who went to Rwanda in 1927, and a leader of the East African Revival.|
 osit|Josiah Olunowo Ositelu|1925|1966|orim|x|pent|1902||Nigerian prophet who founded the Church of the Lord (Aladura).|

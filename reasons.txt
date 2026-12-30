@@ -463,7 +463,7 @@ p:leka|He led the Transvaal churches under Lion. They fell out over authority, a
 p:bart|He taught himself Reformed theology from Calvin when he was a new professor.
 p:tozr|He joined Simpson’s Alliance and wrote a life of him.
 p:nee|Margaret Barber lent him Darby’s and other Brethren books.
-p:prce*|He went to McPherson’s meetings meaning to criticise and was won over.
+p:prce|He went to McPherson’s meetings meaning to criticise and was won over.
 p:mute|He was baptised in the Transvaal and worked with Lekganyane.
 p:kuhl*|She was linked through her sister’s husband to Price’s circle of healing evangelists.
 p:bonh|He read Barth as a student and called his theology a liberation, though he was critical of parts.

@@ -1125,3 +1125,4 @@ p:papi|110 Writes his five books on the Lord’s sayings, by the usual dating
 p:sche|1811 Becomes a professor in Breslau;1817 Refuses the united Communion service;1830 Suspended;1832 Leaves Prussia;1843 Dies in Nuremberg
 p:engl|1776 The River Brethren gather, with him as their first bishop
 p:moko|1874 Baptized in Durban;1887 Ordained a Methodist minister;1892 Resigns and begins the Ethiopian Church;1931 Dies
+p:prce|1921 Comes to faith at McPherson’s meetings in San Jose;1923 Preaches to more than 250,000 people in three weeks;1926 Starts the magazine Golden Grain;1947 Dies
