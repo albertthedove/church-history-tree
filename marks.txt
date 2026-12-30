@@ -501,3 +501,4 @@ p:schl|faith|m|Described faith as a feeling of complete dependence on God.|Wikip
 c:soci|bible|m|Argued from the Bible that it nowhere names the Trinity. They also rejected teachings that they found contrary to sound reason.|Wikipedia: Socinianism|https://en.wikipedia.org/wiki/Socinianism
 c:soci|christ|m|Rejected the teaching that Christ’s death paid the debt of our sins.|Wikipedia: Socinianism|https://en.wikipedia.org/wiki/Socinianism
 c:tabo|faith|e|They lived before this became the dividing question of the Reformation.|Wikipedia: Sola fide|https://en.wikipedia.org/wiki/Sola_fide
+c:nine|creed|y|It holds the doctrine of the Trinity, and believes that Jesus will return as judge.|Wikipedia: African Israel Church Nineveh|https://en.wikipedia.org/wiki/African_Israel_Church_Nineveh
