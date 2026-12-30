@@ -1106,3 +1106,21 @@ p:tjon|1840 Sets out for India with his wife Anne;1842 Writes a Khasi reader;184
 p:vlnt|140 Teaching in Rome by about now;165 Dies at about this time
 p:basc|1525 The Pope lets him wear the hooded habit and live in strict poverty;1528 The Pope approves the Capuchins;1529 Elected as their first leader;1537 Returns to his old order at about this time
 p:cons|653 A traveller gives him copies of the Gospels and Paul’s letters;684 Put to death, by the usual dating
+p:cnku|1924 Baptized into the Apostolic Faith Mission with her husband Lazarus;1939 Has a vision to build a church near Johannesburg
+p:akin|1927 Baptized in the Anglican Church;1931 Joins the Cherubim and Seraphim;1940 Healed after a dream, and accepts his call;1947 Starts a fellowship in Lagos;1952 It becomes the Redeemed Christian Church of God;1973 Enoch Adeboye joins;1980 Dies at 71
+p:sbil|1887 Arrives among the Ibeno people;1890 Founds the Qua Iboe Mission;1938 Honoured by the British king;1942 Dies in Ibeno
+p:kaya|1991 Founds the Miracle Centre;2004 The present cathedral opens in Kampala
+p:clow|1810 Joins in founding Primitive Methodism;1819 Takes it to Hull;1844 His journal is printed;1851 Dies in Hull
+p:wsco|1818 Moves to New York;1827 Hired as an evangelist;1832 Starts The Evangelist;1836 Publishes The Gospel Restored;1861 Dies
+p:joda|726 The emperor bans icons, and John writes in their defence;735 Ordained a priest;749 Dies at Mar Saba, by tradition
+p:grth|233 Studies under Origen from about now;270 Dies in Pontus
+p:sozz|1562 Belongs to the Italian church in Geneva;1578 Finishes his main book, On Jesus Christ the Saviour;1583 Forced to leave Kraków;1598 A mob drives him out of Kraków again;1604 Dies at Lusławice
+p:tati|165 His teacher Justin is killed, and he later leaves the church in Rome
+p:nino|326 King Mirian makes Christianity the faith of Iberia, at about this date
+p:wilq|893 Becomes duke of Aquitaine;910 Founds the abbey of Cluny;918 Dies
+p:jmar|687 Becomes patriarch, by tradition;707 Dies at Kfarhy, by tradition
+p:marn|405 John Chrysostom writes to him at about this date;410 Dies at about this date
+p:pant|180 Leads the school at Alexandria by about now;200 Dies at about this date
+p:papi|110 Writes his five books on the Lord’s sayings, by the usual dating
+p:sche|1811 Becomes a professor in Breslau;1817 Refuses the united Communion service;1830 Suspended;1832 Leaves Prussia;1843 Dies in Nuremberg
+p:engl|1776 The River Brethren gather, with him as their first bishop
