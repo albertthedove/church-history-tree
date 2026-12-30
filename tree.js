@@ -1,4 +1,6 @@
 {
+// the size of the window, read once and kept, because asking for it while drawing makes the browser work out the whole page again
+let VW=innerWidth, VH=innerHeight;
 const $=i=>document.getElementById(i), NOW=new Date().getFullYear();
 // chosen so that every two stay apart in hue or in lightness, also for colour-blind readers, and each stands out on every tab's background
 const COL={root:'#f3f6ee',orth:'#89b501',cath:'#f85ba8',luth:'#7483fe',ref:'#96ffec',angl:'#db97fd',meth:'#b08759',bapt:'#01a4c1',pent:'#fd9681',aic:'#399100',other:'#b9c3c2'};
@@ -8,9 +10,11 @@ const TINT={churches:['#0d2227','#5cc3d6'],people:['#0f2b1c','#6fd596'],revivals
 let bg=TINT.churches[0];
 const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.slice(i,i+2),16)*(1-t)+parseInt(b.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
 // Churches has one tree and four menus. show: the major splits or every church. fam and reg: one family or region, or '' for all. by: what the colours stand for, a family or one of the doctrines.
-const st={view:'churches',show:'main',fam:'',reg:'',by:'family',more:false,follow:{}};
+const st={view:'churches',show:'main',fam:'',reg:'',by:'family',pos:'',pfam:'',more:false,follow:{}}; // pos: chosen positions on the doctrine that gives the colours. pfam: chosen families on the People tab. fam, pos and pfam can hold several, with commas.
+const among=(s,k)=>!s||s.split(',').includes(k);
 const DOC={grace:0,baptism:1,gifts:2}, placed=n=>DOCTRINES[st.by][1][(n.doc||'').split(',')[DOC[st.by]]];
-const picks=(n,o={})=>{const q={...st,...o};return(q.show==='all'||n.main)&&(!q.fam||n.fam===q.fam)&&(!q.reg||n.reg.split(' ').includes(q.reg))};
+const stand=n=>(n.doc||'').split(',')[DOC[st.by]]||'none';
+const picks=(n,o={})=>{const q={...st,...o};return(q.show==='all'||n.main)&&among(q.fam,n.fam)&&(!q.pos||st.by==='family'||among(q.pos,stand(n)))&&(!q.reg||n.reg.split(' ').includes(q.reg))};
 const howMany=o=>CHURCHES.filter(n=>picks(n,o)).length;
 // the seven tabs this page had before: links to them open the matching menus
 const OLD={splits:{},all:{show:'all'},families:{show:'all',fam:'pent'},regions:{show:'all',reg:'af'},doctrines:{by:'grace'}};
@@ -27,7 +31,7 @@ const VMIN=.4, VMAX=4;
 const S=t=>{let y=0;for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9;if(t<=a)break;y+=(Math.min(t,b)-a)*SC[i][1]}return y*V};
 const inv=y=>{y/=V;for(let i=0;i<SC.length;i++){const a=SC[i][0],b=SC[i+1]?SC[i+1][0]:1e9,h=(b-a)*SC[i][1];if(y<=h)return a+y/SC[i][1];y-=h}};
 const T0=()=>st.view==='people'?-4:30, isP=()=>st.view==='people';
-const key=()=>st.view+(st.view==='churches'?[st.show,st.fam,st.reg].join():'');
+const key=()=>st.view+(st.view==='churches'?[st.show,st.fam,st.reg,st.pos].join():st.view==='people'?st.pfam:'');
 const fy=t=>t<1?'c. '+(1-Math.round(t)-(t===-4?1:0))+' BC':t<1000?'AD '+Math.round(t):''+Math.round(t);
 const ease=u=>u<=0?0:u>=1?1:u*u*(3-2*u);
 const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -40,7 +44,7 @@ let L; // current layout
 // A line takes up width only while it exists, so the tree widens as history does and lines never cross.
 function layout(){
   const v=st.view, src=v==='revivals'?WAVES:v==='people'?PEOPLE:CHURCHES, by={};src.forEach(n=>by[n.id]=n);
-  const hit=v==='churches'?n=>picks(n):()=>true;
+  const hit=v==='churches'?n=>picks(n):v==='people'?n=>among(st.pfam,n.fam):()=>true;
   const keep=new Map();src.filter(hit).forEach(n=>{keep.set(n.id,1);let p=by[n.p];while(p){if(!keep.has(p.id))keep.set(p.id,hit(p)?1:0);p=by[p.p]}});
   const nodes=src.filter(n=>keep.has(n.id)).map(n=>({...n,on:keep.get(n.id),kids:[],out:[]})), id={};
   nodes.forEach(n=>id[n.id]=n);nodes.forEach(n=>{if(n.p)id[n.p].kids.push(n)});
@@ -54,7 +58,7 @@ function layout(){
   nodes.forEach(n=>{n.y=S(n.s)-y0;n.ye=n.e?S(n.e)-y0:1e9;n.last=Math.max(n.ye,...n.kids.map(k=>S(k.s)-y0+10));n.x=new Float32Array(R)});
   L={v,nodes,id,root,order,y0,H,R};tens(hit);scale()}
 // how many lines begin in each ten years, counted over the full set of names even when the tree shows fewer
-function tens(hit){const all=L.v==='revivals'?WAVES.filter(n=>n.p):STARTS[L.v==='people'?1:0].map(([id,name,s,k,fam,reg,main,nd])=>({id,name,s,k,fam,reg,main,nd})).filter(hit), by=new Map();
+function tens(hit){const all=L.v==='revivals'?WAVES.filter(n=>n.p):STARTS[L.v==='people'?1:0].map(([id,name,s,k,fam,reg,main,nd])=>({id,name,s,k,fam,reg,main,nd,doc:BY.c.get(id)?.doc})).filter(hit), by=new Map();
   all.sort((a,b)=>a.s-b.s).forEach(n=>{const d=Math.floor(n.s/10)*10;if(!by.has(d))by.set(d,{d,l:[],on:0});const q=by.get(d);q.l.push(n);if(L.id[n.id])q.on++});
   L.tens=by;L.most=Math.max(1,...[...by.values()].map(q=>q.l.length));L.part=[...by.values()].some(q=>q.on<q.l.length);
   L.busy=[...by.values()].filter(q=>q.l.length>2).sort((a,b)=>b.l.length-a.l.length||a.d-b.d).slice(0,6)}
@@ -78,7 +82,7 @@ const X=(n,y)=>{const r=Math.max(0,Math.min(L.R-1.001,y/ROW)),i=r|0,f=r-i;return
 const OUT='#9aa3a4';
 const GOLD='#ffd873'; // for Jesus alone: no church or view uses it
 const LIGHT=Object.fromEntries(Object.entries(COL).map(([k,c])=>[k,mix(c,'#ffffff',.25)]));
-const colour=n=>{if(n.id==='jesus')return GOLD;if(n.mk?.creed&&n.mk?.creed[0]==='o')return OUT;if(st.view==='churches'&&st.by!=='family'){const c=placed(n);return c?c[1]:'#d3dbda'}return st.view==='churches'&&st.fam?LIGHT[n.fam]:COL[n.fam]}; // one family alone fills the tree, so its lines are drawn lighter
+const colour=n=>{if(n.id==='jesus')return GOLD;if(n.mk?.creed&&n.mk?.creed[0]==='o')return OUT;if(st.view==='churches'&&st.by!=='family'){const c=placed(n);return c?c[1]:'#d3dbda'}return st.view==='churches'&&st.fam&&!st.fam.includes(',')?LIGHT[n.fam]:COL[n.fam]}; // one family alone fills the tree, so its lines are drawn lighter
 // the four belief questions, answered on each card
 const BOX={creed:'Trinity and Christ',bible:'Scripture alone',faith:'Faith alone',christ:'Christ alone'}, ASK={creed:'Holds the Nicene Creed: one God, Father, Son and Holy Spirit, and Jesus fully God and fully man',bible:'The Bible is the final authority, above tradition, popes or new revelations',faith:'We are made right with God through faith, not faith plus works',christ:'No prayers to Mary or the saints'}, ANS={y:'Yes',n:'No',m:'Mixed',e:'Not yet debated',l:'Likely yes','?':'Not checked'};
 const ans=(n,k)=>{const v=n.mk?.[k]?.[0];return{o:'n',d:'m',w:'y'}[v]||v||'?'};
@@ -89,27 +93,31 @@ const chain=n=>{const a=[];for(;n;n=L.id[n.p])a.unshift(n);return a};
 const tip=(path,y)=>path.filter(n=>n.y<=y).pop()||path[0];
 
 // ---------- drawing ----------
-const fit=cv=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),W=Math.round(r.width*d),H=Math.round(r.height*d);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,r.width,r.height);return[c,r.width,r.height]};
+// writes to the page only when the value is new
+const css=(e,k,v)=>{const m=e.was||(e.was={});if(m[k]!==v){m[k]=v;e.style[k]=v}}, text=(e,s)=>{if(e.said!==s){e.said=s;e.textContent=s}};
+let fine=2; // how many dots the canvas has for each point, at most. Fewer where the phone can't keep up.
+const fit=cv=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,fine),W=Math.round(r.width*d),H=Math.round(r.height*d);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,r.width,r.height);return[c,r.width,r.height]};
 // a phone, upright or on its side: the tree gets the whole screen, and both maps open when asked for
-const phone=()=>innerWidth<800||innerHeight<480, side2=()=>innerWidth>innerHeight&&innerWidth>=560, open={map:false,world:false};
-const mapW=()=>phone()?0:innerWidth<1000?110:168;
-const viewH=()=>Math.min(innerHeight,1400);
+const phone=()=>VW<800||VH<480, side2=()=>VW>VH&&VW>=560, open={map:false,world:false};
+const mapW=()=>phone()?0:VW<1000?110:168;
+const viewH=()=>Math.min(VH,1400);
 // what a visitor chose, kept between visits where the browser allows it
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem('cht-'+k);v===null?localStorage.removeItem('cht-'+k):localStorage.setItem('cht-'+k,v)}catch{return null}};
 // the world map: a column on the right that can be dragged wider or narrower, or on a phone a strip that opens above the year buttons
-const WMIN=220, wMax=()=>Math.max(WMIN,Math.min(innerWidth*.6,innerWidth-leftW()-360));
+const WMIN=220, wMax=()=>Math.max(WMIN,Math.min(VW*.6,VW-leftW()-360));
 let wide=+keep('w')||0; // the chosen width, 0 for the usual one
 let trip=null; // the guided journey under way: {j: which journey, i: which stop}
-const worldW=()=>phone()?trip&&side2()?Math.round(Math.min(360,innerWidth*.5)):open.world&&side2()?Math.round(innerWidth*.42):0:Math.round(Math.max(WMIN,Math.min(wMax(),wide||(innerWidth>=1200?Math.min(430,innerWidth*.29):250))));
+const worldW=()=>phone()?trip&&side2()?Math.round(Math.min(360,VW*.5)):side2()&&!$('key').hidden?Math.round(Math.min(300,VW*.42)):open.world&&side2()?Math.round(VW*.42):0:Math.round(Math.max(WMIN,Math.min(wMax(),wide||(VW>=1200?Math.min(430,VW*.29):250))));
 const stripH=()=>phone()&&open.world&&!side2()?Math.round(viewH()*.36):0;
-const rulW=()=>phone()?44:innerWidth<1000?60:80, leftW=()=>mapW()+rulW(); // the year ruler stands between the small map and the tree
+const rulW=()=>phone()?44:VW<1000?60:80, leftW=()=>mapW()+rulW(); // the year ruler stands between the small map and the tree
 // the menu slides away as the reader scrolls down. inset: whether it still takes up room at the top
 let gone=false, inset=true;
 // topH: how much of the tree the menu covers, which is nothing at the very start, where the tree begins right below it. barB: where the menu ends on the screen
 const topH=()=>{if(!inset)return 0;const b=$('bar').offsetHeight;return Math.max(0,Math.min(b,b-$('tree').getBoundingClientRect().top))}, barB=()=>inset?Math.max(0,$('bar').getBoundingClientRect().bottom):0;
 let Z=1; // how wide the main tree is drawn: under 1 shows more of it
 const zMin=()=>Math.min(1,viewW()/2/(L.max+30)), ZMAX=3;
-const viewW=()=>document.documentElement.clientWidth-leftW()-worldW();
+let docW=document.documentElement.clientWidth;
+const viewW=()=>docW-leftW()-worldW();
 // g: ox + X*kx, oy + y*ky; draws y in [a,b] of the tree
 function trace(c,n,a,b,g){const step=ROW/(g.fine||1);c.beginPath();c.moveTo(g.ox+X(n,a)*g.kx,g.oy+a*g.ky);for(let y=Math.ceil((a+.01)/step)*step;y<b;y+=step)c.lineTo(g.ox+X(n,y)*g.kx,g.oy+y*g.ky);c.lineTo(g.ox+X(n,b)*g.kx,g.oy+b*g.ky);c.stroke()}
 function lines(c,g,a,b,o={}){
@@ -174,7 +182,7 @@ let M; // overview map geometry
 const mapOn=()=>!phone()||open.map;
 function drawMap(){
   if(!mapOn()){M=null;return}
-  const [c,w,h]=fit($('mapc')), pad=innerWidth<600?4:10, half=Math.max(L.max+30,viewW()/2);
+  const [c,w,h]=fit($('mapc')), pad=VW<600?4:10, half=Math.max(L.max+30,viewW()/2);
   M={w,h,cx:w/2,kx:(w/2-pad)/half,ky:(h-16)/L.H,top:8};
   if(w>90){c.font='13px Figtree,sans-serif';c.fillStyle='#b3c0c0';c.textBaseline='middle';[500,1000,1500,1800,1900,2000].forEach(t=>{const y=M.top+(S(t)-L.y0)*M.ky;c.fillText(t,8,y);})}
   EVENTS.forEach(e=>{if(!EV[e.k]||e.y<T0())return;const y=M.top+(S(e.y)-L.y0)*M.ky;c.fillStyle='#ffffff';c.globalAlpha=e.k==='c'?.75:.4;c.fillRect(w-(w>90?9:5),y-.5,w>90?9:5,1)});c.globalAlpha=1;
@@ -190,11 +198,11 @@ let G0, hot=null, hotAt=null, shown=null, hits=[], pool=new Map(); // shown: the
 const said=n=>{const p=L.id[n.p];return p?`${KIND[n.k][isP()?1:0]||KIND[n.k][0]||KIND[n.k][1]} ${p.name}`:''};
 // lines for major events: which kinds are drawn, the one whose card is open, the one under the pointer, and where they are on screen
 const EV={c:true,w:true};let evOn=null, evHot=null, evHits=[];const evPool=new Map();
-function evTags(tags,mw){const cl=$('clock'),low=cl.offsetTop+cl.offsetHeight+8,edge=leftW()+viewW()/2-(phone()?70:140);evPool.forEach((a,i)=>{if(!tags.has(i)){a.remove();evPool.delete(i)}});
-  const mid=leftW()+viewW()/2, words=['era','now'].map(k=>{const q=$(k);return[cl.offsetTop+q.offsetTop,cl.offsetTop+q.offsetTop+q.offsetHeight,mid-q.offsetWidth/2-6]});
-  tags.forEach((Y,i)=>{let a=evPool.get(i);if(!a){const e=EVENTS[i];a=document.createElement('button');a.type='button';a.className='ev '+e.k;a.dataset.e=i;a.innerHTML=`<b>${e.y}</b> ${esc(e.n)}`;a.setAttribute('aria-label',`${e.y}, ${e.n}. ${e.k==='c'?'Church':'World'} history`);$('evs').append(a);evPool.set(i,a)}
-    a.style.transform=`translate(${mw+6}px,${Y}px) translateY(-50%)`;a.classList.toggle('hot',i===evOn||i===evHot);
-    a.w??=a.offsetWidth;a.style.visibility=Y<low&&mw+6+a.w>edge||words.some(q=>Y>q[0]-13&&Y<q[1]+13&&mw+6+a.w>q[2])?'hidden':''})} // a label never covers the year or the words under it
+function evTags(tags,mw,top){const cl=$('clock'),low=top+cl.offsetHeight+8,edge=leftW()+viewW()/2-(phone()?70:140);evPool.forEach((a,i)=>{if(!tags.has(i)){a.remove();evPool.delete(i)}});
+  const mid=leftW()+viewW()/2, words=['era','now'].map(k=>{const q=$(k);return[top+q.offsetTop,top+q.offsetTop+q.offsetHeight,mid-q.offsetWidth/2-6]});
+  tags.forEach((Y,i)=>{Y=Math.round(Y);let a=evPool.get(i);if(!a){const e=EVENTS[i];a=document.createElement('button');a.type='button';a.className='ev '+e.k;a.dataset.e=i;a.innerHTML=`<b>${e.y}</b> ${esc(e.n)}`;a.setAttribute('aria-label',`${e.y}, ${e.n}. ${e.k==='c'?'Church':'World'} history`);$('evs').append(a);evPool.set(i,a)}
+    css(a,'transform',`translate(${mw+6}px,${Y}px) translateY(-50%)`);a.classList.toggle('hot',i===evOn||i===evHot);
+    a.w??=a.offsetWidth;css(a,'visibility',Y<low&&mw+6+a.w>edge||words.some(q=>Y>q[0]-13&&Y<q[1]+13&&mw+6+a.w>q[2])?'hidden':'')})} // a label never covers the year or the words under it
 let dec=null, decHot=null; // the ten years whose card is open, and those under the pointer
 const perYear=t=>{let k=SC[0][1];SC.forEach(([a,b])=>{if(t>=a)k=b});return k*V};
 // The ruler. Ticks stand one, five or ten years apart, whichever has room. Bar length is a count, so it can be compared where the scale differs.
@@ -233,15 +241,15 @@ const ICON={cross:'M24 5v38M13 16h22',
 const SPRINKLE=['cross','fish','lamp','vine','dove','bread','lamb','thorns','book','staff','tomb','wheat','star','crown'], ART={};
 const DEPTH=()=>calm()?1:.4; // how far the layer moves for each step of the tree; the same as the tree where less motion is asked for
 const chance=k=>{const v=Math.sin(k*127.1+3.7)*43758.5453;return v-Math.floor(v)};
-const beamW=()=>innerWidth<600?84:150;
+const beamW=()=>VW<600?84:150;
 // a wide, soft band of gold with slow glints of light in it
 function band(c,x,a,b,shift,al=1){const w=beamW(), g=c.createLinearGradient(x-w/2,0,x+w/2,0);[[0,0],[.3,.07],[.4,.17],[.5,.21],[.6,.17],[.7,.07],[1,0]].forEach(([p,q])=>g.addColorStop(p,`rgba(255,216,115,${q*al})`));c.fillStyle=g;c.fillRect(x-w/2,a,w,b-a);
   for(let k=Math.floor((a+shift)/520)-1;k*520-shift<b;k++){const Y=k*520+260-shift, m=c.createRadialGradient(0,0,0,0,0,1);m.addColorStop(0,`rgba(255,232,170,${.2*al})`);m.addColorStop(1,'rgba(255,232,170,0)');c.save();c.beginPath();c.rect(x-w,a,w*2,b-a);c.clip();c.translate(x,Y);c.scale(w*.3,190);c.fillStyle=m;c.fillRect(-1,-1,2,2);c.restore()}}
 function icon(c,k,x,y,z,al){c.save();c.translate(x-z/2,y-z/2);c.scale(z/48,z/48);c.globalAlpha=al;c.strokeStyle=GOLD;c.lineWidth=1.5;c.lineCap=c.lineJoin='round';c.stroke(ART[k]||(ART[k]=new Path2D(ICON[k])));c.restore()}
 function backdrop(c,y,py,bar,mw,w,h,foot,gx,side){
-  y+=slid;const f=DEPTH(), vw=w-mw, small=vw<560, end=h-foot+6, home=Math.max(bar+(h-bar)*.25,py-90)*(small?0:1)+(small?end-78:0); // home: where a verse stands when its year is reached
+  y+=slid;const f=DEPTH(), vw=w-mw, small=vw<560, end=h-foot+6, home=Math.max(bar+(h-bar)*.25,py-150)*(small?0:1)+(small?end-78:0); // home: where a verse stands when its year is reached
   const clear=v=>Math.max(0,Math.min(1,(end+(small?14:0)-v)/50)); // icons and words fade out before the key
-  band(c,gx,bar,end,y*f);band(c,gx,end,h,y*f,.45);
+  css($('gold'),'transform',`translateX(${Math.round(gx-mw-beamW()/2)}px)`);css($('glint'),'transform',`translateY(${-Math.round(((y*f)%520+520)%520)}px)`);
   // icons, one in each step of the layer, on either side of the line in turn
   const step=small?150:125, off=y*f, wide=vw+240;
   for(let k=Math.floor((off+bar)/step)-1;k*step-off<h+90;k++){const z=(small?52:76)+chance(k+9)*(small?26:54), near=vw>=640?Math.min(225,vw/2-z*1.15):beamW()/2, half=vw/2-near-z*.6, u=.12+.82*chance(k*3+1), x0=vw/2+(k%2?1:-1)*(near+z*.5+u*Math.max(20,half));
@@ -256,17 +264,23 @@ function backdrop(c,y,py,bar,mw,w,h,foot,gx,side){
     c.font=`500 ${small?13:15}px Figtree,sans-serif`;c.fillText(ref,x,Y+rows.length/2*size*1.22+12)});
   c.globalAlpha=1;c.textAlign='left'}
 // the icons beside His story and after today drift in the same way
-function drift(){if(calm())return;document.querySelectorAll('.ic').forEach(e=>{const r=e.parentElement.getBoundingClientRect(),m=r.top+r.height/2-innerHeight/2;if(Math.abs(m)<innerHeight+r.height/2)e.style.transform=`translateY(${(-m*(+e.dataset.f||.35)).toFixed(1)}px)`})}
+function drift(){if(calm())return;const r=$('tree').getBoundingClientRect();if(r.top<=0&&r.bottom>=VH)return;document.querySelectorAll('.ic').forEach(e=>{const r=e.parentElement.getBoundingClientRect(),m=r.top+r.height/2-VH/2;if(Math.abs(m)<VH+r.height/2)e.style.transform=`translateY(${(-m*(+e.dataset.f||.35)).toFixed(1)}px)`})}
+let low=200, low0=null, front=0; // low: the room the names need under the tree
+const keyOn=()=>!$('key').hidden;
 function draw(){
   const y=posY(), t=Math.min(NOW,Math.max(T0(),inv(y+L.y0))), [c,w,h]=fit($('cv')), bar=topH(), mw=leftW(), small=phone(), vw=w-mw;
-  const foot=$('jump').offsetHeight+stripH()+10+(trip&&small&&!side2()?$('trip').offsetHeight:0), py=Math.max(bar+(small?90:150),(h-foot)*(small?side2()?.56:.58:.62)), rh=small?24:26;
-  const wh=$('world').style;if(worldW()){wh.top=(phone()?0:bar)+'px';wh.bottom=$('jump').offsetHeight+'px';wh.height=''}else{wh.top='';wh.bottom=$('jump').offsetHeight+'px';wh.height=stripH()+'px'}
-  $('map').style.top=bar+'px';$('ruler').style.bottom=$('map').style.bottom=$('jump').offsetHeight+stripH()+'px';$('ruler').style.top=bar+'px';if(M&&mapOn()&&Math.abs($('mapc').clientHeight-M.h)>1)drawMap();
+  const jh=$('jump').offsetHeight, foot=jh+stripH()+10+(small&&!side2()?trip?$('trip').offsetHeight:keyOn()?$('key').offsetHeight+8:0:0), rh=small?24:26;
+  // py: where the tree ends on the screen and the names begin. It never goes above py0, and moves down when the names need less room.
+  const py0=Math.max(bar+(small?90:150),(h-foot)*(small?side2()?.56:.58:.62)), far=Math.max(py0,h-foot-low);
+  if(low0===null||calm()||pinch){if(low0===null||!pinch)front=far}else if(Math.abs(far-front)>.6){front+=(far-front)*.14;tick()}else front=far;
+  low0=1;const py=Math.round(front);
+  const wh=$('world');css(wh,'bottom',jh+'px');css(wh,'top',worldW()?(small?0:bar)+'px':'');css(wh,'height',worldW()?'':stripH()+'px');
+  for(const e of [$('map'),$('ruler')]){css(e,'top',bar+'px');css(e,'bottom',jh+stripH()+'px')}if(M&&mapOn()&&Math.abs($('mapc').clientHeight-M.h)>1)drawMap();
   const ox=mw+vw/2-camX(y)*Z, g={ox,oy:py-y,kx:Z,ky:1,l:mw,w}, gx=Math.max(mw+26,Math.min(w-26,ox));G0={ox,py,y,mw,w,h};
-  $('clock').style.top=bar+(small&&(EV.c||EV.w)?38:12)+'px';$('clock').style.left=mw+'px';
-  $('year').textContent=fy(t);$('era').textContent=ERAS.filter(e=>e[0]<=t+.5).pop()[1];
-  const newest=L.nodes.filter(n=>n.on&&n.p&&n.y<=y).sort((a,b)=>b.s-a.s)[0];
-  $('now').textContent=newest?`${fy(newest.s)}: ${newest.name}. ${said(newest)}.`:'';
+  const clockY=bar+(small&&(EV.c||EV.w)?38:12);css($('clock'),'transform',`translateY(${clockY}px)`);css($('clock'),'left',mw+'px');
+  text($('year'),fy(t));text($('era'),ERAS.filter(e=>e[0]<=t+.5).pop()[1]);
+  let newest=null;for(const n of L.nodes)if(n.on&&n.p&&n.y<=y&&(!newest||n.s>newest.s))newest=n;
+  text($('now'),newest?`${fy(newest.s)}: ${newest.name}. ${said(newest)}.`:'');
   c.save();c.beginPath();c.rect(mw,0,vw,h);c.clip();
   c.font='13px Figtree,sans-serif';c.textBaseline='middle';c.textAlign='left';
   backdrop(c,y,py,bar,mw,w,h,foot,gx,camX(y)*Z);
@@ -277,7 +291,7 @@ function draw(){
     if(small){if(Y<=py)tags.set(i,bar+19);return} // no room beside the names: only the latest event, above the year
     const Q=Math.max(Y,lastY+(small?32:27));if(Q<roof||Q>py+2&&Q>Y)return;lastY=Q;tags.set(i,Q);busy.push([mw+4,mw+44+c.measureText(e.y+' '+e.n).width,Q])});
   if(small&&tags.size>1){const k=[...tags.keys()].pop();tags.clear();tags.set(k,bar+19)}
-  evTags(tags,mw);
+  evTags(tags,mw,clockY);
   // where the scale changes, the tree says so
   const scaleNotes=[];SC.slice(1).forEach(([s,k],i)=>{const Y=py-y+S(s)-L.y0;if(s>t||s<T0()||Y<bar+(vw<720?150:0))return;const r=k/SC[i][1], words=r<1?'Years shorter from here':'Years '+r.toFixed(1).replace('.0','')+'× taller from here';
     busy.push([mw+8,mw+16+c.measureText(words).width,Y+10]);c.strokeStyle=mix(bg,'#ffffff',.3);c.lineWidth=1;c.setLineDash([3,5]);c.beginPath();c.moveTo(mw,Y);c.lineTo(w,Y);c.stroke();c.setLineDash([]);scaleNotes.push([words,Y+10,c.measureText(words).width])});
@@ -291,7 +305,7 @@ function draw(){
   if(ten!==null)L.nodes.forEach(n=>{if(n.on&&n.p&&n.y<=y&&Math.floor(n.s/10)*10===ten)glow(c,n,g,Math.max(0,y-py+bar-20),Math.min(y,n.y+BEND*1.4))});
   const F=c.createLinearGradient(0,bar,0,bar+190);F.addColorStop(0,bg+'d0');F.addColorStop(.5,bg+'80');F.addColorStop(1,bg+'00');c.fillStyle=F;c.fillRect(mw,0,vw,bar+190);
   // names
-  const show=new Map(), bottom=h-foot-14, rows=[], maxR=Z<.95?Math.min(Math.round(1+4*Z),Math.floor((bottom-py-34)/rh)):Math.max(1,Math.floor((bottom-py-44)/rh)), wid=n=>n.tw||(c.font='500 14px Figtree,sans-serif',n.tw=c.measureText(tag(n)+n.name).width);
+  const show=new Map(), bottom=h-foot-14, rows=[], maxR=Z<.95?Math.min(Math.round(1+4*Z),Math.floor((bottom-py0-42)/rh)):Math.max(1,Math.floor((bottom-py0-52)/rh)), wid=n=>n.tw||(c.font='500 14px Figtree,sans-serif',n.tw=c.measureText(tag(n)+n.name).width);
   const live=L.nodes.filter(n=>n.y<=y&&y<n.ye).map(n=>[n,ox+Z*X(n,y)]).filter(q=>q[1]>mw+3&&q[1]<w-3);
   // each name hangs from its own line. A place is taken where no other name covers that thread, and where the name covers no other thread, as long as there is one.
   let hid=0;const legs=[], open2=(A,B,x,r,clear)=>!(rows[r]||[]).some(q=>A<q[1]&&B>q[0])&&(!clear||!legs.some(q=>q[1]>r&&q[0]>A&&q[0]<B)&&!rows.slice(0,r).some(R=>(R||[]).some(q=>x>q[0]-2&&x<q[1]+2)));
@@ -304,12 +318,14 @@ function draw(){
     c.save();c.globalAlpha*=.7;c.strokeStyle=k;c.lineWidth=1.3;c.beginPath();c.moveTo(x,py+4);c.lineTo(x,Y-12);c.stroke();c.restore();
     c.fillStyle=k;c.beginPath();c.arc(x,py,lit&&lit.has(n)?5:Z<.6?2.6:3.4,0,7);c.fill();show.set(n,[lx,Y,'c'])});
   c.globalAlpha=1;
+  // a row more is given at once. Rows are only taken away two at a time, so that the tree does not bob up and down.
+  {const need=26+Math.max(small?2:3,rows.length)*rh+(hid||small?34:24);if(need>low||need<low-rh*1.5){low=need;if(Math.max(py0,h-foot-low)!==far)tick()}}
   // lines that have just ended
   const used=[];L.nodes.forEach(n=>{if(n.ye>y)return;const Y=py-y+n.ye;if(Y<bar+150)return;const x=ox+Z*X(n,n.ye);if(x<mw||x>w)return;c.fillStyle=colour(n);c.beginPath();c.arc(x,Y,3,0,7);c.fill();
     const tw=wid(n),full=q=>Math.abs(q[2]-Y)<20&&A<q[1]&&B>q[0];let r=x+tw+16>w,A=r?x-tw-12:x+4,B=A+tw+8;
     if(!r&&!small&&busy.some(full)&&x-tw-12>mw){r=true;A=x-tw-12;B=A+tw+8}if(used.some(full)||!small&&busy.some(full))return;used.push([A,B,Y]);show.set(n,[r?x-9:x+9,Y,r?'r':'l'])});
   // the year and the words under it keep their own space
-  c.font='15px Figtree,sans-serif';const mid=mw+vw/2, nw=Math.min(vw,c.measureText($('now').textContent).width+24)/2, rows2=[['year',120],['era',110],['now',nw]].flatMap(([id,q])=>{const el=$(id),a=[],Y=bar+12+el.offsetTop;for(let v=Y+8;v<Y+el.offsetHeight;v+=14)a.push([mid-q,mid+q,v]);return a});
+  c.font='15px Figtree,sans-serif';const mid=mw+vw/2, nw=Math.min(vw,c.measureText($('now').textContent).width+24)/2, rows2=[['year',120],['era',110],['now',nw]].flatMap(([id,q])=>{const el=$(id),a=[],Y=bar+12+el.offsetTop,H=el.offsetHeight;for(let v=Y+8;v<Y+H;v+=14)a.push([mid-q,mid+q,v]);return a});
   const under=(x,Y)=>rows2.some(q=>x>q[0]&&x<q[1]&&Math.abs(Y-q[2])<12);
   ticks(c,g,y,lit,top,bar+12,busy.concat(used,rows2),under);hits=hits.filter(q=>q.Y>bar+8&&q.x>mw&&!under(q.x,q.Y));glowForks(c,g);
   c.restore();
@@ -318,13 +334,13 @@ function draw(){
   // names are buttons, placed over the drawing
   pool.forEach((a,n)=>{if(!show.has(n)){a.remove();pool.delete(n)}});
   show.forEach(([x,Y,al],n)=>{let a=pool.get(n);if(!a){a=document.createElement('button');a.type='button';a.className='n';a.dataset.n=n.id;a.textContent=tag(n)+n.name;if('od'.includes(n.mk?.creed?.[0]||'-')||n.cd)a.setAttribute('aria-label',n.name+('od'.includes(n.mk?.creed?.[0]||'-')?', '+MARK[n.mk?.creed[0]]:'')+(n.cd?', serious harm on record':''));if(n.mk?.creed&&n.mk?.creed[0]==='o')a.classList.add('out');$('names').append(a);pool.set(n,a)}
-    a.style.cssText=`left:${x}px;top:${Y}px;--c:${colour(n)};transform:translate(${al==='c'||al==='f'?'-50%':al==='r'?'-100%':'0'},-50%)`;a.classList.toggle('dim',!n.on||al==='l'||al==='r'||!!(lit&&!lit.has(n)));a.classList.toggle('hot',n===hot||n===shown);a.classList.toggle('float',al==='f');a.classList.toggle('hang',al==='c');a.classList.toggle('lit',!!(lit&&lit.has(n)))});
+    const to=`translate(${Math.round(x)}px,${Math.round(Y)}px) translate(${al==='c'||al==='f'?'-50%':al==='r'?'-100%':'0'},-50%)`, k=colour(n);css(a,'transform',to);if(a.k!==k){a.k=k;a.style.setProperty('--c',k)}a.classList.toggle('dim',!n.on||al==='l'||al==='r'||!!(lit&&!lit.has(n)));a.classList.toggle('hot',n===hot||n===shown);a.classList.toggle('float',al==='f');a.classList.toggle('hang',al==='c');a.classList.toggle('lit',!!(lit&&lit.has(n)))});
   const off=L.nodes.some(n=>n.on&&n.y<=y&&n.ye>y&&(ox+Z*X(n,y)<mw||ox+Z*X(n,y)>w));
-  $('hint').textContent=hid?Z<.95?hid+(small?' names hidden. Tap a line to see one':' names hidden to keep the tree clear. Point at a line for its name'):hid+(hid===1?' more name':' more names')+' here. Drag sideways or use the map':off?'Drag sideways or use the map to see more':'';$('hint').style.top=bottom-4+'px';$('hint').style.left=mw+'px';
+  text($('hint'),hid?Z<.95?hid+(small?' names hidden. Tap a line to see one':' names hidden to keep the tree clear. Point at a line for its name'):hid+(hid===1?' more name':' more names')+' here. Drag sideways or use the map':off?'Drag sideways or use the map to see more':'');css($('hint'),'top',bottom-4+'px');css($('hint'),'left',mw+'px');
   world(y,t);ruler(y,py,bar);
   // window on the map
   if(M){const b=$('box'),X0=Math.max(1,M.cx+(mw-ox)/Z*M.kx),X1=Math.min(M.w-1,M.cx+(w-ox)/Z*M.kx),Y0=M.top+Math.max(0,y-(py-bar))*M.ky,Y1=M.top+y*M.ky;
-    const bh=Math.max(14,Y1-Y0+4);b.style.cssText=`left:${X0}px;width:${Math.max(12,X1-X0)}px;top:${Math.max(0,Math.min(M.h-bh,Y1+4-bh))}px;height:${bh}px`;M.x0=X0;M.x1=X1}
+    const bh=Math.max(14,Y1-Y0+4);css(b,'left',X0+'px');css(b,'width',Math.max(12,X1-X0)+'px');css(b,'top',Math.max(0,Math.min(M.h-bh,Y1+4-bh))+'px');css(b,'height',bh+'px');M.x0=X0;M.x1=X1}
   $('zre').disabled=Math.abs(Z-1)<.01&&!cam.off&&V===1;$('vout').disabled=V<=VMIN+.001;$('vin').disabled=V>=VMAX-.001;$('zout').disabled=Z<=zMin()+.001;$('zin').disabled=Z>=ZMAX}
 // extra links of one line: dashed curves to the others it was tied to
 function extra(c,n,g,y){const go=(a,b,k)=>{const Y=Math.min(b.y+2,a.last),y2=b.y+BEND*.6;if(Y>y||b.y>y)return;const x0=g.ox+X(a,Y),x1=g.ox+X(b,Math.min(y,y2));c.save();c.setLineDash([2,5]);c.strokeStyle='#eef3f1';c.globalAlpha=.75;c.lineWidth=1.6;c.beginPath();c.moveTo(x0,g.oy+Y);c.quadraticCurveTo((x0+x1)/2,g.oy+Y-34,x1,g.oy+Math.min(y,y2));c.stroke();c.restore()};
@@ -385,7 +401,11 @@ function world(y,t){
   if(!phone()){const k=live.filter(n=>n.p).sort((a,b)=>b.s-a.s).slice(0,12),s=k.map(n=>n.id).join()+st.view;if(W.list!==s){W.list=s;$('wl').innerHTML=k.map(n=>`<li><button type="button" data-n="${n.id}" style="--c:${colour(n)}"><i>${fy(n.s)}</i><span>${esc(n.name)}<small>${where(n.pl)}</small></span></button></li>`).join('')||'<li class="none">Scroll down to see churches and people appear here.</li>'}}
 }
 function zoom(f,x,y){const r=$('wc').getBoundingClientRect(),w=r.width,h=r.height;x??=w/2;y??=h/2;const k=Math.max(Math.min(w,h/(BOT-TOP)),Math.min(w*40,W.k*f));W.x+=(x-w/2)*(1/W.k-1/k);W.y+=(y-h/2)*(1/W.k-1/k);W.k=k;W.auto=false;tick()}
-let raf=0;const tick=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;draw();drift()})};
+let raf=0;const tick=()=>{if(!raf)raf=requestAnimationFrame(now=>{raf=0;pace(now);draw();drift()})};
+// Where a phone can't keep up while scrolling, the tree is drawn with fewer dots. If that does not help, the phone was only saving power, and the sharp drawing comes back.
+let last=0, gaps=[], tried=0, was=0;
+function pace(now){const d=now-last;last=now;if(tried===2||d>120||!phone()){return}gaps.push(d);if(gaps.length<45)return;const m=gaps.sort((a,b)=>a-b)[22];gaps=[];
+  if(!tried){if(m>24&&fine>1.5){tried=1;was=m;fine=1.5}}else{if(m>was*.8)fine=2;tried=2}}
 const size=()=>{$('tree').style.height=L.H-20+viewH()+'px';sides()};
 // tells the styles how wide each column is
 function sides(){const e=document.documentElement,c=e.style;c.setProperty('--gx',leftW()+viewW()/2+'px');c.setProperty('--mw',mapW()+'px');c.setProperty('--rw',rulW()+'px');c.setProperty('--wm',worldW()+'px');c.setProperty('--jh',$('jump').offsetHeight+stripH()+'px');
@@ -423,44 +443,51 @@ function render(){
   let h='';
   if(v==='churches'){const some=(o,k,all)=>[['',all],...Object.entries(o).map(([i,n])=>[i,n,howMany({[k]:i})])];
     h+=opt('show','Show',[['main','Major splits',howMany({show:'main'})],['all','All churches',howMany({show:'all'})]],st.show)
-     +`<button id="fb" aria-expanded="${st.more}">Filters${st.fam||st.reg||st.by!=='family'?' on':''}</button>`
-     +opt('fam','Family',some(FAMILIES,'fam','All families'),st.fam,1)+opt('reg','Region',some(REGIONS,'reg','All regions'),st.reg,1)
+     +`<button id="fb" aria-expanded="${st.more}">Filters${st.fam||st.reg||st.pos||st.by!=='family'?' on':''}</button>`
+     +opt('fam','Family',[...some(FAMILIES,'fam','All families'),...(st.fam.includes(',')?[[st.fam,st.fam.split(',').length+' families']]:[])],st.fam,1)+opt('reg','Region',some(REGIONS,'reg','All regions'),st.reg,1)
      +opt('by','Color by',[['family','Church family'],...Object.entries(DOCTRINES).map(([k,d])=>[k,'Doctrine: '+d[0]])],st.by,1)}
   const on=L.nodes.filter(n=>n.on).sort((a,b)=>a.s-b.s);
-  h+=`<label for="find"><span>Find</span><input id="find" list="names-l" autocomplete="off" placeholder="${v==='people'?'A person':v==='revivals'?'A move':'A church'}" value="${f?esc(f.name):''}"></label><datalist id="names-l">${(v==='churches'?CHURCHES:on).map(n=>`<option value="${esc(n.name)}">`).join('')}</datalist>`;
+  h+=`<label for="find"><span>Find</span><input id="find" list="names-l" autocomplete="off" placeholder="${v==='people'?'A person':v==='revivals'?'A move':'A church'}" value="${f?esc(f.name):''}"></label><datalist id="names-l">${(v==='churches'?CHURCHES:v==='people'?PEOPLE:on).map(n=>`<option value="${esc(n.name)}">`).join('')}</datalist>`;
   if(f)h+='<button id="clear">Stop following</button>';
-  if(v==='churches'&&(st.fam||st.reg))h+='<button id="nof">Clear filters</button>';
+  if(v==='churches'?st.fam||st.reg||st.pos:v==='people'&&st.pfam)h+='<button id="nof">Clear filters</button>';
   h+=`<fieldset id="evb" class="${v==='churches'?'mo':''}"><legend>Events</legend>${[['c','Church events'],['w','World events']].map(([k,q])=>`<label><input type="checkbox" value="ev-${k}"${EV[k]?' checked':''}>${q}</label>`).join('')}</fieldset>`;
   $('opts').innerHTML=h;$('opts').className=st.more?'open':'';
-  const sw=(c,n)=>`<span class="s" style="--c:${c}">${n}</span>`, fams=[...new Set(on.map(n=>n.fam))].filter(k=>FAMILIES[k]);
-  $('key').innerHTML=(v==='churches'&&st.by!=='family'?`<div>${Object.values(DOCTRINES[st.by][1]).map(d=>sw(d[1],d[0])).join('')}${sw('#d3dbda','Not placed')}</div>`:v==='revivals'?'':`<div class="wide">${Object.keys(FAMILIES).filter(k=>fams.includes(k)).map(k=>sw(v==='churches'&&st.fam?LIGHT[k]:COL[k],FAMILIES[k])).join('')}</div>`)
-   +`<div><span class="s">${v==='people'?'Taught, led or worked with':'Came out of'}</span><span class="s dash">Inspired${v==='people'?', or no mentor confirmed':''}</span><span class="x">Broke away</span><span class="rg">Click for the reason</span><span class="tk">Event on a line</span><span class="ec">Church history</span><span class="ew">World history</span></div>`
-   +(v==='revivals'?'':`<div><span class="ou">⊘ Outside the Nicene Creed</span><span>◇ Disputed</span><span>⚠ Serious harm on record</span></div>`);
-  $('key2').innerHTML=$('key').innerHTML;
-  $('lt').textContent=v==='people'?'All '+on.length+' people':v==='revivals'?'The '+on.length+' revival moves':(st.show==='main'?'Major splits':'All churches and movements')+[st.fam&&FAMILIES[st.fam],st.reg&&REGIONS[st.reg]].filter(Boolean).map(q=>', '+q).join('')+` (${on.length})`;
+  // the key. Families and positions are buttons that leave only their own lines on the tree, and the two kinds of event can be turned off. The rest explains the marks.
+  const byDoc=v==='churches'&&st.by!=='family', kind=byDoc?'pos':v==='people'?'pfam':'fam', chosen=st[kind];
+  const groups=v==='revivals'?[]:byDoc?[...Object.entries(DOCTRINES[st.by][1]).map(([k,d])=>[k,d[0],d[1]]),['none','Not placed','#d3dbda']]
+    :Object.keys(FAMILIES).filter(k=>v==='people'?PEOPLE.some(n=>n.fam===k):CHURCHES.some(n=>n.fam===k&&picks(n,{fam:''}))).map(k=>[k,FAMILIES[k],v==='churches'&&st.fam===k?LIGHT[k]:COL[k]]);
+  const marks=`<span class="s">${v==='people'?'Taught, led or worked with':'Came out of'}</span><span class="s dash">Inspired${v==='people'?', or no mentor confirmed':''}</span><span class="x">Broke away</span><span class="rg">Click for the reason</span><span class="tk">Event on a line</span>`+(v==='revivals'?'':'<span class="ou">⊘ Outside the Nicene Creed</span><span>◇ Disputed</span><span>⚠ Serious harm on record</span>');
+  const at=$('key').scrollTop;
+  $('key').innerHTML=`<div class="kh"><b>Key</b>${chosen?'<button id="kall">Show all</button>':''}<button id="kx" aria-label="Close the key">×</button></div>`
+   +(groups.length?`<p>Choose one or more to see only those.</p><div class="kf" role="group" aria-label="Show only">${groups.map(([k,n,c])=>`<button class="s" style="--c:${c}" data-k="${k}" aria-pressed="${!!chosen&&among(chosen,k)}">${n}</button>`).join('')}</div>`:'')
+   +`<div class="kf" role="group" aria-label="Event lines"><button class="ec" data-ev="c" aria-pressed="${EV.c}">Church events</button><button class="ew" data-ev="w" aria-pressed="${EV.w}">World events</button></div><div class="km">${marks}</div>`;
+  $('key').scrollTop=at;$('key').classList.toggle('some',!!chosen);$('key').dataset.kind=kind;
+  $('key2').innerHTML=(groups.length?`<div>${groups.map(([,n,c])=>`<span class="s" style="--c:${c}">${n}</span>`).join('')}</div>`:'')+`<div>${marks}<span class="ec">Church history</span><span class="ew">World history</span></div>`;
+  $('lt').textContent=v==='people'?(st.pfam?on.length+' people: '+st.pfam.split(',').map(k=>FAMILIES[k]).join(', '):'All '+on.length+' people'):v==='revivals'?'The '+on.length+' revival moves':(st.show==='main'?'Major splits':'All churches and movements')+[...st.fam.split(',').map(k=>FAMILIES[k]),...(st.pos?st.pos.split(',').map(k=>k==='none'?'Not placed':DOCTRINES[st.by][1][k][0]):[]),st.reg&&REGIONS[st.reg]].filter(Boolean).map(q=>', '+q).join('')+` (${on.length})`;
   $('list').innerHTML=on.map(n=>`<li><button type="button" data-n="${n.id}"><i>${n.s<1?'4 BC':n.s}</i><span>${sign(n)}${esc(n.name)}</span></button></li>`).join('');
   size();overview();drawMap();draw()}
 let auto=false; // Show was switched to all churches by a menu, not by the visitor
 // widens the menus just enough for this church to be on the tree
-function reveal(n){if(st.view!=='churches'||picks(n))return;if(!n.main)st.show='all';if(st.fam&&n.fam!==st.fam)st.fam='';if(st.reg&&!n.reg.split(' ').includes(st.reg))st.reg='';auto=false}
+function reveal(n){if(st.view==='people'&&!among(st.pfam,n.fam))st.pfam='';if(st.view!=='churches'||picks(n))return;if(!n.main)st.show='all';if(!among(st.fam,n.fam))st.fam='';if(!picks(n,{reg:''}))st.pos='';if(st.reg&&!n.reg.split(' ').includes(st.reg))st.reg='';auto=false}
 function followLine(n,jump){st.follow[st.view]=n?n.id:'';render();if(n&&jump)goY(Math.min(L.id[n.id].y+BEND,L.H))}
-function setView(v){if(!VIEWS[v])v='churches';const r=$('tree').getBoundingClientRect(),inTree=r.top<=0&&r.bottom>innerHeight*.6,t=inv(posY()+L.y0),end=posY()>L.H-60;st.view=v;render();if(inTree)goYear(end?NOW:Math.max(t,T0()));$('t-'+v).scrollIntoView({block:'nearest',inline:'center'})}
+function setView(v){if(!VIEWS[v])v='churches';const r=$('tree').getBoundingClientRect(),inTree=r.top<=0&&r.bottom>VH*.6,t=inv(posY()+L.y0),end=posY()>L.H-60;st.view=v;render();if(inTree)goYear(end?NOW:Math.max(t,T0()));$('t-'+v).scrollIntoView({block:'nearest',inline:'center'})}
+const widest=val=>{if(val&&st.show==='main'){st.show='all';auto=true}else if(!st.fam&&!st.reg&&!st.pos&&auto){st.show='main';auto=false}};
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b?.id==='btrip'){tripGo(0,0,1)}else if(b){const v=b.dataset.v;setView(v);try{history.replaceState(null,'','#'+v)}catch{}$('t-'+v).focus({preventScroll:true})}});
 $('opts').addEventListener('change',e=>{
-  if(e.target.type==='checkbox'){EV[e.target.value[3]]=e.target.checked;hideCard();drawMap();draw();return}
+  if(e.target.type==='checkbox'){const k=e.target.value[3];EV[k]=e.target.checked;$('key').querySelector(`[data-ev=${k}]`).setAttribute('aria-pressed',EV[k]);hideCard();drawMap();draw();return}
   const id=e.target.id, val=e.target.value;
   if(id!=='find'){still=performance.now()+500; // a taller or shorter menu moves the page, which is not the visitor scrolling
-    st[id]=val;if(id==='show')auto=false;
+    st[id]=val;if(id==='show')auto=false;if(id==='by')st.pos='';
     // a family or region is mostly made of smaller churches, so choosing one shows them all, and clearing it goes back
-    else if(id!=='by'){if(val&&st.show==='main'){st.show='all';auto=true}else if(!st.fam&&!st.reg&&auto){st.show='main';auto=false}}
+    else if(id!=='by')widest(val);
     render();$(id).focus({preventScroll:true});return}
   const q=val.trim().toLowerCase();if(!q)return followLine(null);
-  const on=st.view==='churches'?CHURCHES:L.nodes.filter(n=>n.on),n=on.find(n=>n.name.toLowerCase()===q)||on.find(n=>n.name.toLowerCase().includes(q));
+  const on=st.view==='churches'?CHURCHES:st.view==='people'?PEOPLE:L.nodes.filter(n=>n.on),n=on.find(n=>n.name.toLowerCase()===q)||on.find(n=>n.name.toLowerCase().includes(q));
   if(n){reveal(n);followLine(n,1);$('find').blur()}else{e.target.setCustomValidity('No name like that here.'+(st.view==='churches'?'':' Try another tab.'));e.target.reportValidity()}});
 $('opts').addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('')});
 $('opts').addEventListener('click',e=>{const i=e.target.id;
   if(i==='clear'){followLine(null);$('find').focus({preventScroll:true})}
-  if(i==='nof'){still=performance.now()+500;st.fam=st.reg='';if(auto){st.show='main';auto=false}render();$('show').focus({preventScroll:true})}
+  if(i==='nof'){still=performance.now()+500;st.fam=st.reg=st.pos=st.pfam='';if(auto){st.show='main';auto=false}render();($('show')||$('find')).focus({preventScroll:true})}
   if(i==='fb'){still=performance.now()+500;st.more=!st.more;$('opts').className=st.more?'open':'';e.target.setAttribute('aria-expanded',st.more);tick()}});
 
 // ---------- card ----------
@@ -533,12 +560,12 @@ function openHash(h){const [a,id,k]=h.split('/');
   if(a==='journey'){const j=JOURNEYS.findIndex(q=>q.id===id);if(j<0)return false;tripGo(j,Math.max(0,Math.min(JOURNEYS[j].stops.length-1,(+k||1)-1)));return true}
   const t=a==='leaders'?'l':Object.keys(TAB).find(q=>TAB[q]===a),n=t&&id&&BY[t].get(id);if(!n)return false;
   if(t==='l')goYear(NOW);else showOnTree(t,id);
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{draw();const m=entry(t,id),b=pool.get(m)?.getBoundingClientRect(),x=leftW()+viewW()/2;openCard(m,b||{left:x,right:x,width:0,top:innerHeight*.4,bottom:innerHeight*.4},null,1)}));return true}
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{draw();const m=entry(t,id),b=pool.get(m)?.getBoundingClientRect(),x=leftW()+viewW()/2;openCard(m,b||{left:x,right:x,width:0,top:VH*.4,bottom:VH*.4},null,1)}));return true}
 // ---------- guided journeys ----------
 const isC=()=>st.view==='churches', stop=()=>JOURNEYS[trip.j].stops[trip.i], tripAt=()=>`journey/${JOURNEYS[trip.j].id}/${trip.i+1}`;
 function tripGo(j,i,smooth){
   const J=JOURNEYS[j], s=J.stops[i], last=J.stops.length-1;trip={j,i};hideCard();legend(false);
-  if(!isC()||st.follow.churches!==J.follow||st.fam||st.reg||!picks(BY.c.get(s.c))){st.view='churches';st.fam=st.reg='';reveal(BY.c.get(s.c));st.follow.churches=J.follow;render()}
+  if(!isC()||st.follow.churches!==J.follow||st.fam||st.reg||st.pos||!picks(BY.c.get(s.c))){st.view='churches';st.fam=st.reg=st.pos='';reveal(BY.c.get(s.c));st.follow.churches=J.follow;render()}
   $('trip').innerHTML=`<button id="trx" aria-label="Leave this journey">×</button><p class="m">${esc(J.title)}. Stop ${i+1} of ${last+1}</p><div class="bar" aria-hidden="true"><i style="width:${(i+1)/(last+1)*100}%"></i></div><h2 id="trt" tabindex="-1">${esc(s.h)}</h2><p class="when">${fy(s.y)}</p><p>${esc(s.t)}</p>${s.v?`<p class="v">${esc(s.v[0])}<cite>${esc(s.v[1])}, KJV</cite></p>`:''}<p class="m"><a href="${esc(s.u[1])}" target="_blank" rel="noopener">${esc(s.u[0])}</a></p><div class="row"><button id="trb"${i?'':' disabled'}>‹ Back</button><button id="trn" class="btn">${i<last?'Next ›':'Finish'}</button><button id="trc">Card: ${esc(BY.c.get(s.c).name)}</button>${COPY}</div>`;
   $('trip').hidden=false;if(phone())refit();$('trip').scrollTop=0;setHash(tripAt());if(phone())menu(false);
   $('trx').onclick=tripEnd;$('trb').onclick=()=>tripGo(j,i-1,1);$('trn').onclick=()=>i<last?tripGo(j,i+1,1):tripEnd();$('trip').querySelector('.cp').onclick=e=>copyLink(tripAt(),e.target);
@@ -590,20 +617,20 @@ function fill(n){
   const away=!onTree(n)||trail.length||nav;
   $('card').innerHTML=`<button id="close" aria-label="Close">×</button><div class="top">${picture(n,n.name,'')}<div><h2>${esc(n.name)}</h2><p class="m">${when}${n.pl===undefined?'':'<br>'+where(n.pl)}</p></div></div>${n.rv?`<p class="big">${esc(n.rv.kind)}</p>`:''}${ties?`<ul class="ties">${ties}</ul>`:''}${pos}${n.verse?`<p class="v">${n.verse}</p>`:''}${n.rv?`<p class="m">${n.rv.used?esc(n.rv.used):'This verse was chosen for this page, because it fits the move.'}</p>`:''}<p>${n.text}</p>${n.story?`<p>${esc(n.story[0])}</p>${n.story[2]?`<p class="m">Source: <a href="${esc(n.story[2])}" target="_blank" rel="noopener">${esc(n.story[1])}</a></p>`:''}`:''}${practice(n)}${leaders(n)}${n.rv?revival(n):''}${judged(n)}${n.mo&&n.k==='x'?`<h3>Who shaped them</h3><p>${esc(n.mo[0])}</p>${cite(n)}`:''}${n.why&&!n.rv?`<h3>${n.k==='b'||n.k==='d'?'What the split was about':'How the link came about'}</h3><p>${esc(n.why)}</p>${unsure(n)}`:''}${n.ev?`<h3>Timeline</h3><ul class="tl">${n.ev.map(e=>`<li><b>${e[0]}</b><span>${esc(e[1])}</span></li>`).join('')}</ul>`:''}${whyHere(n)}${led.length?`<h3>Leads on to</h3><ul class="ties next">${few.map(([k,q])=>`<li>${ref(t,k.id)} <span class="m">${KIND[q][2]}</span></li>`).join('')}</ul>${led.length>few.length?`<p class="m">and ${led.length-few.length} more</p>`:''}`:''}${flags?`<p class="m">${flags}</p>`:''}<div class="row"><a class="btn" href="${esc(n.url[0])}" target="_blank" rel="noopener">${esc(source(n))}</a>${away?'<button id="sh">Show on the tree</button>':follow()===n?'':'<button id="fl">Follow this line</button>'}${COPY}</div>${photo(n)}`;
   $('close').onclick=close;if($('sh'))$('sh').onclick=()=>showOnTree(t,n.id);
-  if($('fl'))$('fl').onclick=()=>{const below=$('tree').getBoundingClientRect().bottom<innerHeight*.6;followLine(n,below||n.ye<posY())}}
+  if($('fl'))$('fl').onclick=()=>{const below=$('tree').getBoundingClientRect().bottom<VH*.6;followLine(n,below||n.ye<posY())}}
 // on a phone every card is a sheet: from the bottom when upright, on the right when the phone lies on its side
-const inTree=()=>{const q=$('jump').getBoundingClientRect();return q.top<innerHeight&&q.bottom>0};
-const floor=()=>innerHeight-(inTree()?$('jump').offsetHeight+stripH():0);
-const sheet=f=>side2()?`right:${inTree()&&!trip?worldW():0}px;left:auto;top:0;bottom:${innerHeight-floor()}px;width:min(360px,50vw);max-height:none;border-radius:16px 0 0 16px`
-  :`left:0;right:0;bottom:${innerHeight-floor()}px;width:auto;max-height:${Math.min(innerHeight*f,floor()-64)}px;border-radius:16px 16px 0 0`;
+const inTree=()=>{const q=$('jump').getBoundingClientRect();return q.top<VH&&q.bottom>0};
+const floor=()=>VH-(inTree()?$('jump').offsetHeight+stripH():0);
+const sheet=f=>side2()?`right:${inTree()&&!trip?worldW():0}px;left:auto;top:0;bottom:${VH-floor()}px;width:min(360px,50vw);max-height:none;border-radius:16px 0 0 16px`
+  :`left:0;right:0;bottom:${VH-floor()}px;width:auto;max-height:${Math.min(VH*f,floor()-64)}px;border-radius:16px 16px 0 0`;
 // at: the place on screen it belongs to, or nothing to stay where the card is now. q: one point of the line, or nothing for the whole story.
 function openCard(n,at,q,keys){
   const c=$('card'), old=c.getBoundingClientRect(), mine=onTree(n);
   cardOf=n;dec=evOn=null;W.auto=true;W.event=mine&&q&&!q.why?n.ev[q.i]:null;n.t==='l'?fillLeader(n):q?fillPoint(n,q):fill(n);linkUp(n,()=>openCard(entry(n.t,n.id),null,q,1));c.hidden=false;c.scrollTop=0;c.style.cssText='';
-  const base=innerHeight;
+  const base=VH;
   if(phone())c.style.cssText=sheet(.6);
-  else if(!at)c.style.cssText=`left:${Math.max(8,Math.min(innerWidth-c.offsetWidth-8,old.left))}px;top:${Math.max(8,Math.min(base-c.offsetHeight-8,old.top))}px`;
-  else{const w=c.offsetWidth,h=c.offsetHeight,lim=inTree()?innerWidth-worldW():innerWidth,x=Math.max(8,Math.min(lim-w-8,at.left+at.width/2-w/2)),up=at.top-h-10,dn=at.bottom+10;
+  else if(!at)c.style.cssText=`left:${Math.max(8,Math.min(VW-c.offsetWidth-8,old.left))}px;top:${Math.max(8,Math.min(base-c.offsetHeight-8,old.top))}px`;
+  else{const w=c.offsetWidth,h=c.offsetHeight,lim=inTree()?VW-worldW():VW,x=Math.max(8,Math.min(lim-w-8,at.left+at.width/2-w/2)),up=at.top-h-10,dn=at.bottom+10;
     const y=up>=8?up:dn+h<base-8?dn:null;
     if(y!==null)c.style.cssText=`left:${x}px;top:${y}px`;
     else{const right=at.right+12+w<lim;c.style.cssText=`left:${right?at.right+12:Math.max(8,at.left-w-12)}px;top:${Math.max(8,Math.min(base-h-8,at.top-h/2))}px`}}
@@ -624,7 +651,7 @@ function openTen(d,keys){
    ${nd?`<p class="m">${nd} of these dates ${nd===1?'is':'are'} not confirmed.</p>`:''}
    <div class="row">${near.map(e=>`<button data-d="${e}">${e<d?'‹ ':''}${short(e)}${e>d?' ›':''}</button>`).join('')}</div>
    ${L.busy.length?`<h3>Busiest decades in this view</h3><div class="row">${L.busy.map(b=>`<button data-d="${b.d}"${b.d===d?' aria-current="true"':''}>${short(b.d)}: ${b.l.length}</button>`).join('')}</div>`:''}`;
-  linkUp(null,()=>openTen(d,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=barB();
+  linkUp(null,()=>openTen(d,1));c.hidden=false;c.scrollTop=0;const base=VH-$('jump').offsetHeight-stripH(), bar=barB();
   c.style.cssText=phone()?sheet(.5):`left:${leftW()+10}px;top:${bar+10}px;width:310px;max-height:${base-bar-20}px`;
   $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
 $('card').addEventListener('click',e=>{const a=e.target.closest('[data-n]'),b=e.target.closest('[data-d]');
@@ -642,8 +669,8 @@ function openEvent(i,keys){
   c.innerHTML=`<button id="close" aria-label="Close">×</button><p class="kind ${e.k}">${e.k==='c'?'Church history':'World history'}</p><h2>${esc(e.n)}</h2><p class="m">${fy(e.y)}. ${where(e.pl)}</p><p>${esc(e.t)}</p><h3>What it led to in the church</h3><p>${esc(e.c)}</p><h3>What it led to in the wider world</h3><p>${esc(e.w)}</p>${e.d?`<h3>What to be careful with</h3><p>${esc(e.d)}</p>`:''}
    <h3>${v==='people'?'People':v==='revivals'?'Moves':'Churches'} that ${v==='people'?'joined the tree':'began'} around it</h3>${list(old,`In the ${span} years before`)}${list(young,`In the ${span} years after`)}<p class="m">Being close in time does not prove that one caused the other.</p>
    <div class="row">${a<0?'':`<button data-e="${a}">‹ ${EVENTS[a].y}</button>`}${b<0?'':`<button data-e="${b}">${EVENTS[b].y} ›</button>`}<a class="btn" href="${esc(e.u[0])}" target="_blank" rel="noopener">Wikipedia</a></div>`;
-  linkUp(null,()=>openEvent(i,1));c.hidden=false;c.scrollTop=0;const base=innerHeight-$('jump').offsetHeight-stripH(), bar=barB(), lim=innerWidth-worldW();
-  c.style.cssText=phone()?sheet(.56):`left:${lim-Math.min(380,innerWidth-16)-10}px;top:${bar+10}px;max-height:${base-bar-20}px`;
+  linkUp(null,()=>openEvent(i,1));c.hidden=false;c.scrollTop=0;const base=VH-$('jump').offsetHeight-stripH(), bar=barB(), lim=VW-worldW();
+  c.style.cssText=phone()?sheet(.56):`left:${lim-Math.min(380,VW-16)-10}px;top:${bar+10}px;max-height:${base-bar-20}px`;
   $('close').onclick=close;if(keys)$('close').focus({preventScroll:true});tick()}
 $('evs').addEventListener('click',e=>{const a=e.target.closest('[data-e]');if(!a||moved)return;const i=+a.dataset.e;if(evOn===i)return close();openEvent(i,!e.detail);from=a});
 $('evs').addEventListener('focusin',e=>{if(e.target.matches(':focus-visible')){evHot=+e.target.dataset.e;tick()}});$('evs').addEventListener('focusout',()=>{evHot=null;tick()});
@@ -748,9 +775,17 @@ function menuTurn(){const s=scrollY,d=s-lastS;lastS=s;
   if(onMap||side||performance.now()<still){run=0;return}
   if(d*run<0)run=0;run+=d;if(run>24&&document.activeElement!==$('find'))menu(false);else if(run<-30)menu(true)}
 $('bar').addEventListener('focusin',()=>menu(true));
-function legend(on){$('key').hidden=!on;$('bkey').setAttribute('aria-expanded',on)}
-$('bkey').onclick=()=>legend($('key').hidden);
-sg.addEventListener('pointerdown',e=>{if(phone()&&!$('key').hidden&&!e.target.closest('#key,#bkey'))legend(false)});
+// On a phone the open key takes room of its own, under the tree or beside it, and the tree gets that room back when it closes.
+function legend(on,back){if(on===keyOn())return;$('key').hidden=!on;$('bkey').setAttribute('aria-expanded',on);if(!phone())return;
+  if(on){hideCard();if(open.map||open.world)open.map=open.world=false}if(side2()||on)refit();else tick()}
+$('bkey').onclick=()=>{legend(!keyOn())};
+$('key').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.id==='kx'){legend(false);return $('bkey').focus({preventScroll:true})}
+  if(b.dataset.ev){const k=b.dataset.ev,i=$('opts').querySelector(`[value=ev-${k}]`);EV[k]=!EV[k];if(i)i.checked=EV[k];b.setAttribute('aria-pressed',EV[k]);hideCard();drawMap();return draw()}
+  const kind=$('key').dataset.kind,k=b.dataset.k,all=[...$('key').querySelectorAll('[data-k]')].map(q=>q.dataset.k);let a=st[kind]?st[kind].split(','):[];
+  a=b.id==='kall'?[]:a.includes(k)?a.filter(q=>q!==k):all.filter(q=>q===k||a.includes(q));if(a.length===all.length)a=[];
+  still=performance.now()+500;st[kind]=a.join();if(kind!=='pfam')widest(st[kind]);render();($('key').querySelector(k?`[data-k="${k}"]`:'[data-k]')).focus({preventScroll:true})});
+for(const t of ['pointerdown','click'])$('key').addEventListener(t,e=>e.stopPropagation());
 for(const [id,k,other] of [['bmap','map','world'],['bworld','world','map']])$(id).onclick=()=>{hideCard();legend(false);open[k]=!open[k];open[other]=false;refit()};
 const wg=$('wg');let grip=null;
 const widen=w=>{wide=Math.round(Math.max(WMIN,Math.min(wMax(),w)));sides();tick()}, settle=()=>{keep('w',wide||null);refit()};
@@ -760,8 +795,13 @@ for(const t of ['pointerup','pointercancel'])wg.addEventListener(t,()=>{if(grip=
 wg.addEventListener('dblclick',()=>{wide=0;settle()});
 wg.addEventListener('keydown',e=>{const k={ArrowLeft:24,ArrowRight:-24}[e.key];if(k){e.preventDefault();e.stopPropagation();widen(worldW()+k);settle()}else if(e.key==='Home'||e.key==='End'){e.preventDefault();widen(e.key==='Home'?WMIN:wMax());settle()}});
 sg.addEventListener('touchmove',e=>{if(e.touches.length>1&&e.cancelable)e.preventDefault()},{passive:false}); // two fingers zoom the tree and never the page
-let rw=innerWidth,rh0=viewH(),rp=phone(); // a taller frame must not make the page taller without end
-addEventListener('resize',()=>{if(innerWidth!==rw||phone()!==rp){rw=innerWidth;rp=phone();sides();scale();Z=Math.max(Z,zMin());overview();nations();W.auto=true;size()}if(viewH()!==rh0){rh0=viewH();size()}drawMap();tick()});
+let rw=VW,rh0=viewH(),rp=phone(); // a taller frame must not make the page taller without end
+// On an iPhone the bars of the browser come and go and the window changes height, so the tree takes its height from here and not from the style sheet, which would leave a gap under it.
+function measure(){if((visualViewport?.scale||1)>1.02)return false;VW=innerWidth;VH=innerHeight;docW=document.documentElement.clientWidth;document.documentElement.style.setProperty('--vh',viewH()+'px');return true}
+let held=null; // turning the phone changes the height of all that stands above the tree, so the year on screen is held for a moment
+const resized=()=>{if(!measure())return;if(VW!==rw&&G0&&G0.y>1)held={y:G0.y,until:performance.now()+1100};if(VW!==rw||phone()!==rp){rw=VW;rp=phone();sides();scale();Z=Math.max(Z,zMin());overview();nations();W.auto=true;size()}if(viewH()!==rh0){rh0=viewH();size()}if(held&&performance.now()<held.until){still=performance.now()+300;goY(held.y)}drawMap();draw()};
+addEventListener('resize',resized);addEventListener('orientationchange',()=>[80,350,900].forEach(d=>setTimeout(resized,d))); // some phones report the old size right after they are turned
+addEventListener('pageshow',e=>{if(e.persisted)resized()});
 // The page of rules and sources lies over the tree, so that closing it returns to the same place.
 let howFrom=null;
 function how(on){const h=$('how');if(on===!h.hidden)return;h.hidden=!on;document.body.classList.toggle('howon',on);
@@ -773,7 +813,7 @@ document.querySelector('.hn').addEventListener('click',e=>{const b=e.target.clos
 addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='how')how(true);else if(v.includes('/')&&BY){how(false);openHash(v)}else{const q=fromHash(v);if(q){how(false);setView(q)}}});
 const h0=location.hash.slice(1);st.view=fromHash(h0.split('/')[0])||st.view;
 $('full').textContent=CHURCHES.length<FULL[0]?`This is a light test version with ${CHURCHES.length} of ${FULL[0]} churches and ${PEOPLE.length} of ${FULL[1]} people. The rest are saved and will come back.`:'No tree can hold every church. Most local, independent and national churches are not here.';
-document.querySelectorAll('.ic').forEach(e=>{e.innerHTML=`<path d="${ICON[e.dataset.i]}"/>`});render();nations();drift();$('boot').remove();if(h0==='how')how(true);if(h0.includes('/'))openHash(h0);
+document.querySelectorAll('.ic').forEach(e=>{e.innerHTML=`<path d="${ICON[e.dataset.i]}"/>`});measure();render();nations();drift();$('boot').remove();if(h0==='how')how(true);if(h0.includes('/'))openHash(h0);
 // The fonts come from another site, so they are fetched after the page is drawn and never hold it up.
 const fl=document.createElement('link');fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap';
 fl.onload=()=>Promise.all(['400 13px Figtree','500 14px Figtree','italic 400 36px Spectral'].map(f=>document.fonts.load(f))).then(()=>{L.nodes.forEach(n=>{n.tw=0});drawMap();draw()}).catch(()=>{});

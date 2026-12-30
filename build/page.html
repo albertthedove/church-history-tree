@@ -31,11 +31,13 @@ button,select,input{font:inherit;color:inherit}
 #opts label{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:14px;flex:0 1 auto}
 select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px solid var(--line);border-radius:10px;padding:0 10px;max-width:240px}
 #tree{position:relative}
-#stage{position:sticky;top:0;height:100vh;height:100svh;max-height:1400px;overflow:hidden}
+#stage{position:sticky;top:0;height:100vh;height:var(--vh,100svh);max-height:1400px;overflow:hidden}
+#beam{position:absolute;left:calc(var(--mw) + var(--rw));right:var(--wm);top:0;bottom:0;overflow:hidden;pointer-events:none}#gold{position:absolute;left:0;top:0;width:150px;height:100%;overflow:hidden;will-change:transform;background:linear-gradient(90deg,#ffd87300,#ffd87312 30%,#ffd8732b 40%,#ffd87336 50%,#ffd8732b 60%,#ffd87312 70%,#ffd87300)}#glint{position:absolute;left:0;right:0;top:0;height:calc(100% + 520px);will-change:transform;background:radial-gradient(30% 190px at 50% 260px,#ffe8aa33,#ffe8aa00) 0 0/100% 520px}
+@media(max-width:599px){#gold{width:84px}}
 #stage{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 #stage.drag{cursor:grabbing;user-select:none}
-#cv{display:block;width:calc(100% - var(--wm));height:100%}
-#names .n{position:absolute;display:flex;align-items:center;min-height:26px;padding:0 6px;border:0;cursor:pointer;font-size:14px;font-weight:500;line-height:1.2;white-space:nowrap;color:#e6eeec;text-decoration:none;border-radius:6px;background:color-mix(in srgb,var(--bg) 80%,transparent)}
+#cv{position:relative;display:block;width:calc(100% - var(--wm));height:100%}
+#names .n{position:absolute;left:0;top:0;display:flex;align-items:center;min-height:26px;padding:0 6px;border:0;cursor:pointer;font-size:14px;font-weight:500;line-height:1.2;white-space:nowrap;color:#e6eeec;text-decoration:none;border-radius:6px;background:color-mix(in srgb,var(--bg) 80%,transparent)}
 #names .hang{box-shadow:inset 0 2px var(--c)}
 #names .lit{color:var(--c);font-weight:600;z-index:2}
 #names .dim{color:var(--soft)}
@@ -76,12 +78,15 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 #wg::after{content:"";position:absolute;left:5px;top:50%;width:8px;height:48px;margin-top:-24px;border-radius:4px;background:var(--edge);border:1px solid var(--deep)}
 #wg:hover::before,#wg.on::before,#wg:focus-visible::before{background:var(--hi)}#wg:hover::after,#wg.on::after,#wg:focus-visible::after{background:var(--hi)}
 @media(pointer:coarse){#wg{left:-22px;width:44px}#wg::before{left:21px}#wg::after{left:18px}}
-#clock{position:absolute;left:0;right:var(--wm);text-align:center;pointer-events:none}
-#year{font-size:clamp(44px,8vw,76px);font-weight:400;line-height:1;font-variant-numeric:tabular-nums;text-shadow:0 0 24px var(--bg),0 0 12px var(--bg)}
-#era{margin-top:6px;color:var(--soft);font-size:15px;text-shadow:0 0 8px var(--bg),0 0 8px var(--bg)}
-#now{margin:6px auto 0;padding:0 12px;max-width:60ch;font-size:15px;text-shadow:0 0 8px var(--bg),0 0 8px var(--bg)}
+#clock{position:absolute;top:0;left:0;right:var(--wm);text-align:center;pointer-events:none}
+#year{width:fit-content;margin:auto;padding:1px 10px 3px;border-radius:10px;background:color-mix(in srgb,var(--bg) 78%,transparent);font-size:clamp(31px,5.6vw,53px);font-weight:400;line-height:1;font-variant-numeric:tabular-nums}
+#era{margin-top:4px;color:var(--soft);font-size:15px}
+#now{margin:6px auto 0;padding:0 12px;max-width:60ch;font-size:15px}
 #era,#now{width:fit-content;margin-left:auto!important;margin-right:auto!important;padding:0 8px!important;border-radius:8px;background:color-mix(in srgb,var(--bg) 78%,transparent)}
-#key{position:absolute;z-index:4;right:calc(var(--wm) + 10px);bottom:calc(var(--jh) + 10px);width:min(430px,calc(100% - var(--wm) - 20px));max-height:min(60%,420px);overflow:auto;display:grid;gap:10px;padding:14px 16px;font-size:14px;color:#e2eae8;background:var(--up);border:1px solid var(--edge);border-radius:14px;box-shadow:0 12px 40px #0009}#key[hidden]{display:none}
+#key{position:absolute;z-index:5;right:calc(var(--wm) + 10px);bottom:calc(var(--jh) + 10px);width:min(430px,calc(100% - var(--wm) - 20px));max-height:min(60%,420px);overflow:auto;display:grid;gap:10px;padding:14px 16px;font-size:14px;color:#e2eae8;background:var(--up);border:1px solid var(--edge);border-radius:14px;box-shadow:0 12px 40px #0009}#key[hidden]{display:none}
+#key p{margin:0;color:var(--soft)}#key .kh{position:sticky;top:-14px;z-index:1;display:flex;flex-wrap:nowrap;align-items:center;gap:8px;margin:-14px -16px -6px;padding:4px 4px 4px 16px;background:var(--up)}#key .kh b{flex:1;font-size:16px;font-weight:600}#key .kh button{min-height:44px;border:0;background:none;cursor:pointer}#key #kall{padding:0 12px;color:var(--hi);text-decoration:underline;text-underline-offset:3px}#key #kx{width:44px;font-size:24px;line-height:1;color:var(--soft)}
+#key .kf{gap:6px}#key .kf button{min-height:36px;padding:0 12px 0 10px;border:1px solid var(--edge);border-radius:18px;background:none;font-size:14px;text-align:left;cursor:pointer}#key .kf [aria-pressed=true]{border-color:var(--ink);background:color-mix(in srgb,var(--ink) 16%,transparent);font-weight:600}#key.some .kf [data-k][aria-pressed=false],#key .kf [data-ev][aria-pressed=false]{color:var(--soft);border-style:dashed}#key .kf [data-ev][aria-pressed=false]::before{opacity:.35}
+@media(pointer:coarse){#key .kf button{min-height:44px;border-radius:22px}}
 #key div,#key2 div{display:flex;flex-wrap:wrap;gap:2px 16px}
 #key .s::before,#key2 .s::before{content:"";display:inline-block;width:18px;border-top:3px solid var(--c,#d5dfdd);margin-right:7px;vertical-align:middle}
 #key .dash::before,#key2 .dash::before{border-top:2px dashed #d5dfdd}
@@ -185,8 +190,8 @@ select,#find{min-height:44px;font-size:16px;background:var(--up);border:1px soli
 .ph #mapc{height:calc(100% - 100px)}.ph #zb{height:100px;flex-wrap:wrap}.ph #zb button{flex:1 1 40%}.ph #zb #zre{flex:1 1 100%}.ph #box i{width:26px}
 .ph #world{display:none;z-index:2}.ph.ow #world{display:flex}.ph #wg,.ph #wb{display:none}.ph #wv{flex:1;min-height:0}
 .ph:not(.ls) #world{left:0;width:auto;border-left:0;border-top:1px solid var(--line)}
-.ph #key{left:8px;right:8px;width:auto;bottom:calc(var(--jh) + 8px)}
-.ph #year{font-size:44px}.ph.ls #year{font-size:30px}.ph.ls #era{margin-top:0}.ph.ls #now{display:none}
+.ph #key{left:8px;right:8px;width:auto;bottom:calc(var(--jh) + 8px);max-height:42%;box-shadow:none}.ph.ls #key{left:auto;right:0;top:0;bottom:var(--jh);width:var(--wm);max-height:none;border-radius:0;border-width:0 0 0 1px;align-content:start}
+.ph #year{font-size:31px}.ph.ls #year{font-size:21px}.ph.ls #era{margin-top:0}.ph.ls #now{display:none}
 .ph #card{z-index:12}
 .ph.ls #bar{display:flex;gap:10px;padding:4px 10px}.ph.ls #tabs{flex:1}.ph.ls #opts{flex:none;flex-wrap:nowrap;padding:0}.ph.ls #opts>label span,.ph.ls #evb{display:none}.ph.ls #opts.open{flex-wrap:wrap;flex:1 1 55%}.ph.ls #bar{align-items:flex-start}.ph.ls select,.ph.ls #find{width:150px}
 #tabs button:focus-visible,#jump button:focus-visible{outline-offset:-2px}
@@ -214,7 +219,7 @@ body.howon{overflow:hidden}
 <div><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" data-i="dove" data-f="0.25" style="--x:104%;--y:12%;--z:150px"></svg><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" data-i="lamp" data-f="0.35" style="--x:-34%;--y:56%;--z:120px"></svg><h2>He sent</h2><p>“But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.”</p><cite>Acts 1:8</cite></div>
 </section>
 <nav id="bar" aria-label="Views"><div id="tabs"></div><div id="opts"></div></nav>
-<main id="tree"><div id="stage"><canvas id="cv" role="img" aria-label="Tree of churches through time. The same names are listed as links below the tree."></canvas>
+<main id="tree"><div id="stage"><div id="beam" aria-hidden="true"><div id="gold"><div id="glint"></div></div></div><canvas id="cv" role="img" aria-label="Tree of churches through time. The same names are listed as links below the tree."></canvas>
 <div id="clock"><div id="year"></div><div id="era"></div><p id="now"></p></div><div id="evs"></div><div id="names"></div><div id="hint"></div><div id="key" hidden></div><section id="trip" aria-labelledby="trt" hidden></section>
 <div id="map" title="Map of the whole tree. Drag to move."><canvas id="mapc" role="img" aria-label="Small map of the whole tree. The box marks the part on screen."></canvas><div id="box"><i id="bl" title="Drag to show more or less of the tree"></i><i id="br" title="Drag to show more or less of the tree"></i></div><div id="zb" role="group" aria-label="Zoom the tree"><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button><button id="zre">Reset</button></div></div>
 <div id="ruler" tabindex="0" role="button" aria-label="Year ruler with the number of new lines in each ten years. Press Enter for the ten years on screen."><canvas id="rulc"></canvas></div>
@@ -229,6 +234,7 @@ body.howon{overflow:hidden}
 <div><h3>What the marks mean</h3><div id="key2"></div></div>
 <div><h3>The gold line</h3><p>The gold line stands for Jesus, who said, “lo, I am with you alway, even unto the end of the world” (Matthew 28:20). It is not a verdict on any church, so a line that runs near it is not closer to Him. Bible verses on this page are from the King James Version.</p></div>
 <div><h3>Seeing more of the tree</h3><p>On the small map (the Overview button on a phone), drag either side of the box to show more or less of the tree. As more lines come into view, names and event words fade so that it stays clear. Reset brings back the normal view. On a wide screen, drag the edge of the world map to give the tree more room.</p></div>
+<div><h3>The key as a filter</h3><p>Open the Key and choose one or more families to see only their lines. Show all brings the rest back. A faint line is an older church outside your choice, kept so that you can see where the others came from. The two event buttons turn the event lines on and off.</p></div>
 <div><h3>The year ruler</h3><p>The ruler beside the tree marks the years, and its bars count how many lines begin in each ten years. Click a decade to see which ones. Later centuries are drawn taller because more happened in them, so compare the bars and not the distance between lines.</p><p>The + and − at the foot of the ruler make every year taller or shorter. On a phone you can also spread two fingers on the tree: up and down for taller years, sideways for a wider tree.</p><p>The counts cover the names collected for this tree, not every church ever begun. Recent and English-speaking churches are better covered, and some early dates are rounded.</p></div>
 <div><h3>The event lines</h3><p>Lines across the tree mark major events, so that you can see what came first. A solid line is church history and a long-dashed line is world history. Click one to read what it led to. You can turn either kind off above the tree. Some, such as the Renaissance, had no single starting year, and their cards say so. These are short summaries, and one event coming before another does not prove that it caused it.</p></div>
 </div></div></details>
@@ -301,7 +307,7 @@ body.howon{overflow:hidden}
 <ul>
 <li><b>Sources:</b> the church’s own words where they were found, and then studies by people who visited it or talked with its members.</li>
 <li><b>Teaching and practice:</b> what a church teaches and what its members do can differ, so the summary says which is meant. Where writers disagree, it gives both sides.</li>
-<li><b>So far</b> only a few African independent churches have one. Others will follow, in every family.</li>
+<li><b>So far</b> the African independent churches and the major churches have one. Others will follow.</li>
 </ul>
 <h3>What the answers mean</h3>
 <ul>
