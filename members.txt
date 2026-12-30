@@ -61,4 +61,4 @@ council|p:nest
 refo|p:rieb
 protl|c:manm p:karl p:munt p:tynd p:armi p:finc p:irvi p:hudt p:moll p:torr p:carm p:rama p:scof p:buch p:ntsi p:macd p:mlk p:wang p:hbat p:keny p:irwi p:schl c:ethi c:tile
 prot|p:vand p:moff p:livi c:cgmi c:scoa c:ethi c:tile p:irwi p:keny p:irvi p:mlk
-pentl|c:potd c:zafm c:stjo
+pentl|c:potd

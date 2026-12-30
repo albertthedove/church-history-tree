@@ -193,13 +193,13 @@ frau|Luigi Francescon|1907|1964|durh|t|pent|1866|Luigi Francescon|Took Pentecost
 mcph|Aimee Semple McPherson|1908|1944|durh|s|pent|1890|Aimee Semple McPherson|Founded the Foursquare Church. Durham ordained her.|
 wigg|Smith Wigglesworth|1907|1947|bodd|c|pent|1859|Smith Wigglesworth|Plumber turned healing evangelist. Mary Boddy laid hands on him.|
 jeff|George Jeffreys|1911|1962|evro|i|pent|1889|George Jeffreys (pastor)|Child of the Welsh Revival who founded Elim.|bodd:w
-lion|Edward Lion|1908|1938|lake|t|pent||Zion Apostolic Faith Mission Church|Led the Zion Apostolic Faith Mission from Lesotho.|
-leka|Engenas Lekganyane|1911|1948|lion|b|pent|1885|Engenas Lekganyane|Founded the Zion Christian Church.|lero:i
-mute|Samuel Mutendi|1922|1976|leka|w|pent|1880|Samuel Mutendi|Took Zionist Christianity to Zimbabwe.|
-shem|Isaiah Shembe|1906|1935|liel|x|bapt|1865|Isaiah Shembe|Founded the Nazareth Baptist Church.|
-harrw|William Wadé Harris|1910|1929|crow|x|other|1860|William Wadé Harris|Walked the West African coast preaching and baptising.|
-kimb|Simon Kimbangu|1915|1951|care|x|bapt|1887|Simon Kimbangu|Baptist catechist imprisoned for thirty years.|
-orim|Moses Orimolade|1915|1933|crow|x|pent|1879|Moses Orimolade Tunolase|Founded the Cherubim and Seraphim.|
+lion|Edward Lion|1908|1938|lake|t|aic||Zion Apostolic Faith Mission Church|Led the Zion Apostolic Faith Mission from Lesotho.|
+leka|Engenas Lekganyane|1911|1948|lion|b|aic|1885|Engenas Lekganyane|Founded the Zion Christian Church.|lero:i
+mute|Samuel Mutendi|1922|1976|leka|w|aic|1880|Samuel Mutendi|Took Zionist Christianity to Zimbabwe.|
+shem|Isaiah Shembe|1906|1935|liel|x|aic|1865|Isaiah Shembe|Founded the Nazareth Baptist Church.|
+harrw|William Wadé Harris|1910|1929|crow|x|aic|1860|William Wadé Harris|Walked the West African coast preaching and baptising.|
+kimb|Simon Kimbangu|1915|1951|care|x|aic|1887|Simon Kimbangu|Baptist catechist imprisoned for thirty years.|
+orim|Moses Orimolade|1915|1933|crow|x|aic|1879|Moses Orimolade Tunolase|Founded the Cherubim and Seraphim.|
 baba|Joseph Ayo Babalola|1928|1959|orim|x|pent|1904|Joseph Ayo Babalola|Led the 1930 revival at Oke-Ooye.|
 akin|Josiah Akindayomi|1931|1980|orim|i|pent|1909|Josiah Olufemi Akindayomi|Left the Cherubim and Seraphim and founded the Redeemed Christian Church of God.|
 adeb|Enoch Adeboye|1973|now|akin|s|pent|1942|Enoch Adeboye|Mathematician who leads the Redeemed Christian Church of God.|
@@ -459,13 +459,13 @@ berg|Daniel Berg|1910|1963|durh|x|pent|1884|Daniel Berg (evangelist)|Swedish eva
 ving|Gunnar Vingren|1909|1933|durh|x|pent|1879||Swedish pastor who began the Assemblies of God in Brazil with Daniel Berg.|
 bron2|Niels Brønnum|1913|1956|kumm|t|luth||Lutheran Church of Christ in Nigeria|Danish doctor and missionary who founded the Lutheran mission at Numan, Nigeria.|
 mana|Felix Manalo|1904|1963|zamo|x|other|1886||Founder of Iglesia ni Cristo in the Philippines. Its members believe that he was God’s last messenger.|
-owal|Johana Owalo|1907|1921|livi|x|other|||Kenyan preacher who founded the Nomiya Luo Church, one of the first independent churches in Kenya.|
+owal|Johana Owalo|1907|1921|livi|x|aic|||Kenyan preacher who founded the Nomiya Luo Church, one of the first independent churches in Kenya.|
 rboy|R. H. Boyd|1871|1922|liel|x|bapt|1843|Richard Henry Boyd|Born into slavery. He built a publishing house for black Baptists and helped to found the National Baptist Convention of America.|
 ewar|Frank Ewart|1908|1947|durh|w|pent|1876||Preacher from Australia and a founder of Oneness Pentecostalism.|
 gcoo|Glenn Cook|1914|1948|ewar|w|pent||Oneness Pentecostalism|Evangelist who carried the Oneness message to the Midwest of the United States.|
 dpwi|Daniel Powell Williams|1916|1947|hutc|b|pent||Apostolic Church (1916 denomination)|Welsh preacher and first leader of the Apostolic Church.|
 pwei|Paul Wei|1917|1919|cjin|i|other|1879||Cloth merchant in Beijing who founded the True Jesus Church.|
-shad|Joseph Shadare|1918|1962|crow|x|pent||Christ Apostolic Church|Anglican elder who led the prayer group at Ijebu-Ode, where the Aladura churches began.|
+shad|Joseph Shadare|1918|1962|crow|x|aic||Christ Apostolic Church|Anglican elder who led the prayer group at Ijebu-Ode, where the Aladura churches began.|
 mcal|R. E. McAlister|1906|1953|seym|c|pent||Pentecostal Assemblies of Canada|Pastor who helped to found the Pentecostal Assemblies of Canada.|
 zieg|Bartholomäus Ziegenbalg|1706|1719|fran|t|luth|1683||First Protestant missionary to India. He translated the New Testament into Tamil.|
 sinc|John C. Sinclair|1919|1936|durh|x|pent||Pentecostal Church of God|Pastor in Chicago and first leader of the Pentecostal Church of God.|
@@ -479,7 +479,7 @@ noli|Fan Noli|1908|1965|khra|x|orth|1882||Bishop, writer and founder of the Alba
 toml|A. J. Tomlinson|1903|1943|spur2|w|pent|1865|Ambrose Jessup Tomlinson|First general overseer of the Church of God. After a split in 1923 he led the Church of God of Prophecy.|
 laws|Robert Laws|1875|1934|livi|i|ref|1851||Doctor who led the Livingstonia mission in Malawi for more than fifty years.|
 keab|K. E. Abraham|1924|1974|malp|x|pent||Indian Pentecostal Church of God|Founder of the Indian Pentecostal Church of God in Kerala.|
-abio|Christianah Abiodun Akinsowon|1925|1994|orim|w|pent|1907|Christiana Abiodun Emanuel|Co-founder of the Cherubim and Seraphim. After a split she led her own society.|
+abio|Christianah Abiodun Akinsowon|1925|1994|orim|w|aic|1907|Christiana Abiodun Emanuel|Co-founder of the Cherubim and Seraphim. After a split she led her own society.|
 rata|Tahupōtiki Wiremu Rātana|1918|1939|teko|x|other|1873|T. W. Ratana|Māori faith healer who founded the Rātana Church in New Zealand.|
 llor|Francisco F. Llorente|1912|1928|seym|x|pent||Apostolic Assembly of the Faith in Christ Jesus|First leader of the Apostolic Assembly, a Oneness church of Mexican believers in California.|
 nava|Antonio Castañeda Nava|1925|1999|llor|w|pent||Apostolic Assembly of the Faith in Christ Jesus|Early leader of the Apostolic Assembly.|
@@ -493,31 +493,31 @@ sout|Hudson Southwell|1928|1999|hudt|x|other||Borneo Evangelical Church|Missiona
 davi|Frank Davidson|1928|1945|sout|w|other||Borneo Evangelical Church|Missionary who helped to begin the mission in Borneo.|
 nsib|Simeoni Nsibambi|1929|1978|crow|x|angl||East African Revival|Ugandan Christian whose search for a holy life helped to start the East African Revival.|
 jchu|Joe Church|1929|1989|nsib|w|angl|1899|John Edward Church|English missionary doctor who went to Rwanda in 1927, and a leader of the East African Revival.|
-osit|Josiah Olunowo Ositelu|1925|1966|orim|x|pent|1902||Nigerian prophet who founded the Church of the Lord (Aladura).|
+osit|Josiah Olunowo Ositelu|1925|1966|orim|x|aic|1902||Nigerian prophet who founded the Church of the Lord (Aladura).|
 ivan|Geevarghese Ivanios|1900|1953|malp|x|cath|1882||Bishop who led a group from the Malankara Church into union with Rome.|
-mrnk|Johane Maranke|1932|1963|leka|x|pent|1912|Johane Marange|Zimbabwean prophet who founded the Apostles of Johane Maranke.|
-msow|Johane Masowe|1932|1973|leka|x|pent|1914||Zimbabwean prophet whose name means John of the Wilderness. He founded the Gospel of God Church.|
+mrnk|Johane Maranke|1932|1963|leka|x|aic|1912|Johane Marange|Zimbabwean prophet who founded the Apostles of Johane Maranke.|
+msow|Johane Masowe|1932|1973|leka|x|aic|1914||Zimbabwean prophet whose name means John of the Wilderness. He founded the Gospel of God Church.|
 ried|Johann Friedrich Riedel|1829|1860|goss|x|ref|1798||German missionary who baptized more than 9,000 people in Minahasa, Indonesia.|
 schw|Johann Gottlieb Schwarz|1829|1859|ried|w|ref|1800||German missionary in Langowan, Indonesia.|
 mach|J. Gresham Machen|1906|1937|kuyp|x|ref|1881||Professor at Princeton who opposed liberal theology. He founded Westminster Seminary and the Orthodox Presbyterian Church.|
-cnku|Christina Nku|1924|1988|leka|x|pent|1894||South African prophetess and healer, known as Mma Nku. She founded St John Apostolic Faith Mission.|
+cnku|Christina Nku|1924|1988|leka|x|aic|1894||South African prophetess and healer, known as Mma Nku. She founded St John Apostolic Faith Mission.|
 mita|Juanita García Peraza|1940|1970|frau|x|other||Mita Congregation|Known as Mita. She founded the Mita Congregation in Puerto Rico.|
 rogr|Brother Roger Schütz|1940|2005|bonh|x|ref|1915|Brother Roger|Swiss founder of Taizé, a community of brothers from many churches who live and pray together.|
 akny|Isaac B. Akinyele|1924|1964|shad|x|pent|1882|Isaac Babalola Akinyele|Leader of the Christ Apostolic Church and king of Ibadan.|
 odub|David O. Odubanjo|1918|1959|shad|x|pent||Christ Apostolic Church|One of the founders of the Christ Apostolic Church in Nigeria.|
 mura|Jun Murai|1941|1970|pwei|i|pent||Spirit of Jesus Church|Japanese pastor who founded the Spirit of Jesus Church.|
-kivu|Daudi Zakayo Kivuli|1925|1974|mcal|x|pent|1896|African Israel Church Nineveh|Kenyan preacher who founded the African Israel Church Nineveh.|
+kivu|Daudi Zakayo Kivuli|1925|1974|mcal|x|aic|1896|African Israel Church Nineveh|Kenyan preacher who founded the African Israel Church Nineveh.|
 lubi|Chiara Lubich|1943|2008|lisi|x|cath|1920||Italian teacher who founded the Focolare Movement, which works for unity among people.|
 schi|Klaas Schilder|1914|1952|kuyp|x|ref|1890||Dutch professor who led the Reformed Churches (Liberated). The Germans arrested him in 1940.|
 duar|Carlos Duarte Costa|1911|1961|doll2|x|cath|1888||Bishop who founded the Brazilian Catholic Apostolic Church.|
-osho|Samuel Oshoffa|1947|1985|orim|x|pent|1909||Carpenter from Benin who founded the Celestial Church of Christ.|
+osho|Samuel Oshoffa|1947|1985|orim|x|aic|1909||Carpenter from Benin who founded the Celestial Church of Christ.|
 hawt|George Hawtin|1947|1994|bran|i|pent||Latter Rain (post–World War II movement)|Canadian pastor who led the Latter Rain revival at North Battleford.|
 phun|Percy Hunt|1947|1960|hawt|w|pent||Latter Rain (post–World War II movement)|Canadian pastor who began the Sharon school with George Hawtin.|
-elek2|Edward Lekganyane|1949|1967|leka|t|pent|1922||Bishop of the Zion Christian Church. It grew from about 50,000 to 600,000 members in his time.|
+elek2|Edward Lekganyane|1949|1967|leka|t|aic|1922||Bishop of the Zion Christian Church. It grew from about 50,000 to 600,000 members in his time.|
 dohe|Robert Doherty|1952|1968|mcph|x|pent||Bethel Church (Redding)|Began Bethel Church in Redding, California, as a house church.|
 coss|Clément Le Cossec|1952|2001|wigg|x|pent||Gypsy Evangelical Mission in France (Life and Light)|French pastor who began the great revival among the Roma people.|
 mcke|James McKeown|1937|1989|dpwi|x|pent|1900|James McKeown (missionary)|Irish missionary who founded the Church of Pentecost in Ghana.|
-lens|Alice Lenshina|1953|1978|livi|x|other|1920||Zambian prophetess who founded the Lumpa Church. About 700 people died when it clashed with the government in 1964.|
+lens|Alice Lenshina|1953|1978|livi|x|aic|1920||Zambian prophetess who founded the Lumpa Church. About 700 people died when it clashed with the government in 1964.|
 kjae|Kim Jae-jun|1953|1987|song|x|ref||Presbyterian Church in the Republic of Korea|Korean theologian whose teaching led to a new Presbyterian church.|
 moon|Sun Myung Moon|1946|2012|song|x|other|1920||Founder of the Unification Church, known for its mass weddings. He claimed to be the Messiah.|
 mell|Manoel de Mello|1956|1990|orob|x|pent|1929|Brazil for Christ Pentecostal Church|Construction worker who became a healing evangelist and founded Brazil for Christ. He preached on the radio for twenty years.|
@@ -528,7 +528,7 @@ seos|Seo Sang-ryun|1884|1926|hall|x|ref|1848||Ginseng trader who founded the fir
 jost|John Osteen|1959|1999|hagi|i|pent|1921||Founded Lakewood Church in Houston. His television program reached almost 50 countries.|orob:w
 dost|Dolores Osteen|1959|2025|jost|w|pent||John Osteen|Known as Dodie. She founded Lakewood Church with her husband John.|
 boot|L. Venchael Booth|1943|2002|thur|x|bapt|1919||Founder and first president of the Progressive National Baptist Convention.|
-modi|Frederick Samuel Modise|1962|1998|leka|x|pent|1914||Founder of the International Pentecost Holiness Church in South Africa.|
+modi|Frederick Samuel Modise|1962|1998|leka|x|aic|1914||Founder of the International Pentecost Holiness Church in South Africa.|
 mira|David Miranda|1962|2015|mell|x|pent|1936|God Is Love Pentecostal Church|Founded the God Is Love church in São Paulo.|
 onde|Simeo Ondetto|1962|1991|harrw|x|other||Legio Maria|Catholic catechist who led the Legio Maria movement in Kenya. Its members see him as the Son of God returned.|
 aoko|Gaudencia Aoko|1963|1971|onde|w|other|1943||Preacher and healer in the first years of Legio Maria. She later left and founded a church of her own. Sources disagree on when she died.|

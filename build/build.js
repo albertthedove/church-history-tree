@@ -25,6 +25,8 @@ CHURCHES.forEach(n=>{const t=T[n.id]??wiki1[n.id];out.push({id:n.id,name:n.name,
 lines('churches.txt',12).forEach(a=>{const [id,name,s,p,k,fam,reg,doc,main,wt,text,e]=a;const t=T[id]??(wt||name);out.push({id,name,s:+s,e:e?+e:undefined,p,k,more:links(more1[id]),fam,reg:reg.replace(/,/g,' '),doc,main:main?1:undefined,text,nd:unsure.date.includes(id)||noYearC.includes(id)||T[id]===''?1:undefined,nl:unsure.link.includes(id)||noLinkC.includes(id)||T[id]===''?1:undefined,url:link(t,ALT[id],name)})});
 const softP=Object.fromEntries(rd('unsure-people.txt').split('\n').map(l=>{const [k,v]=l.split('|');return[k,new Set(v.split(' '))]})); // founders whose start or end year no source gave
 const viaChurch={tile:'tile',owal:'nomi',cnku:'stjo',thmo2:'mmus',shad:'alad',odub:'cac'}; // people whose only page is their church's
+// African independent churches from the first 71, which had been listed under other families
+for(const id of words('zion shem alad zafm kimb zcc mara steg'))out.find(n=>n.id===id).fam='aic';
 const ppl=lines('people.txt',11).map(a=>{const [id,name,s,e,p,k,fam,b,wt,text,more]=a,t=TP[id]??(wt||name),now=e==='now';
   const life=id==='jesus'?'c. 4 BC – c. AD 30':b&&now?'born '+b:softP.end.has(id)?(b?'born '+b+', ':'')+'at work from '+(softP.start.has(id)?'about ':'')+s:b?`${b} – ${e}`:e&&!now?'died '+(+e<700?'about ':'')+e:'';
   return{id,name,s:+s,e:e&&!now?+e:undefined,p:p||undefined,k,more:links(more),fam,text,life,nd:softP.start.has(id)?1:undefined,ed:softP.end.has(id)?1:undefined,nl:noLinkP.has(id)&&!checkedP.has(id)&&k!=='x'?1:undefined,url:viaChurch[id]&&out.find(c=>c.id===viaChurch[id])?.url||link(t,ALT[id],name)}});
@@ -34,6 +36,7 @@ ppl.forEach(n=>{const o=PEOPLE.find(q=>q.id===n.id);if(o&&o.text.length>n.text.l
 if(!ppl.some(n=>n.id==='letw')){const o=PEOPLE.find(q=>q.id==='letw');ppl.push({id:'letw',name:o.name,s:o.s,e:o.e,p:'lake',k:'w',more:[],fam:'pent',text:o.text,life:o.life,url:ALT.letw})}
 const wp={w1:'c:early',w2:'p:atha',w3:'p:hus',w4:'p:luthm',w5:'p:wesl',w6:'p:alle',w7:'p:palm',w8:'p:lake',w9:'p:seym',w10:'c:heal',w11:'c:ccr',w12:'p:hagi',w13:'p:prin'}, wn={w2:'Athanasius',w3:'Jan Hus',w4:'Martin Luther',w5:'John Wesley',w6:'Richard Allen',w7:'Phoebe Palmer',w8:'John G. Lake',w9:'William J. Seymour',w11:'The dove, sign of the Holy Spirit',w12:'Kenneth E. Hagin',w13:'Joseph Prince',w1:'Cenacle'};
 const wt={w1:'Christianity in the 1st century',w2:'Early Christianity',w3:'Christianity in the Middle Ages',w4:'Reformation',w5:'First Great Awakening',w6:'Black church',w7:'Holiness movement',w8:'African Zionism',w9:'Azusa Street Revival',w10:'Healing revival',w11:'Charismatic movement',w12:'Word of Faith',w13:'Joseph Prince'};
+WAVES.find(n=>n.id==='w8').fam='aic';
 const wav=WAVES.map(n=>({id:n.id,name:n.name,s:n.s,e:n.e,p:n.p||undefined,k:{w4:'b',w8:'i',w13:'i'}[n.id]||'g',more:[],fam:n.fam,text:n.text,verse:n.verse,url:link(wt[n.id]),pic:pics[wp[n.id]]&&[pics[wp[n.id]][0],wn[n.id]||'']}));
 // c: is a church, p: a person and w: a move of the Spirit. A * after the id in reasons.txt means some names or dates in it are not in the article the card links to.
 const evs=Object.fromEntries(rd('events.txt').split('\n').map(l=>{const [k,v]=l.split('|');return[k,v.split(';').map(x=>{const m=x.match(/^(\d+) (.+)$/);if(!m)throw Error('event '+k+' '+x);return[+m[1],m[2].replace(/'/g,'’')]})]}));
@@ -80,6 +83,9 @@ rd('revivals.txt').split(/^\[(w\d+)\]$/m).slice(1).forEach((x,i,l)=>{if(i%2)retu
   if(o.text)n.verse=o.text;if(o.why)n.why0=o.why});
 // stories.txt, if there is one: c:id|a paragraph for the card|source|address (no address where the page linked on the card is the source)
 if(fs.existsSync(d+'stories.txt'))rd('stories.txt').split('\n').filter(Boolean).forEach(l=>{const a=l.split('|'),n=all[a[0]];if(a.length<2||a.length>4||!n||n.story||!a[1]||a[3]&&!/^https:/.test(a[3]))throw Error('stories.txt '+l);n.story=a.slice(1).filter(Boolean)});
+// practices.txt: [church id], then a summary of what it believes and does, one paragraph a row, then "verse: text|where" and "source: label|address" rows
+rd('practices.txt').split(/^\[(\w+)\]$/m).slice(1).forEach((x,i,l)=>{if(i%2)return;const n=all['c:'+x],r=l[i+1].trim().split('\n'),of=k=>r.filter(q=>q.startsWith(k+': ')).map(q=>{const a=q.slice(k.length+2).split('|');if(a.length!==2||!a[1])throw Error('practices.txt '+q);return a}),s=of('source');
+  if(!n||n.pr||!s.length||s.some(a=>!/^https?:/.test(a[1])))throw Error('practices.txt '+x);n.pr=[r.filter(q=>q&&!/^(verse|source): /.test(q)),of('verse'),s]});
 // journeys.txt: [id] title|what it is|church whose line it follows, then one stop a row: year|church|heading|text|source|address|verse|where the verse is
 const TRIPS=rd('journeys.txt').split(/^\[(\w+)\] /m).slice(1).reduce((o,x,i,l)=>{if(i%2)return o;const [h,...r]=l[i+1].trim().split('\n'),[title,about,follow]=h.split('|');if(!all['c:'+follow])throw Error('journeys.txt '+h);
   o.push({id:x,title,about,follow,stops:r.map(q=>{const a=q.split('|');if(![6,8].includes(a.length)||!+a[0]||!all['c:'+a[1]]||!/^https:/.test(a[5]))throw Error('journeys.txt '+q);return{y:+a[0],c:a[1],h:a[2],t:a[3],u:[a[4],a[5]],v:a[6]&&a.slice(6)}})});return o},[]);
@@ -104,7 +110,7 @@ for(const [l,pre] of [[C,'c:'],[P,'p:'],[V,'w:']])l.forEach(n=>{const a=plc[pre+
 const HIST=rd('history.txt').split('\n').map(l=>{const a=l.split('|');if(a.length!==9||!'cw'.includes(a[1])||!+a[0])throw Error('history.txt '+l);return{y:+a[0],k:a[1],n:a[2],pl:spot(a[3]),t:a[4],c:a[5],w:a[6],d:a[7]||undefined,u:link(a[8])}}).sort((a,b)=>a.y-b.y);
 fs.writeFileSync(d+'data.js',`// Made by build/build.js. Edit churches.txt and people.txt, then run it again.
 // s start, e end, p came from, k kind of link, more other links, nd date not confirmed, nl link not confirmed, ev [year, event, place if not pl], pl place, mk {yardstick: [answer, teaching, source, address, tradition it is taken from, church it is taken from]}, cd [documented harm, source, address], why reason for the split or link, wu reason partly outside the linked article, pic [picture number, caption]
-${J('CHURCHES',C)}${J('WAVES',V)}${J('PEOPLE',P)}const FAMILIES = ${JSON.stringify({...FAMILIES,other:'Other movements'})};
+${J('CHURCHES',C)}${J('WAVES',V)}${J('PEOPLE',P)}const FAMILIES = ${JSON.stringify({...FAMILIES,aic:'African independent churches',other:'Other movements'})};
 const REGIONS = ${JSON.stringify({...REGIONS,oc:'Australia and the Pacific'})};
 const DOCTRINES = ${JSON.stringify(DOCTRINES).replace(/#\w{6}/g,c=>({'#f2c14e':'#89b501','#c0d86c':'#89b501','#e9a7b4':'#f85ba8','#7fd0e8':'#96ffec','#c3a6f0':'#db97fd','#7fe0a8':'#7483fe'})[c]||c)}; // gold is kept for the line of Jesus alone
 // lines across the tree for major events: y year, k church or world, n name, pl place, t what happened, c and w what it led to, d what is debated, u page
