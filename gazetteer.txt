@@ -532,3 +532,5 @@ Pskov|Russia|57.82|28.33
 Tábor|Czechia|49.41|14.66
 Gunda Gunde|Ethiopia|14.35|39.75
 Saint-Gilles|France|43.68|4.43
+Anderson, Indiana|United States|40.1|-85.68
+Grand Junction, Michigan|United States|42.4|-86.07

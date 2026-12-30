@@ -192,3 +192,18 @@ emba|||c
 mita||2012|c
 casa|||c
 mfra|||c
+zamb|||s|United Church of Zambia|https://ucz.one/category/synod-news/
+leso|||s|Christian Council of Lesotho|https://ccl.org.ls/hoc/
+psud|||s|Radio Yei, October 2026|https://radioyei.org/news/national/bishops-urge-end-to-armed-youth-mobilisation/
+elcn||2025|s|Living Lutheran|https://www.livinglutheran.org/living-faithfully/a-new-season-in-namibia/
+ccap|||s|The Nation, Malawi, August 2024|https://mwnation.com/ccap-celebrates-100-years-of-existence/
+cgmi|1943|2009|s|Wikipedia: Margaret Idahosa|https://en.wikipedia.org/wiki/Margaret_Idahosa
+hung||2024|s|Reformed Church in Hungary|https://reformatus.hu/english/news/bishop-steinbach-elected-the-new-president-of-the-synod/
+pcgd||2025|c
+kome|||s|Beauty of Holiness 2026|https://www.beautyofholiness2026.org/a-covenant-141-years-in-the-making-global-methodists-sign-ecumenical-covenant-with-korean-methodist-church
+lcmc|||s|LCMC, 2026|https://lcmc.net/blog/26th-annual-gathering--convention-recap---what-you-need-to-know/a1166
+manm||2023|c
+ipda||2025|s|Wikipedia (Portuguese): Igreja Pentecostal Deus É Amor|https://pt.wikipedia.org/wiki/Igreja_Pentecostal_Deus_%C3%89_Amor
+legi-0||2004|c
+legi-1|||c
+coga|||s|Church of God Ministries|https://www.jesusisthesubject.org/general-director-transition/

@@ -114,13 +114,13 @@ malg|=The Norwegian Missionary Society. Rainisoalambo began its revival movement
 holi|Phoebe Palmer|=No single leader. Many denominations carry on its teaching
 ring|Te Kooti|
 cpsa|Robert Gray|Thabo Makgoba, Archbishop of Cape Town
-elcn|=The Finnish Missionary Society. Leonard Auala was the first Namibian bishop|
+elcn|=The Finnish Missionary Society. Leonard Auala was the first Namibian bishop|Gideon Niitenge, Presiding Bishop
 jw|Charles Taze Russell;Joseph Franklin Rutherford|=A Governing Body leads together
 naga|=Missionaries of the American Baptist mission|Mar Pongener, General Secretary
 rece|George David Cummins|Ray R. Sutton, Presiding Bishop
 csci|Mary Baker Eddy|
 conv|=Gustaf Palmquist and three others, who began a Swedish Baptist church in Illinois in 1852|John K. Jenkins, President
-coga|Daniel Sidney Warner|
+coga|Daniel Sidney Warner|Monté Dillard, Interim Director
 cpwi|=Church of England missions in the British colonies. No single founder|Philip S. Wright, Archbishop
 kang|=The Church Missionary Society. Johann Ludwig Krapf began its work in Kenya in 1844|Jackson Ole Sapit, Archbishop
 tile|Nehemiah Tile|
@@ -168,7 +168,7 @@ tjc|Paul Wei|=An International Assembly guides the churches together
 esto|=Estonian Lutherans. Johan Kõpp and Jaan Kiivit Sr. led it through its first decades|Urmas Viilma, Archbishop
 czbr|=A union of the Lutherans and Reformed of the Czech lands. No single founder|Pavel Pokorný, Synodal Senior
 zafm|Edward Lion|
-pcgd|John C. Sinclair|
+pcgd|John C. Sinclair|Virgil Kincaid, General Bishop
 brud|Eberhard Arnold|
 roco|Anthony Khrapovitsky|Metropolitan Nicholas Olhovsky
 jesf|Jing Dianying|
@@ -228,7 +228,7 @@ ugan|=The Church Missionary Society, whose first missionaries came in 1877. Alfr
 ihpc|Frederick Samuel Modise|
 wof|Kenneth E. Hagin;E. W. Kenyon|=No single leader. Its ministers lead their own churches and ministries
 elct|=Seven Lutheran churches that joined together. Stefano Moshi was the first presiding bishop|Alex Gehaz Malasusa, Presiding Bishop
-legi|Simeo Ondetto;Gaudencia Aoko|
+legi|Simeo Ondetto;Gaudencia Aoko|Raphael Titus Otieno, head of the main group, called pope;Lawrence Ochieng, head of a group that left around 2009
 wmsc|Ahn Sahng-hong|Kim Joo-cheol, General Pastor
 neoc|Kiko Argüello;Carmen Hernández|Kiko Argüello, leader for life;Mario Pezzi, priest on the leading team;María Ascensión Romero, member of the leading team
 calv|Chuck Smith|=No single leader. Each church is led by its own senior pastor
@@ -295,7 +295,7 @@ potd|T. D. Jakes|Sarah Jakes Roberts, Senior Pastor
 doxa|Alan Platt|Jean Symons, leader with Willianna Symons
 grac|Joseph Prince|=No single leader. It is a message shared by many preachers and churches
 salm|David Ibiyeomie|David Ibiyeomie
-impd|Valdemiro Santiago|
+impd|Valdemiro Santiago|Valdemiro Santiago, leader
 fuli|Ntia Ime Ntia|Ukamaka Ntia
 hghl|Chris Hodges|Mark Pettus, Lead Pastor
 rcnm|Arome Osayi|Arome Osayi, President
@@ -313,7 +313,7 @@ mmus|Koketso Molaolwe;Thato Molaolwe|Koketso Molaolwe
 ejmi|Michael Orokpo|Michael Orokpo
 eare|Simeoni Nsibambi;Joe Church|=No single leader. The revival lives on inside several churches
 alph|Charles Marnham;Nicky Gumbel|
-manm|Jaerock Lee|
+manm|Jaerock Lee|Lee Soo-jin, head pastor
 bbfi|=About 100 pastors who left the World Baptist Fellowship in 1950. No single founder|Jon Haley, President
 umc|=A union of two churches. No single founder|Ruben Saenz Jr., President of the Council of Bishops
 tspm|Y. T. Wu|Fu Xianwei, Chairperson
@@ -327,7 +327,7 @@ cathar|=No founder is known|
 begu|=No founder. Groups of women began it in several towns|
 icel|=The Icelandic Reformation, led by Bishop Gissur Einarsson|Guðrún Karls Helgudóttir, Bishop of Iceland
 hugu|John Calvin|
-hung|=Hungarian preachers. No single founder is confirmed|
+hung|=Hungarian preachers. No single founder is confirmed|József Steinbach, Ministerial President of the Synod
 drcn|=Dutch Calvinists. No single founder|
 gpin|=Dutch Protestants in the East Indies. No single founder|
 rca|Jonas Michaelius|Eddy Alemán, General Secretary
@@ -354,7 +354,7 @@ prib|=Baptists who met at Black Rock, Maryland, in 1832|=No single leader. Each 
 basg|=Missionaries of the Basel Mission, such as Andreas Riis|Abraham Nana Opare Kwakye, Moderator
 oldl|Johann Gottfried Scheibel|
 samo|John Williams|
-leso|Eugène Casalis;Thomas Arbousset|
+leso|Eugène Casalis;Thomas Arbousset|Tseliso Simeon Masemene, head of the church
 metg|Joseph Dunwell|J. Kwabena Asamoah-Gyadu, Presiding Bishop
 telu|Samuel Day|Ch. V. Bhaskarao, President
 cbne|Miles Bronson|Namseng R. Marak, General Secretary
@@ -397,7 +397,7 @@ rczm|=Missionaries of the Dutch Reformed Church|
 orde|James Mata Dwane|
 pcnz|=Scottish settlers|Peter Dunn, Moderator
 frik|Willis Hotchkiss;Arthur Chilson;Edgar Hole|
-psud|=American Presbyterian missionaries|
+psud|=American Presbyterian missionaries|James Makuei Chuol, Moderator
 ssec|Florence Young|
 chco|David Lipscomb|=No single leader. Each congregation has its own elders
 pckr|Horace Allen;Horace Underwood|
@@ -418,7 +418,7 @@ rere|=Hungarian-speaking Reformed churches in Transylvania|
 gpdi|Cornelius Groesbeek|John Weol, leader
 rpcs|=African congregations begun by Scottish missionaries|
 eync|=Church of the Brethren missionaries|Daniel Mbaya, President
-ccap|Robert Laws|
+ccap|Robert Laws|Biswick Nkhoma, Moderator of the General Assembly in 2024
 ipc|K. E. Abraham|
 oldk|=Greek believers who kept the old church calendar after 1924|=No single leader. The Old Calendarists have several separate synods
 olda|Carl Georg Klibbe|
@@ -428,7 +428,7 @@ cchi|Cheng Jingyi|
 latr|Maria Fraser|
 sibm|Hudson Southwell;Frank Davidson|
 ctng|=Methodists in Tonga who joined, or stayed out of, the 1924 union|Tu‘ipulotu Lofitu Katoanga, President
-kome|Henry Appenzeller|
+kome|Henry Appenzeller|Kim Jung-seok, Presiding Bishop
 ifb|=Pastors who left larger Baptist bodies. J. Frank Norris was an early voice|=No single leader. Each church is independent under its own pastor
 iepc|Willis Hoover|
 conf|Martin Niemöller;Karl Barth;Dietrich Bonhoeffer|
@@ -456,8 +456,8 @@ ppc|=Members who left the AFM in 1958|
 hapd|=One side of a split in 1959|Jeong Yeong-gyo, Moderator
 tong|Seo Sang-ryun|Kwon Wi-young, Moderator
 stec|=Clergy and members who left the Mar Thoma Church in 1961|Abraham Chacko, Presiding Bishop
-ipda|David Miranda|
-zamb|=Congregational, Presbyterian and Methodist churches that joined|
+ipda|David Miranda|Milton Francisco de Almeida, President for 2025 and 2026
+zamb|=Congregational, Presbyterian and Methodist churches that joined|Festus Chulu, Synod Bishop
 ccr|Ralph Keifer;William Storey|
 uccs|=Congregational churches that joined in 1967|F. Ramaribana, President
 efgb|=Students at Addis Ababa and Harar|Lako Bedasso, President
@@ -487,7 +487,7 @@ shou|Jin Tianming|
 toro|John Arnott;Randy Clark|
 casa|Cash Luna|Cash Luna
 ucsi|=Members in the Solomon Islands, when the joint church divided in 1996|
-lcmc|=ELCA congregations that objected to an agreement with the Episcopal Church|
+lcmc|=ELCA congregations that objected to an agreement with the Episcopal Church|Julie Smith, Service Coordinator
 pknn|=Three Dutch churches that joined in 2004|Kees van Ekris, Secretary (scriba) of the General Synod
 plsh|Russell Evans|Russell Evans, Senior Pastor with Samantha Evans
 cthy|Satish Kumar|Satish Kumar
@@ -525,4 +525,4 @@ kong|Nzinga a Nkuwu;Afonso I|
 cbnb|=A group of 52 Baptist churches that welcomed the gifts of the Spirit|Filipe Ahrens Espindola, President
 mong|=Missionaries of the Church of the East. No single founder is known|
 tang|=No founder is named in the sources found|
-cgmi|Benson Idahosa|
+cgmi|Benson Idahosa|Margaret Idahosa, Archbishop

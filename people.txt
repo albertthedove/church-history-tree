@@ -529,7 +529,7 @@ jost|John Osteen|1959|1999|hagi|i|pent|1921||Founded Lakewood Church in Houston.
 dost|Dolores Osteen|1959|2025|jost|w|pent||John Osteen|Known as Dodie. She founded Lakewood Church with her husband John.|
 boot|L. Venchael Booth|1943|2002|thur|x|bapt|1919||Founder and first president of the Progressive National Baptist Convention.|
 modi|Frederick Samuel Modise|1962|1998|leka|x|pent|1914||Founder of the International Pentecost Holiness Church in South Africa.|
-mira|David Miranda|1962|2015|mell|x|pent||God Is Love Pentecostal Church|Founded the God Is Love church in São Paulo.|
+mira|David Miranda|1962|2015|mell|x|pent|1936|God Is Love Pentecostal Church|Founded the God Is Love church in São Paulo.|
 onde|Simeo Ondetto|1962|1991|harrw|x|other||Legio Maria|Catholic catechist who led the Legio Maria movement in Kenya. Its members see him as the Son of God returned.|
 aoko|Gaudencia Aoko|1963|1971|onde|w|other|1943||Preacher and healer in the first years of Legio Maria. She later left and founded a church of her own. Sources disagree on when she died.|
 ahns|Ahn Sahng-hong|1948|1985|elwh|c|other|1918||Founder of a Church of God in Busan. After his death, one group of followers declared that he was Christ come again.|

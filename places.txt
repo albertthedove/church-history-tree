@@ -245,7 +245,7 @@ c:kesw|Keswick|
 c:tson|Valdezia|
 c:csci|Boston, Massachusetts|
 c:drmc|Wellington|
-c:coga|Anderson, South Carolina|
+c:coga|Anderson, Indiana|
 c:tile|Mthatha|
 c:roma|Bucharest|
 c:cogc|Barney Creek, Tennessee|
@@ -936,7 +936,7 @@ p:hbat|Keswick|
 p:bert|Valdezia|
 p:creu|Valdezia|
 p:eddy|Boston, Massachusetts|
-p:warn|Anderson, South Carolina|
+p:warn|Grand Junction, Michigan|
 p:tile|Mthatha|
 p:sbak|Lifuka|
 p:tupo|Lifuka|
