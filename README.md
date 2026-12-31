@@ -17,6 +17,7 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `history.txt` | Church and world events drawn across the tree |
 | `marks.txt`, `traditions.txt`, `members.txt` | Answers for the four belief yardsticks, with sources |
 | `follows.txt`, `own.txt` | Churches that take another church's answers, and founders or leaders who do not take their church's |
+| `practices.txt` | What a church believes and practises, in a short summary with sources |
 | `conduct.txt` | Harm found by a court or inquiry, or in a group's own record, with sources |
 | `sizes.txt` | Why a church is included, and its size |
 | `reach.txt`, `impact.txt` | How far a church reached, and what a person did or built |
@@ -26,10 +27,6 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 | `places.txt`, `gazetteer.txt` | Places on the world map |
 | `unsure.txt` | Links and dates that are not confirmed |
 | `unsure-people.txt` | Founders whose first or last year of work is not known |
-| `leaders.txt`, `today.txt` | Founders and today's leaders of each church |
-| `mentors.txt` | Who shaped each person, with sources |
-| `revivals.txt` | The cards of the revival moves |
-| `reach.txt`, `impact.txt` | How far a church or person reached |
 | `stories.txt` | A longer paragraph for a church card |
 | `journeys.txt` | The guided journeys, one stop a row |
 | `lite.txt` | The names shown in the small test version |
@@ -41,6 +38,10 @@ Edit the text files, not `data.js` or `index.html`, which are made from them.
 node build/build.js full
 node build/pack.js
 ```
+
+## The key
+
+The key on the Churches and People tabs is also a filter: choose one or more families to see only those, and `Show all` to bring the rest back. Closing it gives its space to the tree.
 
 ## Links
 
