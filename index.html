@@ -1655,11 +1655,11 @@ function lines(c,g,a,b,o={}){
   }c.globalAlpha=1}
 // the point where a line leaves its parent: a circle to click for the reason, with a cross in it when the two broke apart
 const FORK=20;
-// the circle that opens the reason for a link glows under the pointer. Touch screens have no pointer, so there each circle gives one soft pulse when it first comes into view.
-let forkHot=null;const met=new Map(), touch=()=>matchMedia('(hover: none)').matches;
+// the circle that opens the reason for a link glows under the pointer, and for as long as its card is open. Touch screens have no pointer, so there each circle gives one soft pulse when it first comes into view.
+let forkHot=null, forkOn=null;const met=new Map(), touch=()=>matchMedia('(hover: none)').matches;
 function glowForks(c,g){const now=performance.now(),R=forkR(g.kx);let more=false;
-  for(const q of hits){if(!q.why)continue;const k=colour(q.n);
-    if(q.n===forkHot){c.globalAlpha=1;const a=c.createRadialGradient(q.x,q.Y,R,q.x,q.Y,R+18);a.addColorStop(0,k+'cc');a.addColorStop(.45,k+'55');a.addColorStop(1,k+'00');c.fillStyle=a;c.beginPath();c.arc(q.x,q.Y,R+18,0,7);c.fill();
+  for(const q of forks){if(!q.why)continue;const k=colour(q.n);
+    if(q.n===forkHot||q.n===forkOn&&shown===forkOn){c.globalAlpha=1;const a=c.createRadialGradient(q.x,q.Y,R,q.x,q.Y,R+18);a.addColorStop(0,k+'cc');a.addColorStop(.45,k+'55');a.addColorStop(1,k+'00');c.fillStyle=a;c.beginPath();c.arc(q.x,q.Y,R+18,0,7);c.fill();
       c.fillStyle=mix(bg,k,.35);c.strokeStyle='#ffffff';c.lineWidth=2.4;c.beginPath();c.arc(q.x,q.Y,R+3,0,7);c.fill();c.stroke();
       if(q.n.k==='b'){c.lineWidth=2;c.beginPath();c.moveTo(q.x-4,q.Y-4);c.lineTo(q.x+4,q.Y+4);c.moveTo(q.x+4,q.Y-4);c.lineTo(q.x-4,q.Y+4);c.stroke()}}
     else if(touch()&&!calm()&&g.kx>.5){if(!met.has(q.n))met.set(q.n,now);const t=(now-met.get(q.n))/1100;if(t<1){more=true;c.globalAlpha=.8*(1-t);c.strokeStyle=k;c.lineWidth=2.5;c.beginPath();c.arc(q.x,q.Y,R+16*t,0,7);c.stroke()}}}
@@ -1849,7 +1849,9 @@ function draw(){
   // the year and the words under it keep their own space
   c.font='15px Figtree,sans-serif';const mid=mw+vw/2, nw=Math.min(vw,c.measureText($('now').textContent).width+24)/2, rows2=[['year',120],['era',110],['now',nw]].flatMap(([id,q])=>{const el=$(id),a=[],Y=bar+12+el.offsetTop,H=el.offsetHeight;for(let v=Y+8;v<Y+H;v+=14)a.push([mid-q,mid+q,v]);return a});
   const under=(x,Y)=>rows2.some(q=>x>q[0]&&x<q[1]&&Math.abs(Y-q[2])<12);
-  ticks(c,g,y,lit,top,bar+12,busy.concat(used,rows2),under);drawForks(c,g,bar);hits=hits.filter(q=>q.Y>bar+8&&q.x>mw&&!under(q.x,q.Y));glowForks(c,g);
+  ticks(c,g,y,lit,top,bar+12,busy.concat(used,rows2),under);drawForks(c,g,bar);
+  {const q=forkOn&&shown===forkOn&&forks.find(o=>o.n===forkOn);css($('clock'),'opacity',q&&rows2.some(r=>q.x>r[0]-24&&q.x<r[1]+24&&Math.abs(q.Y-r[2])<32)?'.12':'')} // the year steps back while it covers the circle whose card is open
+ hits=hits.filter(q=>q.Y>bar+8&&q.x>mw&&!under(q.x,q.Y));glowForks(c,g);
   c.restore();
   // a glowing line whose name is not on screen shows it beside the pointer
   if(hot&&hotAt&&!show.has(hot)){const q=wid(hot)/2+12;show.set(hot,[Math.max(mw+q,Math.min(w-q,hotAt[0])),Math.max(bar+20,hotAt[1]-26),'f'])}
@@ -2160,7 +2162,11 @@ function openCard(n,at,q,keys){
     else{const right=at.right+12+w<lim;c.style.cssText=`left:${right?at.right+12:Math.max(8,at.left-w-12)}px;top:${Math.max(8,Math.min(base-h-8,at.top-h/2))}px`}}
   if(keys)($('back')||$('close')).focus({preventScroll:true});
   if(!q&&BY[n.t].has(n.id)){mark=addr(n);setHash(mark)}
-  shown=mine?n:null;tick()}
+  shown=mine?n:null;forkOn=mine&&q&&q.why?n:null;if(forkOn)showFork(n);tick()}
+// On a phone the card can lie over the circle it belongs to. The tree then moves until the circle stands beside the card.
+let nudge=0;for(const k of['pointerdown','wheel','keydown'])addEventListener(k,()=>clearTimeout(nudge),{passive:true,capture:true}); // the reader's own move always wins
+function showFork(n,tries=4){clearTimeout(nudge);if(!phone())return;const q=forks.find(o=>o.n===n);if(!q||!G0)return;const s=sg.getBoundingClientRect(),r=$('card').getBoundingClientRect(),x=q.x+s.left,Y=q.Y+s.top;
+  if(side2()){if(x>r.left-26)pan(x-r.left+40)}else if(Y>r.top-24){still=performance.now()+(calm()?200:900);scrollBy({top:Y-r.top+30,behavior:calm()?'auto':'smooth'});if(tries)nudge=setTimeout(()=>{if(shown===n&&forkOn===n&&!$('card').hidden)showFork(n,tries-1)},700)}} // the rows of names can change on the way, so it looks again until the circle is clear
 // the card for ten years: everything that began in them, and how that compares
 const HOW={b:'broke away',d:'came from a split',g:'grew out of another',r:'began as a renewal',i:'were inspired by another',p:'were planted',u:'united with Rome',s:'became self-governing or succeeded',m:'came from a union',t:'were taught or mentored',c:'came to faith through another',w:'worked with another',x:'have no confirmed mentor',j:'joined'};
 const span=d=>d+10>NOW?`${fy(d)} to ${NOW}`:d<1000?`AD ${d||1} to ${d+9}`:`${d} to ${d+9}`, short=d=>(d<1000?'AD ':'')+d+'s', count=d=>L.tens.get(d)?.l.length||0;
